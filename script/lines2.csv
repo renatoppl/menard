@@ -1,0 +1,541 @@
+line_id,section,speaker_id,speaker,french,english_gloss,direction,emotion,audio_file,audio_file_slow,status
+C2-S01-ISI-01,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"Bonjour ! C'est moi, l'inspecteur Ménard.","Hello! It's me, Inspector Ménard.","Tips his bowler hat. Still in his long grey coat, on a blazing beach.",,audio/voice/C2-S01-ISI-01.mp3,audio/voice/C2-S01-ISI-01.slow.mp3,done
+C2-S01-ISI-02,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Je suis à Saint-Malo. En Bretagne. En vacances !,I'm in Saint-Malo. In Brittany. On holiday!,"Arms wide, delighted.",,audio/voice/C2-S01-ISI-02.mp3,audio/voice/C2-S01-ISI-02.slow.mp3,done
+C2-S01-ISI-02.simple,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Saint-Malo… la Bretagne… les vacances !,(simpler rephrase for 'Pardon ?'),,,audio/voice/C2-S01-ISI-02.simple.mp3,audio/voice/C2-S01-ISI-02.simple.slow.mp3,done
+C2-S01-ISI-03,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Oh là là… Il fait chaud !,Oh my… It's hot!,Mops his brow. Does not take off the coat.,,audio/voice/C2-S01-ISI-03.mp3,audio/voice/C2-S01-ISI-03.slow.mp3,done
+C2-S01-Q01,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Il fait chaud ou il fait froid ?,Is it hot or cold?,,,audio/voice/C2-S01-Q01.mp3,audio/voice/C2-S01-Q01.slow.mp3,done
+C2-S01-Q01-O0,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Il fait chaud.,(answer option),,,audio/voice/C2-S01-Q01-O0.mp3,audio/voice/C2-S01-Q01-O0.slow.mp3,done
+C2-S01-Q01-O1,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Il fait froid.,(answer option),,,audio/voice/C2-S01-Q01-O1.mp3,audio/voice/C2-S01-Q01-O1.slow.mp3,done
+C2-S01-ISI-W01,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Non… Regardez : le soleil !,No… Look: the sun!,,,audio/voice/C2-S01-ISI-W01.mp3,audio/voice/C2-S01-ISI-W01.slow.mp3,done
+C2-S01-ISI-04,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"Mon parapluie ? Pour le soleil, bien sûr !","My umbrella? For the sun, of course!","Opens his black umbrella as a parasol, very pleased with himself.",,audio/voice/C2-S01-ISI-04.mp3,audio/voice/C2-S01-ISI-04.slow.mp3,done
+C2-S01-TOT-01,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Inspecteur ! Inspecteur Ménard !,Inspector! Inspector Ménard!,"Runs up, delighted.",,audio/voice/C2-S01-TOT-01.mp3,audio/voice/C2-S01-TOT-01.slow.mp3,done
+C2-S01-ISI-05,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"Toto ?! Toto, à Saint-Malo !","Toto?! Toto, in Saint-Malo!","Astonished, then a big smile.",,audio/voice/C2-S01-ISI-05.mp3,audio/voice/C2-S01-ISI-05.slow.mp3,done
+C2-S01-TOT-02,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Oui ! Je suis en vacances. Avec maman.,Yes! I'm on holiday. With mum.,,,audio/voice/C2-S01-TOT-02.mp3,audio/voice/C2-S01-TOT-02.slow.mp3,done
+C2-S01-TOT-03,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Regardez ! La mer est loin. Très loin !,Look! The sea is far away. Very far!,Points out at the wide wet sand.,,audio/voice/C2-S01-TOT-03.mp3,audio/voice/C2-S01-TOT-03.slow.mp3,done
+C2-S01-ISI-06,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"C'est la marée basse, Toto.","It's low tide, Toto.",,,audio/voice/C2-S01-ISI-06.mp3,audio/voice/C2-S01-ISI-06.slow.mp3,done
+C2-S01-LOI-01,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,Bonjour ! Je suis Loïc. Je suis maître-nageur.,Hello! I'm Loïc. I'm the lifeguard.,"Friendly, sporty.",,audio/voice/C2-S01-LOI-01.mp3,audio/voice/C2-S01-LOI-01.slow.mp3,done
+C2-S01-LOI-02,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,"Ici, la mer monte. Et la mer descend. Deux fois par jour !",Here the sea comes in. And the sea goes out. Twice a day!,,,audio/voice/C2-S01-LOI-02.mp3,audio/voice/C2-S01-LOI-02.slow.mp3,done
+C2-S01-LOI-03,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,Regardez le tableau : marée haute à vingt et une heures.,Look at the board: high tide at nine p.m.,Points at his board.,,audio/voice/C2-S01-LOI-03.mp3,audio/voice/C2-S01-LOI-03.slow.mp3,done
+C2-S01-LOI-08,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,Et marée basse à quatorze heures quarante-cinq. Maintenant !,And low tide at two forty-five. Right now!,"Points at the second line of the board, then out at the far-away sea.",,audio/voice/C2-S01-LOI-08.mp3,audio/voice/C2-S01-LOI-08.slow.mp3,done
+C2-S01-Q02,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Marée haute… à quelle heure ?,High tide… at what time?,,,audio/voice/C2-S01-Q02.mp3,audio/voice/C2-S01-Q02.slow.mp3,done
+C2-S01-Q02-O0,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,vingt et une heures,(answer option),,,audio/voice/C2-S01-Q02-O0.mp3,audio/voice/C2-S01-Q02-O0.slow.mp3,done
+C2-S01-Q02-O1,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,quinze heures,(answer option),,,audio/voice/C2-S01-Q02-O1.mp3,audio/voice/C2-S01-Q02-O1.slow.mp3,done
+C2-S01-ISI-W02,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Non… Regardez le tableau de Loïc.,No… Look at Loïc's board.,,,audio/voice/C2-S01-ISI-W02.mp3,audio/voice/C2-S01-ISI-W02.slow.mp3,done
+C2-S01-LOI-04,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,"Maintenant, on marche au fort. Sur le sable !",Right now you can walk to the fort. On the sand!,,,audio/voice/C2-S01-LOI-04.mp3,audio/voice/C2-S01-LOI-04.slow.mp3,done
+C2-S01-LOI-05,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,"Mais ce soir, de dix-neuf heures à vingt-trois heures, le fort est une île.","But tonight, from seven to eleven p.m., the fort is an island.",,,audio/voice/C2-S01-LOI-05.mp3,audio/voice/C2-S01-LOI-05.slow.mp3,done
+C2-S01-ISI-07,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Une île ? Ha ! La mer est une horloge.,An island? Ha! The sea is a clock.,Delighted with the idea.,,audio/voice/C2-S01-ISI-07.mp3,audio/voice/C2-S01-ISI-07.slow.mp3,done
+C2-S01-TOT-04,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Et lui ? Il peint !,And him? He's painting!,Points at the painter at his easel.,,audio/voice/C2-S01-TOT-04.mp3,audio/voice/C2-S01-TOT-04.slow.mp3,done
+C2-S01-LUC-01,C2-S01 · La plage du Sillon · 15h00,LUC,Lucien,"Bonjour, bonjour ! Je suis Lucien. Je suis peintre. De Paris !","Hello, hello! I'm Lucien. I'm a painter. From Paris!","Theatrical, a little bow with his brush.",,audio/voice/C2-S01-LUC-01.mp3,audio/voice/C2-S01-LUC-01.slow.mp3,done
+C2-S01-LUC-02,C2-S01 · La plage du Sillon · 15h00,LUC,Lucien,"Je peins le fort. Magnifique, non ?","I'm painting the fort. Magnificent, isn't it?","Fingers pinched at his lips, eyes half closed.",,audio/voice/C2-S01-LUC-02.mp3,audio/voice/C2-S01-LUC-02.slow.mp3,done
+C2-S01-LOOK,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/C2-S01-LOOK.mp3,audio/voice/C2-S01-LOOK.slow.mp3,done
+C2-S01-TOT-05,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Il y a le fort… le sable… et le petit phare !,There's the fort… the sand… and the little lighthouse!,Pointing at each thing in the painting.,,audio/voice/C2-S01-TOT-05.mp3,audio/voice/C2-S01-TOT-05.slow.mp3,done
+C2-S01-Q03,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"Sur le tableau, il y a du sable ou il y a la mer ?","In the painting, is there sand or is there sea?",,,audio/voice/C2-S01-Q03.mp3,audio/voice/C2-S01-Q03.slow.mp3,done
+C2-S01-Q03-O0,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Il y a du sable.,(answer option),,,audio/voice/C2-S01-Q03-O0.mp3,audio/voice/C2-S01-Q03-O0.slow.mp3,done
+C2-S01-Q03-O1,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Il y a la mer.,(answer option),,,audio/voice/C2-S01-Q03-O1.mp3,audio/voice/C2-S01-Q03-O1.slow.mp3,done
+C2-S01-ISI-W03,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Non… Regardez bien le tableau.,No… Look closely at the painting.,,,audio/voice/C2-S01-ISI-W03.mp3,audio/voice/C2-S01-ISI-W03.slow.mp3,done
+C2-S01-LUC-03,C2-S01 · La plage du Sillon · 15h00,LUC,Lucien,"Le sable, le soleil, le petit phare… Magnifique !","The sand, the sun, the little lighthouse… Magnificent!",Enraptured.,,audio/voice/C2-S01-LUC-03.mp3,audio/voice/C2-S01-LUC-03.slow.mp3,done
+C2-S01-ISI-08,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"Vous vendez vos tableaux, monsieur ?","Do you sell your paintings, sir?",,,audio/voice/C2-S01-ISI-08.mp3,audio/voice/C2-S01-ISI-08.slow.mp3,done
+C2-S01-LUC-04,C2-S01 · La plage du Sillon · 15h00,LUC,Lucien,Non. Personne n'achète. Je suis pauvre.,No. Nobody buys. I'm poor.,Suddenly sad.,,audio/voice/C2-S01-LUC-04.mp3,audio/voice/C2-S01-LUC-04.slow.mp3,done
+C2-S01-LUC-05,C2-S01 · La plage du Sillon · 15h00,LUC,Lucien,"Et demain, je rentre à Paris. Le train de huit heures.",And tomorrow I go back to Paris. The eight o'clock train.,,,audio/voice/C2-S01-LUC-05.mp3,audio/voice/C2-S01-LUC-05.slow.mp3,done
+C2-S01-LOI-06,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,"Attention, monsieur ! Ce soir, à vingt et une heures, la mer est ici. Ici ! Sur la plage.","Careful, sir! Tonight at nine p.m. the sea is here. Here! On the beach.",Points at the sand under their feet.,,audio/voice/C2-S01-LOI-06.mp3,audio/voice/C2-S01-LOI-06.slow.mp3,done
+C2-S01-LUC-06,C2-S01 · La plage du Sillon · 15h00,LUC,Lucien,"Ici ? Ha ha ! Je suis de Paris, moi. Je ne comprends pas la mer.","Here? Ha ha! I'm from Paris, me. I don't understand the sea.","Laughs it off, not believing a word.",,audio/voice/C2-S01-LUC-06.mp3,audio/voice/C2-S01-LUC-06.slow.mp3,done
+C2-S01-Q04,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,"Ce soir, à vingt et une heures, sur la plage, il y a… ?","Tonight at nine p.m., on the beach, there is…?",,,audio/voice/C2-S01-Q04.mp3,audio/voice/C2-S01-Q04.slow.mp3,done
+C2-S01-Q04-O0,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,la mer,(answer option),,,audio/voice/C2-S01-Q04-O0.mp3,audio/voice/C2-S01-Q04-O0.slow.mp3,done
+C2-S01-Q04-O1,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,du sable,(answer option),,,audio/voice/C2-S01-Q04-O1.mp3,audio/voice/C2-S01-Q04-O1.slow.mp3,done
+C2-S01-ISI-W04,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Non… Loïc dit : « la mer est ici ».,No… Loïc says: 'the sea is here'.,,,audio/voice/C2-S01-ISI-W04.mp3,audio/voice/C2-S01-ISI-W04.slow.mp3,done
+C2-S01-TOT-06,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Et le petit phare ? Il s'allume quand ?,And the little lighthouse? When does it light up?,,,audio/voice/C2-S01-TOT-06.mp3,audio/voice/C2-S01-TOT-06.slow.mp3,done
+C2-S01-LOI-07,C2-S01 · La plage du Sillon · 15h00,LOI,Loïc,Le soir. À vingt heures trente. Tous les soirs !,In the evening. At eight thirty. Every evening!,,,audio/voice/C2-S01-LOI-07.mp3,audio/voice/C2-S01-LOI-07.slow.mp3,done
+C2-S01-TOT-07,C2-S01 · La plage du Sillon · 15h00,TOT,Toto,Inspecteur ! Venez ! Il y a un perroquet ! Il parle !,Inspector! Come! There's a parrot! It talks!,Tugging at his coat.,,audio/voice/C2-S01-TOT-07.mp3,audio/voice/C2-S01-TOT-07.slow.mp3,done
+C2-S01-ISI-09,C2-S01 · La plage du Sillon · 15h00,ISI,Isidore Ménard,Un perroquet qui parle ? Allons-y !,A talking parrot? Let's go!,,,audio/voice/C2-S01-ISI-09.mp3,audio/voice/C2-S01-ISI-09.slow.mp3,done
+C2-S02-PER-01,C2-S02 · La villa de Madame · 17h00,PER,Surcouf,Bonjour ! Bonjour !,Hello! Hello!,Squawking.,,audio/voice/C2-S02-PER-01.mp3,audio/voice/C2-S02-PER-01.slow.mp3,done
+C2-S02-TOT-01,C2-S02 · La villa de Madame · 17h00,TOT,Toto,C'est Surcouf ! Il répète tout !,It's Surcouf! He repeats everything!,,,audio/voice/C2-S02-TOT-01.mp3,audio/voice/C2-S02-TOT-01.slow.mp3,done
+C2-S02-ISI-01,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,"Bonjour, Surcouf.","Hello, Surcouf.","Politely, to the parrot.",,audio/voice/C2-S02-ISI-01.mp3,audio/voice/C2-S02-ISI-01.slow.mp3,done
+C2-S02-PER-02,C2-S02 · La villa de Madame · 17h00,PER,Surcouf,"Bonjour, Surcouf ! Bonjour, Surcouf !","Hello, Surcouf! Hello, Surcouf!",,,audio/voice/C2-S02-PER-02.mp3,audio/voice/C2-S02-PER-02.slow.mp3,done
+C2-S02-ISI-02,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Ha ! C'est vrai. Il répète tout.,Ha! It's true. He repeats everything.,,,audio/voice/C2-S02-ISI-02.mp3,audio/voice/C2-S02-ISI-02.slow.mp3,done
+C2-S02-KER-01,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,"Bonjour, monsieur ! Je suis Madame de Kerbriand. C'est ma villa.","Hello, sir! I'm Madame de Kerbriand. This is my villa.","Brisk, bossy, amused.",,audio/voice/C2-S02-KER-01.mp3,audio/voice/C2-S02-KER-01.slow.mp3,done
+C2-S02-ISI-03,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Isidore Ménard. Inspecteur. En vacances.,Isidore Ménard. Inspector. On holiday.,A little bow.,,audio/voice/C2-S02-ISI-03.mp3,audio/voice/C2-S02-ISI-03.slow.mp3,done
+C2-S02-KER-02,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,"Surcouf habite ici, dans le salon. Il écoute tout. Et il répète tout !","Surcouf lives here, in the salon. He listens to everything. And he repeats everything!",,,audio/voice/C2-S02-KER-02.mp3,audio/voice/C2-S02-KER-02.slow.mp3,done
+C2-S02-TOT-02,C2-S02 · La villa de Madame · 17h00,TOT,Toto,Oh ! Madame ! Votre collier !,Oh! Madame! Your necklace!,Wide-eyed.,,audio/voice/C2-S02-TOT-02.mp3,audio/voice/C2-S02-TOT-02.slow.mp3,done
+C2-S02-KER-03,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,Mes perles. Cinquante perles ! Le cadeau de mon mari.,My pearls. Fifty pearls! My husband's present.,"Proud, touching the necklace.",,audio/voice/C2-S02-KER-03.mp3,audio/voice/C2-S02-KER-03.slow.mp3,done
+C2-S02-ISI-04,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,"Elles sont très belles, madame.","They're very beautiful, madame.",,,audio/voice/C2-S02-ISI-04.mp3,audio/voice/C2-S02-ISI-04.slow.mp3,done
+C2-S02-KER-04,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,Et voici Maïwenn. Elle travaille ici. Trente ans !,And this is Maïwenn. She works here. Thirty years!,,,audio/voice/C2-S02-KER-04.mp3,audio/voice/C2-S02-KER-04.slow.mp3,done
+C2-S02-MAI-01,C2-S02 · La villa de Madame · 17h00,MAI,Maïwenn,"Bonjour, monsieur. Une galette ? Une crêpe ?","Hello, sir. A galette? A crêpe?","Warm, holding out a plate.",,audio/voice/C2-S02-MAI-01.mp3,audio/voice/C2-S02-MAI-01.slow.mp3,done
+C2-S02-ISI-05,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,"Une galette, c'est salé. Une crêpe, c'est sucré. C'est ça ?",A galette is savoury. A crêpe is sweet. Is that right?,,,audio/voice/C2-S02-ISI-05.mp3,audio/voice/C2-S02-ISI-05.slow.mp3,done
+C2-S02-MAI-02,C2-S02 · La villa de Madame · 17h00,MAI,Maïwenn,Oui ! C'est ça.,Yes! That's it.,,,audio/voice/C2-S02-MAI-02.mp3,audio/voice/C2-S02-MAI-02.slow.mp3,done
+C2-S02-Q01,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,"Une crêpe, c'est… ?",A crêpe is…?,,,audio/voice/C2-S02-Q01.mp3,audio/voice/C2-S02-Q01.slow.mp3,done
+C2-S02-Q01-O0,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,C'est sucré.,(answer option),,,audio/voice/C2-S02-Q01-O0.mp3,audio/voice/C2-S02-Q01-O0.slow.mp3,done
+C2-S02-Q01-O1,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,C'est salé.,(answer option),,,audio/voice/C2-S02-Q01-O1.mp3,audio/voice/C2-S02-Q01-O1.slow.mp3,done
+C2-S02-ISI-W01,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,"Non… Une galette, c'est salé.",No… A galette is savoury.,,,audio/voice/C2-S02-ISI-W01.mp3,audio/voice/C2-S02-ISI-W01.slow.mp3,done
+C2-S02-PER-03,C2-S02 · La villa de Madame · 17h00,PER,Surcouf,Galette ! Galette !,Galette! Galette!,,,audio/voice/C2-S02-PER-03.mp3,audio/voice/C2-S02-PER-03.slow.mp3,done
+C2-S02-BRU-01,C2-S02 · La villa de Madame · 17h00,BRU,Monsieur Brunel,"Bonjour, bonjour ! Monsieur Brunel. De Paris. Parfait, parfait !","Hello, hello! Mr Brunel. From Paris. Perfect, perfect!",Smooth salesman.,,audio/voice/C2-S02-BRU-01.mp3,audio/voice/C2-S02-BRU-01.slow.mp3,done
+C2-S02-BRU-02,C2-S02 · La villa de Madame · 17h00,BRU,Monsieur Brunel,"Madame, vos perles… J'achète ! Dix mille francs !","Madame, your pearls… I'll buy them! Ten thousand francs!",Rubbing his hands.,,audio/voice/C2-S02-BRU-02.mp3,audio/voice/C2-S02-BRU-02.slow.mp3,done
+C2-S02-KER-05,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,Non ! Non et non !,No! No and no!,Stamping her cane.,,audio/voice/C2-S02-KER-05.mp3,audio/voice/C2-S02-KER-05.slow.mp3,done
+C2-S02-PER-04,C2-S02 · La villa de Madame · 17h00,PER,Surcouf,Non et non ! Parfait ! Non et non !,No and no! Perfect! No and no!,,,audio/voice/C2-S02-PER-04.mp3,audio/voice/C2-S02-PER-04.slow.mp3,done
+C2-S02-TOT-03,C2-S02 · La villa de Madame · 17h00,TOT,Toto,Ha ha ! Il répète tout !,Ha ha! He repeats everything!,,,audio/voice/C2-S02-TOT-03.mp3,audio/voice/C2-S02-TOT-03.slow.mp3,done
+C2-S02-BRU-03,C2-S02 · La villa de Madame · 17h00,BRU,Monsieur Brunel,Hmm. Dommage.,Hmm. Pity.,The smile freezes for a second.,,audio/voice/C2-S02-BRU-03.mp3,audio/voice/C2-S02-BRU-03.slow.mp3,done
+C2-S02-Q02,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Monsieur Brunel achète les perles ?,Does Mr Brunel buy the pearls?,,,audio/voice/C2-S02-Q02.mp3,audio/voice/C2-S02-Q02.slow.mp3,done
+C2-S02-Q02-O0,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Non. Madame dit non.,(answer option),,,audio/voice/C2-S02-Q02-O0.mp3,audio/voice/C2-S02-Q02-O0.slow.mp3,done
+C2-S02-Q02-O1,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Oui.,(answer option),,,audio/voice/C2-S02-Q02-O1.mp3,audio/voice/C2-S02-Q02-O1.slow.mp3,done
+C2-S02-ISI-W02,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Non… Madame dit : « Non et non ! »,No… Madame says: 'No and no!',,,audio/voice/C2-S02-ISI-W02.mp3,audio/voice/C2-S02-ISI-W02.slow.mp3,done
+C2-S02-ISI-06,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Et ça ? C'est un tableau ?,And that? Is it a board?,Points at the chalkboard on the wall.,,audio/voice/C2-S02-ISI-06.mp3,audio/voice/C2-S02-ISI-06.slow.mp3,done
+C2-S02-KER-06,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,C'est mon tableau des marées. Aujourd'hui : marée haute à vingt et une heures.,It's my tide board. Today: high tide at nine p.m.,,,audio/voice/C2-S02-KER-06.mp3,audio/voice/C2-S02-KER-06.slow.mp3,done
+C2-S02-ISI-07,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Vingt et une heures. Comme le tableau de Loïc !,Nine p.m. Like Loïc's board!,,,audio/voice/C2-S02-ISI-07.mp3,audio/voice/C2-S02-ISI-07.slow.mp3,done
+C2-S02-KER-07,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,"Ce soir, à vingt heures : dîner sur la terrasse ! Monsieur l'inspecteur, Toto, Monsieur Brunel…","Tonight at eight: dinner on the terrace! Inspector, Toto, Mr Brunel…",Delighted hostess.,,audio/voice/C2-S02-KER-07.mp3,audio/voice/C2-S02-KER-07.slow.mp3,done
+C2-S02-KER-08,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,"…le brigadier Le Bihan, Loïc… et le peintre de la plage !","…Sergeant Le Bihan, Loïc… and the painter from the beach!",,,audio/voice/C2-S02-KER-08.mp3,audio/voice/C2-S02-KER-08.slow.mp3,done
+C2-S02-TOT-04,C2-S02 · La villa de Madame · 17h00,TOT,Toto,Lucien ! Il est gentil. Mais il est très pauvre.,Lucien! He's nice. But he's very poor.,,,audio/voice/C2-S02-TOT-04.mp3,audio/voice/C2-S02-TOT-04.slow.mp3,done
+C2-S02-KER-09,C2-S02 · La villa de Madame · 17h00,KER,Madame de Kerbriand,"Et à vingt heures trente, nous regardons le phare. Il s'allume. C'est très beau !",And at eight thirty we watch the lighthouse. It lights up. It's very beautiful!,,,audio/voice/C2-S02-KER-09.mp3,audio/voice/C2-S02-KER-09.slow.mp3,done
+C2-S02-Q03,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,"Le dîner, c'est à quelle heure ?",What time is dinner?,,,audio/voice/C2-S02-Q03.mp3,audio/voice/C2-S02-Q03.slow.mp3,done
+C2-S02-Q03-O0,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,vingt heures,(answer option),,,audio/voice/C2-S02-Q03-O0.mp3,audio/voice/C2-S02-Q03-O0.slow.mp3,done
+C2-S02-Q03-O1,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,vingt-deux heures,(answer option),,,audio/voice/C2-S02-Q03-O1.mp3,audio/voice/C2-S02-Q03-O1.slow.mp3,done
+C2-S02-ISI-W03,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Non… Madame dit : « à vingt heures ».,No… Madame says: 'at eight'.,,,audio/voice/C2-S02-ISI-W03.mp3,audio/voice/C2-S02-ISI-W03.slow.mp3,done
+C2-S02-ISI-08,C2-S02 · La villa de Madame · 17h00,ISI,Isidore Ménard,Un dîner ? Avec plaisir ! Je suis en vacances.,A dinner? With pleasure! I'm on holiday.,,,audio/voice/C2-S02-ISI-08.mp3,audio/voice/C2-S02-ISI-08.slow.mp3,done
+C2-S03-ISI-01,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,"Vingt heures. Le dîner ! La mer, les crêpes… les vacances !","Eight p.m. Dinner! The sea, the crêpes… holidays!",Blissful.,,audio/voice/C2-S03-ISI-01.mp3,audio/voice/C2-S03-ISI-01.slow.mp3,done
+C2-S03-LEB-01,C2-S03 · Le dîner sur la terrasse · 20h00,LEB,Le brigadier,Brigadier Le Bihan. Gendarmerie. Bonsoir !,Sergeant Le Bihan. Gendarmerie. Good evening!,Pompous salute.,,audio/voice/C2-S03-LEB-01.mp3,audio/voice/C2-S03-LEB-01.slow.mp3,done
+C2-S03-KER-01,C2-S03 · Le dîner sur la terrasse · 20h00,KER,Madame de Kerbriand,Le brigadier est mon ami. Il joue aux cartes avec moi. Il perd toujours !,The sergeant is my friend. He plays cards with me. He always loses!,Teasing.,,audio/voice/C2-S03-KER-01.mp3,audio/voice/C2-S03-KER-01.slow.mp3,done
+C2-S03-LUC-01,C2-S03 · Le dîner sur la terrasse · 20h00,LUC,Lucien,"Bonsoir ! Oh, la lune ! Ce soir, je peins la lune.","Good evening! Oh, the moon! Tonight I'm painting the moon.","Dreamy, looking up.",,audio/voice/C2-S03-LUC-01.mp3,audio/voice/C2-S03-LUC-01.slow.mp3,done
+C2-S03-MAI-01,C2-S03 · Le dîner sur la terrasse · 20h00,MAI,Maïwenn,Des galettes ! Et des crêpes !,Galettes! And crêpes!,Serving.,,audio/voice/C2-S03-MAI-01.mp3,audio/voice/C2-S03-MAI-01.slow.mp3,done
+C2-S03-ISI-02,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Regardez le fort ! Il y a la mer partout. C'est une île !,Look at the fort! There's sea all around. It's an island!,,,audio/voice/C2-S03-ISI-02.mp3,audio/voice/C2-S03-ISI-02.slow.mp3,done
+C2-S03-Q01,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,"Le fort, maintenant, c'est… ?","The fort, now, is…?",,,audio/voice/C2-S03-Q01.mp3,audio/voice/C2-S03-Q01.slow.mp3,done
+C2-S03-Q01-O0,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,une île,(answer option),,,audio/voice/C2-S03-Q01-O0.mp3,audio/voice/C2-S03-Q01-O0.slow.mp3,done
+C2-S03-Q01-O1,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,la plage,(answer option),,,audio/voice/C2-S03-Q01-O1.mp3,audio/voice/C2-S03-Q01-O1.slow.mp3,done
+C2-S03-ISI-W01,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,"Non… Regardez : la mer, partout !",No… Look: sea everywhere!,,,audio/voice/C2-S03-ISI-W01.mp3,audio/voice/C2-S03-ISI-W01.slow.mp3,done
+C2-S03-TOT-01,C2-S03 · Le dîner sur la terrasse · 20h00,TOT,Toto,Oh ! Le phare ! Il s'allume !,Oh! The lighthouse! It's lighting up!,"Jumps up, pointing.",,audio/voice/C2-S03-TOT-01.mp3,audio/voice/C2-S03-TOT-01.slow.mp3,done
+C2-S03-KER-02,C2-S03 · Le dîner sur la terrasse · 20h00,KER,Madame de Kerbriand,Vingt heures trente. Tous les soirs. Le phare est allumé !,Eight thirty. Every evening. The lighthouse is lit!,,,audio/voice/C2-S03-KER-02.mp3,audio/voice/C2-S03-KER-02.slow.mp3,done
+C2-S03-TOT-02,C2-S03 · Le dîner sur la terrasse · 20h00,TOT,Toto,Il clignote ! Un… deux… trois !,It's flashing! One… two… three!,Counting the flashes.,,audio/voice/C2-S03-TOT-02.mp3,audio/voice/C2-S03-TOT-02.slow.mp3,done
+C2-S03-Q02,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Le phare est allumé ou le phare est noir ?,Is the lighthouse lit or is it dark?,,,audio/voice/C2-S03-Q02.mp3,audio/voice/C2-S03-Q02.slow.mp3,done
+C2-S03-Q02-O0,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Il est allumé.,(answer option),,,audio/voice/C2-S03-Q02-O0.mp3,audio/voice/C2-S03-Q02-O0.slow.mp3,done
+C2-S03-Q02-O1,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Il est noir.,(answer option),,,audio/voice/C2-S03-Q02-O1.mp3,audio/voice/C2-S03-Q02-O1.slow.mp3,done
+C2-S03-ISI-W02,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Non… Regardez le phare !,No… Look at the lighthouse!,,,audio/voice/C2-S03-ISI-W02.mp3,audio/voice/C2-S03-ISI-W02.slow.mp3,done
+C2-S03-ISI-03,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Vingt et une heures. Marée haute.,Nine p.m. High tide.,,,audio/voice/C2-S03-ISI-03.mp3,audio/voice/C2-S03-ISI-03.slow.mp3,done
+C2-S03-KER-03,C2-S03 · Le dîner sur la terrasse · 20h00,KER,Madame de Kerbriand,"Oh, mes perles sont lourdes !","Oh, my pearls are heavy!",Unclasping the necklace.,,audio/voice/C2-S03-KER-03.mp3,audio/voice/C2-S03-KER-03.slow.mp3,done
+C2-S03-KER-04,C2-S03 · Le dîner sur la terrasse · 20h00,KER,Madame de Kerbriand,"Voilà : les perles, dans la boîte. Dans le salon. Et moi… au lit ! Bonne nuit !","There: the pearls, in the box. In the salon. And me… to bed! Good night!","Loud and cheerful, for everyone to hear.",,audio/voice/C2-S03-KER-04.mp3,audio/voice/C2-S03-KER-04.slow.mp3,done
+C2-S03-LUC-02,C2-S03 · Le dîner sur la terrasse · 20h00,LUC,Lucien,"Moi, je vais sur la plage. Je peins la lune !","Me, I'm going to the beach. I'm painting the moon!","Picks up his paint box, leaves quickly.",,audio/voice/C2-S03-LUC-02.mp3,audio/voice/C2-S03-LUC-02.slow.mp3,done
+C2-S03-LOI-01,C2-S03 · Le dîner sur la terrasse · 20h00,LOI,Loïc,"Moi, je rentre au poste. Je dors. Demain, je commence à six heures !","Me, I'm going back to the lifeguard post. I'm sleeping. Tomorrow I start at six!",Yawning.,,audio/voice/C2-S03-LOI-01.mp3,audio/voice/C2-S03-LOI-01.slow.mp3,done
+C2-S03-MAI-02,C2-S03 · Le dîner sur la terrasse · 20h00,MAI,Maïwenn,"Toto, tu viens ? On fait des crêpes ! Dans la cuisine.","Toto, are you coming? We're making crêpes! In the kitchen.",,,audio/voice/C2-S03-MAI-02.mp3,audio/voice/C2-S03-MAI-02.slow.mp3,done
+C2-S03-TOT-03,C2-S03 · Le dîner sur la terrasse · 20h00,TOT,Toto,Des crêpes ? Oui !,Crêpes? Yes!,Runs after her.,,audio/voice/C2-S03-TOT-03.mp3,audio/voice/C2-S03-TOT-03.slow.mp3,done
+C2-S03-BRU-01,C2-S03 · Le dîner sur la terrasse · 20h00,BRU,Monsieur Brunel,Brigadier… les cartes ?,Sergeant… cards?,Shuffling a deck.,,audio/voice/C2-S03-BRU-01.mp3,audio/voice/C2-S03-BRU-01.slow.mp3,done
+C2-S03-LEB-02,C2-S03 · Le dîner sur la terrasse · 20h00,LEB,Le brigadier,Les cartes ! D'accord !,Cards! All right!,,,audio/voice/C2-S03-LEB-02.mp3,audio/voice/C2-S03-LEB-02.slow.mp3,done
+C2-S03-Q03,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Lucien va où ?,Where is Lucien going?,,,audio/voice/C2-S03-Q03.mp3,audio/voice/C2-S03-Q03.slow.mp3,done
+C2-S03-Q03-O0,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Sur la plage.,(answer option),,,audio/voice/C2-S03-Q03-O0.mp3,audio/voice/C2-S03-Q03-O0.slow.mp3,done
+C2-S03-Q03-O1,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Dans la cuisine.,(answer option),,,audio/voice/C2-S03-Q03-O1.mp3,audio/voice/C2-S03-Q03-O1.slow.mp3,done
+C2-S03-Q03-O2,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Au lit.,(answer option),,,audio/voice/C2-S03-Q03-O2.mp3,audio/voice/C2-S03-Q03-O2.slow.mp3,done
+C2-S03-ISI-W03,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,Non… Lucien dit : « sur la plage ».,No… Lucien says: 'to the beach'.,,,audio/voice/C2-S03-ISI-W03.mp3,audio/voice/C2-S03-ISI-W03.slow.mp3,done
+C2-S03-ISI-04,C2-S03 · Le dîner sur la terrasse · 20h00,ISI,Isidore Ménard,"Moi, je regarde la mer. Je suis en vacances… Mmm…","Me, I'm watching the sea. I'm on holiday… Mmm…","Sinks into a chair, eyes closing, falls asleep.",,audio/voice/C2-S03-ISI-04.mp3,audio/voice/C2-S03-ISI-04.slow.mp3,done
+C2-S04-PER-01,C2-S04 · Les perles ! · 22h00,PER,Surcouf,Magnifique ! Magnifique !,Magnificent! Magnificent!,"Squawking, very excited.",,audio/voice/C2-S04-PER-01.mp3,audio/voice/C2-S04-PER-01.slow.mp3,done
+C2-S04-KER-01,C2-S04 · Les perles ! · 22h00,KER,Madame de Kerbriand,Surcouf ? « Magnifique » ? Qu'est-ce que tu dis ?,Surcouf? 'Magnificent'? What are you saying?,"Puzzled, in her dressing gown.",,audio/voice/C2-S04-KER-01.mp3,audio/voice/C2-S04-KER-01.slow.mp3,done
+C2-S04-KER-02,C2-S04 · Les perles ! · 22h00,KER,Madame de Kerbriand,La boîte… Elle est vide ! Mes perles !,The box… It's empty! My pearls!,A cry of horror.,,audio/voice/C2-S04-KER-02.mp3,audio/voice/C2-S04-KER-02.slow.mp3,done
+C2-S04-ISI-01,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Madame ! Qu'est-ce qu'il y a ?,Madame! What's the matter?,"Just woken up, hat askew.",,audio/voice/C2-S04-ISI-01.mp3,audio/voice/C2-S04-ISI-01.slow.mp3,done
+C2-S04-KER-03,C2-S04 · Les perles ! · 22h00,KER,Madame de Kerbriand,"Mes perles ! Dans la boîte, à vingt et une heures. Et maintenant… rien !","My pearls! In the box, at nine p.m. And now… nothing!",,,audio/voice/C2-S04-KER-03.mp3,audio/voice/C2-S04-KER-03.slow.mp3,done
+C2-S04-Q01,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,La boîte est vide ou pleine ?,Is the box empty or full?,,,audio/voice/C2-S04-Q01.mp3,audio/voice/C2-S04-Q01.slow.mp3,done
+C2-S04-Q01-O0,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Elle est vide.,(answer option),,,audio/voice/C2-S04-Q01-O0.mp3,audio/voice/C2-S04-Q01-O0.slow.mp3,done
+C2-S04-Q01-O1,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Elle est pleine.,(answer option),,,audio/voice/C2-S04-Q01-O1.mp3,audio/voice/C2-S04-Q01-O1.slow.mp3,done
+C2-S04-ISI-W01,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Non… Regardez la boîte !,No… Look at the box!,,,audio/voice/C2-S04-ISI-W01.mp3,audio/voice/C2-S04-ISI-W01.slow.mp3,done
+C2-S04-LEB-01,C2-S04 · Les perles ! · 22h00,LEB,Le brigadier,Un voleur ! Ici ! Ce soir !,A thief! Here! Tonight!,"Outraged, puffing.",,audio/voice/C2-S04-LEB-01.mp3,audio/voice/C2-S04-LEB-01.slow.mp3,done
+C2-S04-PER-02,C2-S04 · Les perles ! · 22h00,PER,Surcouf,Magnifique ! Magnifique !,Magnificent! Magnificent!,,,audio/voice/C2-S04-PER-02.mp3,audio/voice/C2-S04-PER-02.slow.mp3,done
+C2-S04-BRU-01,C2-S04 · Les perles ! · 22h00,BRU,Monsieur Brunel,"« Magnifique » ? Pas moi ! Moi, je dis « parfait ».",'Magnificent'? Not me! I say 'perfect'.,Quick to defend himself.,,audio/voice/C2-S04-BRU-01.mp3,audio/voice/C2-S04-BRU-01.slow.mp3,done
+C2-S04-MAI-01,C2-S04 · Les perles ! · 22h00,MAI,Maïwenn,Madame ! Ça va ?,Madame! Are you all right?,"Rushing in from the kitchen, Toto behind her.",,audio/voice/C2-S04-MAI-01.mp3,audio/voice/C2-S04-MAI-01.slow.mp3,done
+C2-S04-KER-04,C2-S04 · Les perles ! · 22h00,KER,Madame de Kerbriand,"Non, ça ne va pas ! Brunel ! Vous voulez mes perles !","No, I'm not all right! Brunel! You want my pearls!",Pointing her cane at him.,,audio/voice/C2-S04-KER-04.mp3,audio/voice/C2-S04-KER-04.slow.mp3,done
+C2-S04-BRU-02,C2-S04 · Les perles ! · 22h00,BRU,Monsieur Brunel,"Moi ? Madame, je joue aux cartes. Avec le brigadier !","Me? Madame, I'm playing cards. With the sergeant!",,,audio/voice/C2-S04-BRU-02.mp3,audio/voice/C2-S04-BRU-02.slow.mp3,done
+C2-S04-LEB-02,C2-S04 · Les perles ! · 22h00,LEB,Le brigadier,Euh… c'est vrai.,Er… that's true.,Reluctantly.,,audio/voice/C2-S04-LEB-02.mp3,audio/voice/C2-S04-LEB-02.slow.mp3,done
+C2-S04-LUC-01,C2-S04 · Les perles ! · 22h00,LUC,Lucien,Bonsoir ! Oh… un problème ?,Good evening! Oh… a problem?,"Coming in, a canvas under his arm.",,audio/voice/C2-S04-LUC-01.mp3,audio/voice/C2-S04-LUC-01.slow.mp3,done
+C2-S04-LEB-03,C2-S04 · Les perles ! · 22h00,LEB,Le brigadier,"Monsieur ! À vingt et une heures, vous êtes où ?","Sir! At nine p.m., where are you?",,,audio/voice/C2-S04-LEB-03.mp3,audio/voice/C2-S04-LEB-03.slow.mp3,done
+C2-S04-LUC-02,C2-S04 · Les perles ! · 22h00,LUC,Lucien,Sur la plage ! Je peins la lune. Une heure. Regardez !,On the beach! I'm painting the moon. One hour. Look!,"Turns the canvas round, proud.",,audio/voice/C2-S04-LUC-02.mp3,audio/voice/C2-S04-LUC-02.slow.mp3,done
+C2-S04-LOOK,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/C2-S04-LOOK.mp3,audio/voice/C2-S04-LOOK.slow.mp3,done
+C2-S04-TOT-01,C2-S04 · Les perles ! · 22h00,TOT,Toto,Oh ! La lune… et le fort !,Oh! The moon… and the fort!,,,audio/voice/C2-S04-TOT-01.mp3,audio/voice/C2-S04-TOT-01.slow.mp3,done
+C2-S04-Q02,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,"Sur le tableau de Lucien, il y a… ?","In Lucien's painting, there is…?",,,audio/voice/C2-S04-Q02.mp3,audio/voice/C2-S04-Q02.slow.mp3,done
+C2-S04-Q02-O0,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,la lune,(answer option),,,audio/voice/C2-S04-Q02-O0.mp3,audio/voice/C2-S04-Q02-O0.slow.mp3,done
+C2-S04-Q02-O1,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,le soleil,(answer option),,,audio/voice/C2-S04-Q02-O1.mp3,audio/voice/C2-S04-Q02-O1.slow.mp3,done
+C2-S04-ISI-W02,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Non… Regardez le ciel du tableau.,No… Look at the sky in the painting.,,,audio/voice/C2-S04-ISI-W02.mp3,audio/voice/C2-S04-ISI-W02.slow.mp3,done
+C2-S04-LEB-04,C2-S04 · Les perles ! · 22h00,LEB,Le brigadier,Bon. Le voleur… c'est Loïc ! Il part à vingt et une heures.,Right. The thief… it's Loïc! He leaves at nine p.m.,Very sure of himself.,,audio/voice/C2-S04-LEB-04.mp3,audio/voice/C2-S04-LEB-04.slow.mp3,done
+C2-S04-LEB-05,C2-S04 · Les perles ! · 22h00,LEB,Le brigadier,"Demain matin : Loïc, à la gendarmerie ! Simple. Très simple.","Tomorrow morning: Loïc, to the gendarmerie! Simple. Very simple.",,,audio/voice/C2-S04-LEB-05.mp3,audio/voice/C2-S04-LEB-05.slow.mp3,done
+C2-S04-ISI-02,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Hé ! C'est ma phrase !,Hey! That's my line!,Indignant.,,audio/voice/C2-S04-ISI-02.mp3,audio/voice/C2-S04-ISI-02.slow.mp3,done
+C2-S04-LUC-03,C2-S04 · Les perles ! · 22h00,LUC,Lucien,"Et moi, demain, à huit heures… le train pour Paris.","And me, tomorrow at eight… the train to Paris.",,,audio/voice/C2-S04-LUC-03.mp3,audio/voice/C2-S04-LUC-03.slow.mp3,done
+C2-S04-TOT-02,C2-S04 · Les perles ! · 22h00,TOT,Toto,Inspecteur ! Une enquête ! S'il vous plaît !,Inspector! An investigation! Please!,Pleading.,,audio/voice/C2-S04-TOT-02.mp3,audio/voice/C2-S04-TOT-02.slow.mp3,done
+C2-S04-ISI-03,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,Une enquête ? Mais… je suis en vacances !,An investigation? But… I'm on holiday!,,,audio/voice/C2-S04-ISI-03.mp3,audio/voice/C2-S04-ISI-03.slow.mp3,done
+C2-S04-TOT-03,C2-S04 · Les perles ! · 22h00,TOT,Toto,"S'il vous plaît, s'il vous plaît !","Please, please!",,,audio/voice/C2-S04-TOT-03.mp3,audio/voice/C2-S04-TOT-03.slow.mp3,done
+C2-S04-ISI-04,C2-S04 · Les perles ! · 22h00,ISI,Isidore Ménard,"Bon. D'accord. Demain, à sept heures. Ici !",Right. All right. Tomorrow at seven. Here!,"Gives in, eyebrows up.",,audio/voice/C2-S04-ISI-04.mp3,audio/voice/C2-S04-ISI-04.slow.mp3,done
+C2-S05-ISI-01,C2-S05 · Le matin · 6h45,ISI,Isidore Ménard,Six heures quarante-cinq. Le train de Lucien part à huit heures. Vite !,Six forty-five. Lucien's train leaves at eight. Quick!,"Hurrying, pocket watch in hand.",,audio/voice/C2-S05-ISI-01.mp3,audio/voice/C2-S05-ISI-01.slow.mp3,done
+C2-S05-TOT-01,C2-S05 · Le matin · 6h45,TOT,Toto,Regardez ! La mer monte !,Look! The tide is coming in!,,,audio/voice/C2-S05-TOT-01.mp3,audio/voice/C2-S05-TOT-01.slow.mp3,done
+C2-S05-LOI-01,C2-S05 · Le matin · 6h45,LOI,Loïc,"Bonjour, inspecteur ! Bonjour, Toto !","Good morning, inspector! Good morning, Toto!","Cheerful, on duty.",,audio/voice/C2-S05-LOI-01.mp3,audio/voice/C2-S05-LOI-01.slow.mp3,done
+C2-S05-LEB-01,C2-S05 · Le matin · 6h45,LEB,Le brigadier,Loïc ! Les perles ! À la gendarmerie !,Loïc! The pearls! To the gendarmerie!,"Out of breath, marching up.",,audio/voice/C2-S05-LEB-01.mp3,audio/voice/C2-S05-LEB-01.slow.mp3,done
+C2-S05-LOI-02,C2-S05 · Le matin · 6h45,LOI,Loïc,Les perles ? Quelles perles ?,The pearls? What pearls?,Genuinely baffled.,,audio/voice/C2-S05-LOI-02.mp3,audio/voice/C2-S05-LOI-02.slow.mp3,done
+C2-S05-LEB-02,C2-S05 · Le matin · 6h45,LEB,Le brigadier,"Hier, à vingt et une heures trente, tu es où ?","Yesterday at nine thirty p.m., where are you?",,,audio/voice/C2-S05-LEB-02.mp3,audio/voice/C2-S05-LEB-02.slow.mp3,done
+C2-S05-LOI-03,C2-S05 · Le matin · 6h45,LOI,Loïc,Au poste. Je dors !,At the post. I'm sleeping!,,,audio/voice/C2-S05-LOI-03.mp3,audio/voice/C2-S05-LOI-03.slow.mp3,done
+C2-S05-LEB-03,C2-S05 · Le matin · 6h45,LEB,Le brigadier,Seul ? Ha ! Simple.,Alone? Ha! Simple.,,,audio/voice/C2-S05-LEB-03.mp3,audio/voice/C2-S05-LEB-03.slow.mp3,done
+C2-S05-ISI-02,C2-S05 · Le matin · 6h45,ISI,Isidore Ménard,"Brigadier… d'abord, l'enquête. À la villa. Tout le monde !","Sergeant… first, the investigation. To the villa. Everyone!",Calm authority.,,audio/voice/C2-S05-ISI-02.mp3,audio/voice/C2-S05-ISI-02.slow.mp3,done
+C2-S05-Q01,C2-S05 · Le matin · 6h45,ISI,Isidore Ménard,"Le train de Lucien, c'est à quelle heure ?",What time is Lucien's train?,,,audio/voice/C2-S05-Q01.mp3,audio/voice/C2-S05-Q01.slow.mp3,done
+C2-S05-Q01-O0,C2-S05 · Le matin · 6h45,ISI,Isidore Ménard,huit heures,(answer option),,,audio/voice/C2-S05-Q01-O0.mp3,audio/voice/C2-S05-Q01-O0.slow.mp3,done
+C2-S05-Q01-O1,C2-S05 · Le matin · 6h45,ISI,Isidore Ménard,six heures,(answer option),,,audio/voice/C2-S05-Q01-O1.mp3,audio/voice/C2-S05-Q01-O1.slow.mp3,done
+C2-S05-ISI-W01,C2-S05 · Le matin · 6h45,ISI,Isidore Ménard,Non… Lucien dit : « le train de huit heures ».,No… Lucien says: 'the eight o'clock train'.,,,audio/voice/C2-S05-ISI-W01.mp3,audio/voice/C2-S05-ISI-W01.slow.mp3,done
+C2-S05-LOI-04,C2-S05 · Le matin · 6h45,LOI,Loïc,Bon. Allons-y.,All right. Let's go.,,,audio/voice/C2-S05-LOI-04.mp3,audio/voice/C2-S05-LOI-04.slow.mp3,done
+C2-HUB-ISI-01,HUB · L'enquête,ISI,Isidore Ménard,Sept heures. Le train part à huit heures ! Posez des questions. Regardez les objets. Et le carnet… pensez !,Seven o'clock. The train leaves at eight! Ask questions. Look at the objects. And the notebook… think!,,,audio/voice/C2-HUB-ISI-01.mp3,audio/voice/C2-HUB-ISI-01.slow.mp3,done
+C2-HUB-ISI-OU,HUB · L'enquête,ISI,Isidore Ménard,"Hier soir, à vingt et une heures trente, vous êtes où ?","Last night at nine thirty, where are you?",,,audio/voice/C2-HUB-ISI-OU.mp3,audio/voice/C2-HUB-ISI-OU.slow.mp3,done
+C2-HUB-ISI-QUOI,HUB · L'enquête,ISI,Isidore Ménard,Qu'est-ce que vous faites ?,What are you doing?,,,audio/voice/C2-HUB-ISI-QUOI.mp3,audio/voice/C2-HUB-ISI-QUOI.slow.mp3,done
+C2-HUB-ISI-QUI,HUB · L'enquête,ISI,Isidore Ménard,Vous voyez qui ?,Who do you see?,,,audio/voice/C2-HUB-ISI-QUI.mp3,audio/voice/C2-HUB-ISI-QUI.slow.mp3,done
+C2-HUB-KER-OU,HUB · L'enquête,KER,Madame de Kerbriand,Dans ma chambre. En haut.,In my room. Upstairs.,,,audio/voice/C2-HUB-KER-OU.mp3,audio/voice/C2-HUB-KER-OU.slow.mp3,done
+C2-HUB-KER-QUOI,HUB · L'enquête,KER,Madame de Kerbriand,"Je lis. Et à vingt-deux heures, je descends. Et la boîte… vide !",I'm reading. And at ten p.m. I come down. And the box… empty!,,,audio/voice/C2-HUB-KER-QUOI.mp3,audio/voice/C2-HUB-KER-QUOI.slow.mp3,done
+C2-HUB-KER-QUI,HUB · L'enquête,KER,Madame de Kerbriand,Personne. Mais j'entends Surcouf.,Nobody. But I hear Surcouf.,,,audio/voice/C2-HUB-KER-QUI.mp3,audio/voice/C2-HUB-KER-QUI.slow.mp3,done
+C2-HUB-BRU-OU,HUB · L'enquête,BRU,Monsieur Brunel,Sur la terrasse.,On the terrace.,,,audio/voice/C2-HUB-BRU-OU.mp3,audio/voice/C2-HUB-BRU-OU.slow.mp3,done
+C2-HUB-BRU-QUOI,HUB · L'enquête,BRU,Monsieur Brunel,Je joue aux cartes. Avec le brigadier.,I'm playing cards. With the sergeant.,,,audio/voice/C2-HUB-BRU-QUOI.mp3,audio/voice/C2-HUB-BRU-QUOI.slow.mp3,done
+C2-HUB-BRU-QUI,HUB · L'enquête,BRU,Monsieur Brunel,Le brigadier. Et l'inspecteur… il dort !,The sergeant. And the inspector… he's asleep!,,,audio/voice/C2-HUB-BRU-QUI.mp3,audio/voice/C2-HUB-BRU-QUI.slow.mp3,done
+C2-HUB-LEB-OU,HUB · L'enquête,LEB,Le brigadier,Sur la terrasse.,On the terrace.,,,audio/voice/C2-HUB-LEB-OU.mp3,audio/voice/C2-HUB-LEB-OU.slow.mp3,done
+C2-HUB-LEB-QUOI,HUB · L'enquête,LEB,Le brigadier,Je joue aux cartes avec Monsieur Brunel. Il perd !,I'm playing cards with Mr Brunel. He's losing!,,,audio/voice/C2-HUB-LEB-QUOI.mp3,audio/voice/C2-HUB-LEB-QUOI.slow.mp3,done
+C2-HUB-LEB-QUI,HUB · L'enquête,LEB,Le brigadier,Monsieur Brunel. Toute l'heure !,Mr Brunel. The whole hour!,,,audio/voice/C2-HUB-LEB-QUI.mp3,audio/voice/C2-HUB-LEB-QUI.slow.mp3,done
+C2-HUB-MAI-OU,HUB · L'enquête,MAI,Maïwenn,Dans la cuisine.,In the kitchen.,,,audio/voice/C2-HUB-MAI-OU.mp3,audio/voice/C2-HUB-MAI-OU.slow.mp3,done
+C2-HUB-MAI-QUOI,HUB · L'enquête,MAI,Maïwenn,Je fais les crêpes. Pour le petit déjeuner.,I'm making crêpes. For breakfast.,,,audio/voice/C2-HUB-MAI-QUOI.mp3,audio/voice/C2-HUB-MAI-QUOI.slow.mp3,done
+C2-HUB-MAI-QUI,HUB · L'enquête,MAI,Maïwenn,Toto. Il mange les crêpes !,Toto. He eats the crêpes!,,,audio/voice/C2-HUB-MAI-QUI.mp3,audio/voice/C2-HUB-MAI-QUI.slow.mp3,done
+C2-HUB-TOT-OU,HUB · L'enquête,TOT,Toto,"Dans la cuisine, avec Maïwenn.","In the kitchen, with Maïwenn.",,,audio/voice/C2-HUB-TOT-OU.mp3,audio/voice/C2-HUB-TOT-OU.slow.mp3,done
+C2-HUB-TOT-QUOI,HUB · L'enquête,TOT,Toto,Je mange des crêpes ! Et je regarde par la fenêtre.,I'm eating crêpes! And I'm looking out of the window.,,,audio/voice/C2-HUB-TOT-QUOI.mp3,audio/voice/C2-HUB-TOT-QUOI.slow.mp3,done
+C2-HUB-TOT-QUI,HUB · L'enquête,TOT,Toto,La plage ? Il n'y a pas de plage ! Il y a la mer. Et le phare clignote.,The beach? There's no beach! There's the sea. And the lighthouse is flashing.,,,audio/voice/C2-HUB-TOT-QUI.mp3,audio/voice/C2-HUB-TOT-QUI.slow.mp3,done
+C2-HUB-LOI-OU,HUB · L'enquête,LOI,Loïc,Au poste. Je dors.,At the lifeguard post. I'm sleeping.,,,audio/voice/C2-HUB-LOI-OU.mp3,audio/voice/C2-HUB-LOI-OU.slow.mp3,done
+C2-HUB-LOI-QUOI,HUB · L'enquête,LOI,Loïc,Je dors ! Je commence à six heures.,I'm sleeping! I start at six.,,,audio/voice/C2-HUB-LOI-QUOI.mp3,audio/voice/C2-HUB-LOI-QUOI.slow.mp3,done
+C2-HUB-LOI-QUI,HUB · L'enquête,LOI,Loïc,Personne. Je suis seul.,Nobody. I'm alone.,,,audio/voice/C2-HUB-LOI-QUI.mp3,audio/voice/C2-HUB-LOI-QUI.slow.mp3,done
+C2-HUB-LUC-OU,HUB · L'enquête,LUC,Lucien,Sur la plage.,On the beach.,,,audio/voice/C2-HUB-LUC-OU.mp3,audio/voice/C2-HUB-LUC-OU.slow.mp3,done
+C2-HUB-LUC-QUOI,HUB · L'enquête,LUC,Lucien,Je peins la lune. Une heure.,I'm painting the moon. One hour.,,,audio/voice/C2-HUB-LUC-QUOI.mp3,audio/voice/C2-HUB-LUC-QUOI.slow.mp3,done
+C2-HUB-LUC-QUI,HUB · L'enquête,LUC,Lucien,Personne. La plage est calme… très calme.,Nobody. The beach is calm… very calm.,,,audio/voice/C2-HUB-LUC-QUI.mp3,audio/voice/C2-HUB-LUC-QUI.slow.mp3,done
+C2-HUB-PER-OU,HUB · L'enquête,PER,Surcouf,Bonjour ! Bonjour !,Hello! Hello!,,,audio/voice/C2-HUB-PER-OU.mp3,audio/voice/C2-HUB-PER-OU.slow.mp3,done
+C2-HUB-PER-QUOI,HUB · L'enquête,PER,Surcouf,Parfait ! Non et non !,Perfect! No and no!,,,audio/voice/C2-HUB-PER-QUOI.mp3,audio/voice/C2-HUB-PER-QUOI.slow.mp3,done
+C2-HUB-PER-QUI,HUB · L'enquête,PER,Surcouf,Magnifique ! Magnifique !,Magnificent! Magnificent!,,,audio/voice/C2-HUB-PER-QUI.mp3,audio/voice/C2-HUB-PER-QUI.slow.mp3,done
+C2-HUB-OBJ-BOITE,HUB · L'enquête,ISI,Isidore Ménard,La boîte de Madame. Elle est vide.,Madame's box. It's empty.,,,audio/voice/C2-HUB-OBJ-BOITE.mp3,audio/voice/C2-HUB-OBJ-BOITE.slow.mp3,done
+C2-HUB-OBJ-TABLEAU,HUB · L'enquête,ISI,Isidore Ménard,"Le tableau de Lucien. Le fort, le sable, la lune. Et le phare… noir.","Lucien's painting. The fort, the sand, the moon. And the lighthouse… dark.",,,audio/voice/C2-HUB-OBJ-TABLEAU.mp3,audio/voice/C2-HUB-OBJ-TABLEAU.slow.mp3,done
+C2-HUB-OBJ-JOURNAL,HUB · L'enquête,ISI,Isidore Ménard,Le journal d'hier. Les marées : haute mer à vingt et une heures.,Yesterday's newspaper. The tides: high water at nine p.m.,,,audio/voice/C2-HUB-OBJ-JOURNAL.mp3,audio/voice/C2-HUB-OBJ-JOURNAL.slow.mp3,done
+C2-HUB-OBJ-HORLOGE,HUB · L'enquête,ISI,Isidore Ménard,Sept heures. Le train de Lucien part à huit heures !,Seven o'clock. Lucien's train leaves at eight!,,,audio/voice/C2-HUB-OBJ-HORLOGE.mp3,audio/voice/C2-HUB-OBJ-HORLOGE.slow.mp3,done
+C2-HUB-SHOW-TABL-TOT,HUB · L'enquête,TOT,Toto,"C'est le tableau de la plage ! Hier, à quinze heures ! Mais… avec une lune.",It's the painting from the beach! Yesterday at three p.m.! But… with a moon.,,,audio/voice/C2-HUB-SHOW-TABL-TOT.mp3,audio/voice/C2-HUB-SHOW-TABL-TOT.slow.mp3,done
+C2-HUB-SHOW-TABL-LOI,HUB · L'enquête,LOI,Loïc,Du sable ? À vingt et une heures ? Impossible ! La mer est haute !,Sand? At nine p.m.? Impossible! The sea is high!,,,audio/voice/C2-HUB-SHOW-TABL-LOI.mp3,audio/voice/C2-HUB-SHOW-TABL-LOI.slow.mp3,done
+C2-HUB-SHOW-TABL-KER,HUB · L'enquête,KER,Madame de Kerbriand,"Le phare est noir ? Mais non ! À vingt et une heures, il est allumé !",The lighthouse is dark? Oh no! At nine p.m. it's lit!,,,audio/voice/C2-HUB-SHOW-TABL-KER.mp3,audio/voice/C2-HUB-SHOW-TABL-KER.slow.mp3,done
+C2-HUB-SHOW-TABL-LUC,HUB · L'enquête,LUC,Lucien,"Beau, non ? La lune, la nuit…","Beautiful, isn't it? The moon, the night…",,,audio/voice/C2-HUB-SHOW-TABL-LUC.mp3,audio/voice/C2-HUB-SHOW-TABL-LUC.slow.mp3,done
+C2-HUB-SHOW-TABL-BRU,HUB · L'enquête,BRU,Monsieur Brunel,Un tableau ? Non merci. Je n'achète pas.,A painting? No thanks. I'm not buying.,,,audio/voice/C2-HUB-SHOW-TABL-BRU.mp3,audio/voice/C2-HUB-SHOW-TABL-BRU.slow.mp3,done
+C2-HUB-SHOW-TABL-MAI,HUB · L'enquête,MAI,Maïwenn,Joli. Mais je ne regarde pas les tableaux. Je fais les crêpes.,Pretty. But I don't look at paintings. I make crêpes.,,,audio/voice/C2-HUB-SHOW-TABL-MAI.mp3,audio/voice/C2-HUB-SHOW-TABL-MAI.slow.mp3,done
+C2-HUB-SHOW-TABL-LEB,HUB · L'enquête,LEB,Le brigadier,Une lune. Un fort. Simple.,A moon. A fort. Simple.,,,audio/voice/C2-HUB-SHOW-TABL-LEB.mp3,audio/voice/C2-HUB-SHOW-TABL-LEB.slow.mp3,done
+C2-HUB-SHOW-MAGN-MAI,HUB · L'enquête,MAI,Maïwenn,« Magnifique » ? C'est le mot de Monsieur Lucien !,'Magnificent'? That's Mr Lucien's word!,,,audio/voice/C2-HUB-SHOW-MAGN-MAI.mp3,audio/voice/C2-HUB-SHOW-MAGN-MAI.slow.mp3,done
+C2-HUB-SHOW-MAGN-TOT,HUB · L'enquête,TOT,Toto,Ha ha ! Lucien dit toujours « magnifique » !,Ha ha! Lucien always says 'magnificent'!,,,audio/voice/C2-HUB-SHOW-MAGN-TOT.mp3,audio/voice/C2-HUB-SHOW-MAGN-TOT.slow.mp3,done
+C2-HUB-SHOW-MAGN-LUC,HUB · L'enquête,LUC,Lucien,« Magnifique » ? Tout le monde dit « magnifique » !,'Magnificent'? Everybody says 'magnificent'!,,,audio/voice/C2-HUB-SHOW-MAGN-LUC.mp3,audio/voice/C2-HUB-SHOW-MAGN-LUC.slow.mp3,done
+C2-HUB-SHOW-MAGN-BRU,HUB · L'enquête,BRU,Monsieur Brunel,"Pas moi ! Moi, je dis « parfait ».",Not me! I say 'perfect'.,,,audio/voice/C2-HUB-SHOW-MAGN-BRU.mp3,audio/voice/C2-HUB-SHOW-MAGN-BRU.slow.mp3,done
+C2-HUB-SHOW-MAGN-KER,HUB · L'enquête,KER,Madame de Kerbriand,Surcouf répète tout. Tout !,Surcouf repeats everything. Everything!,,,audio/voice/C2-HUB-SHOW-MAGN-KER.mp3,audio/voice/C2-HUB-SHOW-MAGN-KER.slow.mp3,done
+C2-HUB-SHOW-JOUR-LOI,HUB · L'enquête,LOI,Loïc,Oui. Vingt et une heures. La plage ? Sous la mer !,Yes. Nine p.m. The beach? Under the sea!,,,audio/voice/C2-HUB-SHOW-JOUR-LOI.mp3,audio/voice/C2-HUB-SHOW-JOUR-LOI.slow.mp3,done
+C2-HUB-SHOW-JOUR-LUC,HUB · L'enquête,LUC,Lucien,"Les marées ? Je ne comprends pas la mer, moi.",The tides? I don't understand the sea.,,,audio/voice/C2-HUB-SHOW-JOUR-LUC.mp3,audio/voice/C2-HUB-SHOW-JOUR-LUC.slow.mp3,done
+C2-HUB-SHOW-BOIT-KER,HUB · L'enquête,KER,Madame de Kerbriand,"À vingt et une heures, les perles sont dans la boîte. À vingt-deux heures… rien !",At nine p.m. the pearls are in the box. At ten p.m.… nothing!,,,audio/voice/C2-HUB-SHOW-BOIT-KER.mp3,audio/voice/C2-HUB-SHOW-BOIT-KER.slow.mp3,done
+C2-HUB-SHOW-BOIT-LEB,HUB · L'enquête,LEB,Le brigadier,"Le voleur, c'est Loïc. Simple.",The thief is Loïc. Simple.,,,audio/voice/C2-HUB-SHOW-BOIT-LEB.mp3,audio/voice/C2-HUB-SHOW-BOIT-LEB.slow.mp3,done
+C2-HUB-SHOW-LUC_-TOT,HUB · L'enquête,TOT,Toto,"Sur la plage ? Mais à vingt et une heures, il n'y a pas de plage !",On the beach? But at nine p.m. there's no beach!,,,audio/voice/C2-HUB-SHOW-LUC_-TOT.mp3,audio/voice/C2-HUB-SHOW-LUC_-TOT.slow.mp3,done
+C2-HUB-SHOW-LUC_-LOI,HUB · L'enquête,LOI,Loïc,"Sur la plage ? À vingt et une heures ? Dans la mer, alors !","On the beach? At nine p.m.? In the sea, then!",,,audio/voice/C2-HUB-SHOW-LUC_-LOI.mp3,audio/voice/C2-HUB-SHOW-LUC_-LOI.slow.mp3,done
+C2-HUB-SHOW-DEF,HUB · L'enquête,ISI,Isidore Ménard,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF.mp3,audio/voice/C2-HUB-SHOW-DEF.slow.mp3,done
+C2-REU-ISI-01,REU · La réunion,ISI,Isidore Ménard,"Mesdames, messieurs… Regardez bien.",Ladies and gentlemen… Look carefully.,,,audio/voice/C2-REU-ISI-01.mp3,audio/voice/C2-REU-ISI-01.slow.mp3,done
+C2-REU-Q01,REU · La réunion,ISI,Isidore Ménard,Qui prend les perles ?,Who takes the pearls?,,,audio/voice/C2-REU-Q01.mp3,audio/voice/C2-REU-Q01.slow.mp3,done
+C2-REU-Q02,REU · La réunion,ISI,Isidore Ménard,Et le tableau de Lucien… il le peint à quelle heure ?,And Lucien's painting… what time does he paint it?,,,audio/voice/C2-REU-Q02.mp3,audio/voice/C2-REU-Q02.slow.mp3,done
+C2-REU-ISI-W,REU · La réunion,ISI,Isidore Ménard,Hmm… non. Regardez le carnet.,Hmm… no. Look at the notebook.,,,audio/voice/C2-REU-ISI-W.mp3,audio/voice/C2-REU-ISI-W.slow.mp3,done
+C2-REU-Q02-O0,REU · La réunion,ISI,Isidore Ménard,quinze heures,(answer option),,,audio/voice/C2-REU-Q02-O0.mp3,audio/voice/C2-REU-Q02-O0.slow.mp3,done
+C2-REU-Q02-O1,REU · La réunion,ISI,Isidore Ménard,vingt et une heures,(answer option),,,audio/voice/C2-REU-Q02-O1.mp3,audio/voice/C2-REU-Q02-O1.slow.mp3,done
+C2-REU-Q02-O2,REU · La réunion,ISI,Isidore Ménard,vingt-deux heures,(answer option),,,audio/voice/C2-REU-Q02-O2.mp3,audio/voice/C2-REU-Q02-O2.slow.mp3,done
+C2-S10-ISI-01,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,"La mer ne ment pas. Hier, à vingt et une heures, c'est la marée haute.","The sea doesn't lie. Yesterday at nine p.m., it's high tide.","Slow, savouring it.",,audio/voice/C2-S10-ISI-01.mp3,audio/voice/C2-S10-ISI-01.slow.mp3,done
+C2-S10-ISI-02,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,Le fort est une île. Et sur la plage… pas de sable. La mer !,The fort is an island. And on the beach… no sand. The sea!,,,audio/voice/C2-S10-ISI-02.mp3,audio/voice/C2-S10-ISI-02.slow.mp3,done
+C2-S10-ISI-03,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,"Et le phare ? À vingt heures trente, il s'allume.",And the lighthouse? At eight thirty it lights up.,,,audio/voice/C2-S10-ISI-03.mp3,audio/voice/C2-S10-ISI-03.slow.mp3,done
+C2-S10-ISI-04,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,Mais sur le tableau de Lucien : du sable. Et le phare est noir.,But in Lucien's painting: sand. And the lighthouse is dark.,,,audio/voice/C2-S10-ISI-04.mp3,audio/voice/C2-S10-ISI-04.slow.mp3,done
+C2-S10-ISI-05,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,"Ce tableau, c'est hier, à quinze heures. Sur la plage. Avec Toto et moi !",This painting is from yesterday at three p.m. On the beach. With Toto and me!,,,audio/voice/C2-S10-ISI-05.mp3,audio/voice/C2-S10-ISI-05.slow.mp3,done
+C2-S10-TOT-01,C2-S10 · La solution · 7h45,TOT,Toto,"C'est vrai ! Avec une lune, maintenant !","That's true! With a moon, now!",,,audio/voice/C2-S10-TOT-01.mp3,audio/voice/C2-S10-TOT-01.slow.mp3,done
+C2-S10-ISI-06,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,Monsieur Brunel ? Non. Il joue aux cartes avec le brigadier.,Mr Brunel? No. He's playing cards with the sergeant.,,,audio/voice/C2-S10-ISI-06.mp3,audio/voice/C2-S10-ISI-06.slow.mp3,done
+C2-S10-BRU-01,C2-S10 · La solution · 7h45,BRU,Monsieur Brunel,Parfait !,Perfect!,Relieved.,,audio/voice/C2-S10-BRU-01.mp3,audio/voice/C2-S10-BRU-01.slow.mp3,done
+C2-S10-ISI-07,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,Maïwenn ? Non. Elle fait les crêpes avec Toto.,Maïwenn? No. She's making crêpes with Toto.,,,audio/voice/C2-S10-ISI-07.mp3,audio/voice/C2-S10-ISI-07.slow.mp3,done
+C2-S10-ISI-08,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,Loïc ? Il est seul. Mais Loïc ne ment pas.,Loïc? He's alone. But Loïc doesn't lie.,,,audio/voice/C2-S10-ISI-08.mp3,audio/voice/C2-S10-ISI-08.slow.mp3,done
+C2-S10-LOI-01,C2-S10 · La solution · 7h45,LOI,Loïc,"Merci, inspecteur !","Thank you, inspector!",,,audio/voice/C2-S10-LOI-01.mp3,audio/voice/C2-S10-LOI-01.slow.mp3,done
+C2-S10-ISI-09,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,"Et Surcouf répète tout. Hier soir, il dit…",And Surcouf repeats everything. Last night he says…,,,audio/voice/C2-S10-ISI-09.mp3,audio/voice/C2-S10-ISI-09.slow.mp3,done
+C2-S10-PER-01,C2-S10 · La solution · 7h45,PER,Surcouf,Magnifique ! Magnifique !,Magnificent! Magnificent!,,,audio/voice/C2-S10-PER-01.mp3,audio/voice/C2-S10-PER-01.slow.mp3,done
+C2-S10-ISI-10,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,"« Magnifique. » C'est votre mot, Lucien.","'Magnificent.' That's your word, Lucien.",Raises one eyebrow very high.,,audio/voice/C2-S10-ISI-10.mp3,audio/voice/C2-S10-ISI-10.slow.mp3,done
+C2-S10-LUC-01,C2-S10 · La solution · 7h45,LUC,Lucien,Non ! Ce n'est pas moi !,No! It's not me!,Panicking.,,audio/voice/C2-S10-LUC-01.mp3,audio/voice/C2-S10-LUC-01.slow.mp3,done
+C2-S10-ISI-11,C2-S10 · La solution · 7h45,ISI,Isidore Ménard,"Votre boîte de peinture, s'il vous plaît.","Your paint box, please.","Holds out his hand, calm.",,audio/voice/C2-S10-ISI-11.mp3,audio/voice/C2-S10-ISI-11.slow.mp3,done
+C2-S10-TOT-02,C2-S10 · La solution · 7h45,TOT,Toto,Les perles ! Dans la boîte de peinture !,The pearls! In the paint box!,,,audio/voice/C2-S10-TOT-02.mp3,audio/voice/C2-S10-TOT-02.slow.mp3,done
+C2-S10-KER-01,C2-S10 · La solution · 7h45,KER,Madame de Kerbriand,Mes perles !,My pearls!,Joy.,,audio/voice/C2-S10-KER-01.mp3,audio/voice/C2-S10-KER-01.slow.mp3,done
+C2-S10-LUC-02,C2-S10 · La solution · 7h45,LUC,Lucien,"Pardon, madame… Je suis pauvre. Personne n'achète mes tableaux.","Sorry, madame… I'm poor. Nobody buys my paintings.","Ashamed, very quiet.",,audio/voice/C2-S10-LUC-02.mp3,audio/voice/C2-S10-LUC-02.slow.mp3,done
+C2-S10-LEB-01,C2-S10 · La solution · 7h45,LEB,Le brigadier,Monsieur Lucien… à la gendarmerie !,Mr Lucien… to the gendarmerie!,,,audio/voice/C2-S10-LEB-01.mp3,audio/voice/C2-S10-LEB-01.slow.mp3,done
+C2-S10-KER-02,C2-S10 · La solution · 7h45,KER,Madame de Kerbriand,"Attendez, brigadier.","Wait, sergeant.",,,audio/voice/C2-S10-KER-02.mp3,audio/voice/C2-S10-KER-02.slow.mp3,done
+C2-S10-KER-03,C2-S10 · La solution · 7h45,KER,Madame de Kerbriand,Lucien. Vous êtes pauvre ? Alors… j'achète un tableau.,Lucien. You're poor? Then… I'm buying a painting.,,,audio/voice/C2-S10-KER-03.mp3,audio/voice/C2-S10-KER-03.slow.mp3,done
+C2-S10-LUC-03,C2-S10 · La solution · 7h45,LUC,Lucien,Vous… achetez ? Un tableau ?,You… buy? A painting?,Can't believe it.,,audio/voice/C2-S10-LUC-03.mp3,audio/voice/C2-S10-LUC-03.slow.mp3,done
+C2-S10-KER-04,C2-S10 · La solution · 7h45,KER,Madame de Kerbriand,Oui. Le fort. Mais… à la bonne heure !,Yes. The fort. But… at the right time!,Mischievous.,,audio/voice/C2-S10-KER-04.mp3,audio/voice/C2-S10-KER-04.slow.mp3,done
+C2-S10-LEB-02,C2-S10 · La solution · 7h45,LEB,Le brigadier,Euh… et la gendarmerie ?,Er… and the gendarmerie?,,,audio/voice/C2-S10-LEB-02.mp3,audio/voice/C2-S10-LEB-02.slow.mp3,done
+C2-S10-KER-05,C2-S10 · La solution · 7h45,KER,Madame de Kerbriand,Non et non ! J'ai mes perles.,No and no! I have my pearls.,,,audio/voice/C2-S10-KER-05.mp3,audio/voice/C2-S10-KER-05.slow.mp3,done
+C2-S10-PER-02,C2-S10 · La solution · 7h45,PER,Surcouf,Non et non ! Non et non !,No and no! No and no!,,,audio/voice/C2-S10-PER-02.mp3,audio/voice/C2-S10-PER-02.slow.mp3,done
+C2-S10-LEB-03,C2-S10 · La solution · 7h45,LEB,Le brigadier,Hmm. Pas simple… Pas simple du tout.,Hmm. Not simple… Not simple at all.,Deflated.,,audio/voice/C2-S10-LEB-03.mp3,audio/voice/C2-S10-LEB-03.slow.mp3,done
+C2-S11-LUC-01,C2-S11 · À la bonne heure · 21h00,LUC,Lucien,"Vingt et une heures. La mer, le fort… et le phare !","Nine p.m. The sea, the fort… and the lighthouse!",Painting happily.,,audio/voice/C2-S11-LUC-01.mp3,audio/voice/C2-S11-LUC-01.slow.mp3,done
+C2-S11-KER-01,C2-S11 · À la bonne heure · 21h00,KER,Madame de Kerbriand,"Bravo, Lucien ! C'est la bonne heure.","Well done, Lucien! It's the right time.",,,audio/voice/C2-S11-KER-01.mp3,audio/voice/C2-S11-KER-01.slow.mp3,done
+C2-S11-TOT-01,C2-S11 · À la bonne heure · 21h00,TOT,Toto,Et le phare ? Il est allumé !,And the lighthouse? It's lit!,,,audio/voice/C2-S11-TOT-01.mp3,audio/voice/C2-S11-TOT-01.slow.mp3,done
+C2-S11-LUC-02,C2-S11 · À la bonne heure · 21h00,LUC,Lucien,Oui ! Et le fort est une île. Tout est vrai !,Yes! And the fort is an island. It's all true!,,,audio/voice/C2-S11-LUC-02.mp3,audio/voice/C2-S11-LUC-02.slow.mp3,done
+C2-S11-ISI-01,C2-S11 · À la bonne heure · 21h00,ISI,Isidore Ménard,La mer ne ment pas. Les tableaux… parfois.,The sea doesn't lie. Paintings… sometimes.,"Dry, amused.",,audio/voice/C2-S11-ISI-01.mp3,audio/voice/C2-S11-ISI-01.slow.mp3,done
+C2-S11-MAI-01,C2-S11 · À la bonne heure · 21h00,MAI,Maïwenn,"Une galette, inspecteur ? Une crêpe ?","A galette, inspector? A crêpe?",,,audio/voice/C2-S11-MAI-01.mp3,audio/voice/C2-S11-MAI-01.slow.mp3,done
+C2-S11-ISI-02,C2-S11 · À la bonne heure · 21h00,ISI,Isidore Ménard,Oh oui ! Une galette… et une crêpe !,Oh yes! A galette… and a crêpe!,,,audio/voice/C2-S11-ISI-02.mp3,audio/voice/C2-S11-ISI-02.slow.mp3,done
+C2-S11-TOT-02,C2-S11 · À la bonne heure · 21h00,TOT,Toto,Et moi ! Une crêpe au chocolat !,Me too! A chocolate crêpe!,,,audio/voice/C2-S11-TOT-02.mp3,audio/voice/C2-S11-TOT-02.slow.mp3,done
+C2-S11-ISI-03,C2-S11 · À la bonne heure · 21h00,ISI,Isidore Ménard,"Ah… les vacances, enfin !","Ah… holidays, at last!","Stretching, blissful.",,audio/voice/C2-S11-ISI-03.mp3,audio/voice/C2-S11-ISI-03.slow.mp3,done
+C2-S11-ISI-04,C2-S11 · À la bonne heure · 21h00,ISI,Isidore Ménard,Oh ? Il pleut ?,Oh? Is it raining?,"Surprised, looking up at the sky.",,audio/voice/C2-S11-ISI-04.mp3,audio/voice/C2-S11-ISI-04.slow.mp3,done
+C2-S11-ISI-05,C2-S11 · À la bonne heure · 21h00,ISI,Isidore Ménard,"Il pleut. Toujours. Ah, la Bretagne !","It's raining. Always. Ah, Brittany!",A long theatrical sigh of fond exasperation.,,audio/voice/C2-S11-ISI-05.mp3,audio/voice/C2-S11-ISI-05.slow.mp3,done
+UI-BRAVO-1,UI · Isidore's reactions,ISI,Isidore Ménard,Bravo !,Well done!,,,audio/voice/UI-BRAVO-1.mp3,audio/voice/UI-BRAVO-1.slow.mp3,done
+UI-BRAVO-2,UI · Isidore's reactions,ISI,Isidore Ménard,Très bien !,Very good!,,,audio/voice/UI-BRAVO-2.mp3,audio/voice/UI-BRAVO-2.slow.mp3,done
+UI-BRAVO-3,UI · Isidore's reactions,ISI,Isidore Ménard,Exact !,Exactly!,,,audio/voice/UI-BRAVO-3.mp3,audio/voice/UI-BRAVO-3.slow.mp3,done
+UI-LOOK,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/UI-LOOK.mp3,audio/voice/UI-LOOK.slow.mp3,done
+UI-CLUE,UI · Isidore's reactions,ISI,Isidore Ménard,Un indice !,A clue!,,,audio/voice/UI-CLUE.mp3,audio/voice/UI-CLUE.slow.mp3,done
+UI-CORRECT,UI · Isidore's reactions,ISI,Isidore Ménard,Correct ! Très bien !,Correct! Very good!,,,audio/voice/UI-CORRECT.mp3,audio/voice/UI-CORRECT.slow.mp3,done
+UI-ERR-1,UI · Isidore's reactions,ISI,Isidore Ménard,Une erreur.,One mistake.,,,audio/voice/UI-ERR-1.mp3,audio/voice/UI-ERR-1.slow.mp3,done
+UI-ERR-2,UI · Isidore's reactions,ISI,Isidore Ménard,Deux erreurs.,Two mistakes.,,,audio/voice/UI-ERR-2.mp3,audio/voice/UI-ERR-2.slow.mp3,done
+UI-ERR-3,UI · Isidore's reactions,ISI,Isidore Ménard,Trois erreurs.,Three mistakes.,,,audio/voice/UI-ERR-3.mp3,audio/voice/UI-ERR-3.slow.mp3,done
+UI-HINT,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez bien :,Look carefully:,,,audio/voice/UI-HINT.mp3,audio/voice/UI-HINT.slow.mp3,done
+UI-HINT-SOUV,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez les souvenirs.,Look at the memories.,,,audio/voice/UI-HINT-SOUV.mp3,audio/voice/UI-HINT-SOUV.slow.mp3,done
+UI-REU-READY,UI · Isidore's reactions,ISI,Isidore Ménard,Bravo ! La réunion… c'est maintenant !,Well done! The gathering… it's now!,,,audio/voice/UI-REU-READY.mp3,audio/voice/UI-REU-READY.slow.mp3,done
+UI-FIN,UI · Isidore's reactions,ISI,Isidore Ménard,Affaire résolue !,Case solved!,,,audio/voice/UI-FIN.mp3,audio/voice/UI-FIN.slow.mp3,done
+UI-HUB,UI · Isidore's reactions,ISI,Isidore Ménard,Qui ? Où ? Quoi ?,Who? Where? What?,,,audio/voice/UI-HUB.mp3,audio/voice/UI-HUB.slow.mp3,done
+UI-LOOK-OBJ,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez les objets !,Look at the objects first!,,,audio/voice/UI-LOOK-OBJ.mp3,audio/voice/UI-LOOK-OBJ.slow.mp3,done
+UI-SEARCH,UI · Isidore's reactions,ISI,Isidore Ménard,Cherchez encore !,Keep looking!,,,audio/voice/UI-SEARCH.mp3,audio/voice/UI-SEARCH.slow.mp3,done
+W-mer,WORDS · tap an object,ISI,Isidore Ménard,la mer,the sea,,,audio/voice/W-mer.mp3,audio/voice/W-mer.slow.mp3,done
+W-plage,WORDS · tap an object,ISI,Isidore Ménard,la plage,the beach,,,audio/voice/W-plage.mp3,audio/voice/W-plage.slow.mp3,done
+W-sable,WORDS · tap an object,ISI,Isidore Ménard,le sable,the sand,,,audio/voice/W-sable.mp3,audio/voice/W-sable.slow.mp3,done
+W-fort,WORDS · tap an object,ISI,Isidore Ménard,le fort,the fort,,,audio/voice/W-fort.mp3,audio/voice/W-fort.slow.mp3,done
+W-soleil,WORDS · tap an object,ISI,Isidore Ménard,le soleil,the sun,,,audio/voice/W-soleil.mp3,audio/voice/W-soleil.slow.mp3,done
+W-parapluie,WORDS · tap an object,ISI,Isidore Ménard,le parapluie,the umbrella,,,audio/voice/W-parapluie.mp3,audio/voice/W-parapluie.slow.mp3,done
+W-perroquet,WORDS · tap an object,ISI,Isidore Ménard,le perroquet,the parrot,,,audio/voice/W-perroquet.mp3,audio/voice/W-perroquet.slow.mp3,done
+W-table,WORDS · tap an object,ISI,Isidore Ménard,la table,the table,,,audio/voice/W-table.mp3,audio/voice/W-table.slow.mp3,done
+W-journal,WORDS · tap an object,ISI,Isidore Ménard,le journal,the newspaper,,,audio/voice/W-journal.mp3,audio/voice/W-journal.slow.mp3,done
+W-horloge,WORDS · tap an object,ISI,Isidore Ménard,l'horloge,the clock,,,audio/voice/W-horloge.mp3,audio/voice/W-horloge.slow.mp3,done
+W-fenetre,WORDS · tap an object,ISI,Isidore Ménard,la fenêtre,the window,,,audio/voice/W-fenetre.mp3,audio/voice/W-fenetre.slow.mp3,done
+W-galette,WORDS · tap an object,ISI,Isidore Ménard,la galette,the galette (savoury pancake),,,audio/voice/W-galette.mp3,audio/voice/W-galette.slow.mp3,done
+W-crepe,WORDS · tap an object,ISI,Isidore Ménard,la crêpe,the crêpe (sweet pancake),,,audio/voice/W-crepe.mp3,audio/voice/W-crepe.slow.mp3,done
+W-villa,WORDS · tap an object,ISI,Isidore Ménard,la villa,the villa,,,audio/voice/W-villa.mp3,audio/voice/W-villa.slow.mp3,done
+W-remparts,WORDS · tap an object,ISI,Isidore Ménard,les remparts,the town walls,,,audio/voice/W-remparts.mp3,audio/voice/W-remparts.slow.mp3,done
+W-chateau,WORDS · tap an object,ISI,Isidore Ménard,le château de sable,the sandcastle,,,audio/voice/W-chateau.mp3,audio/voice/W-chateau.slow.mp3,done
+W-tableau,WORDS · tap an object,ISI,Isidore Ménard,le tableau,the painting / the board,,,audio/voice/W-tableau.mp3,audio/voice/W-tableau.slow.mp3,done
+W-ile,WORDS · tap an object,ISI,Isidore Ménard,l'île,the island,,,audio/voice/W-ile.mp3,audio/voice/W-ile.slow.mp3,done
+W-phare,WORDS · tap an object,ISI,Isidore Ménard,le phare,the lighthouse,,,audio/voice/W-phare.mp3,audio/voice/W-phare.slow.mp3,done
+W-lune,WORDS · tap an object,ISI,Isidore Ménard,la lune,the moon,,,audio/voice/W-lune.mp3,audio/voice/W-lune.slow.mp3,done
+W-perles,WORDS · tap an object,ISI,Isidore Ménard,les perles,the pearls,,,audio/voice/W-perles.mp3,audio/voice/W-perles.slow.mp3,done
+W-boite,WORDS · tap an object,ISI,Isidore Ménard,la boîte,the box,,,audio/voice/W-boite.mp3,audio/voice/W-boite.slow.mp3,done
+W-terrasse,WORDS · tap an object,ISI,Isidore Ménard,la terrasse,the terrace,,,audio/voice/W-terrasse.mp3,audio/voice/W-terrasse.slow.mp3,done
+W-cartes,WORDS · tap an object,ISI,Isidore Ménard,les cartes,the cards,,,audio/voice/W-cartes.mp3,audio/voice/W-cartes.slow.mp3,done
+W-chevalet,WORDS · tap an object,ISI,Isidore Ménard,le chevalet,the easel,,,audio/voice/W-chevalet.mp3,audio/voice/W-chevalet.slow.mp3,done
+W-bougie,WORDS · tap an object,ISI,Isidore Ménard,la bougie,the candle,,,audio/voice/W-bougie.mp3,audio/voice/W-bougie.slow.mp3,done
+W-train,WORDS · tap an object,ISI,Isidore Ménard,le train,the train,,,audio/voice/W-train.mp3,audio/voice/W-train.slow.mp3,done
+TAP-ISI,TAPS · tap a character,ISI,Isidore Ménard,Moi ? Je suis l'inspecteur Ménard !,Me? I'm Inspector Ménard!,,,audio/voice/TAP-ISI.mp3,audio/voice/TAP-ISI.slow.mp3,done
+TAP-TOT,TAPS · tap a character,ISI,Isidore Ménard,C'est Toto. Il a sept ans.,That's Toto. He's seven.,,,audio/voice/TAP-TOT.mp3,audio/voice/TAP-TOT.slow.mp3,done
+TAP-KER,TAPS · tap a character,ISI,Isidore Ménard,C'est Madame de Kerbriand. C'est sa villa.,That's Madame de Kerbriand. It's her villa.,,,audio/voice/TAP-KER.mp3,audio/voice/TAP-KER.slow.mp3,done
+TAP-LUC,TAPS · tap a character,ISI,Isidore Ménard,C'est Lucien. Il est peintre. Il est de Paris.,That's Lucien. He's a painter. He's from Paris.,,,audio/voice/TAP-LUC.mp3,audio/voice/TAP-LUC.slow.mp3,done
+TAP-BRU,TAPS · tap a character,ISI,Isidore Ménard,C'est Monsieur Brunel. Il est de Paris.,That's Mr Brunel. He's from Paris.,,,audio/voice/TAP-BRU.mp3,audio/voice/TAP-BRU.slow.mp3,done
+TAP-MAI,TAPS · tap a character,ISI,Isidore Ménard,C'est Maïwenn. Elle fait les crêpes.,That's Maïwenn. She makes the crêpes.,,,audio/voice/TAP-MAI.mp3,audio/voice/TAP-MAI.slow.mp3,done
+TAP-LOI,TAPS · tap a character,ISI,Isidore Ménard,C'est Loïc. Il est maître-nageur.,That's Loïc. He's the lifeguard.,,,audio/voice/TAP-LOI.mp3,audio/voice/TAP-LOI.slow.mp3,done
+TAP-LEB,TAPS · tap a character,ISI,Isidore Ménard,C'est le brigadier Le Bihan. Il est gendarme.,That's Sergeant Le Bihan. He's a gendarme.,,,audio/voice/TAP-LEB.mp3,audio/voice/TAP-LEB.slow.mp3,done
+TAP-PER,TAPS · tap a character,ISI,Isidore Ménard,C'est Surcouf. C'est un perroquet !,That's Surcouf. He's a parrot!,,,audio/voice/TAP-PER.mp3,audio/voice/TAP-PER.slow.mp3,done
+CLUE-JOURNAL,CLUES · notebook,ISI,Isidore Ménard,Le journal d'hier : « Haute mer : 21 h 00 »,Yesterday's newspaper: 'High water: 9:00 p.m.',,,audio/voice/CLUE-JOURNAL.mp3,audio/voice/CLUE-JOURNAL.slow.mp3,done
+CLUE-TABLEAU,CLUES · notebook,ISI,Isidore Ménard,"Le tableau de Lucien : le fort, du sable, la lune. Le phare est noir.","Lucien's painting: the fort, sand, the moon. The lighthouse is dark.",,,audio/voice/CLUE-TABLEAU.mp3,audio/voice/CLUE-TABLEAU.slow.mp3,done
+CLUE-BOITE,CLUES · notebook,ISI,Isidore Ménard,La boîte de Madame : vide.,Madame's box: empty.,,,audio/voice/CLUE-BOITE.mp3,audio/voice/CLUE-BOITE.slow.mp3,done
+CLUE-MAGNIFIQUE,CLUES · notebook,ISI,Isidore Ménard,Surcouf dit : « Magnifique ! »,Surcouf says: 'Magnificent!',,,audio/voice/CLUE-MAGNIFIQUE.mp3,audio/voice/CLUE-MAGNIFIQUE.slow.mp3,done
+CLUE-LUC_PLAGE,CLUES · notebook,ISI,Isidore Ménard,"Lucien : « À vingt et une heures trente, je suis sur la plage. Je peins la lune. »",Lucien: 'At nine thirty I'm on the beach. I'm painting the moon.',,,audio/voice/CLUE-LUC_PLAGE.mp3,audio/voice/CLUE-LUC_PLAGE.slow.mp3,done
+CLUE-BRU_CARTES,CLUES · notebook,ISI,Isidore Ménard,Monsieur Brunel : « Je joue aux cartes avec le brigadier. »,Mr Brunel: 'I'm playing cards with the sergeant.',,,audio/voice/CLUE-BRU_CARTES.mp3,audio/voice/CLUE-BRU_CARTES.slow.mp3,done
+CLUE-LEB_CARTES,CLUES · notebook,ISI,Isidore Ménard,Le brigadier : « Je joue aux cartes avec Monsieur Brunel. Toute l'heure ! »,The sergeant: 'I'm playing cards with Mr Brunel. The whole hour!',,,audio/voice/CLUE-LEB_CARTES.mp3,audio/voice/CLUE-LEB_CARTES.slow.mp3,done
+CLUE-MAI_TOTO,CLUES · notebook,ISI,Isidore Ménard,Maïwenn : « Je fais les crêpes. Toto est avec moi. »,Maïwenn: 'I'm making crêpes. Toto is with me.',,,audio/voice/CLUE-MAI_TOTO.mp3,audio/voice/CLUE-MAI_TOTO.slow.mp3,done
+CLUE-TOT_FENETRE,CLUES · notebook,ISI,Isidore Ménard,"Toto, à la fenêtre : « Il n'y a pas de plage. Il y a la mer ! Et le phare clignote. »","Toto, at the window: 'There's no beach. There's the sea! And the lighthouse is flashing.'",,,audio/voice/CLUE-TOT_FENETRE.mp3,audio/voice/CLUE-TOT_FENETRE.slow.mp3,done
+CLUE-LOI_SEUL,CLUES · notebook,ISI,Isidore Ménard,Loïc : « Je dors au poste. Seul. »,Loïc: 'I'm sleeping at the post. Alone.',,,audio/voice/CLUE-LOI_SEUL.mp3,audio/voice/CLUE-LOI_SEUL.slow.mp3,done
+CLUE-TOT_MEME,CLUES · notebook,ISI,Isidore Ménard,"Toto : « C'est le tableau d'hier, à quinze heures ! Avec une lune. »","Toto: 'It's yesterday's painting, from three p.m.! With a moon.'",,,audio/voice/CLUE-TOT_MEME.mp3,audio/voice/CLUE-TOT_MEME.slow.mp3,done
+CLUE-LOI_SABLE,CLUES · notebook,ISI,Isidore Ménard,Loïc : « Du sable à vingt et une heures ? Impossible ! La mer est haute. »,Loïc: 'Sand at nine p.m.? Impossible! The sea is high.',,,audio/voice/CLUE-LOI_SABLE.mp3,audio/voice/CLUE-LOI_SABLE.slow.mp3,done
+CLUE-KER_PHARE,CLUES · notebook,ISI,Isidore Ménard,"Madame : « À vingt et une heures, le phare est allumé ! »",Madame: 'At nine p.m. the lighthouse is lit!',,,audio/voice/CLUE-KER_PHARE.mp3,audio/voice/CLUE-KER_PHARE.slow.mp3,done
+CLUE-MAI_MOT,CLUES · notebook,ISI,Isidore Ménard,Maïwenn : « Magnifique ? C'est le mot de Monsieur Lucien ! »,Maïwenn: 'Magnificent? That's Mr Lucien's word!',,,audio/voice/CLUE-MAI_MOT.mp3,audio/voice/CLUE-MAI_MOT.slow.mp3,done
+DED-M1a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Hier, marée haute à vingt et une heures.",(solved sentence),,,audio/voice/DED-M1a.mp3,audio/voice/DED-M1a.slow.mp3,done
+DED-M1a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,vingt et une heures,(tile),,,audio/voice/DED-M1a-O0.mp3,audio/voice/DED-M1a-O0.slow.mp3,done
+DED-M1a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,quinze heures,(tile),,,audio/voice/DED-M1a-O1.mp3,audio/voice/DED-M1a-O1.slow.mp3,done
+DED-M1a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,vingt-deux heures,(tile),,,audio/voice/DED-M1a-O2.mp3,audio/voice/DED-M1a-O2.slow.mp3,done
+DED-M1b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À vingt et une heures, le fort est une île.",(solved sentence),,,audio/voice/DED-M1b.mp3,audio/voice/DED-M1b.slow.mp3,done
+DED-M1b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,île,(tile),,,audio/voice/DED-M1b-O0.mp3,audio/voice/DED-M1b-O0.slow.mp3,done
+DED-M1b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,plage,(tile),,,audio/voice/DED-M1b-O1.mp3,audio/voice/DED-M1b-O1.slow.mp3,done
+DED-M1b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,villa,(tile),,,audio/voice/DED-M1b-O2.mp3,audio/voice/DED-M1b-O2.slow.mp3,done
+DED-M1c,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À vingt et une heures, sur la plage, il n'y a pas de sable.",(solved sentence),,,audio/voice/DED-M1c.mp3,audio/voice/DED-M1c.slow.mp3,done
+DED-M1c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,sable,(tile),,,audio/voice/DED-M1c-O0.mp3,audio/voice/DED-M1c-O0.slow.mp3,done
+DED-M1c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,mer,(tile),,,audio/voice/DED-M1c-O1.mp3,audio/voice/DED-M1c-O1.slow.mp3,done
+DED-M1c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,lune,(tile),,,audio/voice/DED-M1c-O2.mp3,audio/voice/DED-M1c-O2.slow.mp3,done
+DED-M2a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le phare s'allume à vingt heures trente.,(solved sentence),,,audio/voice/DED-M2a.mp3,audio/voice/DED-M2a.slow.mp3,done
+DED-M2a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,vingt heures trente,(tile),,,audio/voice/DED-M2a-O0.mp3,audio/voice/DED-M2a-O0.slow.mp3,done
+DED-M2a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,quinze heures,(tile),,,audio/voice/DED-M2a-O1.mp3,audio/voice/DED-M2a-O1.slow.mp3,done
+DED-M2a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,vingt-deux heures,(tile),,,audio/voice/DED-M2a-O2.mp3,audio/voice/DED-M2a-O2.slow.mp3,done
+DED-M2b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À vingt et une heures, le phare est allumé.",(solved sentence),,,audio/voice/DED-M2b.mp3,audio/voice/DED-M2b.slow.mp3,done
+DED-M2b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,allumé,(tile),,,audio/voice/DED-M2b-O0.mp3,audio/voice/DED-M2b-O0.slow.mp3,done
+DED-M2b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,noir,(tile),,,audio/voice/DED-M2b-O1.mp3,audio/voice/DED-M2b-O1.slow.mp3,done
+DED-M3a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Sur le tableau, il y a du sable.",(solved sentence),,,audio/voice/DED-M3a.mp3,audio/voice/DED-M3a.slow.mp3,done
+DED-M3a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,sable,(tile),,,audio/voice/DED-M3a-O0.mp3,audio/voice/DED-M3a-O0.slow.mp3,done
+DED-M3a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,chocolat,(tile),,,audio/voice/DED-M3a-O1.mp3,audio/voice/DED-M3a-O1.slow.mp3,done
+DED-M3a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,café,(tile),,,audio/voice/DED-M3a-O2.mp3,audio/voice/DED-M3a-O2.slow.mp3,done
+DED-M3b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Sur le tableau, le phare est noir.",(solved sentence),,,audio/voice/DED-M3b.mp3,audio/voice/DED-M3b.slow.mp3,done
+DED-M3b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,allumé,(tile),,,audio/voice/DED-M3b-O0.mp3,audio/voice/DED-M3b-O0.slow.mp3,done
+DED-M3b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,noir,(tile),,,audio/voice/DED-M3b-O1.mp3,audio/voice/DED-M3b-O1.slow.mp3,done
+DED-M3c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lucien peint le tableau à quinze heures.,(solved sentence),,,audio/voice/DED-M3c.mp3,audio/voice/DED-M3c.slow.mp3,done
+DED-M3c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,quinze heures,(tile),,,audio/voice/DED-M3c-O0.mp3,audio/voice/DED-M3c-O0.slow.mp3,done
+DED-M3c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,vingt et une heures,(tile),,,audio/voice/DED-M3c-O1.mp3,audio/voice/DED-M3c-O1.slow.mp3,done
+DED-M3c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,vingt-deux heures,(tile),,,audio/voice/DED-M3c-O2.mp3,audio/voice/DED-M3c-O2.slow.mp3,done
+DED-M4a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Monsieur Brunel joue aux cartes avec le brigadier.,(solved sentence),,,audio/voice/DED-M4a.mp3,audio/voice/DED-M4a.slow.mp3,done
+DED-M4a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,cartes,(tile),,,audio/voice/DED-M4a-O0.mp3,audio/voice/DED-M4a-O0.slow.mp3,done
+DED-M4a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,crêpes,(tile),,,audio/voice/DED-M4a-O1.mp3,audio/voice/DED-M4a-O1.slow.mp3,done
+DED-M4a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,perles,(tile),,,audio/voice/DED-M4a-O2.mp3,audio/voice/DED-M4a-O2.slow.mp3,done
+DED-M4b,DEDUCTIONS · notebook,ISI,Isidore Ménard,Maïwenn est dans la cuisine avec Toto.,(solved sentence),,,audio/voice/DED-M4b.mp3,audio/voice/DED-M4b.slow.mp3,done
+DED-M4b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Toto,(tile),,,audio/voice/DED-M4b-O0.mp3,audio/voice/DED-M4b-O0.slow.mp3,done
+DED-M4b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Loïc,(tile),,,audio/voice/DED-M4b-O1.mp3,audio/voice/DED-M4b-O1.slow.mp3,done
+DED-M4b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lucien,(tile),,,audio/voice/DED-M4b-O2.mp3,audio/voice/DED-M4b-O2.slow.mp3,done
+DED-M4c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lucien dit : « Je suis sur la plage. »,(solved sentence),,,audio/voice/DED-M4c.mp3,audio/voice/DED-M4c.slow.mp3,done
+DED-M4c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,plage,(tile),,,audio/voice/DED-M4c-O0.mp3,audio/voice/DED-M4c-O0.slow.mp3,done
+DED-M4c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,terrasse,(tile),,,audio/voice/DED-M4c-O1.mp3,audio/voice/DED-M4c-O1.slow.mp3,done
+DED-M4c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,cuisine,(tile),,,audio/voice/DED-M4c-O2.mp3,audio/voice/DED-M4c-O2.slow.mp3,done
+DED-M5a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Surcouf répète tout.,(solved sentence),,,audio/voice/DED-M5a.mp3,audio/voice/DED-M5a.slow.mp3,done
+DED-M5a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,tout,(tile),,,audio/voice/DED-M5a-O0.mp3,audio/voice/DED-M5a-O0.slow.mp3,done
+DED-M5a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,rien,(tile),,,audio/voice/DED-M5a-O1.mp3,audio/voice/DED-M5a-O1.slow.mp3,done
+DED-M5b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"« Magnifique ! », c'est le mot de Lucien.",(solved sentence),,,audio/voice/DED-M5b.mp3,audio/voice/DED-M5b.slow.mp3,done
+DED-M5b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lucien,(tile),,,audio/voice/DED-M5b-O0.mp3,audio/voice/DED-M5b-O0.slow.mp3,done
+DED-M5b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Monsieur Brunel,(tile),,,audio/voice/DED-M5b-O1.mp3,audio/voice/DED-M5b-O1.slow.mp3,done
+DED-M5b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Loïc,(tile),,,audio/voice/DED-M5b-O2.mp3,audio/voice/DED-M5b-O2.slow.mp3,done
+DED-M5c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lucien dit : « Je suis sur la plage. » Lucien ment.,(solved sentence),,,audio/voice/DED-M5c.mp3,audio/voice/DED-M5c.slow.mp3,done
+DED-M5c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,ment,(tile),,,audio/voice/DED-M5c-O0.mp3,audio/voice/DED-M5c-O0.slow.mp3,done
+DED-M5c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,nage,(tile),,,audio/voice/DED-M5c-O1.mp3,audio/voice/DED-M5c-O1.slow.mp3,done
+DED-M5c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,dort,(tile),,,audio/voice/DED-M5c-O2.mp3,audio/voice/DED-M5c-O2.slow.mp3,done
+DED-M6a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Personne n'achète les tableaux de Lucien. Il est pauvre.,(solved sentence),,,audio/voice/DED-M6a.mp3,audio/voice/DED-M6a.slow.mp3,done
+DED-M6a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,pauvre,(tile),,,audio/voice/DED-M6a-O0.mp3,audio/voice/DED-M6a-O0.slow.mp3,done
+DED-M6a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,riche,(tile),,,audio/voice/DED-M6a-O1.mp3,audio/voice/DED-M6a-O1.slow.mp3,done
+DED-M6b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Ce matin, à huit heures, Lucien prend le train.",(solved sentence),,,audio/voice/DED-M6b.mp3,audio/voice/DED-M6b.slow.mp3,done
+DED-M6b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,train,(tile),,,audio/voice/DED-M6b-O0.mp3,audio/voice/DED-M6b-O0.slow.mp3,done
+DED-M6b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,bateau,(tile),,,audio/voice/DED-M6b-O1.mp3,audio/voice/DED-M6b-O1.slow.mp3,done
+E-j-ai-mal-a-la-tete,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai mal à la tête,I have a headache,,,audio/voice/E-j-ai-mal-a-la-tete.mp3,audio/voice/E-j-ai-mal-a-la-tete.slow.mp3,done
+E-tout-le-monde-reste-ici,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tout le monde reste ici,everyone stays here,,,audio/voice/E-tout-le-monde-reste-ici.mp3,audio/voice/E-tout-le-monde-reste-ici.slow.mp3,done
+E-il-n-y-a-pas-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il n'y a pas de,there is no,,,audio/voice/E-il-n-y-a-pas-de.mp3,audio/voice/E-il-n-y-a-pas-de.slow.mp3,done
+E-qu-est-ce-qu-il-y-a,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce qu'il y a,what's the matter?,,,audio/voice/E-qu-est-ce-qu-il-y-a.mp3,audio/voice/E-qu-est-ce-qu-il-y-a.slow.mp3,done
+E-je-ne-sais-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne sais pas,I don't know,,,audio/voice/E-je-ne-sais-pas.mp3,audio/voice/E-je-ne-sais-pas.slow.mp3,done
+E-je-ne-vois-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne vois pas,I can't see,,,audio/voice/E-je-ne-vois-pas.mp3,audio/voice/E-je-ne-vois-pas.slow.mp3,done
+E-dix-heures-moins-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures moins dix,ten to ten (9:50),,,audio/voice/E-dix-heures-moins-dix.mp3,audio/voice/E-dix-heures-moins-dix.slow.mp3,done
+E-dix-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures et demie,half past ten,,,audio/voice/E-dix-heures-et-demie.mp3,audio/voice/E-dix-heures-et-demie.slow.mp3,done
+E-onze-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures et demie,half past eleven,,,audio/voice/E-onze-heures-et-demie.mp3,audio/voice/E-onze-heures-et-demie.slow.mp3,done
+E-il-fait-trop-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il fait trop chaud,it's too hot,,,audio/voice/E-il-fait-trop-chaud.mp3,audio/voice/E-il-fait-trop-chaud.slow.mp3,done
+E-comme-tous-les-soirs,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,comme tous les soirs,like every evening,,,audio/voice/E-comme-tous-les-soirs.mp3,audio/voice/E-comme-tous-les-soirs.slow.mp3,done
+E-ca-ne-va-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ça ne va pas,I'm not OK,,,audio/voice/E-ca-ne-va-pas.mp3,audio/voice/E-ca-ne-va-pas.slow.mp3,done
+E-je-ne-regarde-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne regarde pas,I don't look at,,,audio/voice/E-je-ne-regarde-pas.mp3,audio/voice/E-je-ne-regarde-pas.slow.mp3,done
+E-qu-est-ce-que-vous-faites,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que vous faites,what are you doing?,,,audio/voice/E-qu-est-ce-que-vous-faites.mp3,audio/voice/E-qu-est-ce-que-vous-faites.slow.mp3,done
+E-je-fais-les-crepes,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je fais les crêpes,I'm making crêpes,,,audio/voice/E-je-fais-les-crepes.mp3,audio/voice/E-je-fais-les-crepes.slow.mp3,done
+E-neuf-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,neuf heures et demie,half past nine,,,audio/voice/E-neuf-heures-et-demie.mp3,audio/voice/E-neuf-heures-et-demie.slow.mp3,done
+E-a-la-bonne-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à la bonne heure,at the right time (also: well done!),,,audio/voice/E-a-la-bonne-heure.mp3,audio/voice/E-a-la-bonne-heure.slow.mp3,done
+E-deux-fois-par-jour,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,deux fois par jour,twice a day,,,audio/voice/E-deux-fois-par-jour.mp3,audio/voice/E-deux-fois-par-jour.slow.mp3,done
+E-qu-est-ce-que-tu-dis,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que tu dis,what are you saying?,,,audio/voice/E-qu-est-ce-que-tu-dis.mp3,audio/voice/E-qu-est-ce-que-tu-dis.slow.mp3,done
+E-oh-la-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,oh là là,oh dear!,,,audio/voice/E-oh-la-la.mp3,audio/voice/E-oh-la-la.slow.mp3,done
+E-s-il-vous-plait,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,s'il vous plaît,please,,,audio/voice/E-s-il-vous-plait.mp3,audio/voice/E-s-il-vous-plait.slow.mp3,done
+E-tout-le-monde,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tout le monde,everyone,,,audio/voice/E-tout-le-monde.mp3,audio/voice/E-tout-le-monde.slow.mp3,done
+E-ce-n-est-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ce n'est pas,it isn't / this isn't,,,audio/voice/E-ce-n-est-pas.mp3,audio/voice/E-ce-n-est-pas.slow.mp3,done
+E-ne-mentent-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne mentent pas,don't lie,,,audio/voice/E-ne-mentent-pas.mp3,audio/voice/E-ne-mentent-pas.slow.mp3,done
+E-a-sept-ans,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,a sept ans,is seven years old,,,audio/voice/E-a-sept-ans.mp3,audio/voice/E-a-sept-ans.slow.mp3,done
+E-il-est-ou,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il est où,where is it?,,,audio/voice/E-il-est-ou.mp3,audio/voice/E-il-est-ou.slow.mp3,done
+E-dix-heures-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures quarante-cinq,ten forty-five,,,audio/voice/E-dix-heures-quarante-cinq.mp3,audio/voice/E-dix-heures-quarante-cinq.slow.mp3,done
+E-dix-heures-cinquante,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures cinquante,ten fifty,,,audio/voice/E-dix-heures-cinquante.mp3,audio/voice/E-dix-heures-cinquante.slow.mp3,done
+E-onze-heures-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures quarante-cinq,eleven forty-five,,,audio/voice/E-onze-heures-quarante-cinq.mp3,audio/voice/E-onze-heures-quarante-cinq.slow.mp3,done
+E-onze-heures-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures dix,ten past eleven,,,audio/voice/E-onze-heures-dix.mp3,audio/voice/E-onze-heures-dix.slow.mp3,done
+E-onze-heures-vingt,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures vingt,eleven twenty,,,audio/voice/E-onze-heures-vingt.mp3,audio/voice/E-onze-heures-vingt.slow.mp3,done
+E-midi-moins-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,midi moins dix,ten to twelve (11:50),,,audio/voice/E-midi-moins-dix.mp3,audio/voice/E-midi-moins-dix.slow.mp3,done
+E-la-la-laaa,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la la laaa,(singing),,,audio/voice/E-la-la-laaa.mp3,audio/voice/E-la-la-laaa.slow.mp3,done
+E-la-la-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la la la,(singing),,,audio/voice/E-la-la-la.mp3,audio/voice/E-la-la-la.slow.mp3,done
+E-il-fait-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il fait chaud,it's hot,,,audio/voice/E-il-fait-chaud.mp3,audio/voice/E-il-fait-chaud.slow.mp3,done
+E-il-fait-froid,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il fait froid,it's cold,,,audio/voice/E-il-fait-froid.mp3,audio/voice/E-il-fait-froid.slow.mp3,done
+E-chateau-de-sable,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,château de sable,sandcastle,,,audio/voice/E-chateau-de-sable.mp3,audio/voice/E-chateau-de-sable.slow.mp3,done
+E-la-mer-monte,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la mer monte,the tide is coming in,,,audio/voice/E-la-mer-monte.mp3,audio/voice/E-la-mer-monte.slow.mp3,done
+E-la-mer-descend,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la mer descend,the tide is going out,,,audio/voice/E-la-mer-descend.mp3,audio/voice/E-la-mer-descend.slow.mp3,done
+E-a-quelle-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à quelle heure,at what time,,,audio/voice/E-a-quelle-heure.mp3,audio/voice/E-a-quelle-heure.slow.mp3,done
+E-pas-de-probleme,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas de problème,no problem,,,audio/voice/E-pas-de-probleme.mp3,audio/voice/E-pas-de-probleme.slow.mp3,done
+E-j-ai-le-temps,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai le temps,I have time,,,audio/voice/E-j-ai-le-temps.mp3,audio/voice/E-j-ai-le-temps.slow.mp3,done
+E-tous-les-soirs,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tous les soirs,every evening,,,audio/voice/E-tous-les-soirs.mp3,audio/voice/E-tous-les-soirs.slow.mp3,done
+E-ne-va-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne va pas,is not OK,,,audio/voice/E-ne-va-pas.mp3,audio/voice/E-ne-va-pas.slow.mp3,done
+E-c-est-ma-phrase,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est ma phrase,that's my line!,,,audio/voice/E-c-est-ma-phrase.mp3,audio/voice/E-c-est-ma-phrase.slow.mp3,done
+E-ne-ment-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne ment pas,doesn't lie,,,audio/voice/E-ne-ment-pas.mp3,audio/voice/E-ne-ment-pas.slow.mp3,done
+E-ne-dit-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne dit pas,doesn't say,,,audio/voice/E-ne-dit-pas.mp3,audio/voice/E-ne-dit-pas.slow.mp3,done
+E-n-est-pas-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'est pas là,isn't there,,,audio/voice/E-n-est-pas-la.mp3,audio/voice/E-n-est-pas-la.slow.mp3,done
+E-pas-un-accident,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas un accident,not an accident,,,audio/voice/E-pas-un-accident.mp3,audio/voice/E-pas-un-accident.slow.mp3,done
+E-une-nouvelle-phrase,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,une nouvelle phrase,a new sentence,,,audio/voice/E-une-nouvelle-phrase.mp3,audio/voice/E-une-nouvelle-phrase.slow.mp3,done
+E-crepe-au-chocolat,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,crêpe au chocolat,chocolate crêpe,,,audio/voice/E-crepe-au-chocolat.mp3,audio/voice/E-crepe-au-chocolat.slow.mp3,done
+E-vous-voyez-qui,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vous voyez qui,who do you see?,,,audio/voice/E-vous-voyez-qui.mp3,audio/voice/E-vous-voyez-qui.slow.mp3,done
+E-vous-etes-ou,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vous êtes où,where are you?,,,audio/voice/E-vous-etes-ou.mp3,audio/voice/E-vous-etes-ou.slow.mp3,done
+E-fait-les-crepes,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,fait les crêpes,makes / is making crêpes,,,audio/voice/E-fait-les-crepes.mp3,audio/voice/E-fait-les-crepes.slow.mp3,done
+E-il-y-a,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il y a,there is / there are,,,audio/voice/E-il-y-a.mp3,audio/voice/E-il-y-a.slow.mp3,done
+E-dix-sept-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-sept heures trente,5:30 p.m.,,,audio/voice/E-dix-sept-heures-trente.mp3,audio/voice/E-dix-sept-heures-trente.slow.mp3,done
+E-dix-neuf-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-neuf heures trente,7:30 p.m.,,,audio/voice/E-dix-neuf-heures-trente.mp3,audio/voice/E-dix-neuf-heures-trente.slow.mp3,done
+E-vingt-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt heures trente,8:30 p.m.,,,audio/voice/E-vingt-heures-trente.mp3,audio/voice/E-vingt-heures-trente.slow.mp3,done
+E-vingt-deux-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-deux heures trente,10:30 p.m.,,,audio/voice/E-vingt-deux-heures-trente.mp3,audio/voice/E-vingt-deux-heures-trente.slow.mp3,done
+E-a-dix-sept-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à dix-sept heures,at 5 p.m.,,,audio/voice/E-a-dix-sept-heures.mp3,audio/voice/E-a-dix-sept-heures.slow.mp3,done
+E-a-dix-neuf-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à dix-neuf heures,at 7 p.m.,,,audio/voice/E-a-dix-neuf-heures.mp3,audio/voice/E-a-dix-neuf-heures.slow.mp3,done
+E-la-bonne-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la bonne heure,the right time,,,audio/voice/E-la-bonne-heure.mp3,audio/voice/E-la-bonne-heure.slow.mp3,done
+E-boite-de-peinture,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,boîte de peinture,paint box,,,audio/voice/E-boite-de-peinture.mp3,audio/voice/E-boite-de-peinture.slow.mp3,done
+E-pas-du-tout,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas du tout,not at all,,,audio/voice/E-pas-du-tout.mp3,audio/voice/E-pas-du-tout.slow.mp3,done
+E-tableau-des-marees,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tableau des marées,tide board,,,audio/voice/E-tableau-des-marees.mp3,audio/voice/E-tableau-des-marees.slow.mp3,done
+E-le-petit-phare,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,le petit phare,the little lighthouse,,,audio/voice/E-le-petit-phare.mp3,audio/voice/E-le-petit-phare.slow.mp3,done
+E-qu-est-ce-que,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que,what,,,audio/voice/E-qu-est-ce-que.mp3,audio/voice/E-qu-est-ce-que.slow.mp3,done
+E-j-ai-faim,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai faim,I'm hungry,,,audio/voice/E-j-ai-faim.mp3,audio/voice/E-j-ai-faim.slow.mp3,done
+E-j-ai-mal,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai mal,it hurts,,,audio/voice/E-j-ai-mal.mp3,audio/voice/E-j-ai-mal.slow.mp3,done
+E-en-voiture,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en voiture,all aboard!,,,audio/voice/E-en-voiture.mp3,audio/voice/E-en-voiture.slow.mp3,done
+E-bon-voyage,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bon voyage,have a good trip,,,audio/voice/E-bon-voyage.mp3,audio/voice/E-bon-voyage.slow.mp3,done
+E-mon-petit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,mon petit,my boy (little one),,,audio/voice/E-mon-petit.mp3,audio/voice/E-mon-petit.slow.mp3,done
+E-tres-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,très bien,very good,,,audio/voice/E-tres-bien.mp3,audio/voice/E-tres-bien.slow.mp3,done
+E-regardez-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,regardez bien,look carefully,,,audio/voice/E-regardez-bien.mp3,audio/voice/E-regardez-bien.slow.mp3,done
+E-et-alors,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,et alors,so what?,,,audio/voice/E-et-alors.mp3,audio/voice/E-et-alors.slow.mp3,done
+E-c-est-tout,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est tout,that's all,,,audio/voice/E-c-est-tout.mp3,audio/voice/E-c-est-tout.slow.mp3,done
+E-c-est-elle,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est elle,it's her,,,audio/voice/E-c-est-elle.mp3,audio/voice/E-c-est-elle.slow.mp3,done
+E-n-est-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'est pas,is not,,,audio/voice/E-n-est-pas.mp3,audio/voice/E-n-est-pas.slow.mp3,done
+E-pas-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas de,no (not any),,,audio/voice/E-pas-de.mp3,audio/voice/E-pas-de.slow.mp3,done
+E-par-terre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,par terre,on the floor,,,audio/voice/E-par-terre.mp3,audio/voice/E-par-terre.slow.mp3,done
+E-a-vous,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à vous,your turn!,,,audio/voice/E-a-vous.mp3,audio/voice/E-a-vous.slow.mp3,done
+E-a-moi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à moi,mine (to me),,,audio/voice/E-a-moi.mp3,audio/voice/E-a-moi.slow.mp3,done
+E-moi-aussi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,moi aussi,me too,,,audio/voice/E-moi-aussi.mp3,audio/voice/E-moi-aussi.slow.mp3,done
+E-et-vous,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,et vous,and you?,,,audio/voice/E-et-vous.mp3,audio/voice/E-et-vous.slow.mp3,done
+E-un-moment,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,un moment,one moment,,,audio/voice/E-un-moment.mp3,audio/voice/E-un-moment.slow.mp3,done
+E-chocolat-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,chocolat chaud,hot chocolate,,,audio/voice/E-chocolat-chaud.mp3,audio/voice/E-chocolat-chaud.slow.mp3,done
+E-du-sucre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,du sucre,(some) sugar,,,audio/voice/E-du-sucre.mp3,audio/voice/E-du-sucre.slow.mp3,done
+E-du-chocolat,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,du chocolat,(some) chocolate,,,audio/voice/E-du-chocolat.mp3,audio/voice/E-du-chocolat.slow.mp3,done
+E-de-l-aspirine,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,de l'aspirine,(some) aspirin,,,audio/voice/E-de-l-aspirine.mp3,audio/voice/E-de-l-aspirine.slow.mp3,done
+E-combien-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,combien de,how many,,,audio/voice/E-combien-de.mp3,audio/voice/E-combien-de.slow.mp3,done
+E-on-rentre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,on rentre,let's go back,,,audio/voice/E-on-rentre.mp3,audio/voice/E-on-rentre.slow.mp3,done
+E-ou-est,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,où est,where is,,,audio/voice/E-ou-est.mp3,audio/voice/E-ou-est.slow.mp3,done
+E-monsieur-l-inspecteur,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,monsieur l'inspecteur,Inspector (polite),,,audio/voice/E-monsieur-l-inspecteur.mp3,audio/voice/E-monsieur-l-inspecteur.slow.mp3,done
+E-dix-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures,ten o'clock,,,audio/voice/E-dix-heures.mp3,audio/voice/E-dix-heures.slow.mp3,done
+E-onze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures,eleven o'clock,,,audio/voice/E-onze-heures.mp3,audio/voice/E-onze-heures.slow.mp3,done
+E-bien-sur,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bien sûr,of course,,,audio/voice/E-bien-sur.mp3,audio/voice/E-bien-sur.slow.mp3,done
+E-en-vacances,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en vacances,on holiday,,,audio/voice/E-en-vacances.mp3,audio/voice/E-en-vacances.slow.mp3,done
+E-maree-haute,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,marée haute,high tide,,,audio/voice/E-maree-haute.mp3,audio/voice/E-maree-haute.slow.mp3,done
+E-maree-basse,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,marée basse,low tide,,,audio/voice/E-maree-basse.mp3,audio/voice/E-maree-basse.slow.mp3,done
+E-haute-mer,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,haute mer,high water,,,audio/voice/E-haute-mer.mp3,audio/voice/E-haute-mer.slow.mp3,done
+E-basse-mer,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,basse mer,low water,,,audio/voice/E-basse-mer.mp3,audio/voice/E-basse-mer.slow.mp3,done
+E-quelle-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quelle heure,what time,,,audio/voice/E-quelle-heure.mp3,audio/voice/E-quelle-heure.slow.mp3,done
+E-ce-soir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ce soir,this evening,,,audio/voice/E-ce-soir.mp3,audio/voice/E-ce-soir.slow.mp3,done
+E-hier-soir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,hier soir,last night,,,audio/voice/E-hier-soir.mp3,audio/voice/E-hier-soir.slow.mp3,done
+E-hier-matin,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,hier matin,yesterday morning,,,audio/voice/E-hier-matin.mp3,audio/voice/E-hier-matin.slow.mp3,done
+E-le-lendemain,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,le lendemain,the next day,,,audio/voice/E-le-lendemain.mp3,audio/voice/E-le-lendemain.slow.mp3,done
+E-un-jour,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,un jour,one day,,,audio/voice/E-un-jour.mp3,audio/voice/E-un-jour.slow.mp3,done
+E-zut-alors,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,zut alors,"oh, darn it!",,,audio/voice/E-zut-alors.mp3,audio/voice/E-zut-alors.slow.mp3,done
+E-ca-va,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ça va,are you OK? / it's OK,,,audio/voice/E-ca-va.mp3,audio/voice/E-ca-va.slow.mp3,done
+E-j-ai-froid,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai froid,I'm cold,,,audio/voice/E-j-ai-froid.mp3,audio/voice/E-j-ai-froid.slow.mp3,done
+E-c-est-ca,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est ça,that's it / that's right,,,audio/voice/E-c-est-ca.mp3,audio/voice/E-c-est-ca.slow.mp3,done
+E-c-est-vrai,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est vrai,it's true,,,audio/voice/E-c-est-vrai.mp3,audio/voice/E-c-est-vrai.slow.mp3,done
+E-c-est-ecrit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est écrit,it's written (there),,,audio/voice/E-c-est-ecrit.mp3,audio/voice/E-c-est-ecrit.slow.mp3,done
+E-c-est-moi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est moi,it's me,,,audio/voice/E-c-est-moi.mp3,audio/voice/E-c-est-moi.slow.mp3,done
+E-c-est-toi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est toi,it's you,,,audio/voice/E-c-est-toi.mp3,audio/voice/E-c-est-toi.slow.mp3,done
+E-sous-l-eau,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,sous l'eau,under water,,,audio/voice/E-sous-l-eau.mp3,audio/voice/E-sous-l-eau.slow.mp3,done
+E-les-gens,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,les gens,people,,,audio/voice/E-les-gens.mp3,audio/voice/E-les-gens.slow.mp3,done
+E-n-importe-quoi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'importe quoi,any old thing / nonsense,,,audio/voice/E-n-importe-quoi.mp3,audio/voice/E-n-importe-quoi.slow.mp3,done
+E-pas-parfait,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas parfait,not perfect,,,audio/voice/E-pas-parfait.mp3,audio/voice/E-pas-parfait.slow.mp3,done
+E-au-revoir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,au revoir,goodbye,,,audio/voice/E-au-revoir.mp3,audio/voice/E-au-revoir.slow.mp3,done
+E-ecoute-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,écoute bien,listen carefully,,,audio/voice/E-ecoute-bien.mp3,audio/voice/E-ecoute-bien.slow.mp3,done
+E-quinze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quinze heures,3 p.m. (fifteen o'clock),,,audio/voice/E-quinze-heures.mp3,audio/voice/E-quinze-heures.slow.mp3,done
+E-quatorze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quatorze heures,2 p.m.,,,audio/voice/E-quatorze-heures.mp3,audio/voice/E-quatorze-heures.slow.mp3,done
+E-seize-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,seize heures,4 p.m.,,,audio/voice/E-seize-heures.mp3,audio/voice/E-seize-heures.slow.mp3,done
+E-dix-sept-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-sept heures,5 p.m.,,,audio/voice/E-dix-sept-heures.mp3,audio/voice/E-dix-sept-heures.slow.mp3,done
+E-dix-huit-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-huit heures,6 p.m.,,,audio/voice/E-dix-huit-heures.mp3,audio/voice/E-dix-huit-heures.slow.mp3,done
+E-dix-neuf-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-neuf heures,7 p.m.,,,audio/voice/E-dix-neuf-heures.mp3,audio/voice/E-dix-neuf-heures.slow.mp3,done
+E-vingt-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt heures,8 p.m.,,,audio/voice/E-vingt-heures.mp3,audio/voice/E-vingt-heures.slow.mp3,done
+E-neuf-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,neuf heures,nine o'clock,,,audio/voice/E-neuf-heures.mp3,audio/voice/E-neuf-heures.slow.mp3,done
+E-deux-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,deux heures,two hours,,,audio/voice/E-deux-heures.mp3,audio/voice/E-deux-heures.slow.mp3,done
+E-trente-ans,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,trente ans,thirty years,,,audio/voice/E-trente-ans.mp3,audio/voice/E-trente-ans.slow.mp3,done
+E-petit-dejeuner,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,petit déjeuner,breakfast,,,audio/voice/E-petit-dejeuner.mp3,audio/voice/E-petit-dejeuner.slow.mp3,done
+E-dix-mille,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix mille,ten thousand,,,audio/voice/E-dix-mille.mp3,audio/voice/E-dix-mille.slow.mp3,done
+E-au-lit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,au lit,to bed,,,audio/voice/E-au-lit.mp3,audio/voice/E-au-lit.slow.mp3,done
+E-bonne-nuit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bonne nuit,good night,,,audio/voice/E-bonne-nuit.mp3,audio/voice/E-bonne-nuit.slow.mp3,done
+E-personne-n-achete,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,personne n'achète,nobody buys,,,audio/voice/E-personne-n-achete.mp3,audio/voice/E-personne-n-achete.slow.mp3,done
+E-avec-plaisir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,avec plaisir,with pleasure,,,audio/voice/E-avec-plaisir.mp3,audio/voice/E-avec-plaisir.slow.mp3,done
+E-d-accord,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,d'accord,all right / OK,,,audio/voice/E-d-accord.mp3,audio/voice/E-d-accord.slow.mp3,done
+E-allons-y,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,allons-y,let's go!,,,audio/voice/E-allons-y.mp3,audio/voice/E-allons-y.slow.mp3,done
+TIME-15h00,TIME · the clock,ISI,Isidore Ménard,Il est quinze heures.,15h00,,,audio/voice/TIME-15h00.mp3,audio/voice/TIME-15h00.slow.mp3,done
+TIME-17h00,TIME · the clock,ISI,Isidore Ménard,Il est dix-sept heures.,17h00,,,audio/voice/TIME-17h00.mp3,audio/voice/TIME-17h00.slow.mp3,done
+TIME-20h00,TIME · the clock,ISI,Isidore Ménard,Il est vingt heures.,20h00,,,audio/voice/TIME-20h00.mp3,audio/voice/TIME-20h00.slow.mp3,done
+TIME-20h30,TIME · the clock,ISI,Isidore Ménard,Il est vingt heures trente.,20h30,,,audio/voice/TIME-20h30.mp3,audio/voice/TIME-20h30.slow.mp3,done
+TIME-21h00,TIME · the clock,ISI,Isidore Ménard,Il est vingt et une heures.,21h00,,,audio/voice/TIME-21h00.mp3,audio/voice/TIME-21h00.slow.mp3,done
+TIME-22h00,TIME · the clock,ISI,Isidore Ménard,Il est vingt-deux heures.,22h00,,,audio/voice/TIME-22h00.mp3,audio/voice/TIME-22h00.slow.mp3,done
+TIME-6h45,TIME · the clock,ISI,Isidore Ménard,Il est six heures quarante-cinq.,6h45,,,audio/voice/TIME-6h45.mp3,audio/voice/TIME-6h45.slow.mp3,done
+TIME-7h00,TIME · the clock,ISI,Isidore Ménard,Il est sept heures.,7h00,,,audio/voice/TIME-7h00.mp3,audio/voice/TIME-7h00.slow.mp3,done
+TIME-7h45,TIME · the clock,ISI,Isidore Ménard,Il est sept heures quarante-cinq.,7h45,,,audio/voice/TIME-7h45.mp3,audio/voice/TIME-7h45.slow.mp3,done
+TIME-16h00,TIME · the clock,ISI,Isidore Ménard,Il est seize heures.,16h00,,,audio/voice/TIME-16h00.mp3,audio/voice/TIME-16h00.slow.mp3,done

@@ -1,0 +1,449 @@
+{
+  "meta": {
+    "series": "Les Enquêtes de l'inspecteur Ménard",
+    "case": 1,
+    "title": "La Valise rouge",
+    "level": "A1",
+    "setting": "Train Ostende → Bruxelles, 1934. Il pleut.",
+    "version": "0.1",
+    "notes": "Source of truth for the case. Every line has a stable ID used for audio files (audio/<id>.mp3). {prêt} and {anglais} are replaced by the player's chosen gender."
+  },
+
+  "characters": {
+    "ISI": { "name": "Isidore Ménard", "role": "l'inspecteur", "tap": "Moi ? Je suis l'inspecteur Ménard !", "tapEn": "Me? I'm Inspector Ménard!", "emoji": "🎩", "color": "#6f7a82", "voice": { "pitch": 0.85, "rate": 0.82, "gender": "m" } },
+    "BAS": { "name": "Henri Bastin", "role": "le bijoutier", "tap": "C'est Monsieur Bastin. Il est bijoutier.", "tapEn": "That's Mr Bastin. He's a jeweler.", "emoji": "💼", "color": "#7a5232", "voice": { "pitch": 0.6, "rate": 0.95, "gender": "m" } },
+    "ODE": { "name": "Odette Lavigne", "role": "la chanteuse", "tap": "C'est Odette. Elle est chanteuse.", "tapEn": "That's Odette. She's a singer.", "emoji": "👒", "color": "#3d6fb0", "voice": { "pitch": 1.35, "rate": 1.0, "gender": "f" } },
+    "MOR": { "name": "Docteur Moreau", "role": "le docteur", "tap": "C'est le docteur Moreau.", "tapEn": "That's Doctor Moreau.", "emoji": "🩺", "color": "#333a45", "voice": { "pitch": 0.7, "rate": 0.85, "gender": "m" } },
+    "GER": { "name": "Madame Germaine", "role": "la dame", "tap": "C'est Madame Germaine. Elle tricote.", "tapEn": "That's Madame Germaine. She's knitting.", "emoji": "🧶", "color": "#7d6b8a", "voice": { "pitch": 1.15, "rate": 0.8, "gender": "f" } },
+    "TOT": { "name": "Toto", "role": "l'enfant", "tap": "C'est Toto. Il a sept ans.", "tapEn": "That's Toto. He's seven.", "emoji": "🧢", "color": "#3e7cc2", "voice": { "pitch": 1.9, "rate": 1.05, "gender": "m" } },
+    "CON": { "name": "Le contrôleur", "role": "le contrôleur", "tap": "C'est le contrôleur.", "tapEn": "That's the conductor.", "emoji": "🎫", "color": "#1f3555", "voice": { "pitch": 1.0, "rate": 0.95, "gender": "m" } },
+    "POR": { "name": "Le porteur", "role": "le porteur", "tap": "C'est le porteur.", "tapEn": "That's the porter.", "emoji": "🧳", "color": "#4a6a8a", "voice": { "pitch": 0.8, "rate": 0.95, "gender": "m" } },
+    "JUL": { "name": "Jules", "role": "l'assistant", "tap": "C'est Jules.", "tapEn": "That's Jules.", "emoji": "🎀", "color": "#b59a6a", "voice": { "pitch": 1.1, "rate": 1.0, "gender": "m" } }
+  },
+
+  "words": {
+    "train": { "fr": "le train", "en": "the train", "emoji": "🚂" },
+    "bateau": { "fr": "le bateau", "en": "the boat (ferry)", "emoji": "⛴️" },
+    "pluie": { "fr": "la pluie", "en": "the rain", "emoji": "🌧️" },
+    "parapluie": { "fr": "le parapluie", "en": "the umbrella", "emoji": "☂️" },
+    "horloge": { "fr": "l'horloge", "en": "the clock", "emoji": "🕰️" },
+    "quai": { "fr": "le quai", "en": "the platform", "emoji": "🚉" },
+    "valise_rouge": { "fr": "la valise rouge", "en": "the red suitcase", "emoji": "🧳" },
+    "valise_noire": { "fr": "la valise noire", "en": "the black suitcase", "emoji": "💼" },
+    "valise_marron": { "fr": "la valise marron", "en": "the brown suitcase", "emoji": "🟫" },
+    "fenetre": { "fr": "la fenêtre", "en": "the window", "emoji": "🪟" },
+    "rideau": { "fr": "le rideau", "en": "the curtain", "emoji": "🎭" },
+    "porte": { "fr": "la porte", "en": "the door", "emoji": "🚪" },
+    "couloir": { "fr": "le couloir", "en": "the corridor", "emoji": "↔️" },
+    "pelote_bleue": { "fr": "la pelote bleue", "en": "the blue ball of wool", "emoji": "🔵" },
+    "pelote_blanche": { "fr": "la pelote blanche", "en": "the white ball of wool", "emoji": "⚪" },
+    "pelote_jaune": { "fr": "la pelote jaune", "en": "the yellow ball of wool", "emoji": "🟡" },
+    "echarpe": { "fr": "l'écharpe", "en": "the scarf", "emoji": "🧣" },
+    "sac": { "fr": "le sac", "en": "the bag", "emoji": "👜" },
+    "papier": { "fr": "le papier", "en": "the paper", "emoji": "📄" },
+    "journal": { "fr": "le journal", "en": "the newspaper", "emoji": "📰" },
+    "chocolat": { "fr": "le chocolat", "en": "the chocolate", "emoji": "🍫" },
+    "cafe": { "fr": "le café", "en": "the coffee", "emoji": "☕" },
+    "table": { "fr": "la table", "en": "the table", "emoji": "🍽️" },
+    "chapeau": { "fr": "le chapeau", "en": "the hat", "emoji": "🎩" },
+    "comprime": { "fr": "le comprimé", "en": "the pill", "emoji": "💊" },
+    "livre": { "fr": "le livre", "en": "the book", "emoji": "📕" },
+    "robe": { "fr": "la robe rose", "en": "the pink dress", "emoji": "👗" },
+    "pipe": { "fr": "la pipe", "en": "the pipe", "emoji": "🪈" },
+    "diamant": { "fr": "le diamant", "en": "the diamond", "emoji": "💎" },
+    "billet": { "fr": "le billet", "en": "the ticket", "emoji": "🎫" },
+    "dessin": { "fr": "le dessin", "en": "the drawing", "emoji": "🖍️" }
+  },
+
+  "scenes": [
+    {
+      "id": "S01", "title": "Le quai d'Ostende", "time": "9h50", "timeSay": "Il est dix heures moins dix.",
+      "render": { "place": "quai_ostende", "who": ["ISI", "POR", "BAS", "ODE"], "umbrella": false },
+      "steps": [
+        { "t": "line", "id": "S01-ISI-01", "who": "ISI", "fr": "Bonjour !", "en": "Hello!", "act": "Tips his bowler hat to the player." },
+        { "t": "line", "id": "S01-ISI-02", "who": "ISI", "fr": "Je suis l'inspecteur Ménard. Isidore Ménard.", "en": "I'm Inspector Ménard. Isidore Ménard.", "act": "Hand on chest." },
+        { "t": "line", "id": "S01-ISI-03", "who": "ISI", "fr": "Je suis de Paris.", "en": "I'm from Paris.", "simple": "Moi… Paris. Je suis de Paris.", "act": "Points to a little Eiffel Tower sketch in his notebook." },
+        { "t": "q", "id": "S01-Q01", "who": "ISI", "fr": "Et vous ? Vous êtes {anglais} ?", "en": "And you? Are you English?", "any": true,
+          "opts": [ { "fr": "Oui", "icon": "👍" }, { "fr": "Non", "icon": "👎" } ],
+          "replies": [
+            { "id": "S01-ISI-04a", "fr": "Très bien ! Moi, je suis français.", "en": "Very good! Me, I'm French." },
+            { "id": "S01-ISI-04b", "fr": "Non ? Hmm… Bon. Moi, je suis français.", "en": "No? Hmm… OK. Me, I'm French." }
+          ] },
+        { "t": "set", "r": { "umbrella": true } },
+        { "t": "line", "id": "S01-ISI-05", "who": "ISI", "fr": "Il pleut.", "en": "It's raining.", "act": "Opens his umbrella, looks up at the rain." },
+        { "t": "line", "id": "S01-ISI-06", "who": "ISI", "fr": "Il pleut. Toujours. Ah, la Belgique !", "en": "It's raining. Always. Ah, Belgium!", "act": "Sighs theatrically." },
+        { "t": "set", "r": { "porterLift": "BAS" } },
+        { "t": "line", "id": "S01-POR-01", "who": "POR", "fr": "Oh là là ! Elle est lourde !", "en": "Oof! It's heavy!", "act": "Struggles to lift the first red suitcase." },
+        { "t": "line", "id": "S01-BAS-01", "who": "BAS", "fr": "Attention ! C'est ma valise !", "en": "Careful! That's my suitcase!" },
+        { "t": "line", "id": "S01-BAS-02", "who": "BAS", "fr": "Elle est très importante.", "en": "It's very important." },
+        { "t": "set", "r": { "porterLift": "ODE" } },
+        { "t": "line", "id": "S01-POR-02", "who": "POR", "fr": "Et elle… elle est légère.", "en": "And this one… it's light.", "act": "Lifts the second red suitcase with one finger." },
+        { "t": "line", "id": "S01-ODE-01", "who": "ODE", "fr": "Ha ha ! Deux valises rouges !", "en": "Ha ha! Two red suitcases!" },
+        { "t": "set", "r": { "porterLift": null } },
+        { "t": "q", "id": "S01-Q02", "who": "ISI", "fr": "Regardez. Combien de valises rouges ?", "en": "Look. How many red suitcases?",
+          "opts": [ { "fr": "une", "icon": "1" }, { "fr": "deux", "icon": "2" }, { "fr": "trois", "icon": "3" } ], "ans": 1,
+          "wrong": { "id": "S01-ISI-W02", "fr": "Non… Regardez bien. Une… deux…", "en": "No… Look carefully. One… two…" } },
+        { "t": "line", "id": "S01-BAS-03", "who": "BAS", "fr": "Vous êtes parisien ? Pourquoi Bruxelles ?", "en": "You're Parisian? Why Brussels?" },
+        { "t": "line", "id": "S01-ISI-07", "who": "ISI", "fr": "Pour les frites !", "en": "For the fries!", "act": "Delighted, eyebrows up." },
+        { "t": "line", "id": "S01-BAS-04", "who": "BAS", "fr": "Moi aussi, je vais à Bruxelles. Mon assistant, Jules, est à la gare.", "en": "I'm going to Brussels too. My assistant, Jules, is at the station.", "simple": "Moi… Bruxelles. Jules, mon assistant, est à Bruxelles. À la gare.", "plant": "Jules" },
+        { "t": "line", "id": "S01-CON-01", "who": "CON", "fr": "En voiture ! En voiture !", "en": "All aboard!", "act": "Blows his whistle." }
+      ]
+    },
+
+    {
+      "id": "S02", "title": "Compartiment 7", "time": "10h00", "timeSay": "Il est dix heures.",
+      "render": { "place": "compartiment", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"], "curtain": "open", "pelotes": 3, "paper": "none", "cases": "rack", "asleep": [], "corridor": [] },
+      "steps": [
+        { "t": "line", "id": "S02-ISI-01", "who": "ISI", "fr": "Compartiment sept. Voilà !", "en": "Compartment seven. Here we are!" },
+        { "t": "line", "id": "S02-ISI-02", "who": "ISI", "fr": "Une valise rouge… deux valises rouges. Une valise noire. Une valise marron. Quatre valises.", "en": "One red suitcase… two red suitcases. A black suitcase. A brown suitcase. Four suitcases.", "act": "Counts the luggage rack with his pencil.", "plant": "4 valises" },
+        { "t": "line", "id": "S02-MOR-01", "who": "MOR", "fr": "Bonjour. Je suis docteur. Docteur Moreau.", "en": "Hello. I'm a doctor. Doctor Moreau." },
+        { "t": "line", "id": "S02-ODE-01", "who": "ODE", "fr": "Et moi, je suis chanteuse ! Odette Lavigne. La la laaa !", "en": "And I'm a singer! Odette Lavigne. La la laaa!" },
+        { "t": "line", "id": "S02-BAS-01", "who": "BAS", "fr": "Henri Bastin. Je suis bijoutier.", "en": "Henri Bastin. I'm a jeweler." },
+        { "t": "line", "id": "S02-GER-01", "who": "GER", "fr": "Bonjour. Je suis Madame Germaine.", "en": "Hello. I'm Madame Germaine." },
+        { "t": "line", "id": "S02-GER-02", "who": "GER", "fr": "Et voilà Toto. C'est mon petit-fils.", "en": "And this is Toto. He's my grandson." },
+        { "t": "line", "id": "S02-TOT-01", "who": "TOT", "fr": "Bonjour !", "en": "Hello!" },
+        { "t": "q", "id": "S02-Q01", "who": "ISI", "fr": "Qui est docteur ?", "en": "Who is a doctor?",
+          "opts": [ { "who": "BAS" }, { "who": "MOR" }, { "who": "ODE" } ], "ans": 1,
+          "wrong": { "id": "S02-ISI-W01", "fr": "Non. Écoutez : « Je suis docteur. »… Qui ?", "en": "No. Listen: 'I'm a doctor.'… Who?" } },
+        { "t": "line", "id": "S02-ISI-06", "who": "ISI", "fr": "Un homme, deux hommes, trois hommes.", "en": "One man, two men, three men.", "act": "Counts the passengers with his pencil, exactly as he counted the suitcases.", "hl": ["BAS", "MOR", "ISI"], "plant": "homme" },
+        { "t": "line", "id": "S02-ISI-07", "who": "ISI", "fr": "Une femme, deux femmes.", "en": "One woman, two women.", "hl": ["GER", "ODE"], "plant": "femme" },
+        { "t": "line", "id": "S02-ISI-08", "who": "ISI", "fr": "Et un enfant.", "en": "And one child.", "hl": ["TOT"], "plant": "enfant" },
+        { "t": "q", "id": "S02-Q03", "who": "ISI", "fr": "Combien de femmes ?", "en": "How many women?",
+          "opts": [ { "fr": "une", "icon": "1" }, { "fr": "deux", "icon": "2" }, { "fr": "trois", "icon": "3" } ], "ans": 1,
+          "wrong": { "id": "S02-ISI-W03", "fr": "Non… Regardez : une femme… deux femmes.", "en": "No… Look: one woman… two women.", "hl": ["GER", "ODE"] } },
+        { "t": "line", "id": "S02-ISI-03", "who": "ISI", "fr": "Oh ! Vous tricotez ?", "en": "Oh! You're knitting?" },
+        { "t": "line", "id": "S02-GER-03", "who": "GER", "fr": "Oui. C'est une écharpe. Pour Toto.", "en": "Yes. It's a scarf. For Toto." },
+        { "t": "line", "id": "S02-ISI-04", "who": "ISI", "fr": "Une pelote bleue, une pelote blanche, une pelote jaune. Trois pelotes.", "en": "A blue ball of wool, a white one, a yellow one. Three balls of wool.", "act": "Counts the wool in Germaine's basket. Does not comment.", "plant": "3 pelotes" },
+        { "t": "look", "id": "S02-LOOK", "fr": "Regardez bien !", "en": "Look carefully!" },
+        { "t": "line", "id": "S02-TOT-02", "who": "TOT", "fr": "Madame Germaine, j'ai faim !", "en": "Madame Germaine, I'm hungry!", "plant": "Toto never says 'grand-mère'" },
+        { "t": "line", "id": "S02-GER-04", "who": "GER", "fr": "Chut, Toto !", "en": "Shh, Toto!" },
+        { "t": "line", "id": "S02-TOT-03", "who": "TOT", "fr": "Monsieur, qu'est-ce qu'il y a dans la valise ?", "en": "Sir, what's in the suitcase?" },
+        { "t": "line", "id": "S02-BAS-02", "who": "BAS", "fr": "Des livres, mon petit. Des livres.", "en": "Books, little one. Books." },
+        { "t": "set", "r": { "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI", "CON"] } },
+        { "t": "line", "id": "S02-CON-01", "who": "CON", "fr": "Bonjour ! Les billets, s'il vous plaît ! Vous êtes prêts ?", "en": "Hello! Tickets, please! Are you ready?" },
+        { "t": "line", "id": "S02-MOR-02", "who": "MOR", "fr": "Oui, je suis prêt. Voilà.", "en": "Yes, I'm ready. Here.", "plant": "prêt (m)" },
+        { "t": "line", "id": "S02-ODE-02", "who": "ODE", "fr": "Un moment… Voilà ! Je suis prête !", "en": "One moment… There! I'm ready!", "plant": "prête (f)" },
+        { "t": "line", "id": "S02-GER-05", "who": "GER", "fr": "Voilà. Je suis prête.", "en": "Here. I'm ready.", "plant": "prête (f)" },
+        { "t": "line", "id": "S02-ISI-05", "who": "ISI", "fr": "Et vous ? Vous êtes {prêt} ?", "en": "And you? Are you ready?" },
+        { "t": "q", "id": "S02-Q02", "who": "CON", "fr": "Votre billet, s'il vous plaît !", "en": "Your ticket, please!",
+          "opts": [ { "fr": "le parapluie", "icon": "☂️" }, { "fr": "le billet", "icon": "🎫" }, { "fr": "la valise", "icon": "🧳" } ], "ans": 1,
+          "wrong": { "id": "S02-CON-W02", "fr": "Non, non ! Le billet ! Le billet !", "en": "No, no! The ticket!" } },
+        { "t": "line", "id": "S02-CON-02", "who": "CON", "fr": "Merci. Bon voyage !", "en": "Thank you. Have a good trip!" },
+        { "t": "set", "r": { "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"] } }
+      ]
+    },
+
+    {
+      "id": "S03", "title": "Bruges", "time": "10h30", "timeSay": "Il est dix heures et demie.",
+      "render": { "place": "compartiment", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"], "curtain": "open", "pelotes": 3, "paper": "none", "cases": "rack", "asleep": [], "corridor": [], "station": "BRUGGE · BRUGES" },
+      "steps": [
+        { "t": "line", "id": "S03-CON-01", "who": "CON", "fr": "Bruges ! Bruges ! Dix minutes !", "en": "Bruges! Ten minutes!", "act": "Voice from the corridor." },
+        { "t": "line", "id": "S03-ODE-01", "who": "ODE", "fr": "Bruges ! Le chocolat !", "en": "Bruges! Chocolate!", "act": "Jumps up and leaves." },
+        { "t": "line", "id": "S03-MOR-01", "who": "MOR", "fr": "Moi, j'achète un journal.", "en": "I'm buying a newspaper.", "act": "Leaves too." },
+        { "t": "set", "r": { "who": ["TOT", "GER", "BAS", "ISI"] } },
+        { "t": "line", "id": "S03-GER-01", "who": "GER", "fr": "Ma pelote… où est ma pelote ? Ah, voilà !", "en": "My wool… where's my wool? Ah, there!", "act": "Rummages in her bag. A small folded paper falls to the floor. NOT mentioned." },
+        { "t": "set", "r": { "paper": "floor" } },
+        { "t": "look", "id": "S03-LOOK", "fr": "Regardez bien !", "en": "Look carefully!", "plant": "paper falls from Germaine's bag" },
+        { "t": "line", "id": "S03-TOT-01", "who": "TOT", "fr": "Oh ! Un papier !", "en": "Oh! A piece of paper!", "act": "Picks it up from the floor." },
+        { "t": "set", "r": { "paper": "toto" } },
+        { "t": "line", "id": "S03-TOT-02", "who": "TOT", "fr": "Je dessine !", "en": "I'm drawing!", "act": "Draws a train on the blank side." },
+        { "t": "set", "r": { "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"], "chocolates": true } },
+        { "t": "line", "id": "S03-ODE-02", "who": "ODE", "fr": "Voilà ! Du chocolat de Bruges ! Un chocolat ?", "en": "Here! Bruges chocolate! A chocolate?" },
+        { "t": "line", "id": "S03-BAS-01", "who": "BAS", "fr": "Oh, merci !", "en": "Oh, thanks!" },
+        { "t": "line", "id": "S03-TOT-03", "who": "TOT", "fr": "Oui ! Merci, madame !", "en": "Yes! Thank you, madam!" },
+        { "t": "line", "id": "S03-MOR-02", "who": "MOR", "fr": "Voilà mon journal.", "en": "Here's my newspaper." },
+        { "t": "q", "id": "S03-Q01", "who": "ISI", "fr": "Toto dessine. Il dessine sur… ?", "en": "Toto is drawing. He's drawing on…?",
+          "opts": [ { "fr": "un papier", "icon": "📄" }, { "fr": "une valise", "icon": "🧳" }, { "fr": "un journal", "icon": "📰" } ], "ans": 0,
+          "wrong": { "id": "S03-ISI-W01", "fr": "Non… Regardez Toto.", "en": "No… Look at Toto." } }
+      ]
+    },
+
+    {
+      "id": "S04", "title": "Le comprimé", "time": "10h45", "timeSay": "Il est dix heures quarante-cinq.",
+      "render": { "place": "compartiment", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"], "curtain": "open", "pelotes": 3, "paper": "toto", "cases": "rack", "asleep": [], "corridor": [], "chocolates": true },
+      "steps": [
+        { "t": "line", "id": "S04-BAS-01", "who": "BAS", "fr": "Oh… J'ai mal à la tête.", "en": "Oh… I have a headache.", "simple": "Aïe… la tête… J'ai mal !", "act": "Hand on forehead." },
+        { "t": "line", "id": "S04-MOR-01", "who": "MOR", "fr": "Je suis docteur. Voilà : un comprimé.", "en": "I'm a doctor. Here: a pill.", "act": "Takes a pill from his black bag." },
+        { "t": "line", "id": "S04-BAS-02", "who": "BAS", "fr": "Merci, docteur.", "en": "Thank you, doctor." },
+        { "t": "line", "id": "S04-BAS-03", "who": "BAS", "fr": "Je suis fatigué…", "en": "I'm tired…" },
+        { "t": "set", "r": { "asleep": ["BAS"] } },
+        { "t": "line", "id": "S04-BAS-04", "who": "BAS", "fr": "Zzzz… Zzzz…", "en": "(snores)" },
+        { "t": "q", "id": "S04-Q01", "who": "ISI", "fr": "Monsieur Bastin… il dort ?", "en": "Mr Bastin… is he sleeping?",
+          "opts": [ { "fr": "Oui, il dort.", "icon": "😴" }, { "fr": "Non, il chante.", "icon": "🎵" } ], "ans": 0,
+          "wrong": { "id": "S04-ISI-W01", "fr": "Non… Écoutez : « Zzzz… »", "en": "No… Listen: 'Zzzz…'" } },
+        { "t": "line", "id": "S04-ISI-01", "who": "ISI", "fr": "Un café ?", "en": "A coffee?" },
+        { "t": "line", "id": "S04-ODE-01", "who": "ODE", "fr": "Oh oui ! Moi aussi !", "en": "Oh yes! Me too!" },
+        { "t": "line", "id": "S04-MOR-02", "who": "MOR", "fr": "Non, merci. Je fume. Dans le couloir.", "en": "No thanks. I'm going to smoke. In the corridor." },
+        { "t": "line", "id": "S04-GER-01", "who": "GER", "fr": "Moi, je reste ici. Je tricote.", "en": "I'm staying here. I'm knitting." },
+        { "t": "line", "id": "S04-TOT-01", "who": "TOT", "fr": "Et moi, je dessine !", "en": "And I'm drawing!" },
+        { "t": "line", "id": "S04-ISI-02", "who": "ISI", "fr": "Venez ! Le wagon-restaurant !", "en": "Come! The dining car!", "act": "Waves the player along." }
+      ]
+    },
+
+    {
+      "id": "S05", "title": "Le wagon-restaurant", "time": "10h50", "timeSay": "Il est dix heures cinquante.",
+      "render": { "place": "restaurant", "who": ["ISI", "ODE"] },
+      "steps": [
+        { "t": "line", "id": "S05-ISI-01", "who": "ISI", "fr": "Il est dix heures cinquante.", "en": "It's ten fifty.", "act": "Checks his pocket watch." },
+        { "t": "line", "id": "S05-ODE-01", "who": "ODE", "fr": "Un café, s'il vous plaît ! Avec du sucre !", "en": "A coffee, please! With sugar!" },
+        { "t": "q", "id": "S05-Q01", "who": "ISI", "fr": "Un café pour moi aussi. Et vous ?", "en": "A coffee for me too. And you?", "any": true,
+          "opts": [ { "fr": "un café", "icon": "☕" }, { "fr": "un thé", "icon": "🫖" }, { "fr": "un chocolat chaud", "icon": "🍫" } ],
+          "replies": [
+            { "id": "S05-ISI-02a", "fr": "Trois cafés ! Très bien.", "en": "Three coffees! Very good." },
+            { "id": "S05-ISI-02b", "fr": "Un thé ? Ah… « Tea » ! Yes !", "en": "A tea? Ah… 'Tea'! Yes!", "act": "Proudly uses one of his two English words." },
+            { "id": "S05-ISI-02c", "fr": "Un chocolat chaud ! Très bien.", "en": "A hot chocolate! Very good." }
+          ] },
+        { "t": "line", "id": "S05-ODE-02", "who": "ODE", "fr": "J'aime le chocolat. J'aime le café. Et j'aime Paris !", "en": "I love chocolate. I love coffee. And I love Paris!" },
+        { "t": "line", "id": "S05-ODE-03", "who": "ODE", "fr": "Vous êtes de Paris, inspecteur ?", "en": "Are you from Paris, inspector?" },
+        { "t": "line", "id": "S05-ISI-03", "who": "ISI", "fr": "Oui. Paris, c'est très beau. Mais la Belgique… les frites !", "en": "Yes. Paris is very beautiful. But Belgium… the fries!" },
+        { "t": "set", "r": { "time": "11h00" } },
+        { "t": "line", "id": "S05-CON-01", "who": "CON", "fr": "Gand ! Gand !", "en": "Ghent! Ghent!", "act": "Voice from the corridor." },
+        { "t": "line", "id": "S05-ISI-04", "who": "ISI", "fr": "Il est onze heures.", "en": "It's eleven o'clock." },
+        { "t": "line", "id": "S05-ODE-04", "who": "ODE", "fr": "La la la, la la laaa…", "en": "(sings)" },
+        { "t": "set", "r": { "time": "11h10" } },
+        { "t": "line", "id": "S05-ISI-05", "who": "ISI", "fr": "Onze heures dix.", "en": "Ten past eleven." },
+        { "t": "set", "r": { "time": "11h20" } },
+        { "t": "line", "id": "S05-ISI-06", "who": "ISI", "fr": "Onze heures vingt ! On rentre.", "en": "Eleven twenty! Let's go back." },
+        { "t": "q", "id": "S05-Q02", "who": "ISI", "fr": "Qui est ici, avec nous ?", "en": "Who is here, with us?",
+          "opts": [ { "who": "MOR" }, { "who": "ODE" }, { "who": "GER" } ], "ans": 1,
+          "wrong": { "id": "S05-ISI-W02", "fr": "Non… Regardez bien. Qui est ici ?", "en": "No… Look carefully. Who is here?" }, "plant": "Odette's alibi = the player" }
+      ]
+    },
+
+    {
+      "id": "S06", "music": "tension", "title": "Le rideau", "time": "11h20", "timeSay": "Il est onze heures vingt.",
+      "render": { "place": "compartiment", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"], "curtain": "closed", "pelotes": 4, "paper": "toto", "cases": "rack", "asleep": ["BAS", "TOT"], "corridor": [], "chocolates": true },
+      "steps": [
+        { "t": "line", "id": "S06-ISI-01", "who": "ISI", "fr": "Oh ? Le rideau est fermé.", "en": "Oh? The curtain is closed.", "plant": "curtain closed" },
+        { "t": "line", "id": "S06-GER-01", "who": "GER", "fr": "Chut ! Toto dort. Monsieur Bastin dort.", "en": "Shh! Toto is asleep. Mr Bastin is asleep." },
+        { "t": "line", "id": "S06-ISI-02", "who": "ISI", "fr": "Un, deux, trois, quatre valises. Bon.", "en": "One, two, three, four suitcases. Good." },
+        { "t": "line", "id": "S06-ISI-03", "who": "ISI", "fr": "Et… une, deux, trois, quatre pelotes. Hmm.", "en": "And… one, two, three, four balls of wool. Hmm.", "act": "One eyebrow up. Says nothing else.", "plant": "4 pelotes" },
+        { "t": "look", "id": "S06-LOOK", "fr": "Regardez bien !", "en": "Look carefully!" },
+        { "t": "line", "id": "S06-GER-02", "who": "GER", "fr": "Je tricote, je tricote…", "en": "I knit, I knit…", "act": "Sweet smile." }
+      ]
+    },
+
+    {
+      "id": "S07", "music": "drame", "title": "Bruxelles !", "time": "11h30", "timeSay": "Il est onze heures et demie.",
+      "render": { "place": "compartiment", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI"], "curtain": "closed", "pelotes": 4, "paper": "toto", "cases": "rack", "asleep": ["BAS"], "corridor": [], "chocolates": true, "station": "BRUXELLES-MIDI" },
+      "steps": [
+        { "t": "line", "id": "S07-CON-01", "who": "CON", "fr": "Bruxelles ! Bruxelles ! Terminus !", "en": "Brussels! Last stop!" },
+        { "t": "set", "r": { "asleep": [] } },
+        { "t": "line", "id": "S07-BAS-01", "who": "BAS", "fr": "Hein ? Bruxelles ?", "en": "Huh? Brussels?", "act": "Wakes up." },
+        { "t": "line", "id": "S07-BAS-02", "who": "BAS", "fr": "Ma valise… Hein ? Elle est légère !", "en": "My suitcase… Huh? It's light!", "act": "Lifts 'his' red suitcase. Surprised." },
+        { "t": "set", "r": { "cases": "open1" } },
+        { "t": "line", "id": "S07-BAS-03", "who": "BAS", "fr": "Une robe rose ? Un chapeau ?", "en": "A pink dress? A hat?" },
+        { "t": "line", "id": "S07-BAS-04", "who": "BAS", "fr": "Ce n'est pas ma valise !", "en": "This isn't my suitcase!" },
+        { "t": "set", "r": { "cases": "open2" } },
+        { "t": "line", "id": "S07-ODE-01", "who": "ODE", "fr": "Une pipe ? Des livres ? Ce n'est pas ma valise !", "en": "A pipe? Books? This isn't my suitcase!" },
+        { "t": "line", "id": "S07-BAS-05", "who": "BAS", "fr": "Le livre… Mon diamant ! Le diamant bleu !", "en": "The book… My diamond! The blue diamond!", "act": "Opens a hollow book. Empty." },
+        { "t": "line", "id": "S07-BAS-06", "who": "BAS", "fr": "Il n'est pas là !", "en": "It's not here!" },
+        { "t": "q", "id": "S07-Q01", "who": "ISI", "fr": "Le diamant est bleu ou rouge ?", "en": "Is the diamond blue or red?",
+          "opts": [ { "fr": "bleu", "icon": "🔵" }, { "fr": "rouge", "icon": "🔴" } ], "ans": 0,
+          "wrong": { "id": "S07-ISI-W01", "fr": "Non. Écoutez : « Le diamant bleu ! »", "en": "No. Listen: 'The blue diamond!'" } },
+        { "t": "line", "id": "S07-BAS-07", "who": "BAS", "fr": "C'est elle ! Mademoiselle ! C'est elle !", "en": "It's her! Mademoiselle! It's her!", "act": "Points furiously at Odette." },
+        { "t": "line", "id": "S07-ODE-02", "who": "ODE", "fr": "Moi ? Non ! Non, non, non !", "en": "Me? No! No, no, no!" },
+        { "t": "line", "id": "S07-ISI-01", "who": "ISI", "fr": "Stop ! Restez ici. Tout le monde !", "en": "Stop! Stay here. Everyone!", "act": "Raises his umbrella like a baton." },
+        { "t": "set", "r": { "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI", "CON"] } },
+        { "t": "line", "id": "S07-ISI-02", "who": "ISI", "fr": "Une valise rouge. Un diamant bleu. Qui ?", "en": "A red suitcase. A blue diamond. Who?", "act": "Turns to the player." },
+        { "t": "line", "id": "S07-ISI-03", "who": "ISI", "fr": "À vous ! Regardez. Écoutez. Pensez.", "en": "Your turn! Look. Listen. Think." }
+      ]
+    }
+  ],
+
+  "investigation": {
+    "render": { "place": "compartiment", "time": "11h30", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI", "CON"], "curtain": "closed", "pelotes": 4, "paper": "toto", "cases": "open2", "asleep": [], "corridor": [], "chocolates": true, "station": "BRUXELLES-MIDI" },
+    "intro": { "id": "HUB-ISI-01", "who": "ISI", "fr": "Posez des questions. Regardez les objets. Et le carnet… pensez !", "en": "Ask questions. Look at the objects. And the notebook… think!" },
+    "asks": {
+      "ou":   { "id": "HUB-ISI-OU",   "fr": "À onze heures, vous êtes où ?", "en": "At eleven o'clock, where are you?", "icon": "📍", "label": "Où ?" },
+      "quoi": { "id": "HUB-ISI-QUOI", "fr": "Qu'est-ce que vous faites ?", "en": "What are you doing?", "icon": "✋", "label": "Quoi ?" },
+      "qui":  { "id": "HUB-ISI-QUI",  "fr": "Vous voyez qui ?", "en": "Who do you see?", "icon": "👀", "label": "Qui ?" }
+    },
+    "people": {
+      "BAS": {
+        "ou":   { "id": "HUB-BAS-OU",   "fr": "Ici ! Je dors !", "en": "Here! I'm asleep!" },
+        "quoi": { "id": "HUB-BAS-QUOI", "fr": "Je dors ! J'ai mal à la tête. Le comprimé du docteur…", "en": "I'm sleeping! I have a headache. The doctor's pill…" },
+        "qui":  { "id": "HUB-BAS-QUI",  "fr": "Personne ! Je dors !", "en": "Nobody! I'm asleep!" }
+      },
+      "ODE": {
+        "ou":   { "id": "HUB-ODE-OU",   "fr": "Au wagon-restaurant… avec vous !", "en": "In the dining car… with you!", "clue": "ALIBI_ODE" },
+        "quoi": { "id": "HUB-ODE-QUOI", "fr": "Je bois un café. Je chante.", "en": "I'm drinking a coffee. I'm singing." },
+        "qui":  { "id": "HUB-ODE-QUI",  "fr": "Vous ! Et l'inspecteur !", "en": "You! And the inspector!" }
+      },
+      "MOR": {
+        "ou":   { "id": "HUB-MOR-OU",   "fr": "Dans le couloir.", "en": "In the corridor.", "clue": "MOR_COULOIR" },
+        "quoi": { "id": "HUB-MOR-QUOI", "fr": "Je fume. Je lis le journal.", "en": "I'm smoking. I'm reading the paper." },
+        "qui":  { "id": "HUB-MOR-QUI",  "fr": "Personne. Le rideau est fermé. Je ne vois pas.", "en": "Nobody. The curtain is closed. I can't see.", "clue": "RIDEAU" }
+      },
+      "GER": {
+        "ou":   { "id": "HUB-GER-OU",   "fr": "Ici. Dans le compartiment.", "en": "Here. In the compartment.", "clue": "GER_ICI" },
+        "quoi": { "id": "HUB-GER-QUOI", "fr": "Je tricote. Je suis vieille, monsieur l'inspecteur…", "en": "I'm knitting. I'm old, inspector…" },
+        "qui":  { "id": "HUB-GER-QUI",  "fr": "Monsieur Bastin dort. Toto dort. C'est tout.", "en": "Mr Bastin is asleep. Toto is asleep. That's all." }
+      },
+      "TOT": {
+        "ou":   { "id": "HUB-TOT-OU",   "fr": "Ici !", "en": "Here!" },
+        "quoi": { "id": "HUB-TOT-QUOI", "fr": "Je dessine ! Après, je dors.", "en": "I'm drawing! Then I sleep." },
+        "qui":  { "id": "HUB-TOT-QUI",  "fr": "Madame Germaine ferme le rideau. Elle dit : « Le soleil ! »", "en": "Madame Germaine closes the curtain. She says: 'The sun!'", "clue": "SOLEIL" }
+      },
+      "CON": {
+        "ou":   { "id": "HUB-CON-OU",   "fr": "Dans le couloir. Je travaille.", "en": "In the corridor. I'm working." },
+        "quoi": { "id": "HUB-CON-QUOI", "fr": "Je regarde les billets.", "en": "I'm checking tickets." },
+        "qui":  { "id": "HUB-CON-QUI",  "fr": "Le docteur. Il fume. Vingt minutes.", "en": "The doctor. He's smoking. Twenty minutes.", "clue": "CON_DOCTEUR" }
+      }
+    },
+    "objects": [
+      { "id": "dessin", "word": "dessin", "label": "le dessin", "say": { "id": "OBJ-DESSIN-1", "fr": "Le dessin de Toto. C'est le train.", "en": "Toto's drawing. It's the train." },
+        "back": { "id": "OBJ-DESSIN-2", "fr": "Oh ! Un télégramme !", "en": "Oh! A telegram!" }, "clueBack": "TELEGRAMME" },
+      { "id": "fenetre", "word": "fenetre", "label": "la fenêtre", "say": { "id": "OBJ-FENETRE", "fr": "La fenêtre. Il pleut. Il pleut toujours.", "en": "The window. It's raining. Still raining." }, "clue": "PLUIE" },
+      { "id": "pelotes", "word": "pelote_bleue", "label": "les pelotes", "say": { "id": "OBJ-PELOTES", "fr": "Une, deux, trois, quatre pelotes. Deux pelotes bleues.", "en": "One, two, three, four balls of wool. Two blue ones." }, "clue": "PELOTES" },
+      { "id": "valises", "word": "valise_rouge", "label": "les valises", "say": { "id": "OBJ-VALISES", "fr": "La valise de Monsieur Bastin : la robe rose. La valise d'Odette : les livres.", "en": "Mr Bastin's suitcase: the pink dress. Odette's suitcase: the books." }, "clue": "VALISES" },
+      { "id": "livre", "word": "livre", "label": "le livre", "say": { "id": "OBJ-LIVRE", "fr": "Le livre. Il est vide.", "en": "The book. It's empty." }, "clue": "LIVRE" },
+      { "id": "comprime", "word": "comprime", "label": "le comprimé", "say": { "id": "OBJ-COMPRIME", "fr": "Le comprimé du docteur : aspirine.", "en": "The doctor's pill: aspirin." }, "clue": "COMPRIME" },
+      { "id": "billet", "word": "billet", "label": "le billet", "say": { "id": "OBJ-BILLET", "fr": "Le billet de Monsieur Bastin. Compartiment sept. Réservation : J. Grosjean.", "en": "Mr Bastin's ticket. Compartment seven. Booked by: J. Grosjean." }, "clue": "BILLET" },
+      { "id": "etiquette", "word": "valise_marron", "label": "la valise marron", "say": { "id": "OBJ-ETIQUETTE", "fr": "La valise marron de Madame Germaine. L'étiquette : G. Grosjean.", "en": "Madame Germaine's brown suitcase. The label: G. Grosjean." }, "clue": "ETIQUETTE" }
+    ],
+    "show": {
+      "TELEGRAMME:GER": { "id": "SHOW-TEL-GER", "fr": "Un télégramme ? Je… je ne sais pas…", "en": "A telegram? I… I don't know…", "act": "Nervous. Drops a stitch." },
+      "TELEGRAMME:ODE": { "id": "SHOW-TEL-ODE", "fr": "Un télégramme ? Ce n'est pas à moi !", "en": "A telegram? It's not mine!" },
+      "TELEGRAMME:TOT": { "id": "SHOW-TEL-TOT", "fr": "C'est mon dessin ! Le papier ? Il est par terre. À Bruges.", "en": "It's my drawing! The paper? It was on the floor. At Bruges." },
+      "TELEGRAMME:BAS": { "id": "SHOW-TEL-BAS", "fr": "« Diamant bleu »… « compartiment sept »… C'est mon diamant !", "en": "'Blue diamond'… 'compartment seven'… That's my diamond!" },
+      "TELEGRAMME:MOR": { "id": "SHOW-TEL-MOR", "fr": "« Tu es prête ? » Hmm. Ce n'est pas pour moi.", "en": "'Are you ready (f.)?' Hmm. It's not for me." },
+      "PELOTES:TOT":    { "id": "SHOW-PEL-TOT", "fr": "Elle est lourde, la pelote bleue !", "en": "It's heavy, the blue ball!", "clue": "LOURDE" },
+      "PELOTES:GER":    { "id": "SHOW-PEL-GER", "fr": "C'est une pelote… pour l'écharpe.", "en": "It's a ball of wool… for the scarf." },
+      "PLUIE:GER":      { "id": "SHOW-PLU-GER", "fr": "Le soleil… euh… oui… non…", "en": "The sun… er… yes… no…", "act": "Flustered." },
+      "PLUIE:TOT":      { "id": "SHOW-PLU-TOT", "fr": "Il pleut ! Pas de soleil !", "en": "It's raining! No sun!" },
+      "COMPRIME:MOR":   { "id": "SHOW-COM-MOR", "fr": "C'est de l'aspirine. Pour la tête. C'est normal.", "en": "It's aspirin. For the head. It's normal." },
+      "BILLET:BAS":     { "id": "SHOW-BIL-BAS", "fr": "C'est mon billet. Jules, mon assistant, fait la réservation.", "en": "That's my ticket. Jules, my assistant, makes the booking." },
+      "ETIQUETTE:GER":  { "id": "SHOW-ETI-GER", "fr": "Grosjean… c'est mon nom. Et alors ?", "en": "Grosjean… that's my name. So what?" },
+      "LIVRE:BAS":      { "id": "SHOW-LIV-BAS", "fr": "Le diamant est dans le livre. Toujours !", "en": "The diamond is in the book. Always!" },
+      "default":        { "id": "SHOW-DEFAULT", "fr": "Hmm ? Je ne sais pas.", "en": "Hmm? I don't know." }
+    }
+  },
+
+  "clues": {
+    "TELEGRAMME":  { "icon": "📨", "fr": "Le télégramme : « Diamant bleu. Valise rouge. Train 10 h. Compartiment 7. Tu es prête ? — J. »", "en": "The telegram: 'Blue diamond. Red suitcase. Train 10:00. Compartment 7. Are you ready (f.)? — J.'", "showable": true, "label": "le télégramme" },
+    "ALIBI_ODE":   { "icon": "☕", "fr": "Odette : « Au wagon-restaurant… avec vous ! »", "en": "Odette: 'In the dining car… with you!'" },
+    "MOR_COULOIR": { "icon": "🚬", "fr": "Le docteur : « Dans le couloir. »", "en": "The doctor: 'In the corridor.'" },
+    "CON_DOCTEUR": { "icon": "🎫", "fr": "Le contrôleur : « Le docteur. Il fume. Vingt minutes. »", "en": "The conductor: 'The doctor. Smoking. Twenty minutes.'" },
+    "RIDEAU":      { "icon": "🎭", "fr": "Le docteur : « Le rideau est fermé. Je ne vois pas. »", "en": "The doctor: 'The curtain is closed. I can't see.'" },
+    "GER_ICI":     { "icon": "🧶", "fr": "Madame Germaine : « Ici. Dans le compartiment. »", "en": "Madame Germaine: 'Here. In the compartment.'" },
+    "SOLEIL":      { "icon": "☀️", "fr": "Toto : « Madame Germaine ferme le rideau. Elle dit : « Le soleil ! » »", "en": "Toto: 'Madame Germaine closes the curtain. She says: \"The sun!\"'" },
+    "PLUIE":       { "icon": "🌧️", "fr": "La fenêtre : il pleut.", "en": "The window: it's raining.", "showable": true, "label": "la pluie" },
+    "PELOTES":     { "icon": "🔵", "fr": "Quatre pelotes. Deux pelotes bleues.", "en": "Four balls of wool. Two blue ones.", "showable": true, "label": "les pelotes" },
+    "LOURDE":      { "icon": "⚖️", "fr": "Toto : « Elle est lourde, la pelote bleue ! »", "en": "Toto: 'It's heavy, the blue ball!'" },
+    "VALISES":     { "icon": "🧳", "fr": "Les deux valises rouges : changées.", "en": "The two red suitcases: swapped." },
+    "LIVRE":       { "icon": "📕", "fr": "Le livre de Monsieur Bastin : vide.", "en": "Mr Bastin's book: empty.", "showable": true, "label": "le livre" },
+    "COMPRIME":    { "icon": "💊", "fr": "Le comprimé : aspirine.", "en": "The pill: aspirin.", "showable": true, "label": "le comprimé" },
+    "BILLET":      { "icon": "🎟️", "fr": "Billet de Monsieur Bastin : « Réservation : J. Grosjean »", "en": "Mr Bastin's ticket: 'Booked by: J. Grosjean'", "showable": true, "label": "le billet" },
+    "ETIQUETTE":   { "icon": "🏷️", "fr": "Valise de Madame Germaine : « G. Grosjean »", "en": "Madame Germaine's suitcase: 'G. Grosjean'", "showable": true, "label": "l'étiquette" }
+  },
+
+  "deductions": [
+    { "id": "D1", "title": "Le télégramme", "requires": ["TELEGRAMME"],
+      "items": [
+        { "id": "D1a", "text": "Le télégramme dit : « Tu es ___ ? »", "opts": ["prêt", "prête"], "ans": "prête", "hint": "TELEGRAMME" },
+        { "id": "D1b", "text": "Donc, le télégramme est pour ___.", "opts": ["un homme", "une femme", "un enfant"], "ans": "une femme", "hint": "SOUVENIR:S02" }
+      ] },
+    { "id": "D2", "title": "Onze heures", "requires": ["ALIBI_ODE", "MOR_COULOIR", "GER_ICI"],
+      "items": [
+        { "id": "D2a", "text": "À onze heures, Odette est dans le ___.", "opts": ["wagon-restaurant", "couloir", "compartiment"], "ans": "wagon-restaurant", "hint": "ALIBI_ODE" },
+        { "id": "D2b", "text": "Le docteur est dans le ___.", "opts": ["wagon-restaurant", "couloir", "compartiment"], "ans": "couloir", "hint": "MOR_COULOIR" },
+        { "id": "D2c", "text": "Madame Germaine est dans le ___.", "opts": ["wagon-restaurant", "couloir", "compartiment"], "ans": "compartiment", "hint": "GER_ICI" }
+      ] },
+    { "id": "D3", "title": "Le soleil", "requires": ["SOLEIL", "PLUIE"],
+      "items": [
+        { "id": "D3a", "text": "Madame Germaine dit : « Le ___ ! »", "opts": ["soleil", "chocolat", "train"], "ans": "soleil", "hint": "SOLEIL" },
+        { "id": "D3b", "text": "Mais il ___.", "opts": ["pleut", "dort", "chante"], "ans": "pleut", "hint": "PLUIE" },
+        { "id": "D3c", "text": "Le rideau est fermé. Le docteur ne ___ pas.", "opts": ["voit", "fume", "dort"], "ans": "voit", "hint": "RIDEAU" }
+      ] },
+    { "id": "D4", "title": "Les pelotes", "requires": ["PELOTES"],
+      "items": [
+        { "id": "D4a", "text": "À Ostende : ___ pelotes.", "opts": ["deux", "trois", "quatre"], "ans": "trois", "hint": "SOUVENIR:S02" },
+        { "id": "D4b", "text": "À Bruxelles : ___ pelotes.", "opts": ["deux", "trois", "quatre"], "ans": "quatre", "hint": "PELOTES" },
+        { "id": "D4c", "text": "Le diamant est dans la ___.", "opts": ["pelote", "valise", "robe"], "ans": "pelote", "hint": "LOURDE" }
+      ] },
+    { "id": "D5", "title": "J. ?", "bonus": true, "requires": ["BILLET", "ETIQUETTE"],
+      "items": [
+        { "id": "D5a", "text": "Le billet : « Réservation : J. ___ ».", "opts": ["Grosjean", "Lavigne", "Moreau"], "ans": "Grosjean", "hint": "BILLET" },
+        { "id": "D5b", "text": "La valise de Madame Germaine : « G. ___ ».", "opts": ["Grosjean", "Lavigne", "Moreau"], "ans": "Grosjean", "hint": "ETIQUETTE" },
+        { "id": "D5c", "text": "J., c'est ___.", "opts": ["Jules", "Toto", "le docteur"], "ans": "Jules", "hint": "SOUVENIR:S01" }
+      ] }
+  ],
+
+  "reunion": {
+    "requires": ["D1", "D2", "D3", "D4"],
+    "intro": { "id": "REU-ISI-01", "who": "ISI", "fr": "Mesdames, messieurs… Regardez bien.", "en": "Ladies and gentlemen… Look carefully." },
+    "qWho": { "id": "REU-Q01", "who": "ISI", "fr": "Qui prend le diamant ?", "en": "Who takes the diamond?", "opts": ["BAS", "ODE", "MOR", "GER", "TOT", "CON"], "ans": "GER" },
+    "qWhere": { "id": "REU-Q02", "who": "ISI", "fr": "Et le diamant… il est où ?", "en": "And the diamond… where is it?",
+      "opts": [ { "fr": "dans la pelote", "icon": "🧶" }, { "fr": "dans la valise", "icon": "🧳" }, { "fr": "dans le chapeau", "icon": "👒" }, { "fr": "dans le journal", "icon": "📰" } ], "ans": 0 },
+    "wrong": { "id": "REU-ISI-W", "who": "ISI", "fr": "Hmm… non. Regardez le carnet.", "en": "Hmm… no. Look at the notebook." }
+  },
+
+  "finale": [
+    {
+      "id": "S09", "music": "solution", "title": "La solution", "time": "11h45", "timeSay": "Il est onze heures quarante-cinq.",
+      "render": { "place": "compartiment", "who": ["TOT", "GER", "BAS", "ODE", "MOR", "ISI", "CON"], "curtain": "open", "pelotes": 4, "paper": "toto", "cases": "open2", "asleep": [], "corridor": [], "chocolates": true, "station": "BRUXELLES-MIDI" },
+      "steps": [
+        { "t": "line", "id": "S09-ISI-01", "who": "ISI", "fr": "Le télégramme dit : « Tu es prête ? » Prête, avec un E. C'est une femme.", "en": "The telegram says: 'Are you ready?' Prête, with an E. It's a woman.", "act": "Writes a big E in the air with his pencil." },
+        { "t": "line", "id": "S09-ISI-02", "who": "ISI", "fr": "Le docteur ? Non. C'est un homme.", "en": "The doctor? No. He's a man." },
+        { "t": "line", "id": "S09-MOR-01", "who": "MOR", "fr": "Merci, inspecteur.", "en": "Thank you, inspector." },
+        { "t": "line", "id": "S09-ISI-03", "who": "ISI", "fr": "Mademoiselle Lavigne ? Non. À onze heures, elle est avec nous. Au wagon-restaurant.", "en": "Miss Lavigne? No. At eleven, she's with us. In the dining car." },
+        { "t": "line", "id": "S09-ODE-01", "who": "ODE", "fr": "Merci, merci, inspecteur !", "en": "Thank you, thank you, inspector!" },
+        { "t": "line", "id": "S09-ISI-04", "who": "ISI", "fr": "Madame Germaine ferme le rideau. Elle dit : « Le soleil ! »", "en": "Madame Germaine closes the curtain. She says: 'The sun!'" },
+        { "t": "line", "id": "S09-ISI-05", "who": "ISI", "fr": "Mais regardez : il pleut. Toujours !", "en": "But look: it's raining. Always!", "act": "Points at the window with his umbrella." },
+        { "t": "line", "id": "S09-ISI-06", "who": "ISI", "fr": "À Ostende : une, deux, trois pelotes. À Bruxelles : une, deux, trois… quatre pelotes.", "en": "At Ostend: one, two, three balls of wool. At Brussels: one, two, three… four." },
+        { "t": "set", "r": { "diamond": true, "pelotes": 3 } },
+        { "t": "line", "id": "S09-ISI-07", "who": "ISI", "fr": "Et dans la pelote… voilà !", "en": "And inside the ball of wool… there!", "act": "Unwinds the second blue ball. The blue diamond drops into his palm." },
+        { "t": "line", "id": "S09-BAS-01", "who": "BAS", "fr": "Mon diamant !", "en": "My diamond!" },
+        { "t": "line", "id": "S09-ISI-08", "who": "ISI", "fr": "Simple. Très simple.", "en": "Simple. Very simple." },
+        { "t": "set", "r": {"pose": {"GER": "cold"}} },
+        { "t": "line", "id": "S09-GER-01", "who": "GER", "fr": "Bravo, inspecteur. Bravo.", "en": "Bravo, inspector. Bravo.", "emo": "cold", "act": "The sweet-granny voice is gone: cold, steely." },
+        { "t": "line", "id": "S09-ISI-09", "who": "ISI", "fr": "Toto… Madame Germaine, c'est ta grand-mère ?", "en": "Toto… is Madame Germaine your grandmother?" },
+        { "t": "line", "id": "S09-TOT-01", "who": "TOT", "fr": "Non ! C'est la voisine !", "en": "No! She's the neighbour!" }
+      ]
+    },
+    {
+      "id": "S10", "music": "fin", "title": "Le quai de Bruxelles", "time": "11h50", "timeSay": "Il est midi moins dix.",
+      "render": { "place": "quai_bruxelles", "who": ["ISI", "BAS", "GER", "JUL"], "umbrella": true },
+      "steps": [
+        { "t": "line", "id": "S10-JUL-01", "who": "JUL", "fr": "Monsieur Bastin ! Bonjour ! Bon voyage ?", "en": "Mr Bastin! Hello! Good trip?", "act": "Runs up, all smiles." },
+        { "t": "set", "r": {"pose": {"JUL": "shock"}} },
+        { "t": "line", "id": "S10-JUL-02", "who": "JUL", "fr": "… Maman ?", "en": "… Mum?", "act": "Sees Germaine held by the conductor. Freezes." },
+        { "t": "line", "id": "S10-ISI-01", "who": "ISI", "fr": "J. … Jules.", "en": "J. … Jules." },
+        { "t": "line", "id": "S10-BAS-01", "who": "BAS", "fr": "Jules ?! Mon assistant ?!", "en": "Jules?! My assistant?!" },
+        { "t": "line", "id": "S10-ISI-02", "who": "ISI", "fr": "Prête. Un petit « e »… un grand secret.", "en": "Prête. A little 'e'… a big secret.", "act": "Turns to the player." },
+        { "t": "line", "id": "S10-ISI-03", "who": "ISI", "fr": "Les mots ne mentent pas.", "en": "Words don't lie." },
+        { "t": "set", "r": { "place": "fin", "who": ["ISI"], "umbrella": false, "pose": {} } },
+        { "t": "line", "id": "S10-ISI-04", "who": "ISI", "fr": "Et maintenant… les frites !", "en": "And now… the fries!" }
+      ]
+    }
+  ],
+
+  "ui": {
+    "bravo": [
+      { "id": "UI-BRAVO-1", "fr": "Bravo !", "en": "Well done!" },
+      { "id": "UI-BRAVO-2", "fr": "Très bien !", "en": "Very good!" },
+      { "id": "UI-BRAVO-3", "fr": "Exact !", "en": "Exactly!" }
+    ],
+    "look": { "id": "UI-LOOK", "fr": "Regardez bien !", "en": "Look carefully!" },
+    "newClue": { "id": "UI-CLUE", "fr": "Un indice !", "en": "A clue!" },
+    "correct": { "id": "UI-CORRECT", "fr": "Correct ! Très bien !", "en": "Correct! Very good!" },
+    "errors1": { "id": "UI-ERR-1", "fr": "Une erreur.", "en": "One mistake." },
+    "errors2": { "id": "UI-ERR-2", "fr": "Deux erreurs.", "en": "Two mistakes." },
+    "errors3": { "id": "UI-ERR-3", "fr": "Trois erreurs.", "en": "Three mistakes." },
+    "hint": { "id": "UI-HINT", "fr": "Regardez bien :", "en": "Look carefully:" },
+    "hintSouvenir": { "id": "UI-HINT-SOUV", "fr": "Regardez les souvenirs.", "en": "Look at the memories." },
+    "reunionReady": { "id": "UI-REU-READY", "fr": "Bravo ! La réunion… c'est maintenant !", "en": "Well done! The gathering… it's now!" },
+    "fin": { "id": "UI-FIN", "fr": "Affaire résolue !", "en": "Case solved!" },
+    "hubAgain": { "id": "UI-HUB", "fr": "Qui ? Où ? Quoi ?", "en": "Who? Where? What?" },
+    "lookObjects": { "id": "UI-LOOK-OBJ", "fr": "Regardez les objets !", "en": "Look at the objects first!" },
+    "searchMore": { "id": "UI-SEARCH", "fr": "Cherchez encore !", "en": "Keep looking!" }
+  },
+
+  "times": {
+    "9h50": "Il est dix heures moins dix.", "10h00": "Il est dix heures.", "10h30": "Il est dix heures et demie.",
+    "10h45": "Il est dix heures quarante-cinq.", "10h50": "Il est dix heures cinquante.", "11h00": "Il est onze heures.",
+    "11h10": "Il est onze heures dix.", "11h20": "Il est onze heures vingt.", "11h30": "Il est onze heures et demie.",
+    "11h45": "Il est onze heures quarante-cinq.", "11h50": "Il est midi moins dix."
+  }
+}

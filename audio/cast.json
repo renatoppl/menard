@@ -1,0 +1,208 @@
+{
+  "_doc": "Voice casting for Gemini TTS (tools/voices.py). 'voice' is a Gemini prebuilt voice name, or a designed voice ID ('voice_…') you create in Google AI Studio from 'design' (best results: a voice that IS the character). 'style' is the sustained delivery sent as speech_metadata.style; keep it short. Per-line acting comes from 'lines' below. Lines are spoken in French: the text is the transcript, never put directions in it. Inline sounds allowed in the text by Gemini: <sigh>, <laugh>, <gasp>, <breath>, <short pause>, <long pause>.",
+  "model": "gemini-3.8-flash-tts",
+  "slowStyle": "speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",
+
+  "characters": {
+    "ISI": {
+      "voice": "Sadaltager",
+      "alt": ["Charon", "Algieba"],
+      "design": "A warm Parisian baritone, about 58 years old, a former primary-school teacher turned detective. Slow, beautifully articulated French, theatrical and dryly amused, savouring each word; playful rises on questions; a hint of vanity about his own cleverness. Native Parisian French.",
+      "style": "warm, theatrical and gently amused, like a kind schoolteacher telling a mystery"
+    },
+    "BAS": {
+      "voice": "Algenib",
+      "alt": ["Orus", "Fenrir"],
+      "design": "A loud, blustery Belgian jeweller of 55, big chest voice, booming and pompous; when he panics his voice jumps higher and cracks. Native Belgian French accent (Antwerp/Brussels), rolled vowels.",
+      "style": "loud, blustery and self-important"
+    },
+    "ODE": {
+      "voice": "Zephyr",
+      "alt": ["Laomedeia", "Autonoe"],
+      "design": "A bright, sing-song Parisian music-hall singer of 28, bubbly and theatrical, laughs easily, voice dances up and down like a 1930s chanteuse. Native Parisian French.",
+      "style": "bright, bubbly and theatrical, a music-hall singer"
+    },
+    "MOR": {
+      "voice": "Schedar",
+      "alt": ["Iapetus", "Charon"],
+      "design": "A calm, low, clipped Parisian doctor of 62, economical with words, dry and a little stiff, never raises his voice. Native Parisian French.",
+      "style": "calm, low, clipped and a little dry"
+    },
+    "GER": {
+      "voice": "Gacrux",
+      "alt": ["Vindemiatrix", "Achernar"],
+      "design": "A small Belgian grandmother of 66 from Ostend: soft, slow, slightly trembly and sugary-sweet — a performance. Underneath, a cold, steely, perfectly controlled woman. Native Belgian French accent.",
+      "style": "soft, slow, slightly trembly and sweet, a frail-sounding grandmother"
+    },
+    "TOT": {
+      "voice": "Leda",
+      "alt": ["Puck"],
+      "design": "A cheerful 7-year-old Belgian boy: quick, high, bright child's voice, excited and honest, slightly breathless. Native Belgian French.",
+      "style": "a cheerful, excited seven-year-old boy, quick and bright"
+    },
+    "CON": {
+      "voice": "Alnilam",
+      "alt": ["Orus"],
+      "design": "A Belgian railway conductor of 45, nasal and official, projects his voice down a corridor, announces stations in a sing-song bark. Native Belgian French.",
+      "style": "nasal, official and projecting, a 1930s railway conductor"
+    },
+    "POR": {
+      "voice": "Fenrir",
+      "alt": ["Algenib"],
+      "design": "A burly Belgian railway porter of 40, gruff and good-natured, comic straining effort. Native Belgian French.",
+      "style": "gruff and good-natured"
+    },
+    "JUL": {
+      "voice": "Puck",
+      "alt": ["Achird"],
+      "design": "A young Belgian office assistant of 30, eager and a bit too cheerful, voice cracks when he is caught. Native Belgian French.",
+      "style": "young, eager and a little too cheerful"
+    },
+    "KER": {
+      "voice": "Vindemiatrix",
+      "alt": ["Gacrux", "Sulafat"],
+      "design": "A small, bossy, energetic Breton lady of 78, widow of a shipowner: crisp, clear, commanding voice with humour in it, a little dry, never frail. Native French.",
+      "style": "bossy, crisp and lively, an energetic old lady who is used to being obeyed"
+    },
+    "LUC": {
+      "voice": "Enceladus",
+      "alt": ["Iapetus", "Achird"],
+      "design": "A thin, dreamy Parisian painter of 40: soft, breathy and theatrical, swoons over beauty ('magnifique!'), turns nervous and quick when cornered, small and ashamed when caught. Native Parisian French.",
+      "style": "dreamy, theatrical and a little breathy, an enraptured Parisian artist"
+    },
+    "BRU": {
+      "voice": "Algieba",
+      "alt": ["Iapetus", "Orus"],
+      "design": "A smooth Parisian businessman of 50 with a salesman's bright, oily charm; says 'parfait' constantly. Native Parisian French.",
+      "style": "smooth, bright and oily, a charming salesman"
+    },
+    "MAI": {
+      "voice": "Sulafat",
+      "alt": ["Aoede"],
+      "design": "A warm Breton cook of 55, kind, plain-spoken, a little shy, a soft Breton lilt. Native French.",
+      "style": "warm, kind and plain-spoken"
+    },
+    "LOI": {
+      "voice": "Umbriel",
+      "alt": ["Achird"],
+      "design": "A young Breton lifeguard of 22, friendly and sporty, clear outdoor voice that carries across a beach. Native French.",
+      "style": "friendly, sporty and clear, an outdoor voice"
+    },
+    "LEB": {
+      "voice": "Orus",
+      "alt": ["Charon", "Alnilam"],
+      "design": "A pompous Breton gendarme sergeant of 50, round-bellied, a big booming self-important voice, slightly out of breath. Native French.",
+      "style": "pompous, booming and self-important"
+    },
+    "PER": {
+      "voice": "Puck",
+      "alt": ["Laomedeia"],
+      "design": "A talking parrot: high, nasal, squawky and choppy, imitating human words. French.",
+      "style": "a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped"
+    }
+  },
+
+  "_linesDoc": "Per-line acting. 'style' replaces the character style for that line; 'text' replaces the spoken transcript (e.g. to add <sigh>); 'skip' marks lines that should be a sound effect instead of a voice.",
+  "lines": {
+    "S01-ISI-01":  { "style": "warm and welcoming, tipping his hat, delighted to meet you" },
+    "S01-ISI-06":  { "style": "a long theatrical sigh of fond exasperation", "text": "Il pleut. <short pause> Toujours. <sigh> Ah, la Belgique !" },
+    "S01-ISI-07":  { "style": "delighted, almost greedy, eyebrows up" },
+    "S01-POR-01":  { "style": "straining hard under a very heavy weight, comic effort", "text": "<breath> Oh là là ! Elle est lourde !" },
+    "S01-POR-02":  { "style": "surprised, almost laughing, it weighs nothing" },
+    "S01-BAS-01":  { "style": "alarmed and bossy, shouting at the porter" },
+    "S01-ODE-01":  { "style": "laughing, amused by the coincidence", "text": "<laugh> Ha ha ! Deux valises rouges !" },
+    "S01-CON-01":  { "style": "shouting down the platform, sing-song official call" },
+    "S02-ODE-01":  { "style": "showing off, then singing the last words like a music-hall star" },
+    "S02-GER-02":  { "style": "sugary-sweet, a little too quickly" },
+    "S02-GER-04":  { "style": "a sharp whisper, suddenly not sweet at all" },
+    "S02-TOT-02":  { "style": "whining, hungry seven-year-old" },
+    "S02-BAS-02":  { "style": "evasive, patronising, too quick" },
+    "S03-CON-01":  { "style": "calling from the corridor, projecting, sing-song" },
+    "S03-ODE-01":  { "style": "thrilled, jumping up" },
+    "S03-GER-01":  { "style": "fussing, muttering to herself while rummaging in a bag" },
+    "S04-BAS-01":  { "style": "pained, groaning, a bad headache" },
+    "S04-BAS-03":  { "style": "drowsy, slurring, falling asleep" },
+    "S04-BAS-04":  { "skip": "snoring: use a sound effect (audio/sfx/snore) or leave to the browser" },
+    "S04-MOR-02":  { "style": "dry and curt" },
+    "S06-ISI-01":  { "style": "quiet, suspicious, half to himself" },
+    "S06-GER-01":  { "style": "hushed whisper, sweet but firm" },
+    "S06-ISI-03":  { "style": "slow, counting, then a long suspicious hum", "text": "Et… <short pause> une, deux, trois, quatre pelotes. <long pause> Hmm." },
+    "S06-GER-02":  { "style": "humming the words sweetly, almost a lullaby" },
+    "S07-CON-01":  { "style": "booming station announcement, end of the line" },
+    "S07-BAS-01":  { "style": "waking up with a start, groggy" },
+    "S07-BAS-02":  { "style": "confused, then alarmed" },
+    "S07-BAS-04":  { "style": "panicking, voice cracking higher" },
+    "S07-BAS-05":  { "style": "total panic, near tears", "text": "Le livre… <gasp> Mon diamant ! Le diamant bleu !" },
+    "S07-BAS-06":  { "style": "despairing wail" },
+    "S07-BAS-07":  { "style": "furious, accusing, shouting and pointing" },
+    "S07-ISI-01":  { "style": "commanding, suddenly loud and authoritative" },
+    "S07-ISI-02":  { "style": "slow, low and intriguing, building suspense" },
+    "S07-ISI-03":  { "style": "inviting, conspiratorial, handing the case to the listener" },
+    "REU-ISI-01":  { "style": "grand and theatrical, savouring the moment, the detective's big scene" },
+    "S09-ISI-07":  { "style": "slow build to a triumphant reveal", "text": "Et dans la pelote… <long pause> voilà !" },
+    "S09-BAS-01":  { "style": "overjoyed, almost sobbing with relief" },
+    "S09-ISI-08":  { "style": "smug, quiet satisfaction" },
+    "S09-GER-01":  { "style": "cold, hard, steely and slow; the sweet old-lady voice is completely gone" },
+    "S09-TOT-01":  { "style": "indignant child, very sure of himself" },
+    "S10-JUL-01":  { "style": "running up, out of breath, all smiles", "text": "<breath> Monsieur Bastin ! Bonjour ! Bon voyage ?" },
+    "S10-JUL-02":  { "style": "frozen in shock, a small cracked whisper" },
+    "S10-BAS-01":  { "style": "outraged disbelief" },
+    "S10-ISI-02":  { "style": "soft, wise, almost tender, a teacher's moral" },
+    "S10-ISI-03":  { "style": "slow and solemn, his motto" },
+    "S10-ISI-04":  { "style": "suddenly gleeful and greedy, comic button" },
+    "E-pas-de":    { "style": "warm, clear teacher voice; an unfinished phrase: say only these two words and stop, add nothing after them" },
+    "E-combien-de":{ "style": "warm, clear teacher voice; an unfinished question: say only these two words and stop, add nothing after them" },
+    "UI-FIN":      { "style": "triumphant and warm" },
+    "C2-S01-ISI-03":     { "style": "overheated and comically suffering in the heat, a long breathy sigh", "text": "<sigh> Oh là là… Il fait chaud !" },
+    "C2-S01-ISI-04":     { "style": "very pleased with his own cleverness, proud" },
+    "C2-S01-ISI-05":     { "style": "astonished and delighted, both eyebrows up" },
+    "C2-S01-TOT-03":     { "style": "amazed, pointing far away" },
+    "C2-S01-ISI-07":     { "style": "delighted with a lovely idea, a little laugh" },
+    "C2-S01-LUC-01":     { "style": "theatrical and charming, introducing himself with a flourish" },
+    "C2-S01-LUC-02":     { "style": "enraptured, half whispering the last word, eyes closed" },
+    "C2-S01-LUC-03":     { "style": "enraptured, swooning on the last word" },
+    "C2-S01-LUC-04":     { "style": "suddenly sad and small, a sigh", "text": "<sigh> Non. Personne n'achète. Je suis pauvre." },
+    "C2-S01-LOI-06":     { "style": "a friendly but firm warning, loud, an outdoor voice" },
+    "C2-S01-LUC-06":     { "style": "laughing it off, airy and not believing a word" },
+    "C2-S01-TOT-06":     { "style": "excited, tugging at a sleeve" },
+    "C2-S02-PER-02":     { "style": "a squawking parrot copying a man's polite greeting, cheeky" },
+    "C2-S02-KER-05":     { "style": "outraged and final, stamping each word" },
+    "C2-S02-PER-04":     { "style": "a squawking parrot, gleeful, copying two different people" },
+    "C2-S02-BRU-03":     { "style": "the salesman's smile freezing, a short disappointed hum" },
+    "C2-S02-KER-07":     { "style": "a delighted, bossy hostess making announcements" },
+    "C2-S03-ISI-01":     { "style": "blissful, savouring each word" },
+    "C2-S03-KER-02":     { "style": "proud and happy, as if presenting a show" },
+    "C2-S03-TOT-01":     { "style": "jumping with excitement" },
+    "C2-S03-TOT-02":     { "style": "counting slowly, amazed, with a pause between each number", "text": "Il clignote ! Un… <short pause> deux… <short pause> trois !" },
+    "C2-S03-KER-04":     { "style": "loud and cheerful, announcing to the whole table" },
+    "C2-S03-LUC-02":     { "style": "quick and a little too airy, already leaving" },
+    "C2-S03-LOI-01":     { "style": "yawning, sleepy and friendly" },
+    "C2-S04-PER-01":     { "style": "a parrot squawking loudly in the night, excited" },
+    "C2-S04-KER-01":     { "style": "puzzled, half asleep" },
+    "C2-S04-KER-02":     { "style": "a rising cry of horror" },
+    "C2-S04-ISI-01":     { "style": "just woken up, alarmed" },
+    "C2-S04-LEB-01":     { "style": "outraged and puffing, out of breath" },
+    "C2-S04-BRU-01":     { "style": "quick to defend himself, offended" },
+    "C2-S04-KER-04":     { "style": "furious, accusing" },
+    "C2-S04-LEB-02":     { "style": "reluctant and embarrassed, a mumble" },
+    "C2-S04-LUC-01":     { "style": "airy and innocent, a little too innocent" },
+    "C2-S04-LUC-02":     { "style": "eager and proud, a little too quick" },
+    "C2-S04-LEB-04":     { "style": "very pleased with himself, pompous certainty" },
+    "C2-S04-ISI-02":     { "style": "indignant, offended" },
+    "C2-S04-TOT-02":     { "style": "pleading, excited" },
+    "C2-S04-ISI-03":     { "style": "a weary protest" },
+    "C2-S05-LEB-01":     { "style": "out of breath, marching, pompous" },
+    "C2-S05-LOI-02":     { "style": "genuinely baffled" },
+    "C2-S10-ISI-01":     { "style": "slow and grand, savouring the solution" },
+    "C2-S10-ISI-10":     { "style": "quiet and certain, a dry smile" },
+    "C2-S10-LUC-01":     { "style": "panicking, voice cracking" },
+    "C2-S10-LUC-02":     { "style": "ashamed and very quiet, close to tears" },
+    "C2-S10-KER-04":     { "style": "mischievous and warm" },
+    "C2-S10-KER-05":     { "style": "bossy, final, delighted" },
+    "C2-S10-LEB-03":     { "style": "deflated and confused" },
+    "C2-S04-ISI-04":     { "style": "giving in with a sigh, then decisive" },
+    "C2-S03-ISI-04":     { "style": "drowsy, voice fading as he falls asleep" },
+    "C2-S11-ISI-04":     { "style": "surprised, looking up at the sky" },
+    "C2-S11-ISI-05":     { "style": "a long theatrical sigh of fond exasperation, deeply satisfied", "text": "Il pleut. <short pause> Toujours. <sigh> Ah, la Bretagne !" }
+  }
+}

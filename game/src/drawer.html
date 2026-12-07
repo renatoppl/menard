@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les Enquêtes de l'inspecteur Ménard</title>
+<!-- The entry screen: Ménard's open filing drawer. One folder tab per case, written by this page at the tab's own angle.
+     Built by tools/build.py into game/dist/index.html (case list from the case JSONs, art from art/final/key/tiroir.webp).
+     Progress lives in this browser only: localStorage 'menard-affaires-v1' (written by engine.js) + each case's own save. -->
+<style>
+:root { --ink: #1b1b1b; --paper: #f4ecd8; --slip: #fbf5e4; --red: #c2382f; --gold: #d9b44a; --wood: #2a2018;
+        --tw: "American Typewriter", "Courier New", Courier, monospace; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--wood); color: var(--paper); font: 16px/1.4 Georgia, serif; overflow: hidden; }
+#wrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+/* the picture is 2676×1460 (aspect 1.833); it fills the screen without cropping on landscape screens */
+#scene { position: relative; width: min(100vw, 100vh * 1.833); aspect-ratio: 2676 / 1460; container-type: inline-size; user-select: none; -webkit-user-select: none; }
+#scene > img { display: block; width: 100%; height: 100%; }
+#scene.noart { background: #b4773f; }
+
+/* a folder tab: placed on the tab's top-left corner, as wide as the tab's top edge, turned to the tab's angle */
+.tab { position: absolute; transform-origin: 0 0; height: 2.1cqw; cursor: pointer; background: none; border: 0; padding: 0; color: var(--ink);
+       font-family: var(--tw); text-align: center; -webkit-tap-highlight-color: transparent; }
+.tab .in { position: absolute; inset: .42cqw 0 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; }
+.tab .t { font-size: .84cqw; font-weight: bold; white-space: nowrap; line-height: 1.1; }
+.tab .lv { font-size: .62cqw; letter-spacing: .08em; line-height: 1.1; }
+.tab:hover .t, .tab:focus-visible .t, .tab.sel .t { color: var(--red); text-decoration: underline; text-decoration-thickness: .08cqw; text-underline-offset: .15cqw; }
+.tab.sel .lv { color: var(--red); }
+.tab:focus-visible { outline: none; }
+/* paper clip on the next case to play */
+.clip { position: absolute; left: -.2cqw; top: -1.2cqw; width: .9cqw; height: 2.2cqw; pointer-events: none; }
+
+/* Ménard's speech bubble */
+.bubble { position: absolute; left: 67.6%; top: 7%; width: 13.6%; background: #fff; color: var(--ink); border: .15cqw solid var(--ink);
+          border-radius: 1.4cqw; padding: .5cqw .8cqw; font: bold 1.3cqw/1.2 Georgia, serif; text-align: center; }
+.bubble::after { content: ''; position: absolute; bottom: -1.1cqw; left: 22%; border: .6cqw solid transparent; border-top: 1.1cqw solid var(--ink); border-bottom: 0; }
+/* the brass card holder on the open drawer's front: its window's top and bottom run at about −22°, its sides stay
+   upright (the drawer is seen from the side), so the word is skewed, not rotated. Centre measured on KEY-TIROIR.png. */
+.brass { position: absolute; left: 42.38%; top: 78.4%; transform: translate(-50%, -50%) skewY(-22deg); font: bold 1.05cqw var(--tw); letter-spacing: .14em; color: #3b2a12; pointer-events: none; white-space: nowrap; }
+.series { display: none; }
+
+/* the case card: lower right, over the desk, so the drawer stays in view */
+.card { position: fixed; right: 2.5vw; bottom: 3.5vh; width: min(600px, 92vw); z-index: 50; background: var(--paper); color: var(--ink);
+        border: 2px solid var(--ink); border-radius: 10px; padding: clamp(12px, 1.4vw, 22px) clamp(14px, 1.8vw, 28px); display: flex; align-items: center;
+        gap: clamp(10px, 1.6vw, 24px); box-shadow: 0 10px 30px #0007; font-family: var(--tw); animation: up .2s ease-out; }
+.card[hidden] { display: none; }
+@keyframes up { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+.card .no { font-size: clamp(11px, .95vw, 15px); color: #6b5e45; letter-spacing: .06em; }
+.card .ct { font-size: clamp(19px, 1.9vw, 30px); font-weight: bold; line-height: 1.15; }
+.card .cs { font-size: clamp(13px, 1.1vw, 17px); color: #5d5446; margin-top: 2px; }
+.card .txt { position: relative; flex: 1; }
+.card .stamp { display: inline-block; margin-top: 4px; border: 3px solid var(--red); color: var(--red); font: bold clamp(14px, 1.3vw, 20px)/1 var(--tw); letter-spacing: .14em;
+               padding: 4px 8px 2px; border-radius: 4px; transform: rotate(-7deg); animation: thump .3s cubic-bezier(.3, 1.6, .6, 1) both; }
+@keyframes thump { from { transform: rotate(-7deg) scale(2.3); opacity: 0; } to { transform: rotate(-7deg) scale(1); opacity: 1; } }
+.card a.go { flex: none; font: bold clamp(15px, 1.35vw, 21px) var(--tw); background: var(--ink); color: var(--paper); text-decoration: none; border-radius: 8px;
+             padding: clamp(9px, .9vw, 14px) clamp(14px, 1.5vw, 24px); }
+.card a.go:hover, .card a.go:focus-visible { background: #3a3128; outline: 3px solid var(--gold); }
+
+/* phones held upright: zoom in on the drawer and Ménard; the card sits under the picture */
+@media (max-aspect-ratio: 1/1) {
+  #wrap { flex-direction: column; align-items: flex-start; justify-content: center; padding: max(16px, env(safe-area-inset-top)) 0 max(16px, env(safe-area-inset-bottom)); }
+  #scene { width: calc(100vw / .64); margin-left: calc(-100vw / .64 * .045); flex: none; }
+  .series { display: block; align-self: center; margin: 0 16px 14px; font: normal 19px/1.25 Georgia, serif; letter-spacing: .03em; text-align: center; }
+  .bubble { left: 44%; top: 2.5%; width: 16%; font-size: 1.6cqw; }
+  .bubble::after { left: auto; right: 12%; }
+  .card { position: static; transform: none; align-self: center; margin-top: 18px; width: calc(100vw - 32px); animation: none; }
+}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1 class="series">Les Enquêtes de l'inspecteur Ménard</h1>
+  <div id="scene">
+    <img id="bg" src="__ART__" alt="Le bureau de l'inspecteur Ménard : un tiroir ouvert, plein de dossiers.">
+    <div class="brass">AFFAIRES</div>
+    <div class="bubble">Alors… quelle affaire&nbsp;?</div>
+  </div>
+  <div class="card" id="card" hidden></div>
+</div>
+<script>
+(() => {
+  const CASES = /*__CASES__*/[];   // [{n, title, level, href, saveKey}] in play order (tools/build.py)
+  // Folder tabs in the picture, front to back: top-left and top-right corners of each tab's top edge, in units of a
+  // 1168-wide picture (height 637.3). The first case goes on the front folder. Measured on art/refs/KEY-TIROIR.png.
+  const TABS = [[290, 369, 386, 343], [216, 333, 308, 307], [443, 303, 524, 280], [394, 273, 474, 255],
+                [138, 272, 228, 253], [326, 230, 416, 209], [66, 222, 160, 203], [240, 191, 326, 173]];
+  const W = 1168, H = 637.3, REC = 'menard-affaires-v1';
+  const $ = s => document.querySelector(s), scene = $('#scene'), card = $('#card');
+  const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  $('#bg').onerror = () => { $('#bg').remove(); scene.classList.add('noart'); };
+
+  // 'solved' | 'progress' | 'new' — from the record the game keeps, or from the case's own save
+  function status(c) {
+    const r = (read(REC) || {})[c.n], s = read(c.saveKey), ph = s && s.G && s.G.phase;
+    if (r === 'solved' || ph === 'end') return 'solved';
+    if (r === 'progress' || (ph && ph !== 'title')) return 'progress';
+    return 'new';
+  }
+  const st = CASES.map(status);
+  const next = st.indexOf(st.find(x => x !== 'solved'));  // first case not solved yet: gets the paper clip
+  const CLIP = '<svg class="clip" viewBox="0 0 12 26" aria-hidden="true"><path d="M3 22V5a3 3 0 016 0v15a1.6 1.6 0 01-3.2 0V7" fill="none" stroke="#6f6f6f" stroke-width="1.7" stroke-linecap="round"/></svg>';
+
+  CASES.slice(0, TABS.length).forEach((c, i) => {
+    const [x0, y0, x1, y1] = TABS[i], len = Math.hypot(x1 - x0, y1 - y0), ang = Math.atan2(y1 - y0, x1 - x0) * 180 / Math.PI;
+    const b = document.createElement('button');
+    b.className = 'tab'; b.dataset.i = i; b.style.zIndex = 20 - i;
+    b.style.cssText += `left:${x0 / W * 100}%;top:${y0 / H * 100}%;width:${len / W * 100}%;transform:rotate(${ang}deg)`;
+    b.setAttribute('aria-label', `${c.title}, ${c.level}`);
+    b.innerHTML = `<span class="in"><span class="t">${esc(c.title)}</span><span class="lv">${esc(c.level)}</span></span>${i === next ? CLIP : ''}`;
+    scene.appendChild(b);
+  });
+
+  function open(i, focus = true) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('sel', +t.dataset.i === i));
+    const c = CASES[i], s = st[i];
+    card.innerHTML = `<div class="txt"><div class="no">Affaire n° ${c.n} · ${esc(c.level)}</div><div class="ct">${esc(c.title)}</div>
+      ${s === 'solved' ? '<div class="stamp">RÉSOLUE</div>' : `<div class="cs">${s === 'progress' ? 'En cours…' : 'Nouvelle affaire'}</div>`}</div>
+      <a class="go" href="${esc(c.href)}">Enquêter</a>`;
+    card.hidden = false;
+    if (focus) card.querySelector('.go').focus({ preventScroll: true });
+  }
+  function close() { card.hidden = true; document.querySelectorAll('.tab.sel').forEach(t => t.classList.remove('sel')); }
+  document.addEventListener('click', e => {
+    const t = e.target.closest('.tab');
+    if (t) return open(+t.dataset.i);
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  if (CASES.length) open(next >= 0 ? next : 0, false);
+  window.__drawer = () => ({ cases: CASES.map((c, i) => ({ n: c.n, status: st[i] })), next });  // for tools/playtest.py
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__ — Les Enquêtes de l'inspecteur Ménard</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<div id="app">
+  <div id="bar">
+    <a class="tb" id="homeBtn" href="index.html" title="Les dossiers" aria-label="Les dossiers">🗄</a>
+    <div class="brand">🎩 __TITLE__ <small>· <span id="where"></span></small></div>
+    <button class="tb" id="clock" title="L'heure">🕰</button>
+    <button class="tb" id="musicBtn" title="Musique" aria-label="Musique">🎵</button>
+    <button class="tb" id="slowBtn" title="Lent / slow audio" aria-label="Lent">🐢</button>
+    <button class="tb" id="enBtn" title="EN: tap a word to see it in English">EN</button>
+    <button class="tb" id="carnetBtn" title="Le carnet">📓 Carnet</button>
+  </div>
+  <div id="stage">
+    <div id="scene"></div>
+    <div id="card" hidden></div>
+    <div id="toast" hidden></div>
+  </div>
+  <div id="box">
+    <div id="spk"></div>
+    <div id="fr"></div>
+    <div id="ctl">
+      <button id="next">▶</button>
+      <button id="replay" title="Répéter (R)" aria-label="Répéter">🔁</button>
+      <button id="pardon" title="Plus simple / plus lent (P)">Pardon ?</button>
+    </div>
+    <div id="opts" hidden></div>
+  </div>
+  <div id="hub" hidden></div>
+  <div id="settings">
+    <label>🔊 Voix <select id="voiceSel"><option value="">Auto</option></select></label>
+    <span id="noVoice" hidden>⚠ No French voice found on this device: install one in your OS speech settings (or use Chrome/Safari).</span>
+    <span id="buildInfo">Prototype v0.2</span>
+    <span class="keys">⌨ Espace ▶ · R 🔁 · P Pardon · 1–4 · C 📓</span>
+  </div>
+</div>
+<div id="modal" class="modal" hidden><div class="modal-in"><button id="closeModal">✕</button><div id="modalBody"></div></div></div>
+<script>window.CASE = /*__CASE__*/;
+window.LAYERS = /*__LAYERS__*/;
+window.AUDIO = /*__AUDIO__*/;</script>
+<script>/*__ART__*/</script>
+<script>/*__ENGINE__*/</script>
+</body>
+</html>

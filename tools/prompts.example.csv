@@ -1,0 +1,4 @@
+id,prompt,refs,aspect_ratio,size
+TEST-umbrella,"A single closed black umbrella with a hooked wooden handle, standing upright, clear-line comic style, uniform black outlines, flat colours. Flat magenta #FF00FF background.",art/refs/STYLE-01.png,1:1,1K
+TEST-rain,"Rain falling on an empty railway platform at night, 1934, clear-line comic style, flat colours, no text.",,16:9,
+TEST-cup,"A white porcelain coffee cup on a saucer with a wisp of steam, clear-line comic style, flat colours, plain white background.",,,

@@ -1,0 +1,4 @@
+id,voice,style,text
+sample-welcome,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher",Bonjour ! Je suis l'inspecteur Ménard.
+sample-sigh,Sadaltager,a long theatrical sigh of fond exasperation,"Il pleut. <short pause> Toujours. <sigh> Ah, la Belgique !"
+sample-default,,,Le train part à dix heures.

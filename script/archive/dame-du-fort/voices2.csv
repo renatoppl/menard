@@ -1,0 +1,830 @@
+id,voice,style,text
+C2-S01-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Bonjour ! C'est moi, l'inspecteur Ménard."
+C2-S01-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour ! C'est moi, l'inspecteur Ménard."
+C2-S01-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Je suis à Saint-Malo. En Bretagne. En vacances !
+C2-S01-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je suis à Saint-Malo. En Bretagne. En vacances !
+C2-S01-ISI-02.simple,Sadaltager,"simpler and slower, patiently rephrasing for a beginner; warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Saint-Malo… la Bretagne… les vacances !
+C2-S01-ISI-02.simple.slow,Sadaltager,"simpler and slower, patiently rephrasing for a beginner; warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Saint-Malo… la Bretagne… les vacances !
+C2-S01-ISI-03,Sadaltager,"overheated and comically suffering in the heat, a long breathy sigh",<sigh> Oh là là… Il fait chaud !
+C2-S01-ISI-03.slow,Sadaltager,"overheated and comically suffering in the heat, a long breathy sigh; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",<sigh> Oh là là… Il fait chaud !
+C2-S01-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Il fait chaud ou il fait froid ?
+C2-S01-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Il fait chaud ou il fait froid ?
+C2-S01-Q01-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",Il fait chaud.
+C2-S01-Q01-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",Il fait froid.
+C2-S01-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Regardez : le soleil !
+C2-S01-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Regardez : le soleil !
+C2-S01-ISI-04,Sadaltager,"very pleased with his own cleverness, proud","Mon parapluie ? Pour le soleil, bien sûr !"
+C2-S01-ISI-04.slow,Sadaltager,"very pleased with his own cleverness, proud; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mon parapluie ? Pour le soleil, bien sûr !"
+C2-S01-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Inspecteur ! Inspecteur Ménard !
+C2-S01-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Inspecteur Ménard !
+C2-S01-ISI-05,Sadaltager,"astonished and delighted, both eyebrows up","Toto ?! Toto, à Saint-Malo !"
+C2-S01-ISI-05.slow,Sadaltager,"astonished and delighted, both eyebrows up; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Toto ?! Toto, à Saint-Malo !"
+C2-S01-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Oui ! Je suis en vacances. Avec maman.
+C2-S01-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oui ! Je suis en vacances. Avec maman.
+C2-S01-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Regardez ! Mon château de sable !
+C2-S01-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez ! Mon château de sable !
+C2-S01-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Oh ! Il est très beau.
+C2-S01-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh ! Il est très beau.
+C2-S01-LOI-01,Umbriel,"shouting a warning across a beach, loud and urgent",Attention ! La mer monte !
+C2-S01-LOI-01.slow,Umbriel,"shouting a warning across a beach, loud and urgent; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Attention ! La mer monte !
+C2-S01-LOI-02,Umbriel,"friendly, sporty and clear, an outdoor voice",Bonjour. Je suis Loïc. Je suis maître-nageur.
+C2-S01-LOI-02.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bonjour. Je suis Loïc. Je suis maître-nageur.
+C2-S01-LOI-03,Umbriel,"friendly, sporty and clear, an outdoor voice","Ici, la mer monte vite. Très vite !"
+C2-S01-LOI-03.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ici, la mer monte vite. Très vite !"
+C2-S01-TOT-04,Leda,"dismayed little boy, half laughing, half wailing",Oh non ! Mon château !
+C2-S01-TOT-04.slow,Leda,"dismayed little boy, half laughing, half wailing; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh non ! Mon château !
+C2-S01-Q02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",La mer monte ou la mer descend ?
+C2-S01-Q02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La mer monte ou la mer descend ?
+C2-S01-Q02-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",Elle monte.
+C2-S01-Q02-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",Elle descend.
+C2-S01-ISI-W02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Regardez le château de Toto.
+C2-S01-ISI-W02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Regardez le château de Toto.
+C2-S01-ISI-07,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et le fort, là-bas ?"
+C2-S01-ISI-07.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et le fort, là-bas ?"
+C2-S01-LOI-04,Umbriel,"friendly, sporty and clear, an outdoor voice",C'est le Fort National. Marée basse : on marche. Marée haute : c'est une île !
+C2-S01-LOI-04.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",C'est le Fort National. Marée basse : on marche. Marée haute : c'est une île !
+C2-S01-LOI-04.simple,Umbriel,"simpler and slower, patiently rephrasing for a beginner; friendly, sporty and clear, an outdoor voice",La mer est basse : on marche. La mer est haute : c'est une île.
+C2-S01-LOI-04.simple.slow,Umbriel,"simpler and slower, patiently rephrasing for a beginner; friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La mer est basse : on marche. La mer est haute : c'est une île.
+C2-S01-LOI-05,Umbriel,"friendly, sporty and clear, an outdoor voice",Regardez le tableau : marée haute à vingt heures trente.
+C2-S01-LOI-05.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez le tableau : marée haute à vingt heures trente.
+C2-S01-LOI-06,Umbriel,"friendly, sporty and clear, an outdoor voice",Après dix-neuf heures : pas de fort ! C'est dangereux.
+C2-S01-LOI-06.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Après dix-neuf heures : pas de fort ! C'est dangereux.
+C2-S01-Q03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Marée haute… à quelle heure ?
+C2-S01-Q03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Marée haute… à quelle heure ?
+C2-S01-Q03-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",dix-neuf heures
+C2-S01-Q03-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt heures trente
+C2-S01-Q03-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt-deux heures trente
+C2-S01-ISI-W03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Regardez le tableau.
+C2-S01-ISI-W03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Regardez le tableau.
+C2-S01-ISI-08,Sadaltager,"savouring a new motto, slow and theatrical, delighted with himself","La mer, c'est une horloge. La mer ne ment pas."
+C2-S01-ISI-08.slow,Sadaltager,"savouring a new motto, slow and theatrical, delighted with himself; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La mer, c'est une horloge. La mer ne ment pas."
+C2-S01-TOT-05,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Inspecteur ! Venez ! Il y a un perroquet ! Il parle !
+C2-S01-TOT-05.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Venez ! Il y a un perroquet ! Il parle !
+C2-S01-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Un perroquet qui parle ? Allons-y !
+C2-S01-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un perroquet qui parle ? Allons-y !
+C2-S02-PER-01,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Bonjour ! Bonjour !
+C2-S02-PER-01.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bonjour ! Bonjour !
+C2-S02-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",C'est Surcouf ! Il répète tout !
+C2-S02-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",C'est Surcouf ! Il répète tout !
+C2-S02-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Bonjour, Surcouf."
+C2-S02-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour, Surcouf."
+C2-S02-PER-02,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped","Bonjour, Surcouf ! Bonjour, Surcouf !"
+C2-S02-PER-02.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour, Surcouf ! Bonjour, Surcouf !"
+C2-S02-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Ha ! C'est vrai. Il répète tout.
+C2-S02-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ha ! C'est vrai. Il répète tout.
+C2-S02-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Bonjour, monsieur ! Je suis Madame de Kerbriand. C'est ma villa."
+C2-S02-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour, monsieur ! Je suis Madame de Kerbriand. C'est ma villa."
+C2-S02-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Isidore Ménard. Inspecteur. En vacances.
+C2-S02-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Isidore Ménard. Inspecteur. En vacances.
+C2-S02-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Et voici Gaspard, mon neveu."
+C2-S02-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et voici Gaspard, mon neveu."
+C2-S02-GAS-01,Achird,"light, drawling and charming, a bit lazy and spoilt","Bonjour. Zut, il fait chaud !"
+C2-S02-GAS-01.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour. Zut, il fait chaud !"
+C2-S02-PER-03,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Zut ! Zut !
+C2-S02-PER-03.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Zut ! Zut !
+C2-S02-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Et voici Maïwenn. Elle travaille ici. Trente ans !
+C2-S02-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et voici Maïwenn. Elle travaille ici. Trente ans !
+C2-S02-MAI-01,Sulafat,"warm, kind and plain-spoken","Bonjour, monsieur. Une galette ? Une crêpe ?"
+C2-S02-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour, monsieur. Une galette ? Une crêpe ?"
+C2-S02-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Une galette, c'est salé. Une crêpe, c'est sucré. C'est ça ?"
+C2-S02-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une galette, c'est salé. Une crêpe, c'est sucré. C'est ça ?"
+C2-S02-MAI-02,Sulafat,"warm, kind and plain-spoken",Oui ! C'est ça.
+C2-S02-MAI-02.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oui ! C'est ça.
+C2-S02-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Une crêpe, c'est… ?"
+C2-S02-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une crêpe, c'est… ?"
+C2-S02-Q01-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",sucré
+C2-S02-Q01-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",salé
+C2-S02-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Non… Écoutez : une crêpe, c'est sucré."
+C2-S02-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non… Écoutez : une crêpe, c'est sucré."
+C2-S02-PER-04,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Galette ! Galette !
+C2-S02-PER-04.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Galette ! Galette !
+C2-S02-BRU-01,Algieba,"smooth, bright and oily, a charming salesman","Et moi, je suis Monsieur Brunel. De Paris. Parfait, parfait !"
+C2-S02-BRU-01.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et moi, je suis Monsieur Brunel. De Paris. Parfait, parfait !"
+C2-S02-ISI-05,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Votre chapeau, monsieur ? Sur la table ?"
+C2-S02-ISI-05.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Votre chapeau, monsieur ? Sur la table ?"
+C2-S02-BRU-02,Algieba,"smooth, bright and oily, a charming salesman","Oui, oui. Parfait !"
+C2-S02-BRU-02.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oui, oui. Parfait !"
+C2-S02-BRU-03,Algieba,"smooth, bright and oily, a charming salesman","Madame, j'achète la villa. Pour un hôtel. Un grand hôtel !"
+C2-S02-BRU-03.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Madame, j'achète la villa. Pour un hôtel. Un grand hôtel !"
+C2-S02-KER-04,Vindemiatrix,"firm and loud, banging her cane",Non ! Non et non !
+C2-S02-KER-04.slow,Vindemiatrix,"firm and loud, banging her cane; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non ! Non et non !
+C2-S02-GAS-02,Achird,"light, drawling and charming, a bit lazy and spoilt","Un jour, la villa est à moi. Et moi, je vends la villa à Monsieur Brunel !"
+C2-S02-GAS-02.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un jour, la villa est à moi. Et moi, je vends la villa à Monsieur Brunel !"
+C2-S02-GAS-02.simple,Achird,"simpler and slower, patiently rephrasing for a beginner; light, drawling and charming, a bit lazy and spoilt","Un jour : la villa, c'est pour moi. Et moi… je vends. À Monsieur Brunel !"
+C2-S02-GAS-02.simple.slow,Achird,"simpler and slower, patiently rephrasing for a beginner; light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un jour : la villa, c'est pour moi. Et moi… je vends. À Monsieur Brunel !"
+C2-S02-BRU-04,Algieba,"smooth, bright and oily, a charming salesman",Parfait !
+C2-S02-BRU-04.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Parfait !
+C2-S02-KER-05,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Ah oui ? Écoute bien, Gaspard."
+C2-S02-KER-05.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ah oui ? Écoute bien, Gaspard."
+C2-S02-KER-06,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Demain, à neuf heures, je vais chez le notaire."
+C2-S02-KER-06.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Demain, à neuf heures, je vais chez le notaire."
+C2-S02-KER-06.simple,Vindemiatrix,"simpler and slower, patiently rephrasing for a beginner; bossy, crisp and lively, an energetic old lady who is used to being obeyed",Demain. Neuf heures. Le notaire.
+C2-S02-KER-06.simple.slow,Vindemiatrix,"simpler and slower, patiently rephrasing for a beginner; bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Demain. Neuf heures. Le notaire.
+C2-S02-KER-07,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Je signe. Et la villa est pour Maïwenn !
+C2-S02-KER-07.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je signe. Et la villa est pour Maïwenn !
+C2-S02-MAI-03,Sulafat,"stunned, overwhelmed, almost in tears of surprise",Pour moi ?!
+C2-S02-MAI-03.slow,Sulafat,"stunned, overwhelmed, almost in tears of surprise; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pour moi ?!
+C2-S02-GAS-03,Achird,"shocked and furious, a spoilt man losing his inheritance",Quoi ?! Zut alors !
+C2-S02-GAS-03.slow,Achird,"shocked and furious, a spoilt man losing his inheritance; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Quoi ?! Zut alors !
+C2-S02-BRU-05,Algieba,"a short, cold, thoughtful hum; the charm drops for a second",Hmm…
+C2-S02-BRU-05.slow,Algieba,"a short, cold, thoughtful hum; the charm drops for a second; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm…
+C2-S02-Q02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le notaire… c'est à quelle heure ?
+C2-S02-Q02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le notaire… c'est à quelle heure ?
+C2-S02-Q02-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",neuf heures
+C2-S02-Q02-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",dix-neuf heures
+C2-S02-Q02-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt heures trente
+C2-S02-ISI-W02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Non… Écoutez : demain, à neuf heures."
+C2-S02-ISI-W02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non… Écoutez : demain, à neuf heures."
+C2-S02-KER-08,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Et ce soir, je vais au fort. Comme tous les soirs. Je regarde le soleil."
+C2-S02-KER-08.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et ce soir, je vais au fort. Comme tous les soirs. Je regarde le soleil."
+C2-S02-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Regardez ! Le tableau ! Marée haute… vingt heures… trente !
+C2-S02-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez ! Le tableau ! Marée haute… vingt heures… trente !
+C2-S02-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Bravo, Toto ! Tu lis très bien."
+C2-S02-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bravo, Toto ! Tu lis très bien."
+C2-S02-LOOK,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez bien !
+C2-S02-LOOK.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez bien !
+C2-S02-BRU-06,Algieba,"smooth, bright and oily, a charming salesman","Bon. Je pars. À l'hôtel. Au revoir… parfait, parfait."
+C2-S02-BRU-06.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bon. Je pars. À l'hôtel. Au revoir… parfait, parfait."
+C2-S02-GAS-04,Achird,"light, drawling and charming, a bit lazy and spoilt","Moi, je vais nager. Il fait trop chaud !"
+C2-S02-GAS-04.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi, je vais nager. Il fait trop chaud !"
+C2-S02-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Et moi, je reste ici. Avec Surcouf !"
+C2-S02-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et moi, je reste ici. Avec Surcouf !"
+C2-S02-PER-05,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Avec Surcouf ! Avec Surcouf !
+C2-S02-PER-05.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Avec Surcouf ! Avec Surcouf !
+C2-S03-ISI-01,Sadaltager,"blissful, mouth half full, completely relaxed on holiday","Dix-neuf heures. Une galette, la mer, le soleil… les vacances !"
+C2-S03-ISI-01.slow,Sadaltager,"blissful, mouth half full, completely relaxed on holiday; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Dix-neuf heures. Une galette, la mer, le soleil… les vacances !"
+C2-S03-GAS-01,Achird,"light, drawling and charming, a bit lazy and spoilt","Bonsoir, inspecteur ! Je nage ! L'eau est bonne !"
+C2-S03-GAS-01.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonsoir, inspecteur ! Je nage ! L'eau est bonne !"
+C2-S03-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Bonsoir, Gaspard ! Oh là là… vous êtes rouge !"
+C2-S03-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonsoir, Gaspard ! Oh là là… vous êtes rouge !"
+C2-S03-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Bonsoir ! Je vais au fort. Comme tous les soirs !
+C2-S03-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bonsoir ! Je vais au fort. Comme tous les soirs !
+C2-S03-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Au fort ? Maintenant ?
+C2-S03-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Au fort ? Maintenant ?
+C2-S03-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Pas de problème, inspecteur ! J'ai le temps !"
+C2-S03-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Pas de problème, inspecteur ! J'ai le temps !"
+C2-S03-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Madame va où ?
+C2-S03-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame va où ?
+C2-S03-Q01-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",au fort
+C2-S03-Q01-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",à l'hôtel
+C2-S03-Q01-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",chez le notaire
+C2-S03-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Écoutez :  Je vais au fort.
+C2-S03-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Écoutez :  Je vais au fort.
+C2-S03-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Hmm… La mer monte, non ?"
+C2-S03-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Hmm… La mer monte, non ?"
+C2-S03-ISI-05,Sadaltager,"dismissive and lazy, chewing, on holiday",Bah ! Je suis en vacances.
+C2-S03-ISI-05.slow,Sadaltager,"dismissive and lazy, chewing, on holiday; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bah ! Je suis en vacances.
+C2-S04-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le lendemain. Neuf heures et demie. La plage est calme…
+C2-S04-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le lendemain. Neuf heures et demie. La plage est calme…
+C2-S04-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Inspecteur ! Regardez ! Le bateau !
+C2-S04-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Regardez ! Le bateau !
+C2-S04-KER-01,Vindemiatrix,"soaked, shivering and furious, an outraged old lady",Toute la nuit ! Toute la nuit au fort !
+C2-S04-KER-01.slow,Vindemiatrix,"soaked, shivering and furious, an outraged old lady; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Toute la nuit ! Toute la nuit au fort !
+C2-S04-LOI-01,Umbriel,"friendly, sporty and clear, an outdoor voice",Madame ! Ça va ?
+C2-S04-LOI-01.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame ! Ça va ?
+C2-S04-KER-02,Vindemiatrix,furious and shivering,"Non, ça ne va pas ! J'ai froid ! J'ai faim !"
+C2-S04-KER-02.slow,Vindemiatrix,"furious and shivering; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non, ça ne va pas ! J'ai froid ! J'ai faim !"
+C2-S04-KER-03,Vindemiatrix,furious and desperate,Et le notaire ! Neuf heures ! Il est neuf heures et demie !
+C2-S04-KER-03.slow,Vindemiatrix,"furious and desperate; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et le notaire ! Neuf heures ! Il est neuf heures et demie !
+C2-S04-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le notaire, c'est à quelle heure ?"
+C2-S04-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le notaire, c'est à quelle heure ?"
+C2-S04-Q01-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",neuf heures
+C2-S04-Q01-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",neuf heures et demie
+C2-S04-Q01-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",dix heures
+C2-S04-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Madame dit :  Neuf heures !
+C2-S04-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Madame dit :  Neuf heures !
+C2-S04-LEB-01,Orus,out of breath and very important,<breath> Brigadier Le Bihan. Gendarmerie. Un problème ?
+C2-S04-LEB-01.slow,Orus,"out of breath and very important; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",<breath> Brigadier Le Bihan. Gendarmerie. Un problème ?
+C2-S04-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Le tableau de la villa dit : marée haute à vingt-deux heures trente !
+C2-S04-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le tableau de la villa dit : marée haute à vingt-deux heures trente !
+C2-S04-LOI-02,Umbriel,"friendly, sporty and clear, an outdoor voice",Hein ?
+C2-S04-LOI-02.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hein ?
+C2-S04-LEB-02,Orus,"proud and smug, delivering a verdict",Un accident. Simple. Très simple.
+C2-S04-LEB-02.slow,Orus,"proud and smug, delivering a verdict; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un accident. Simple. Très simple.
+C2-S04-ISI-02,Sadaltager,"comically offended, indignant",Hé ! C'est ma phrase !
+C2-S04-ISI-02.slow,Sadaltager,"comically offended, indignant; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hé ! C'est ma phrase !
+C2-S04-KER-05,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Un accident ? Non ! Ce n'est pas un accident !
+C2-S04-KER-05.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un accident ? Non ! Ce n'est pas un accident !
+C2-S04-LEB-03,Orus,"pompous, booming and self-important",Alors… c'est le neveu ! Gaspard ! Il veut la villa !
+C2-S04-LEB-03.slow,Orus,"pompous, booming and self-important; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Alors… c'est le neveu ! Gaspard ! Il veut la villa !
+C2-S04-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Inspecteur ! Une enquête ! S'il vous plaît !
+C2-S04-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Une enquête ! S'il vous plaît !
+C2-S04-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Une enquête ? Mais… je suis en vacances !
+C2-S04-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Une enquête ? Mais… je suis en vacances !
+C2-S04-TOT-03,Leda,"pleading, begging like a little boy","S'il vous plaît, s'il vous plaît !"
+C2-S04-TOT-03.slow,Leda,"pleading, begging like a little boy; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","S'il vous plaît, s'il vous plaît !"
+C2-S04-ISI-04,Sadaltager,"sighing, then secretly delighted",<sigh> Bon. D'accord. À la villa !
+C2-S04-ISI-04.slow,Sadaltager,"sighing, then secretly delighted; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",<sigh> Bon. D'accord. À la villa !
+C2-S05-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Bon. Le tableau.
+C2-S05-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bon. Le tableau.
+C2-S05-LOOK,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez bien !
+C2-S05-LOOK.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez bien !
+C2-S05-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Voilà ! Marée haute : vingt-deux heures trente ! C'est écrit !
+C2-S05-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Voilà ! Marée haute : vingt-deux heures trente ! C'est écrit !
+C2-S05-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le tableau dit… ?
+C2-S05-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le tableau dit… ?
+C2-S05-Q01-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt heures trente
+C2-S05-Q01-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt-deux heures trente
+C2-S05-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Regardez le tableau.
+C2-S05-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Regardez le tableau.
+C2-S05-ISI-02,Sadaltager,"quiet, thoughtful, suspicious",Hmm. Vingt-deux heures trente.
+C2-S05-ISI-02.slow,Sadaltager,"quiet, thoughtful, suspicious; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm. Vingt-deux heures trente.
+C2-S05-PER-01,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Chut ! Parfait ! Chut !
+C2-S05-PER-01.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Chut ! Parfait ! Chut !
+C2-S05-MAI-01,Sulafat,"warm, kind and plain-spoken",Oh ! Surcouf dit une nouvelle phrase !
+C2-S05-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh ! Surcouf dit une nouvelle phrase !
+C2-S05-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Ha ha ! Chut, Surcouf !"
+C2-S05-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ha ha ! Chut, Surcouf !"
+C2-S05-LEB-01,Orus,"accusing loudly, pointing",Gaspard ! C'est toi ! Tu veux la villa !
+C2-S05-LEB-01.slow,Orus,"accusing loudly, pointing; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Gaspard ! C'est toi ! Tu veux la villa !
+C2-S05-GAS-01,Achird,panicked and whiny,"Zut, zut, zut ! Ce n'est pas moi !"
+C2-S05-GAS-01.slow,Achird,"panicked and whiny; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Zut, zut, zut ! Ce n'est pas moi !"
+C2-S05-BRU-01,Algieba,"smooth, bright and oily, a charming salesman","Bonjour, bonjour ! Oh… un problème ?"
+C2-S05-BRU-01.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour, bonjour ! Oh… un problème ?"
+C2-S05-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Stop ! Tout le monde reste ici.
+C2-S05-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Stop ! Tout le monde reste ici.
+C2-S05-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Mais d'abord… le fort. À marée basse.
+C2-S05-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mais d'abord… le fort. À marée basse.
+C2-S06-LOI-01,Umbriel,"friendly, sporty and clear, an outdoor voice",Marée basse. On marche. Allez !
+C2-S06-LOI-01.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Marée basse. On marche. Allez !
+C2-S06-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Le sable est mouillé !
+C2-S06-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le sable est mouillé !
+C2-S06-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Voilà le fort. Et Madame est ici… toute la nuit.
+C2-S06-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Voilà le fort. Et Madame est ici… toute la nuit.
+C2-S06-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Oh ! Le châle de Madame !
+C2-S06-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh ! Le châle de Madame !
+C2-S06-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Loïc, une question. Hier soir, la mer monte. À quelle heure le chemin est sous l'eau ?"
+C2-S06-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Loïc, une question. Hier soir, la mer monte. À quelle heure le chemin est sous l'eau ?"
+C2-S06-ISI-02.simple,Sadaltager,"simpler and slower, patiently rephrasing for a beginner; warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hier soir… le chemin… sous l'eau… à quelle heure ?
+C2-S06-ISI-02.simple.slow,Sadaltager,"simpler and slower, patiently rephrasing for a beginner; warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hier soir… le chemin… sous l'eau… à quelle heure ?
+C2-S06-LOI-02,Umbriel,"friendly, sporty and clear, an outdoor voice","À vingt heures. Et à vingt heures trente, c'est la marée haute."
+C2-S06-LOI-02.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À vingt heures. Et à vingt heures trente, c'est la marée haute."
+C2-S06-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Et à vingt-deux heures trente ?
+C2-S06-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et à vingt-deux heures trente ?
+C2-S06-LOI-03,Umbriel,laughing at the idea,À vingt-deux heures trente ? Ha ! La mer descend !
+C2-S06-LOI-03.slow,Umbriel,"laughing at the idea; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",À vingt-deux heures trente ? Ha ! La mer descend !
+C2-S06-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","À vingt-deux heures trente, la mer… ?"
+C2-S06-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À vingt-deux heures trente, la mer… ?"
+C2-S06-Q01-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",monte
+C2-S06-Q01-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",descend
+C2-S06-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Écoutez Loïc :  La mer descend !
+C2-S06-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non… Écoutez Loïc :  La mer descend !
+C2-S06-ISI-04,Sadaltager,"quiet, wise and a little melancholy",La mer ne ment pas. Les gens… parfois.
+C2-S06-ISI-04.slow,Sadaltager,"quiet, wise and a little melancholy; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La mer ne ment pas. Les gens… parfois.
+C2-S06-LOI-04,Umbriel,"urgent, shouting across the sand","Inspecteur, vite ! La mer monte !"
+C2-S06-LOI-04.slow,Umbriel,"urgent, shouting across the sand; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Inspecteur, vite ! La mer monte !"
+C2-S06-ISI-05.m,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","À la villa ! À vous, maintenant. Vous êtes prêt ?"
+C2-S06-ISI-05.m.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À la villa ! À vous, maintenant. Vous êtes prêt ?"
+C2-S06-ISI-05.f,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","À la villa ! À vous, maintenant. Vous êtes prête ?"
+C2-S06-ISI-05.f.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À la villa ! À vous, maintenant. Vous êtes prête ?"
+C2-HUB-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",On rejoue la soirée ! Posez des questions. Regardez les objets. Et le carnet… pensez !
+C2-HUB-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",On rejoue la soirée ! Posez des questions. Regardez les objets. Et le carnet… pensez !
+C2-HUB-ISI-OU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Hier, à dix-sept heures trente, vous êtes où ?"
+C2-HUB-ISI-OU.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Hier, à dix-sept heures trente, vous êtes où ?"
+C2-HUB-ISI-QUOI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Qu'est-ce que vous faites ?
+C2-HUB-ISI-QUOI.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Qu'est-ce que vous faites ?
+C2-HUB-ISI-QUI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Vous voyez qui ?
+C2-HUB-ISI-QUI.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Vous voyez qui ?
+C2-HUB-KER-OU,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Dans le jardin. Je lis.
+C2-HUB-KER-OU.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Dans le jardin. Je lis.
+C2-HUB-KER-QUOI,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Je lis. À dix-neuf heures, je regarde le tableau : vingt-deux heures trente. Et je vais au fort."
+C2-HUB-KER-QUOI.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je lis. À dix-neuf heures, je regarde le tableau : vingt-deux heures trente. Et je vais au fort."
+C2-HUB-KER-QUI,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Personne. Je lis mon livre !
+C2-HUB-KER-QUI.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Personne. Je lis mon livre !
+C2-HUB-GAS-OU,Achird,"light, drawling and charming, a bit lazy and spoilt",Dans la mer ! Je nage.
+C2-HUB-GAS-OU.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Dans la mer ! Je nage.
+C2-HUB-GAS-QUOI,Achird,"light, drawling and charming, a bit lazy and spoilt",Je nage. Deux heures ! Regardez : je suis rouge !
+C2-HUB-GAS-QUOI.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je nage. Deux heures ! Regardez : je suis rouge !
+C2-HUB-GAS-QUI,Achird,"light, drawling and charming, a bit lazy and spoilt","Loïc. Il est là, sur la plage."
+C2-HUB-GAS-QUI.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Loïc. Il est là, sur la plage."
+C2-HUB-BRU-OU,Algieba,"smooth, bright and oily, a charming salesman",À l'hôtel. Dans ma chambre.
+C2-HUB-BRU-OU.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",À l'hôtel. Dans ma chambre.
+C2-HUB-BRU-QUOI,Algieba,"smooth, bright and oily, a charming salesman",Je travaille. Je téléphone à Paris.
+C2-HUB-BRU-QUOI.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je travaille. Je téléphone à Paris.
+C2-HUB-BRU-QUI,Algieba,"smooth, bright and oily, a charming salesman",Personne. Je suis seul.
+C2-HUB-BRU-QUI.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Personne. Je suis seul.
+C2-HUB-MAI-OU,Sulafat,"warm, kind and plain-spoken",Dans la cuisine. Je fais les crêpes.
+C2-HUB-MAI-OU.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Dans la cuisine. Je fais les crêpes.
+C2-HUB-MAI-QUOI,Sulafat,"warm, kind and plain-spoken",Je fais les crêpes. Pour ce soir.
+C2-HUB-MAI-QUOI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je fais les crêpes. Pour ce soir.
+C2-HUB-MAI-QUI,Sulafat,"warm, kind and plain-spoken","Personne. Mais Surcouf parle, parle, parle…"
+C2-HUB-MAI-QUI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Personne. Mais Surcouf parle, parle, parle…"
+C2-HUB-LOI-OU,Umbriel,"friendly, sporty and clear, an outdoor voice",Sur la plage. Je travaille.
+C2-HUB-LOI-OU.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Sur la plage. Je travaille.
+C2-HUB-LOI-QUOI,Umbriel,"friendly, sporty and clear, an outdoor voice",Je regarde la mer. Et Gaspard nage. De dix-sept heures à dix-neuf heures.
+C2-HUB-LOI-QUOI.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je regarde la mer. Et Gaspard nage. De dix-sept heures à dix-neuf heures.
+C2-HUB-LOI-QUI,Umbriel,"friendly, sporty and clear, an outdoor voice",Gaspard. Dans l'eau. Deux heures ! Il est fou.
+C2-HUB-LOI-QUI.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Gaspard. Dans l'eau. Deux heures ! Il est fou.
+C2-HUB-TOT-OU,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Ici ! Avec Surcouf !
+C2-HUB-TOT-OU.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ici ! Avec Surcouf !
+C2-HUB-TOT-QUOI,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Je parle avec Surcouf. Il répète tout !
+C2-HUB-TOT-QUOI.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je parle avec Surcouf. Il répète tout !
+C2-HUB-TOT-QUI,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Le monsieur de Paris ! Il revient. Il prend son chapeau.
+C2-HUB-TOT-QUI.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le monsieur de Paris ! Il revient. Il prend son chapeau.
+C2-HUB-PER-OU,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Galette ! Galette !
+C2-HUB-PER-OU.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Galette ! Galette !
+C2-HUB-PER-QUOI,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Bonjour ! Zut ! Bonjour !
+C2-HUB-PER-QUOI.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bonjour ! Zut ! Bonjour !
+C2-HUB-PER-QUI,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Chut ! Parfait ! Chut !
+C2-HUB-PER-QUI.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Chut ! Parfait ! Chut !
+C2-OBJ-TABLEAU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le tableau de la villa. Marée haute : vingt-deux heures trente.
+C2-OBJ-TABLEAU.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le tableau de la villa. Marée haute : vingt-deux heures trente.
+C2-OBJ-JOURNAL,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le journal d'hier. Les marées : haute mer à vingt heures trente.
+C2-OBJ-JOURNAL.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le journal d'hier. Les marées : haute mer à vingt heures trente.
+C2-OBJ-CHAPEAU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le chapeau de Monsieur Brunel. Hier, à dix-sept heures, il est sur la table."
+C2-OBJ-CHAPEAU.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le chapeau de Monsieur Brunel. Hier, à dix-sept heures, il est sur la table."
+C2-OBJ-CHALE,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le châle de Madame. Il est mouillé. Pauvre Madame !
+C2-OBJ-CHALE.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le châle de Madame. Il est mouillé. Pauvre Madame !
+C2-OBJ-HORLOGE,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",L'horloge de la villa. Elle marche bien. Il est dix-sept heures.
+C2-OBJ-HORLOGE.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",L'horloge de la villa. Elle marche bien. Il est dix-sept heures.
+C2-SHOW-TAB-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Vingt-deux heures trente ! C'est écrit !
+C2-SHOW-TAB-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Vingt-deux heures trente ! C'est écrit !
+C2-SHOW-TAB-TOT,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Mais non ! Hier, à dix-sept heures, c'est vingt heures trente ! Je lis bien, moi !"
+C2-SHOW-TAB-TOT.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mais non ! Hier, à dix-sept heures, c'est vingt heures trente ! Je lis bien, moi !"
+C2-SHOW-TAB-MAI,Sulafat,"warm, kind and plain-spoken",Le tableau ? Je ne regarde pas le tableau. Je fais les crêpes.
+C2-SHOW-TAB-MAI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le tableau ? Je ne regarde pas le tableau. Je fais les crêpes.
+C2-SHOW-TAB-GAS,Achird,"light, drawling and charming, a bit lazy and spoilt",Zut ! Ce n'est pas moi !
+C2-SHOW-TAB-GAS.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Zut ! Ce n'est pas moi !
+C2-SHOW-TAB-BRU,Algieba,"smooth, bright and oily, a charming salesman","Le tableau ? Je ne sais pas. Je suis de Paris, moi."
+C2-SHOW-TAB-BRU.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le tableau ? Je ne sais pas. Je suis de Paris, moi."
+C2-SHOW-TAB-LOI,Umbriel,"friendly, sporty and clear, an outdoor voice","Vingt-deux heures trente ? Non ! Hier, c'est vingt heures trente !"
+C2-SHOW-TAB-LOI.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Vingt-deux heures trente ? Non ! Hier, c'est vingt heures trente !"
+C2-SHOW-JOU-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Vingt heures trente ? Mais… le tableau dit vingt-deux heures trente !
+C2-SHOW-JOU-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Vingt heures trente ? Mais… le tableau dit vingt-deux heures trente !
+C2-SHOW-JOU-LOI,Umbriel,"friendly, sporty and clear, an outdoor voice",Oui. Vingt heures trente. Le journal ne ment pas.
+C2-SHOW-JOU-LOI.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oui. Vingt heures trente. Le journal ne ment pas.
+C2-SHOW-CHA-BRU,Algieba,"nervous, stammering, the charm cracking",Mon chapeau ? Euh… oui. Je reviens. Une minute. Pour mon chapeau. C'est tout !
+C2-SHOW-CHA-BRU.slow,Algieba,"nervous, stammering, the charm cracking; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mon chapeau ? Euh… oui. Je reviens. Une minute. Pour mon chapeau. C'est tout !
+C2-SHOW-CHA-TOT,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Le monsieur prend son chapeau. Il dit :  Toto, ta maman est dehors !  Mais non. Maman n'est pas là !"
+C2-SHOW-CHA-TOT.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le monsieur prend son chapeau. Il dit :  Toto, ta maman est dehors !  Mais non. Maman n'est pas là !"
+C2-SHOW-CHA-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Un chapeau ? Moi, je suis dans le jardin."
+C2-SHOW-CHA-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un chapeau ? Moi, je suis dans le jardin."
+C2-SHOW-PAR-MAI,Sulafat,"warm, kind and plain-spoken","Parfait  ? Hier matin, Surcouf ne dit pas  parfait . C'est nouveau !"
+C2-SHOW-PAR-MAI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Parfait  ? Hier matin, Surcouf ne dit pas  parfait . C'est nouveau !"
+C2-SHOW-PAR-BRU,Algieba,"laughing a little too loudly, nervous","Un perroquet ? Pff. Un perroquet, ça répète n'importe quoi."
+C2-SHOW-PAR-BRU.slow,Algieba,"laughing a little too loudly, nervous; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un perroquet ? Pff. Un perroquet, ça répète n'importe quoi."
+C2-SHOW-PAR-PER,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Parfait ! Parfait ! Chut !
+C2-SHOW-PAR-PER.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Parfait ! Parfait ! Chut !
+C2-SHOW-DEFAULT,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hmm ? Je ne sais pas.
+C2-SHOW-DEFAULT.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-REU-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Mesdames, messieurs… Regardez bien."
+C2-REU-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mesdames, messieurs… Regardez bien."
+C2-REU-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Qui change le tableau ?
+C2-REU-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Qui change le tableau ?
+C2-REU-Q02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Et pour Madame… le tableau dit quelle heure ?
+C2-REU-Q02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et pour Madame… le tableau dit quelle heure ?
+C2-REU-ISI-W,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hmm… non. Regardez le carnet.
+C2-REU-ISI-W.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… non. Regardez le carnet.
+C2-REU-Q02-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt heures trente
+C2-REU-Q02-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",vingt-deux heures trente
+C2-REU-Q02-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",neuf heures
+C2-S10-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le journal dit : vingt heures trente. Le tableau dit : vingt-deux heures trente.
+C2-S10-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le journal dit : vingt heures trente. Le tableau dit : vingt-deux heures trente.
+C2-S10-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",La mer ne ment pas. Quelqu'un change le tableau.
+C2-S10-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La mer ne ment pas. Quelqu'un change le tableau.
+C2-S10-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","À dix-sept heures, Toto lit : vingt heures trente. À dix-neuf heures, Madame lit : vingt-deux heures trente."
+C2-S10-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À dix-sept heures, Toto lit : vingt heures trente. À dix-neuf heures, Madame lit : vingt-deux heures trente."
+C2-S10-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Gaspard ? Non. Il nage. Deux heures. Loïc regarde.
+C2-S10-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Gaspard ? Non. Il nage. Deux heures. Loïc regarde.
+C2-S10-GAS-01,Achird,"light, drawling and charming, a bit lazy and spoilt","Merci, inspecteur ! Zut… merci !"
+C2-S10-GAS-01.slow,Achird,"light, drawling and charming, a bit lazy and spoilt; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Merci, inspecteur ! Zut… merci !"
+C2-S10-ISI-05,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Maïwenn ? Non. Elle fait les crêpes. Et la villa est pour elle !
+C2-S10-ISI-05.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Maïwenn ? Non. Elle fait les crêpes. Et la villa est pour elle !
+C2-S10-MAI-01,Sulafat,"warm, kind and plain-spoken","Merci, monsieur."
+C2-S10-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Merci, monsieur."
+C2-S10-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Monsieur Brunel dit :  Je suis à l'hôtel.  Mais il revient. Pour son chapeau.
+C2-S10-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Brunel dit :  Je suis à l'hôtel.  Mais il revient. Pour son chapeau.
+C2-S10-ISI-07,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Il dit :  Toto, ta maman est dehors !  Toto sort. Et Monsieur Brunel est seul… avec le tableau."
+C2-S10-ISI-07.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il dit :  Toto, ta maman est dehors !  Toto sort. Et Monsieur Brunel est seul… avec le tableau."
+C2-S10-BRU-01,Algieba,"protesting loudly, panicking",Non ! Ce n'est pas moi !
+C2-S10-BRU-01.slow,Algieba,"protesting loudly, panicking; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non ! Ce n'est pas moi !
+C2-S10-PER-01,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Chut ! Parfait ! Chut ! Parfait !
+C2-S10-PER-01.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Chut ! Parfait ! Chut ! Parfait !
+C2-S10-ISI-08,Sadaltager,"triumphant, savouring every word",Surcouf répète tout. Simple. Très simple.
+C2-S10-ISI-08.slow,Sadaltager,"triumphant, savouring every word; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Surcouf répète tout. Simple. Très simple.
+C2-S10-BRU-02,Algieba,"cold, hard, defeated and bitter; the salesman's charm is completely gone",Parfait… Non. Pas parfait.
+C2-S10-BRU-02.slow,Algieba,"cold, hard, defeated and bitter; the salesman's charm is completely gone; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Parfait… Non. Pas parfait.
+C2-S10-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Brunel ! Pour votre hôtel ! Ah, non, non et non !"
+C2-S10-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Brunel ! Pour votre hôtel ! Ah, non, non et non !"
+C2-S10-LEB-01,Orus,"pompous, booming and self-important",Monsieur Brunel… à la gendarmerie !
+C2-S10-LEB-01.slow,Orus,"pompous, booming and self-important; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Brunel… à la gendarmerie !
+C2-S10-ISI-09,Sadaltager,innocent and teasing,"Un accident, brigadier ?"
+C2-S10-ISI-09.slow,Sadaltager,"innocent and teasing; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un accident, brigadier ?"
+C2-S10-LEB-02,Orus,"embarrassed, mumbling",Euh… non. Pas un accident.
+C2-S10-LEB-02.slow,Orus,"embarrassed, mumbling; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Euh… non. Pas un accident.
+C2-S11-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Inspecteur, merci ! Et demain, à neuf heures… le notaire !"
+C2-S11-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Inspecteur, merci ! Et demain, à neuf heures… le notaire !"
+C2-S11-MAI-01,Sulafat,"warm, kind and plain-spoken","Une galette, inspecteur ? Une crêpe ?"
+C2-S11-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une galette, inspecteur ? Une crêpe ?"
+C2-S11-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Oh oui ! Une galette… et une crêpe !
+C2-S11-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh oui ! Une galette… et une crêpe !
+C2-S11-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Et moi ! Une crêpe au chocolat !
+C2-S11-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et moi ! Une crêpe au chocolat !
+C2-S11-ISI-02,Sadaltager,"blissful, a long happy sigh","<sigh> Ah… les vacances, enfin !"
+C2-S11-ISI-02.slow,Sadaltager,"blissful, a long happy sigh; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","<sigh> Ah… les vacances, enfin !"
+C2-S11-ISI-03,Sadaltager,"surprised, looking up at the sky",Oh ? Il pleut ?
+C2-S11-ISI-03.slow,Sadaltager,"surprised, looking up at the sky; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh ? Il pleut ?
+C2-S11-ISI-04,Sadaltager,"a long theatrical sigh of fond exasperation, deeply satisfied","Il pleut. <short pause> Toujours. <sigh> Ah, la Bretagne !"
+C2-S11-ISI-04.slow,Sadaltager,"a long theatrical sigh of fond exasperation, deeply satisfied; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il pleut. <short pause> Toujours. <sigh> Ah, la Bretagne !"
+UI-BRAVO-1,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Bravo !
+UI-BRAVO-1.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bravo !
+UI-BRAVO-2,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Très bien !
+UI-BRAVO-2.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Très bien !
+UI-BRAVO-3,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Exact !
+UI-BRAVO-3.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Exact !
+UI-LOOK,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez bien !
+UI-LOOK.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez bien !
+UI-CLUE,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Un indice !
+UI-CLUE.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un indice !
+UI-CORRECT,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Correct ! Très bien !
+UI-CORRECT.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Correct ! Très bien !
+UI-ERR-1,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Une erreur.
+UI-ERR-1.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Une erreur.
+UI-ERR-2,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Deux erreurs.
+UI-ERR-2.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Deux erreurs.
+UI-ERR-3,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Trois erreurs.
+UI-ERR-3.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Trois erreurs.
+UI-HINT,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez bien :
+UI-HINT.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez bien :
+UI-HINT-SOUV,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez les souvenirs.
+UI-HINT-SOUV.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez les souvenirs.
+UI-REU-READY,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Bravo ! La réunion… c'est maintenant !
+UI-REU-READY.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bravo ! La réunion… c'est maintenant !
+UI-FIN,Sadaltager,triumphant and warm,Affaire résolue !
+UI-FIN.slow,Sadaltager,"triumphant and warm; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Affaire résolue !
+UI-HUB,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Qui ? Où ? Quoi ?
+UI-HUB.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Qui ? Où ? Quoi ?
+UI-LOOK-OBJ,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez les objets !
+UI-LOOK-OBJ.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez les objets !
+UI-SEARCH,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Cherchez encore !
+UI-SEARCH.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Cherchez encore !
+W-mer,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la mer
+W-plage,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la plage
+W-sable,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le sable
+W-chateau,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le château de sable
+W-fort,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le fort
+W-soleil,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le soleil
+W-parapluie,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le parapluie
+W-tableau,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le tableau
+W-perroquet,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le perroquet
+W-chapeau,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le chapeau
+W-table,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la table
+W-journal,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le journal
+W-horloge,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",l'horloge
+W-fenetre,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la fenêtre
+W-galette,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la galette
+W-crepe,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la crêpe
+W-bateau,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le bateau
+W-seau,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le seau
+W-raquette,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la raquette
+W-sifflet,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le sifflet
+W-villa,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la villa
+W-remparts,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",les remparts
+W-chale,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le châle
+TAP-ISI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Moi ? Je suis l'inspecteur Ménard !
+TAP-TOT,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Toto. Il a sept ans.
+TAP-KER,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Madame de Kerbriand. C'est sa villa.
+TAP-GAS,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Gaspard. C'est le neveu de Madame.
+TAP-BRU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Monsieur Brunel. Il est de Paris.
+TAP-MAI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Maïwenn. Elle fait les crêpes.
+TAP-LOI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Loïc. Il est maître-nageur.
+TAP-LEB,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est le brigadier Le Bihan. Il est gendarme.
+TAP-PER,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Surcouf. C'est un perroquet !
+CLUE-TABLEAU,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le tableau de la villa :  Marée haute : 22 h 30
+CLUE-JOURNAL,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le journal :  Haute mer : 20 h 30
+CLUE-CHAPEAU,Sadaltager,"reading a note from his notebook, clear and thoughtful","Le chapeau de Monsieur Brunel : hier, à dix-sept heures, sur la table."
+CLUE-PARFAIT,Sadaltager,"reading a note from his notebook, clear and thoughtful",Surcouf :  Chut ! Parfait ! Chut !
+CLUE-KER_19H,Sadaltager,"reading a note from his notebook, clear and thoughtful","Madame :  À dix-neuf heures, je regarde le tableau : vingt-deux heures trente."
+CLUE-TOT_LIT,Sadaltager,"reading a note from his notebook, clear and thoughtful","Toto :  Hier, à dix-sept heures, c'est vingt heures trente !"
+CLUE-GAS_MER,Sadaltager,"reading a note from his notebook, clear and thoughtful",Gaspard :  Dans la mer ! Je nage.
+CLUE-LOI_GAS,Sadaltager,"reading a note from his notebook, clear and thoughtful",Loïc :  Gaspard nage. De dix-sept heures à dix-neuf heures.
+CLUE-MAI_CUISINE,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn :  Dans la cuisine. Je fais les crêpes.
+CLUE-BRU_HOTEL,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Brunel :  À l'hôtel. Dans ma chambre.
+CLUE-TOT_CHAPEAU,Sadaltager,"reading a note from his notebook, clear and thoughtful",Toto :  Le monsieur de Paris revient. Il prend son chapeau.
+CLUE-BRU_REVIENT,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Brunel :  Je reviens. Une minute. Pour mon chapeau.
+CLUE-TOT_DEHORS,Sadaltager,"reading a note from his notebook, clear and thoughtful","Toto :  Le monsieur dit : Toto, ta maman est dehors !"
+DED-M1a,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le journal dit : marée haute à vingt heures trente.
+DED-M1a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt heures trente
+DED-M1a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-deux heures trente
+DED-M1a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",neuf heures
+DED-M1b,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le tableau dit : marée haute à vingt-deux heures trente.
+DED-M1b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt heures trente
+DED-M1b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-deux heures trente
+DED-M1b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",neuf heures
+DED-M1c,Sadaltager,"reading a note from his notebook, clear and thoughtful",La mer ne ment pas. Quelqu'un change le tableau.
+DED-M1c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",change
+DED-M1c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",mange
+DED-M1c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",regarde
+DED-M2a,Sadaltager,"reading a note from his notebook, clear and thoughtful","À dix-sept heures, le tableau dit vingt heures trente."
+DED-M2a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt heures trente
+DED-M2a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-deux heures trente
+DED-M2b,Sadaltager,"reading a note from his notebook, clear and thoughtful","À dix-neuf heures, le tableau dit vingt-deux heures trente."
+DED-M2b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt heures trente
+DED-M2b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-deux heures trente
+DED-M2c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le tableau change entre dix-sept heures et dix-neuf heures.
+DED-M2c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",neuf
+DED-M2c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",dix-neuf
+DED-M2c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-deux
+DED-M3a,Sadaltager,"reading a note from his notebook, clear and thoughtful",Gaspard est dans la mer.
+DED-M3a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",mer
+DED-M3a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",cuisine
+DED-M3a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chambre
+DED-M3b,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn est dans la cuisine.
+DED-M3b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",mer
+DED-M3b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",cuisine
+DED-M3b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chambre
+DED-M3c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Brunel dit :  Je suis dans ma chambre.
+DED-M3c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",mer
+DED-M3c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",cuisine
+DED-M3c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chambre
+DED-M4a,Sadaltager,"reading a note from his notebook, clear and thoughtful","Hier, le chapeau de Monsieur Brunel est sur la table."
+DED-M4a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",table
+DED-M4a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",plage
+DED-M4a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",tête
+DED-M4b,Sadaltager,"reading a note from his notebook, clear and thoughtful",Toto dit : le monsieur de Paris revient.
+DED-M4b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",revient
+DED-M4b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",nage
+DED-M4b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",dort
+DED-M4c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Je suis à l'hôtel.  Monsieur Brunel ment.
+DED-M4c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",ment
+DED-M4c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",nage
+DED-M4c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chante
+DED-M5a,Sadaltager,"reading a note from his notebook, clear and thoughtful",Surcouf répète tout.
+DED-M5a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",tout
+DED-M5a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",rien
+DED-M5b,Sadaltager,"reading a note from his notebook, clear and thoughtful","Parfait ! , c'est le mot de Monsieur Brunel."
+DED-M5b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Brunel
+DED-M5b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Gaspard
+DED-M5b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn
+DED-M5c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Toto va dehors. Monsieur Brunel est seul avec le tableau.
+DED-M5c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",seul
+DED-M5c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",triste
+DED-M5c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",dans la mer
+DED-M6a,Sadaltager,"reading a note from his notebook, clear and thoughtful","Après le notaire, la villa est pour Maïwenn."
+DED-M6a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn
+DED-M6a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Gaspard
+DED-M6a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Brunel
+DED-M6b,Sadaltager,"reading a note from his notebook, clear and thoughtful","Pas de notaire… un jour, la villa est pour Gaspard."
+DED-M6b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn
+DED-M6b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Gaspard
+DED-M6b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Toto
+DED-M6c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Et Gaspard vend la villa à Monsieur Brunel.
+DED-M6c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Brunel
+DED-M6c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Loïc
+DED-M6c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Toto
+E-j-ai-mal-a-la-tete,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai mal à la tête
+E-j-ai-mal-a-la-tete.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",j'ai mal à la tête
+E-tout-le-monde-reste-ici,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",tout le monde reste ici
+E-tout-le-monde-reste-ici.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",tout le monde reste ici
+E-qu-est-ce-qu-il-y-a,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",qu'est-ce qu'il y a
+E-qu-est-ce-qu-il-y-a.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",qu'est-ce qu'il y a
+E-je-ne-sais-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je ne sais pas
+E-je-ne-sais-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je ne sais pas
+E-je-ne-vois-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je ne vois pas
+E-je-ne-vois-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je ne vois pas
+E-dix-heures-moins-dix,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix heures moins dix
+E-dix-heures-moins-dix.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix heures moins dix
+E-dix-heures-et-demie,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix heures et demie
+E-dix-heures-et-demie.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix heures et demie
+E-onze-heures-et-demie,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",onze heures et demie
+E-onze-heures-et-demie.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",onze heures et demie
+E-il-fait-trop-chaud,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",il fait trop chaud
+E-il-fait-trop-chaud.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",il fait trop chaud
+E-comme-tous-les-soirs,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",comme tous les soirs
+E-comme-tous-les-soirs.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",comme tous les soirs
+E-ca-ne-va-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ça ne va pas
+E-ca-ne-va-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ça ne va pas
+E-je-ne-regarde-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je ne regarde pas
+E-je-ne-regarde-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je ne regarde pas
+E-qu-est-ce-que-vous-faites,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",qu'est-ce que vous faites
+E-qu-est-ce-que-vous-faites.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",qu'est-ce que vous faites
+E-je-fais-les-crepes,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je fais les crêpes
+E-je-fais-les-crepes.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je fais les crêpes
+E-neuf-heures-et-demie,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",neuf heures et demie
+E-neuf-heures-et-demie.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",neuf heures et demie
+E-oh-la-la,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",oh là là
+E-oh-la-la.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",oh là là
+E-s-il-vous-plait,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",s'il vous plaît
+E-s-il-vous-plait.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",s'il vous plaît
+E-tout-le-monde,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",tout le monde
+E-tout-le-monde.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",tout le monde
+E-ce-n-est-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ce n'est pas
+E-ce-n-est-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ce n'est pas
+E-ne-mentent-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ne mentent pas
+E-ne-mentent-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ne mentent pas
+E-a-sept-ans,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",a sept ans
+E-a-sept-ans.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",a sept ans
+E-il-est-ou,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",il est où
+E-il-est-ou.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",il est où
+E-dix-heures-quarante-cinq,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix heures quarante-cinq
+E-dix-heures-quarante-cinq.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix heures quarante-cinq
+E-dix-heures-cinquante,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix heures cinquante
+E-dix-heures-cinquante.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix heures cinquante
+E-onze-heures-quarante-cinq,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",onze heures quarante-cinq
+E-onze-heures-quarante-cinq.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",onze heures quarante-cinq
+E-onze-heures-dix,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",onze heures dix
+E-onze-heures-dix.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",onze heures dix
+E-onze-heures-vingt,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",onze heures vingt
+E-onze-heures-vingt.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",onze heures vingt
+E-midi-moins-dix,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",midi moins dix
+E-midi-moins-dix.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",midi moins dix
+E-la-la-laaa,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",la la laaa
+E-la-la-laaa.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",la la laaa
+E-la-la-la,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",la la la
+E-la-la-la.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",la la la
+E-il-fait-chaud,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",il fait chaud
+E-il-fait-chaud.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",il fait chaud
+E-il-fait-froid,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",il fait froid
+E-il-fait-froid.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",il fait froid
+E-chateau-de-sable,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",château de sable
+E-chateau-de-sable.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",château de sable
+E-la-mer-monte,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",la mer monte
+E-la-mer-monte.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",la mer monte
+E-la-mer-descend,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",la mer descend
+E-la-mer-descend.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",la mer descend
+E-a-quelle-heure,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à quelle heure
+E-a-quelle-heure.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à quelle heure
+E-pas-de-probleme,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",pas de problème
+E-pas-de-probleme.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",pas de problème
+E-j-ai-le-temps,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai le temps
+E-j-ai-le-temps.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",j'ai le temps
+E-tous-les-soirs,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",tous les soirs
+E-tous-les-soirs.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",tous les soirs
+E-ne-va-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ne va pas
+E-ne-va-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ne va pas
+E-c-est-ma-phrase,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est ma phrase
+E-c-est-ma-phrase.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est ma phrase
+E-ne-ment-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ne ment pas
+E-ne-ment-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ne ment pas
+E-ne-dit-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ne dit pas
+E-ne-dit-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ne dit pas
+E-n-est-pas-la,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",n'est pas là
+E-n-est-pas-la.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",n'est pas là
+E-pas-un-accident,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",pas un accident
+E-pas-un-accident.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",pas un accident
+E-une-nouvelle-phrase,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",une nouvelle phrase
+E-une-nouvelle-phrase.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",une nouvelle phrase
+E-crepe-au-chocolat,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",crêpe au chocolat
+E-crepe-au-chocolat.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",crêpe au chocolat
+E-vous-voyez-qui,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",vous voyez qui
+E-vous-voyez-qui.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",vous voyez qui
+E-vous-etes-ou,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",vous êtes où
+E-vous-etes-ou.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",vous êtes où
+E-fait-les-crepes,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",fait les crêpes
+E-fait-les-crepes.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",fait les crêpes
+E-il-y-a,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",il y a
+E-il-y-a.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",il y a
+E-dix-sept-heures-trente,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix-sept heures trente
+E-dix-sept-heures-trente.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix-sept heures trente
+E-dix-neuf-heures-trente,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix-neuf heures trente
+E-dix-neuf-heures-trente.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix-neuf heures trente
+E-vingt-heures-trente,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",vingt heures trente
+E-vingt-heures-trente.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",vingt heures trente
+E-vingt-deux-heures-trente,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",vingt-deux heures trente
+E-vingt-deux-heures-trente.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",vingt-deux heures trente
+E-a-dix-sept-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à dix-sept heures
+E-a-dix-sept-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à dix-sept heures
+E-a-dix-neuf-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à dix-neuf heures
+E-a-dix-neuf-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à dix-neuf heures
+E-qu-est-ce-que,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",qu'est-ce que
+E-qu-est-ce-que.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",qu'est-ce que
+E-j-ai-faim,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai faim
+E-j-ai-faim.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",j'ai faim
+E-j-ai-mal,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai mal
+E-j-ai-mal.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",j'ai mal
+E-en-voiture,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",en voiture
+E-en-voiture.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",en voiture
+E-bon-voyage,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",bon voyage
+E-bon-voyage.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",bon voyage
+E-mon-petit,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",mon petit
+E-mon-petit.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",mon petit
+E-tres-bien,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",très bien
+E-tres-bien.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",très bien
+E-regardez-bien,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",regardez bien
+E-regardez-bien.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",regardez bien
+E-et-alors,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",et alors
+E-et-alors.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",et alors
+E-c-est-tout,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est tout
+E-c-est-tout.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est tout
+E-c-est-elle,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est elle
+E-c-est-elle.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est elle
+E-n-est-pas,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",n'est pas
+E-n-est-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",n'est pas
+E-pas-de,Sadaltager,"warm, clear teacher voice; an unfinished phrase: say only these two words and stop, add nothing after them",pas de
+E-pas-de.slow,Sadaltager,"warm, clear teacher voice; an unfinished phrase: say only these two words and stop, add nothing after them; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",pas de
+E-par-terre,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",par terre
+E-par-terre.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",par terre
+E-a-vous,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à vous
+E-a-vous.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à vous
+E-a-moi,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à moi
+E-a-moi.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à moi
+E-moi-aussi,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",moi aussi
+E-moi-aussi.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",moi aussi
+E-et-vous,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",et vous
+E-et-vous.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",et vous
+E-un-moment,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",un moment
+E-un-moment.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",un moment
+E-chocolat-chaud,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",chocolat chaud
+E-chocolat-chaud.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",chocolat chaud
+E-du-sucre,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",du sucre
+E-du-sucre.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",du sucre
+E-du-chocolat,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",du chocolat
+E-du-chocolat.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",du chocolat
+E-de-l-aspirine,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",de l'aspirine
+E-de-l-aspirine.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",de l'aspirine
+E-combien-de,Sadaltager,"warm, clear teacher voice; an unfinished question: say only these two words and stop, add nothing after them",combien de
+E-combien-de.slow,Sadaltager,"warm, clear teacher voice; an unfinished question: say only these two words and stop, add nothing after them; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",combien de
+E-on-rentre,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",on rentre
+E-on-rentre.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",on rentre
+E-ou-est,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",où est
+E-ou-est.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",où est
+E-monsieur-l-inspecteur,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",monsieur l'inspecteur
+E-monsieur-l-inspecteur.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",monsieur l'inspecteur
+E-dix-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix heures
+E-dix-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix heures
+E-onze-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",onze heures
+E-onze-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",onze heures
+E-bien-sur,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",bien sûr
+E-bien-sur.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",bien sûr
+E-en-vacances,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",en vacances
+E-en-vacances.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",en vacances
+E-maree-haute,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",marée haute
+E-maree-haute.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",marée haute
+E-maree-basse,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",marée basse
+E-maree-basse.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",marée basse
+E-haute-mer,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",haute mer
+E-haute-mer.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",haute mer
+E-basse-mer,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",basse mer
+E-basse-mer.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",basse mer
+E-quelle-heure,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",quelle heure
+E-quelle-heure.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",quelle heure
+E-ce-soir,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ce soir
+E-ce-soir.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ce soir
+E-hier-soir,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",hier soir
+E-hier-soir.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",hier soir
+E-hier-matin,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",hier matin
+E-hier-matin.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",hier matin
+E-le-lendemain,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",le lendemain
+E-le-lendemain.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",le lendemain
+E-un-jour,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",un jour
+E-un-jour.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",un jour
+E-zut-alors,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",zut alors
+E-zut-alors.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",zut alors
+E-ca-va,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ça va
+E-ca-va.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ça va
+E-j-ai-froid,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai froid
+E-j-ai-froid.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",j'ai froid
+E-c-est-ca,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est ça
+E-c-est-ca.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est ça
+E-c-est-vrai,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est vrai
+E-c-est-vrai.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est vrai
+E-c-est-ecrit,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est écrit
+E-c-est-ecrit.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est écrit
+E-c-est-moi,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est moi
+E-c-est-moi.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est moi
+E-c-est-toi,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",c'est toi
+E-c-est-toi.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",c'est toi
+E-sous-l-eau,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",sous l'eau
+E-sous-l-eau.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",sous l'eau
+E-les-gens,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",les gens
+E-les-gens.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",les gens
+E-n-importe-quoi,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",n'importe quoi
+E-n-importe-quoi.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",n'importe quoi
+E-pas-parfait,Sadaltager,"saying two separate words clearly, with weight on the first: pas, then parfait",Pas… parfait.
+E-pas-parfait.slow,Sadaltager,"saying two separate words clearly, with weight on the first: pas, then parfait; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pas… parfait.
+E-au-revoir,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",au revoir
+E-au-revoir.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",au revoir
+E-ecoute-bien,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",écoute bien
+E-ecoute-bien.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",écoute bien
+E-quinze-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",quinze heures
+E-quinze-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",quinze heures
+E-quatorze-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",quatorze heures
+E-quatorze-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",quatorze heures
+E-seize-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",seize heures
+E-seize-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",seize heures
+E-dix-sept-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix-sept heures
+E-dix-sept-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix-sept heures
+E-dix-huit-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix-huit heures
+E-dix-huit-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix-huit heures
+E-dix-neuf-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",dix-neuf heures
+E-dix-neuf-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",dix-neuf heures
+E-vingt-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",vingt heures
+E-vingt-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",vingt heures
+E-neuf-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",neuf heures
+E-neuf-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",neuf heures
+E-deux-heures,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",deux heures
+E-deux-heures.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",deux heures
+E-trente-ans,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",trente ans
+E-trente-ans.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",trente ans
+E-d-accord,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",d'accord
+E-d-accord.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",d'accord
+E-allons-y,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",allons-y
+E-allons-y.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",allons-y
+TIME-15h00,Sadaltager,"telling the time clearly, warmly",Il est quinze heures.
+TIME-17h00,Sadaltager,"telling the time clearly, warmly",Il est dix-sept heures.
+TIME-19h00,Sadaltager,"telling the time clearly, warmly",Il est dix-neuf heures.
+TIME-9h30,Sadaltager,"telling the time clearly, warmly",Il est neuf heures et demie.
+TIME-10h30,Sadaltager,"telling the time clearly, warmly",Il est dix heures et demie.
+TIME-16h00,Sadaltager,"telling the time clearly, warmly",Il est seize heures.
+TIME-18h00,Sadaltager,"telling the time clearly, warmly",Il est dix-huit heures.
+TIME-19h30,Sadaltager,"telling the time clearly, warmly",Il est dix-neuf heures trente.

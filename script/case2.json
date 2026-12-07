@@ -1,0 +1,3034 @@
+{
+  "meta": {
+    "series": "Les Enquêtes de l'inspecteur Ménard",
+    "case": 2,
+    "title": "Les Perles de Madame",
+    "level": "A1",
+    "setting": "Saint-Malo, août 1934. Il fait chaud.",
+    "version": "0.2",
+    "saveKey": "perles-de-madame-save-v1",
+    "motto": "La mer ne ment pas.",
+    "notes": "Source of truth for case 2. Every explicit line ID starts with C2- so audio files never collide with case 1 (they share audio/voice/). Deduction items are M1a…, so their engine IDs (DED-M1a) are unique too. {prêt} is replaced by the player's chosen gender. Replaces the first draft (La Dame du Fort, kept in script/archive/dame-du-fort/)."
+  },
+  "characters": {
+    "ISI": {
+      "name": "Isidore Ménard",
+      "role": "l'inspecteur",
+      "tap": "Moi ? Je suis l'inspecteur Ménard !",
+      "tapEn": "Me? I'm Inspector Ménard!",
+      "emoji": "🎩",
+      "color": "#6f7a82",
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.82,
+        "gender": "m"
+      }
+    },
+    "TOT": {
+      "name": "Toto",
+      "role": "l'enfant",
+      "tap": "C'est Toto. Il a sept ans.",
+      "tapEn": "That's Toto. He's seven.",
+      "emoji": "🧢",
+      "color": "#3e7cc2",
+      "voice": {
+        "pitch": 1.9,
+        "rate": 1.05,
+        "gender": "m"
+      }
+    },
+    "KER": {
+      "name": "Madame de Kerbriand",
+      "role": "la dame de la villa",
+      "tap": "C'est Madame de Kerbriand. C'est sa villa.",
+      "tapEn": "That's Madame de Kerbriand. It's her villa.",
+      "emoji": "👒",
+      "color": "#2f4f7a",
+      "voice": {
+        "pitch": 1.1,
+        "rate": 0.9,
+        "gender": "f"
+      }
+    },
+    "LUC": {
+      "name": "Lucien",
+      "role": "le peintre",
+      "tap": "C'est Lucien. Il est peintre. Il est de Paris.",
+      "tapEn": "That's Lucien. He's a painter. He's from Paris.",
+      "emoji": "🎨",
+      "color": "#3a6bb0",
+      "voice": {
+        "pitch": 1.05,
+        "rate": 1.0,
+        "gender": "m"
+      }
+    },
+    "BRU": {
+      "name": "Monsieur Brunel",
+      "role": "l'homme d'affaires",
+      "tap": "C'est Monsieur Brunel. Il est de Paris.",
+      "tapEn": "That's Mr Brunel. He's from Paris.",
+      "emoji": "💼",
+      "color": "#28344a",
+      "voice": {
+        "pitch": 0.8,
+        "rate": 0.95,
+        "gender": "m"
+      }
+    },
+    "MAI": {
+      "name": "Maïwenn",
+      "role": "la cuisinière",
+      "tap": "C'est Maïwenn. Elle fait les crêpes.",
+      "tapEn": "That's Maïwenn. She makes the crêpes.",
+      "emoji": "🥞",
+      "color": "#3a3a3a",
+      "voice": {
+        "pitch": 1.1,
+        "rate": 0.9,
+        "gender": "f"
+      }
+    },
+    "LOI": {
+      "name": "Loïc",
+      "role": "le maître-nageur",
+      "tap": "C'est Loïc. Il est maître-nageur.",
+      "tapEn": "That's Loïc. He's the lifeguard.",
+      "emoji": "🛟",
+      "color": "#c79a3a",
+      "voice": {
+        "pitch": 1.05,
+        "rate": 1.0,
+        "gender": "m"
+      }
+    },
+    "LEB": {
+      "name": "Le brigadier",
+      "role": "le gendarme",
+      "tap": "C'est le brigadier Le Bihan. Il est gendarme.",
+      "tapEn": "That's Sergeant Le Bihan. He's a gendarme.",
+      "emoji": "👮",
+      "color": "#1d2a44",
+      "voice": {
+        "pitch": 0.7,
+        "rate": 0.9,
+        "gender": "m"
+      }
+    },
+    "PER": {
+      "name": "Surcouf",
+      "role": "le perroquet",
+      "tap": "C'est Surcouf. C'est un perroquet !",
+      "tapEn": "That's Surcouf. He's a parrot!",
+      "emoji": "🦜",
+      "color": "#3f9a4a",
+      "voice": {
+        "pitch": 1.8,
+        "rate": 1.1,
+        "gender": "m"
+      }
+    }
+  },
+  "words": {
+    "mer": {
+      "fr": "la mer",
+      "en": "the sea",
+      "emoji": "🌊"
+    },
+    "plage": {
+      "fr": "la plage",
+      "en": "the beach",
+      "emoji": "🏖️"
+    },
+    "sable": {
+      "fr": "le sable",
+      "en": "the sand",
+      "emoji": "⏳"
+    },
+    "fort": {
+      "fr": "le fort",
+      "en": "the fort",
+      "emoji": "🏯"
+    },
+    "soleil": {
+      "fr": "le soleil",
+      "en": "the sun",
+      "emoji": "☀️"
+    },
+    "parapluie": {
+      "fr": "le parapluie",
+      "en": "the umbrella",
+      "emoji": "☂️"
+    },
+    "perroquet": {
+      "fr": "le perroquet",
+      "en": "the parrot",
+      "emoji": "🦜"
+    },
+    "table": {
+      "fr": "la table",
+      "en": "the table",
+      "emoji": "🍽️"
+    },
+    "journal": {
+      "fr": "le journal",
+      "en": "the newspaper",
+      "emoji": "📰"
+    },
+    "horloge": {
+      "fr": "l'horloge",
+      "en": "the clock",
+      "emoji": "🕰️"
+    },
+    "fenetre": {
+      "fr": "la fenêtre",
+      "en": "the window",
+      "emoji": "🪟"
+    },
+    "galette": {
+      "fr": "la galette",
+      "en": "the galette (savoury pancake)",
+      "emoji": "🥞"
+    },
+    "crepe": {
+      "fr": "la crêpe",
+      "en": "the crêpe (sweet pancake)",
+      "emoji": "🍯"
+    },
+    "villa": {
+      "fr": "la villa",
+      "en": "the villa",
+      "emoji": "🏠"
+    },
+    "remparts": {
+      "fr": "les remparts",
+      "en": "the town walls",
+      "emoji": "🧱"
+    },
+    "chateau": {
+      "fr": "le château de sable",
+      "en": "the sandcastle",
+      "emoji": "🏰"
+    },
+    "tableau": {
+      "fr": "le tableau",
+      "en": "the painting / the board",
+      "emoji": "🖼️"
+    },
+    "ile": {
+      "fr": "l'île",
+      "en": "the island",
+      "emoji": "🏝️"
+    },
+    "phare": {
+      "fr": "le phare",
+      "en": "the lighthouse",
+      "emoji": "🗼"
+    },
+    "lune": {
+      "fr": "la lune",
+      "en": "the moon",
+      "emoji": "🌙"
+    },
+    "perles": {
+      "fr": "les perles",
+      "en": "the pearls",
+      "emoji": "📿"
+    },
+    "boite": {
+      "fr": "la boîte",
+      "en": "the box",
+      "emoji": "📦"
+    },
+    "terrasse": {
+      "fr": "la terrasse",
+      "en": "the terrace",
+      "emoji": "🪑"
+    },
+    "cartes": {
+      "fr": "les cartes",
+      "en": "the cards",
+      "emoji": "🃏"
+    },
+    "chevalet": {
+      "fr": "le chevalet",
+      "en": "the easel",
+      "emoji": "🎨"
+    },
+    "bougie": {
+      "fr": "la bougie",
+      "en": "the candle",
+      "emoji": "🕯️"
+    },
+    "train": {
+      "fr": "le train",
+      "en": "the train",
+      "emoji": "🚂"
+    }
+  },
+  "placeCues": {
+    "plage": {
+      "music": "plage",
+      "amb": "mer"
+    },
+    "villa": {
+      "music": "villa",
+      "amb": "mer"
+    },
+    "terrasse": {
+      "music": "diner",
+      "amb": "mer"
+    },
+    "fort": {
+      "music": "plage",
+      "amb": "mer"
+    },
+    "fin2": {
+      "music": "fin2",
+      "amb": "pluie"
+    }
+  },
+  "music": {
+    "title": "titre2",
+    "hub": "enquete2",
+    "hubAmb": "mer",
+    "reunion": "reunion2",
+    "end": "fin2"
+  },
+  "scenes": [
+    {
+      "id": "C2-S01",
+      "title": "La plage du Sillon",
+      "time": "15h00",
+      "timeSay": "Il est quinze heures.",
+      "render": {
+        "place": "plage",
+        "tide": "basse",
+        "who": [
+          "ISI"
+        ],
+        "umbrella": false,
+        "castle": false,
+        "beachBoard": {
+          "haute": "8 h 35 · 21 h 00",
+          "basse": "2 h 25 · 14 h 45"
+        }
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-01",
+          "who": "ISI",
+          "fr": "Bonjour ! C'est moi, l'inspecteur Ménard.",
+          "en": "Hello! It's me, Inspector Ménard.",
+          "act": "Tips his bowler hat. Still in his long grey coat, on a blazing beach."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-02",
+          "who": "ISI",
+          "fr": "Je suis à Saint-Malo. En Bretagne. En vacances !",
+          "en": "I'm in Saint-Malo. In Brittany. On holiday!",
+          "simple": "Saint-Malo… la Bretagne… les vacances !",
+          "act": "Arms wide, delighted."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-03",
+          "who": "ISI",
+          "fr": "Oh là là… Il fait chaud !",
+          "en": "Oh my… It's hot!",
+          "act": "Mops his brow. Does not take off the coat."
+        },
+        {
+          "t": "q",
+          "id": "C2-S01-Q01",
+          "who": "ISI",
+          "fr": "Il fait chaud ou il fait froid ?",
+          "en": "Is it hot or cold?",
+          "opts": [
+            {
+              "fr": "Il fait chaud.",
+              "icon": "☀️"
+            },
+            {
+              "fr": "Il fait froid.",
+              "icon": "❄️"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S01-ISI-W01",
+            "fr": "Non… Regardez : le soleil !",
+            "en": "No… Look: the sun!"
+          }
+        },
+        {
+          "t": "set",
+          "r": {
+            "umbrella": true
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-04",
+          "who": "ISI",
+          "fr": "Mon parapluie ? Pour le soleil, bien sûr !",
+          "en": "My umbrella? For the sun, of course!",
+          "act": "Opens his black umbrella as a parasol, very pleased with himself."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT"
+            ],
+            "castle": true
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-01",
+          "who": "TOT",
+          "fr": "Inspecteur ! Inspecteur Ménard !",
+          "en": "Inspector! Inspector Ménard!",
+          "act": "Runs up, delighted."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-05",
+          "who": "ISI",
+          "fr": "Toto ?! Toto, à Saint-Malo !",
+          "en": "Toto?! Toto, in Saint-Malo!",
+          "act": "Astonished, then a big smile."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-02",
+          "who": "TOT",
+          "fr": "Oui ! Je suis en vacances. Avec maman.",
+          "en": "Yes! I'm on holiday. With mum."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-03",
+          "who": "TOT",
+          "fr": "Regardez ! La mer est loin. Très loin !",
+          "en": "Look! The sea is far away. Very far!",
+          "act": "Points out at the wide wet sand."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-06",
+          "who": "ISI",
+          "fr": "C'est la marée basse, Toto.",
+          "en": "It's low tide, Toto."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT",
+              "LOI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-01",
+          "who": "LOI",
+          "fr": "Bonjour ! Je suis Loïc. Je suis maître-nageur.",
+          "en": "Hello! I'm Loïc. I'm the lifeguard.",
+          "act": "Friendly, sporty."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-02",
+          "who": "LOI",
+          "fr": "Ici, la mer monte. Et la mer descend. Deux fois par jour !",
+          "en": "Here the sea comes in. And the sea goes out. Twice a day!"
+        },
+        {
+          "t": "set",
+          "r": {
+            "boardZoom": true
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-03",
+          "who": "LOI",
+          "fr": "Regardez le tableau : marée haute à vingt et une heures.",
+          "en": "Look at the board: high tide at nine p.m.",
+          "act": "Points at his board."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-08",
+          "who": "LOI",
+          "fr": "Et marée basse à quatorze heures quarante-cinq. Maintenant !",
+          "en": "And low tide at two forty-five. Right now!",
+          "act": "Points at the second line of the board, then out at the far-away sea."
+        },
+        {
+          "t": "q",
+          "id": "C2-S01-Q02",
+          "who": "ISI",
+          "fr": "Marée haute… à quelle heure ?",
+          "en": "High tide… at what time?",
+          "opts": [
+            {
+              "fr": "vingt et une heures",
+              "icon": "🕘"
+            },
+            {
+              "fr": "quinze heures",
+              "icon": "🕒"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S01-ISI-W02",
+            "fr": "Non… Regardez le tableau de Loïc.",
+            "en": "No… Look at Loïc's board."
+          }
+        },
+        {
+          "t": "set",
+          "r": {
+            "boardZoom": false
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-04",
+          "who": "LOI",
+          "fr": "Maintenant, on marche au fort. Sur le sable !",
+          "en": "Right now you can walk to the fort. On the sand!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-05",
+          "who": "LOI",
+          "fr": "Mais ce soir, de dix-neuf heures à vingt-trois heures, le fort est une île.",
+          "en": "But tonight, from seven to eleven p.m., the fort is an island."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-07",
+          "who": "ISI",
+          "fr": "Une île ? Ha ! La mer est une horloge.",
+          "en": "An island? Ha! The sea is a clock.",
+          "act": "Delighted with the idea."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT",
+              "LUC",
+              "LOI"
+            ],
+            "pose": {
+              "LUC": "paint"
+            }
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-04",
+          "who": "TOT",
+          "fr": "Et lui ? Il peint !",
+          "en": "And him? He's painting!",
+          "act": "Points at the painter at his easel."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LUC-01",
+          "who": "LUC",
+          "fr": "Bonjour, bonjour ! Je suis Lucien. Je suis peintre. De Paris !",
+          "en": "Hello, hello! I'm Lucien. I'm a painter. From Paris!",
+          "act": "Theatrical, a little bow with his brush."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LUC-02",
+          "who": "LUC",
+          "fr": "Je peins le fort. Magnifique, non ?",
+          "en": "I'm painting the fort. Magnificent, isn't it?",
+          "act": "Fingers pinched at his lips, eyes half closed."
+        },
+        {
+          "t": "set",
+          "r": {
+            "painting": "jour"
+          }
+        },
+        {
+          "t": "look",
+          "id": "C2-S01-LOOK",
+          "fr": "Regardez bien !",
+          "en": "Look carefully!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-05",
+          "who": "TOT",
+          "fr": "Il y a le fort… le sable… et le petit phare !",
+          "en": "There's the fort… the sand… and the little lighthouse!",
+          "act": "Pointing at each thing in the painting."
+        },
+        {
+          "t": "q",
+          "id": "C2-S01-Q03",
+          "who": "ISI",
+          "fr": "Sur le tableau, il y a du sable ou il y a la mer ?",
+          "en": "In the painting, is there sand or is there sea?",
+          "opts": [
+            {
+              "fr": "Il y a du sable.",
+              "icon": "🏖️"
+            },
+            {
+              "fr": "Il y a la mer.",
+              "icon": "🌊"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S01-ISI-W03",
+            "fr": "Non… Regardez bien le tableau.",
+            "en": "No… Look closely at the painting."
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LUC-03",
+          "who": "LUC",
+          "fr": "Le sable, le soleil, le petit phare… Magnifique !",
+          "en": "The sand, the sun, the little lighthouse… Magnificent!",
+          "act": "Enraptured."
+        },
+        {
+          "t": "set",
+          "r": {
+            "painting": null
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-08",
+          "who": "ISI",
+          "fr": "Vous vendez vos tableaux, monsieur ?",
+          "en": "Do you sell your paintings, sir?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LUC-04",
+          "who": "LUC",
+          "fr": "Non. Personne n'achète. Je suis pauvre.",
+          "en": "No. Nobody buys. I'm poor.",
+          "act": "Suddenly sad."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LUC-05",
+          "who": "LUC",
+          "fr": "Et demain, je rentre à Paris. Le train de huit heures.",
+          "en": "And tomorrow I go back to Paris. The eight o'clock train."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-06",
+          "who": "LOI",
+          "fr": "Attention, monsieur ! Ce soir, à vingt et une heures, la mer est ici. Ici ! Sur la plage.",
+          "en": "Careful, sir! Tonight at nine p.m. the sea is here. Here! On the beach.",
+          "act": "Points at the sand under their feet."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LUC-06",
+          "who": "LUC",
+          "fr": "Ici ? Ha ha ! Je suis de Paris, moi. Je ne comprends pas la mer.",
+          "en": "Here? Ha ha! I'm from Paris, me. I don't understand the sea.",
+          "act": "Laughs it off, not believing a word."
+        },
+        {
+          "t": "q",
+          "id": "C2-S01-Q04",
+          "who": "ISI",
+          "fr": "Ce soir, à vingt et une heures, sur la plage, il y a… ?",
+          "en": "Tonight at nine p.m., on the beach, there is…?",
+          "opts": [
+            {
+              "fr": "la mer",
+              "icon": "🌊"
+            },
+            {
+              "fr": "du sable",
+              "icon": "🏖️"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S01-ISI-W04",
+            "fr": "Non… Loïc dit : « la mer est ici ».",
+            "en": "No… Loïc says: 'the sea is here'."
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-06",
+          "who": "TOT",
+          "fr": "Et le petit phare ? Il s'allume quand ?",
+          "en": "And the little lighthouse? When does it light up?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-LOI-07",
+          "who": "LOI",
+          "fr": "Le soir. À vingt heures trente. Tous les soirs !",
+          "en": "In the evening. At eight thirty. Every evening!"
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT"
+            ],
+            "pose": {}
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-TOT-07",
+          "who": "TOT",
+          "fr": "Inspecteur ! Venez ! Il y a un perroquet ! Il parle !",
+          "en": "Inspector! Come! There's a parrot! It talks!",
+          "act": "Tugging at his coat."
+        },
+        {
+          "t": "line",
+          "id": "C2-S01-ISI-09",
+          "who": "ISI",
+          "fr": "Un perroquet qui parle ? Allons-y !",
+          "en": "A talking parrot? Let's go!"
+        }
+      ]
+    },
+    {
+      "id": "C2-S02",
+      "title": "La villa de Madame",
+      "time": "17h00",
+      "timeSay": "Il est dix-sept heures.",
+      "render": {
+        "place": "villa",
+        "who": [
+          "PER",
+          "TOT",
+          "ISI"
+        ],
+        "board": {
+          "haute": "8 h 35 · 21 h 00",
+          "basse": "2 h 25 · 14 h 45"
+        },
+        "box": "shut",
+        "tide": "mi"
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S02-PER-01",
+          "who": "PER",
+          "fr": "Bonjour ! Bonjour !",
+          "en": "Hello! Hello!",
+          "act": "Squawking."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-TOT-01",
+          "who": "TOT",
+          "fr": "C'est Surcouf ! Il répète tout !",
+          "en": "It's Surcouf! He repeats everything!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-01",
+          "who": "ISI",
+          "fr": "Bonjour, Surcouf.",
+          "en": "Hello, Surcouf.",
+          "act": "Politely, to the parrot."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-PER-02",
+          "who": "PER",
+          "fr": "Bonjour, Surcouf ! Bonjour, Surcouf !",
+          "en": "Hello, Surcouf! Hello, Surcouf!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-02",
+          "who": "ISI",
+          "fr": "Ha ! C'est vrai. Il répète tout.",
+          "en": "Ha! It's true. He repeats everything."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "PER",
+              "TOT",
+              "KER",
+              "ISI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-01",
+          "who": "KER",
+          "fr": "Bonjour, monsieur ! Je suis Madame de Kerbriand. C'est ma villa.",
+          "en": "Hello, sir! I'm Madame de Kerbriand. This is my villa.",
+          "act": "Brisk, bossy, amused."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-03",
+          "who": "ISI",
+          "fr": "Isidore Ménard. Inspecteur. En vacances.",
+          "en": "Isidore Ménard. Inspector. On holiday.",
+          "act": "A little bow."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-02",
+          "who": "KER",
+          "fr": "Surcouf habite ici, dans le salon. Il écoute tout. Et il répète tout !",
+          "en": "Surcouf lives here, in the salon. He listens to everything. And he repeats everything!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-TOT-02",
+          "who": "TOT",
+          "fr": "Oh ! Madame ! Votre collier !",
+          "en": "Oh! Madame! Your necklace!",
+          "act": "Wide-eyed."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-03",
+          "who": "KER",
+          "fr": "Mes perles. Cinquante perles ! Le cadeau de mon mari.",
+          "en": "My pearls. Fifty pearls! My husband's present.",
+          "act": "Proud, touching the necklace."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-04",
+          "who": "ISI",
+          "fr": "Elles sont très belles, madame.",
+          "en": "They're very beautiful, madame."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "PER",
+              "TOT",
+              "KER",
+              "MAI",
+              "ISI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-04",
+          "who": "KER",
+          "fr": "Et voici Maïwenn. Elle travaille ici. Trente ans !",
+          "en": "And this is Maïwenn. She works here. Thirty years!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-MAI-01",
+          "who": "MAI",
+          "fr": "Bonjour, monsieur. Une galette ? Une crêpe ?",
+          "en": "Hello, sir. A galette? A crêpe?",
+          "act": "Warm, holding out a plate."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-05",
+          "who": "ISI",
+          "fr": "Une galette, c'est salé. Une crêpe, c'est sucré. C'est ça ?",
+          "en": "A galette is savoury. A crêpe is sweet. Is that right?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-MAI-02",
+          "who": "MAI",
+          "fr": "Oui ! C'est ça.",
+          "en": "Yes! That's it."
+        },
+        {
+          "t": "q",
+          "id": "C2-S02-Q01",
+          "who": "ISI",
+          "fr": "Une crêpe, c'est… ?",
+          "en": "A crêpe is…?",
+          "opts": [
+            {
+              "fr": "C'est sucré.",
+              "icon": "🍯"
+            },
+            {
+              "fr": "C'est salé.",
+              "icon": "🧂"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S02-ISI-W01",
+            "fr": "Non… Une galette, c'est salé.",
+            "en": "No… A galette is savoury."
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-PER-03",
+          "who": "PER",
+          "fr": "Galette ! Galette !",
+          "en": "Galette! Galette!"
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "PER",
+              "TOT",
+              "KER",
+              "MAI",
+              "BRU",
+              "ISI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-BRU-01",
+          "who": "BRU",
+          "fr": "Bonjour, bonjour ! Monsieur Brunel. De Paris. Parfait, parfait !",
+          "en": "Hello, hello! Mr Brunel. From Paris. Perfect, perfect!",
+          "act": "Smooth salesman."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-BRU-02",
+          "who": "BRU",
+          "fr": "Madame, vos perles… J'achète ! Dix mille francs !",
+          "en": "Madame, your pearls… I'll buy them! Ten thousand francs!",
+          "act": "Rubbing his hands."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-05",
+          "who": "KER",
+          "fr": "Non ! Non et non !",
+          "en": "No! No and no!",
+          "act": "Stamping her cane."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-PER-04",
+          "who": "PER",
+          "fr": "Non et non ! Parfait ! Non et non !",
+          "en": "No and no! Perfect! No and no!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-TOT-03",
+          "who": "TOT",
+          "fr": "Ha ha ! Il répète tout !",
+          "en": "Ha ha! He repeats everything!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-BRU-03",
+          "who": "BRU",
+          "fr": "Hmm. Dommage.",
+          "en": "Hmm. Pity.",
+          "act": "The smile freezes for a second."
+        },
+        {
+          "t": "q",
+          "id": "C2-S02-Q02",
+          "who": "ISI",
+          "fr": "Monsieur Brunel achète les perles ?",
+          "en": "Does Mr Brunel buy the pearls?",
+          "opts": [
+            {
+              "fr": "Non. Madame dit non.",
+              "icon": "🙅"
+            },
+            {
+              "fr": "Oui.",
+              "icon": "💰"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S02-ISI-W02",
+            "fr": "Non… Madame dit : « Non et non ! »",
+            "en": "No… Madame says: 'No and no!'"
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-06",
+          "who": "ISI",
+          "fr": "Et ça ? C'est un tableau ?",
+          "en": "And that? Is it a board?",
+          "act": "Points at the chalkboard on the wall."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-06",
+          "who": "KER",
+          "fr": "C'est mon tableau des marées. Aujourd'hui : marée haute à vingt et une heures.",
+          "en": "It's my tide board. Today: high tide at nine p.m."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-07",
+          "who": "ISI",
+          "fr": "Vingt et une heures. Comme le tableau de Loïc !",
+          "en": "Nine p.m. Like Loïc's board!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-07",
+          "who": "KER",
+          "fr": "Ce soir, à vingt heures : dîner sur la terrasse ! Monsieur l'inspecteur, Toto, Monsieur Brunel…",
+          "en": "Tonight at eight: dinner on the terrace! Inspector, Toto, Mr Brunel…",
+          "act": "Delighted hostess."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-08",
+          "who": "KER",
+          "fr": "…le brigadier Le Bihan, Loïc… et le peintre de la plage !",
+          "en": "…Sergeant Le Bihan, Loïc… and the painter from the beach!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-TOT-04",
+          "who": "TOT",
+          "fr": "Lucien ! Il est gentil. Mais il est très pauvre.",
+          "en": "Lucien! He's nice. But he's very poor."
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-KER-09",
+          "who": "KER",
+          "fr": "Et à vingt heures trente, nous regardons le phare. Il s'allume. C'est très beau !",
+          "en": "And at eight thirty we watch the lighthouse. It lights up. It's very beautiful!"
+        },
+        {
+          "t": "q",
+          "id": "C2-S02-Q03",
+          "who": "ISI",
+          "fr": "Le dîner, c'est à quelle heure ?",
+          "en": "What time is dinner?",
+          "opts": [
+            {
+              "fr": "vingt heures",
+              "icon": "🕗"
+            },
+            {
+              "fr": "vingt-deux heures",
+              "icon": "🕙"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S02-ISI-W03",
+            "fr": "Non… Madame dit : « à vingt heures ».",
+            "en": "No… Madame says: 'at eight'."
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S02-ISI-08",
+          "who": "ISI",
+          "fr": "Un dîner ? Avec plaisir ! Je suis en vacances.",
+          "en": "A dinner? With pleasure! I'm on holiday."
+        }
+      ]
+    },
+    {
+      "id": "C2-S03",
+      "title": "Le dîner sur la terrasse",
+      "time": "20h00",
+      "timeSay": "Il est vingt heures.",
+      "render": {
+        "place": "terrasse",
+        "who": [
+          "ISI",
+          "TOT",
+          "KER",
+          "BRU",
+          "LEB",
+          "LUC",
+          "LOI",
+          "MAI"
+        ],
+        "phare": false
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S03-ISI-01",
+          "who": "ISI",
+          "fr": "Vingt heures. Le dîner ! La mer, les crêpes… les vacances !",
+          "en": "Eight p.m. Dinner! The sea, the crêpes… holidays!",
+          "act": "Blissful."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-LEB-01",
+          "who": "LEB",
+          "fr": "Brigadier Le Bihan. Gendarmerie. Bonsoir !",
+          "en": "Sergeant Le Bihan. Gendarmerie. Good evening!",
+          "act": "Pompous salute."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-KER-01",
+          "who": "KER",
+          "fr": "Le brigadier est mon ami. Il joue aux cartes avec moi. Il perd toujours !",
+          "en": "The sergeant is my friend. He plays cards with me. He always loses!",
+          "act": "Teasing."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-LUC-01",
+          "who": "LUC",
+          "fr": "Bonsoir ! Oh, la lune ! Ce soir, je peins la lune.",
+          "en": "Good evening! Oh, the moon! Tonight I'm painting the moon.",
+          "act": "Dreamy, looking up."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-MAI-01",
+          "who": "MAI",
+          "fr": "Des galettes ! Et des crêpes !",
+          "en": "Galettes! And crêpes!",
+          "act": "Serving."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-ISI-02",
+          "who": "ISI",
+          "fr": "Regardez le fort ! Il y a la mer partout. C'est une île !",
+          "en": "Look at the fort! There's sea all around. It's an island!"
+        },
+        {
+          "t": "q",
+          "id": "C2-S03-Q01",
+          "who": "ISI",
+          "fr": "Le fort, maintenant, c'est… ?",
+          "en": "The fort, now, is…?",
+          "opts": [
+            {
+              "fr": "une île",
+              "icon": "🏝️"
+            },
+            {
+              "fr": "la plage",
+              "icon": "🏖️"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S03-ISI-W01",
+            "fr": "Non… Regardez : la mer, partout !",
+            "en": "No… Look: sea everywhere!"
+          }
+        },
+        {
+          "t": "set",
+          "r": {
+            "time": "20h30",
+            "phare": true
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-TOT-01",
+          "who": "TOT",
+          "fr": "Oh ! Le phare ! Il s'allume !",
+          "en": "Oh! The lighthouse! It's lighting up!",
+          "act": "Jumps up, pointing."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-KER-02",
+          "who": "KER",
+          "fr": "Vingt heures trente. Tous les soirs. Le phare est allumé !",
+          "en": "Eight thirty. Every evening. The lighthouse is lit!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-TOT-02",
+          "who": "TOT",
+          "fr": "Il clignote ! Un… deux… trois !",
+          "en": "It's flashing! One… two… three!",
+          "act": "Counting the flashes."
+        },
+        {
+          "t": "q",
+          "id": "C2-S03-Q02",
+          "who": "ISI",
+          "fr": "Le phare est allumé ou le phare est noir ?",
+          "en": "Is the lighthouse lit or is it dark?",
+          "opts": [
+            {
+              "fr": "Il est allumé.",
+              "icon": "💡"
+            },
+            {
+              "fr": "Il est noir.",
+              "icon": "⚫"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S03-ISI-W02",
+            "fr": "Non… Regardez le phare !",
+            "en": "No… Look at the lighthouse!"
+          }
+        },
+        {
+          "t": "set",
+          "r": {
+            "time": "21h00"
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-ISI-03",
+          "who": "ISI",
+          "fr": "Vingt et une heures. Marée haute.",
+          "en": "Nine p.m. High tide."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-KER-03",
+          "who": "KER",
+          "fr": "Oh, mes perles sont lourdes !",
+          "en": "Oh, my pearls are heavy!",
+          "act": "Unclasping the necklace."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-KER-04",
+          "who": "KER",
+          "fr": "Voilà : les perles, dans la boîte. Dans le salon. Et moi… au lit ! Bonne nuit !",
+          "en": "There: the pearls, in the box. In the salon. And me… to bed! Good night!",
+          "act": "Loud and cheerful, for everyone to hear."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT",
+              "BRU",
+              "LEB",
+              "LUC",
+              "LOI",
+              "MAI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-LUC-02",
+          "who": "LUC",
+          "fr": "Moi, je vais sur la plage. Je peins la lune !",
+          "en": "Me, I'm going to the beach. I'm painting the moon!",
+          "act": "Picks up his paint box, leaves quickly."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT",
+              "BRU",
+              "LEB",
+              "LOI",
+              "MAI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-LOI-01",
+          "who": "LOI",
+          "fr": "Moi, je rentre au poste. Je dors. Demain, je commence à six heures !",
+          "en": "Me, I'm going back to the lifeguard post. I'm sleeping. Tomorrow I start at six!",
+          "act": "Yawning."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT",
+              "BRU",
+              "LEB",
+              "MAI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-MAI-02",
+          "who": "MAI",
+          "fr": "Toto, tu viens ? On fait des crêpes ! Dans la cuisine.",
+          "en": "Toto, are you coming? We're making crêpes! In the kitchen."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-TOT-03",
+          "who": "TOT",
+          "fr": "Des crêpes ? Oui !",
+          "en": "Crêpes? Yes!",
+          "act": "Runs after her."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "BRU",
+              "LEB"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-BRU-01",
+          "who": "BRU",
+          "fr": "Brigadier… les cartes ?",
+          "en": "Sergeant… cards?",
+          "act": "Shuffling a deck."
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-LEB-02",
+          "who": "LEB",
+          "fr": "Les cartes ! D'accord !",
+          "en": "Cards! All right!"
+        },
+        {
+          "t": "q",
+          "id": "C2-S03-Q03",
+          "who": "ISI",
+          "fr": "Lucien va où ?",
+          "en": "Where is Lucien going?",
+          "opts": [
+            {
+              "fr": "Sur la plage.",
+              "icon": "🏖️"
+            },
+            {
+              "fr": "Dans la cuisine.",
+              "icon": "🍳"
+            },
+            {
+              "fr": "Au lit.",
+              "icon": "🛏️"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S03-ISI-W03",
+            "fr": "Non… Lucien dit : « sur la plage ».",
+            "en": "No… Lucien says: 'to the beach'."
+          }
+        },
+        {
+          "t": "set",
+          "r": {
+            "place": "cartes"
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S03-ISI-04",
+          "who": "ISI",
+          "fr": "Moi, je regarde la mer. Je suis en vacances… Mmm…",
+          "en": "Me, I'm watching the sea. I'm on holiday… Mmm…",
+          "act": "Sinks into a chair, eyes closing, falls asleep."
+        }
+      ],
+      "music": "diner"
+    },
+    {
+      "id": "C2-S04",
+      "title": "Les perles !",
+      "time": "22h00",
+      "timeSay": "Il est vingt-deux heures.",
+      "render": {
+        "place": "villa",
+        "night": true,
+        "who": [
+          "PER",
+          "KER"
+        ],
+        "pose": {
+          "KER": "night"
+        },
+        "box": "empty",
+        "board": {
+          "haute": "8 h 35 · 21 h 00",
+          "basse": "2 h 25 · 14 h 45"
+        }
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S04-PER-01",
+          "who": "PER",
+          "fr": "Magnifique ! Magnifique !",
+          "en": "Magnificent! Magnificent!",
+          "act": "Squawking, very excited."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-KER-01",
+          "who": "KER",
+          "fr": "Surcouf ? « Magnifique » ? Qu'est-ce que tu dis ?",
+          "en": "Surcouf? 'Magnificent'? What are you saying?",
+          "act": "Puzzled, in her dressing gown."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-KER-02",
+          "who": "KER",
+          "fr": "La boîte… Elle est vide ! Mes perles !",
+          "en": "The box… It's empty! My pearls!",
+          "act": "A cry of horror."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "PER",
+              "KER",
+              "BRU",
+              "LEB",
+              "ISI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-ISI-01",
+          "who": "ISI",
+          "fr": "Madame ! Qu'est-ce qu'il y a ?",
+          "en": "Madame! What's the matter?",
+          "act": "Just woken up, hat askew."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-KER-03",
+          "who": "KER",
+          "fr": "Mes perles ! Dans la boîte, à vingt et une heures. Et maintenant… rien !",
+          "en": "My pearls! In the box, at nine p.m. And now… nothing!"
+        },
+        {
+          "t": "q",
+          "id": "C2-S04-Q01",
+          "who": "ISI",
+          "fr": "La boîte est vide ou pleine ?",
+          "en": "Is the box empty or full?",
+          "opts": [
+            {
+              "fr": "Elle est vide.",
+              "icon": "📭"
+            },
+            {
+              "fr": "Elle est pleine.",
+              "icon": "📦"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S04-ISI-W01",
+            "fr": "Non… Regardez la boîte !",
+            "en": "No… Look at the box!"
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LEB-01",
+          "who": "LEB",
+          "fr": "Un voleur ! Ici ! Ce soir !",
+          "en": "A thief! Here! Tonight!",
+          "act": "Outraged, puffing."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-PER-02",
+          "who": "PER",
+          "fr": "Magnifique ! Magnifique !",
+          "en": "Magnificent! Magnificent!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-BRU-01",
+          "who": "BRU",
+          "fr": "« Magnifique » ? Pas moi ! Moi, je dis « parfait ».",
+          "en": "'Magnificent'? Not me! I say 'perfect'.",
+          "act": "Quick to defend himself."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "PER",
+              "TOT",
+              "KER",
+              "MAI",
+              "BRU",
+              "LEB",
+              "ISI"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-MAI-01",
+          "who": "MAI",
+          "fr": "Madame ! Ça va ?",
+          "en": "Madame! Are you all right?",
+          "act": "Rushing in from the kitchen, Toto behind her."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-KER-04",
+          "who": "KER",
+          "fr": "Non, ça ne va pas ! Brunel ! Vous voulez mes perles !",
+          "en": "No, I'm not all right! Brunel! You want my pearls!",
+          "act": "Pointing her cane at him."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-BRU-02",
+          "who": "BRU",
+          "fr": "Moi ? Madame, je joue aux cartes. Avec le brigadier !",
+          "en": "Me? Madame, I'm playing cards. With the sergeant!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LEB-02",
+          "who": "LEB",
+          "fr": "Euh… c'est vrai.",
+          "en": "Er… that's true.",
+          "act": "Reluctantly."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "PER",
+              "TOT",
+              "KER",
+              "MAI",
+              "LUC",
+              "BRU",
+              "LEB",
+              "ISI"
+            ],
+            "pose": {
+              "KER": "night",
+              "LUC": "canvas"
+            }
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LUC-01",
+          "who": "LUC",
+          "fr": "Bonsoir ! Oh… un problème ?",
+          "en": "Good evening! Oh… a problem?",
+          "act": "Coming in, a canvas under his arm."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LEB-03",
+          "who": "LEB",
+          "fr": "Monsieur ! À vingt et une heures, vous êtes où ?",
+          "en": "Sir! At nine p.m., where are you?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LUC-02",
+          "who": "LUC",
+          "fr": "Sur la plage ! Je peins la lune. Une heure. Regardez !",
+          "en": "On the beach! I'm painting the moon. One hour. Look!",
+          "act": "Turns the canvas round, proud."
+        },
+        {
+          "t": "set",
+          "r": {
+            "painting": "nuit"
+          }
+        },
+        {
+          "t": "look",
+          "id": "C2-S04-LOOK",
+          "fr": "Regardez bien !",
+          "en": "Look carefully!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-TOT-01",
+          "who": "TOT",
+          "fr": "Oh ! La lune… et le fort !",
+          "en": "Oh! The moon… and the fort!"
+        },
+        {
+          "t": "q",
+          "id": "C2-S04-Q02",
+          "who": "ISI",
+          "fr": "Sur le tableau de Lucien, il y a… ?",
+          "en": "In Lucien's painting, there is…?",
+          "opts": [
+            {
+              "fr": "la lune",
+              "icon": "🌙"
+            },
+            {
+              "fr": "le soleil",
+              "icon": "☀️"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S04-ISI-W02",
+            "fr": "Non… Regardez le ciel du tableau.",
+            "en": "No… Look at the sky in the painting."
+          }
+        },
+        {
+          "t": "set",
+          "r": {
+            "painting": null
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LEB-04",
+          "who": "LEB",
+          "fr": "Bon. Le voleur… c'est Loïc ! Il part à vingt et une heures.",
+          "en": "Right. The thief… it's Loïc! He leaves at nine p.m.",
+          "act": "Very sure of himself."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LEB-05",
+          "who": "LEB",
+          "fr": "Demain matin : Loïc, à la gendarmerie ! Simple. Très simple.",
+          "en": "Tomorrow morning: Loïc, to the gendarmerie! Simple. Very simple."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-ISI-02",
+          "who": "ISI",
+          "fr": "Hé ! C'est ma phrase !",
+          "en": "Hey! That's my line!",
+          "act": "Indignant."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-LUC-03",
+          "who": "LUC",
+          "fr": "Et moi, demain, à huit heures… le train pour Paris.",
+          "en": "And me, tomorrow at eight… the train to Paris."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-TOT-02",
+          "who": "TOT",
+          "fr": "Inspecteur ! Une enquête ! S'il vous plaît !",
+          "en": "Inspector! An investigation! Please!",
+          "act": "Pleading."
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-ISI-03",
+          "who": "ISI",
+          "fr": "Une enquête ? Mais… je suis en vacances !",
+          "en": "An investigation? But… I'm on holiday!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-TOT-03",
+          "who": "TOT",
+          "fr": "S'il vous plaît, s'il vous plaît !",
+          "en": "Please, please!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S04-ISI-04",
+          "who": "ISI",
+          "fr": "Bon. D'accord. Demain, à sept heures. Ici !",
+          "en": "Right. All right. Tomorrow at seven. Here!",
+          "act": "Gives in, eyebrows up."
+        }
+      ],
+      "music": "drame2"
+    },
+    {
+      "id": "C2-S05",
+      "title": "Le matin",
+      "time": "6h45",
+      "timeSay": "Il est six heures quarante-cinq.",
+      "render": {
+        "place": "plage",
+        "tide": "montante",
+        "who": [
+          "ISI",
+          "TOT",
+          "LOI"
+        ],
+        "umbrella": false,
+        "castle": false,
+        "beachBoard": {
+          "haute": "9 h 25 · 21 h 50",
+          "basse": "3 h 10 · 15 h 35"
+        },
+        "pose": {
+          "LOI": "duty"
+        }
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S05-ISI-01",
+          "who": "ISI",
+          "fr": "Six heures quarante-cinq. Le train de Lucien part à huit heures. Vite !",
+          "en": "Six forty-five. Lucien's train leaves at eight. Quick!",
+          "act": "Hurrying, pocket watch in hand."
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-TOT-01",
+          "who": "TOT",
+          "fr": "Regardez ! La mer monte !",
+          "en": "Look! The tide is coming in!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LOI-01",
+          "who": "LOI",
+          "fr": "Bonjour, inspecteur ! Bonjour, Toto !",
+          "en": "Good morning, inspector! Good morning, Toto!",
+          "act": "Cheerful, on duty."
+        },
+        {
+          "t": "set",
+          "r": {
+            "who": [
+              "ISI",
+              "TOT",
+              "LOI",
+              "LEB"
+            ]
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LEB-01",
+          "who": "LEB",
+          "fr": "Loïc ! Les perles ! À la gendarmerie !",
+          "en": "Loïc! The pearls! To the gendarmerie!",
+          "act": "Out of breath, marching up."
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LOI-02",
+          "who": "LOI",
+          "fr": "Les perles ? Quelles perles ?",
+          "en": "The pearls? What pearls?",
+          "act": "Genuinely baffled."
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LEB-02",
+          "who": "LEB",
+          "fr": "Hier, à vingt et une heures trente, tu es où ?",
+          "en": "Yesterday at nine thirty p.m., where are you?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LOI-03",
+          "who": "LOI",
+          "fr": "Au poste. Je dors !",
+          "en": "At the post. I'm sleeping!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LEB-03",
+          "who": "LEB",
+          "fr": "Seul ? Ha ! Simple.",
+          "en": "Alone? Ha! Simple."
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-ISI-02",
+          "who": "ISI",
+          "fr": "Brigadier… d'abord, l'enquête. À la villa. Tout le monde !",
+          "en": "Sergeant… first, the investigation. To the villa. Everyone!",
+          "act": "Calm authority."
+        },
+        {
+          "t": "q",
+          "id": "C2-S05-Q01",
+          "who": "ISI",
+          "fr": "Le train de Lucien, c'est à quelle heure ?",
+          "en": "What time is Lucien's train?",
+          "opts": [
+            {
+              "fr": "huit heures",
+              "icon": "🕗"
+            },
+            {
+              "fr": "six heures",
+              "icon": "🕕"
+            }
+          ],
+          "ans": 0,
+          "wrong": {
+            "id": "C2-S05-ISI-W01",
+            "fr": "Non… Lucien dit : « le train de huit heures ».",
+            "en": "No… Lucien says: 'the eight o'clock train'."
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S05-LOI-04",
+          "who": "LOI",
+          "fr": "Bon. Allons-y.",
+          "en": "All right. Let's go."
+        }
+      ]
+    }
+  ],
+  "investigation": {
+    "render": {
+      "place": "villa",
+      "time": "7h00",
+      "who": [
+        "PER",
+        "TOT",
+        "KER",
+        "MAI",
+        "LUC",
+        "BRU",
+        "LOI",
+        "LEB",
+        "ISI"
+      ],
+      "pose": {
+        "KER": "jour2"
+      },
+      "box": "empty",
+      "journal": true,
+      "canvas": true,
+      "board": {
+        "haute": "9 h 25 · 21 h 50",
+        "basse": "3 h 10 · 15 h 35"
+      },
+      "tide": "mi"
+    },
+    "intro": {
+      "id": "C2-HUB-ISI-01",
+      "who": "ISI",
+      "fr": "Sept heures. Le train part à huit heures ! Posez des questions. Regardez les objets. Et le carnet… pensez !",
+      "en": "Seven o'clock. The train leaves at eight! Ask questions. Look at the objects. And the notebook… think!"
+    },
+    "asks": {
+      "ou": {
+        "id": "C2-HUB-ISI-OU",
+        "fr": "Hier soir, à vingt et une heures trente, vous êtes où ?",
+        "en": "Last night at nine thirty, where are you?",
+        "icon": "📍",
+        "label": "Où ?"
+      },
+      "quoi": {
+        "id": "C2-HUB-ISI-QUOI",
+        "fr": "Qu'est-ce que vous faites ?",
+        "en": "What are you doing?",
+        "icon": "✋",
+        "label": "Quoi ?"
+      },
+      "qui": {
+        "id": "C2-HUB-ISI-QUI",
+        "fr": "Vous voyez qui ?",
+        "en": "Who do you see?",
+        "icon": "👀",
+        "label": "Qui ?"
+      }
+    },
+    "people": {
+      "KER": {
+        "ou": {
+          "id": "C2-HUB-KER-OU",
+          "fr": "Dans ma chambre. En haut.",
+          "en": "In my room. Upstairs."
+        },
+        "quoi": {
+          "id": "C2-HUB-KER-QUOI",
+          "fr": "Je lis. Et à vingt-deux heures, je descends. Et la boîte… vide !",
+          "en": "I'm reading. And at ten p.m. I come down. And the box… empty!"
+        },
+        "qui": {
+          "id": "C2-HUB-KER-QUI",
+          "fr": "Personne. Mais j'entends Surcouf.",
+          "en": "Nobody. But I hear Surcouf."
+        }
+      },
+      "BRU": {
+        "ou": {
+          "id": "C2-HUB-BRU-OU",
+          "fr": "Sur la terrasse.",
+          "en": "On the terrace."
+        },
+        "quoi": {
+          "id": "C2-HUB-BRU-QUOI",
+          "fr": "Je joue aux cartes. Avec le brigadier.",
+          "en": "I'm playing cards. With the sergeant.",
+          "clue": "BRU_CARTES"
+        },
+        "qui": {
+          "id": "C2-HUB-BRU-QUI",
+          "fr": "Le brigadier. Et l'inspecteur… il dort !",
+          "en": "The sergeant. And the inspector… he's asleep!"
+        }
+      },
+      "LEB": {
+        "ou": {
+          "id": "C2-HUB-LEB-OU",
+          "fr": "Sur la terrasse.",
+          "en": "On the terrace."
+        },
+        "quoi": {
+          "id": "C2-HUB-LEB-QUOI",
+          "fr": "Je joue aux cartes avec Monsieur Brunel. Il perd !",
+          "en": "I'm playing cards with Mr Brunel. He's losing!",
+          "clue": "LEB_CARTES"
+        },
+        "qui": {
+          "id": "C2-HUB-LEB-QUI",
+          "fr": "Monsieur Brunel. Toute l'heure !",
+          "en": "Mr Brunel. The whole hour!"
+        }
+      },
+      "MAI": {
+        "ou": {
+          "id": "C2-HUB-MAI-OU",
+          "fr": "Dans la cuisine.",
+          "en": "In the kitchen."
+        },
+        "quoi": {
+          "id": "C2-HUB-MAI-QUOI",
+          "fr": "Je fais les crêpes. Pour le petit déjeuner.",
+          "en": "I'm making crêpes. For breakfast."
+        },
+        "qui": {
+          "id": "C2-HUB-MAI-QUI",
+          "fr": "Toto. Il mange les crêpes !",
+          "en": "Toto. He eats the crêpes!",
+          "clue": "MAI_TOTO"
+        }
+      },
+      "TOT": {
+        "ou": {
+          "id": "C2-HUB-TOT-OU",
+          "fr": "Dans la cuisine, avec Maïwenn.",
+          "en": "In the kitchen, with Maïwenn."
+        },
+        "quoi": {
+          "id": "C2-HUB-TOT-QUOI",
+          "fr": "Je mange des crêpes ! Et je regarde par la fenêtre.",
+          "en": "I'm eating crêpes! And I'm looking out of the window."
+        },
+        "qui": {
+          "id": "C2-HUB-TOT-QUI",
+          "fr": "La plage ? Il n'y a pas de plage ! Il y a la mer. Et le phare clignote.",
+          "en": "The beach? There's no beach! There's the sea. And the lighthouse is flashing.",
+          "clue": "TOT_FENETRE"
+        }
+      },
+      "LOI": {
+        "ou": {
+          "id": "C2-HUB-LOI-OU",
+          "fr": "Au poste. Je dors.",
+          "en": "At the lifeguard post. I'm sleeping."
+        },
+        "quoi": {
+          "id": "C2-HUB-LOI-QUOI",
+          "fr": "Je dors ! Je commence à six heures.",
+          "en": "I'm sleeping! I start at six."
+        },
+        "qui": {
+          "id": "C2-HUB-LOI-QUI",
+          "fr": "Personne. Je suis seul.",
+          "en": "Nobody. I'm alone.",
+          "clue": "LOI_SEUL"
+        }
+      },
+      "LUC": {
+        "ou": {
+          "id": "C2-HUB-LUC-OU",
+          "fr": "Sur la plage.",
+          "en": "On the beach.",
+          "clue": "LUC_PLAGE"
+        },
+        "quoi": {
+          "id": "C2-HUB-LUC-QUOI",
+          "fr": "Je peins la lune. Une heure.",
+          "en": "I'm painting the moon. One hour."
+        },
+        "qui": {
+          "id": "C2-HUB-LUC-QUI",
+          "fr": "Personne. La plage est calme… très calme.",
+          "en": "Nobody. The beach is calm… very calm."
+        }
+      },
+      "PER": {
+        "ou": {
+          "id": "C2-HUB-PER-OU",
+          "fr": "Bonjour ! Bonjour !",
+          "en": "Hello! Hello!"
+        },
+        "quoi": {
+          "id": "C2-HUB-PER-QUOI",
+          "fr": "Parfait ! Non et non !",
+          "en": "Perfect! No and no!"
+        },
+        "qui": {
+          "id": "C2-HUB-PER-QUI",
+          "fr": "Magnifique ! Magnifique !",
+          "en": "Magnificent! Magnificent!",
+          "clue": "MAGNIFIQUE"
+        }
+      }
+    },
+    "objects": [
+      {
+        "id": "boite",
+        "word": "boite",
+        "label": "la boîte",
+        "say": {
+          "id": "C2-HUB-OBJ-BOITE",
+          "fr": "La boîte de Madame. Elle est vide.",
+          "en": "Madame's box. It's empty."
+        },
+        "clue": "BOITE"
+      },
+      {
+        "id": "tableau",
+        "word": "tableau",
+        "label": "le tableau",
+        "say": {
+          "id": "C2-HUB-OBJ-TABLEAU",
+          "fr": "Le tableau de Lucien. Le fort, le sable, la lune. Et le phare… noir.",
+          "en": "Lucien's painting. The fort, the sand, the moon. And the lighthouse… dark."
+        },
+        "clue": "TABLEAU"
+      },
+      {
+        "id": "journal",
+        "word": "journal",
+        "label": "le journal",
+        "say": {
+          "id": "C2-HUB-OBJ-JOURNAL",
+          "fr": "Le journal d'hier. Les marées : haute mer à vingt et une heures.",
+          "en": "Yesterday's newspaper. The tides: high water at nine p.m."
+        },
+        "clue": "JOURNAL"
+      },
+      {
+        "id": "horloge",
+        "word": "horloge",
+        "label": "l'horloge",
+        "say": {
+          "id": "C2-HUB-OBJ-HORLOGE",
+          "fr": "Sept heures. Le train de Lucien part à huit heures !",
+          "en": "Seven o'clock. Lucien's train leaves at eight!"
+        }
+      }
+    ],
+    "show": {
+      "TABLEAU:TOT": {
+        "id": "C2-HUB-SHOW-TABL-TOT",
+        "fr": "C'est le tableau de la plage ! Hier, à quinze heures ! Mais… avec une lune.",
+        "en": "It's the painting from the beach! Yesterday at three p.m.! But… with a moon.",
+        "clue": "TOT_MEME"
+      },
+      "TABLEAU:LOI": {
+        "id": "C2-HUB-SHOW-TABL-LOI",
+        "fr": "Du sable ? À vingt et une heures ? Impossible ! La mer est haute !",
+        "en": "Sand? At nine p.m.? Impossible! The sea is high!",
+        "clue": "LOI_SABLE"
+      },
+      "TABLEAU:KER": {
+        "id": "C2-HUB-SHOW-TABL-KER",
+        "fr": "Le phare est noir ? Mais non ! À vingt et une heures, il est allumé !",
+        "en": "The lighthouse is dark? Oh no! At nine p.m. it's lit!",
+        "clue": "KER_PHARE"
+      },
+      "TABLEAU:LUC": {
+        "id": "C2-HUB-SHOW-TABL-LUC",
+        "fr": "Beau, non ? La lune, la nuit…",
+        "en": "Beautiful, isn't it? The moon, the night…"
+      },
+      "TABLEAU:BRU": {
+        "id": "C2-HUB-SHOW-TABL-BRU",
+        "fr": "Un tableau ? Non merci. Je n'achète pas.",
+        "en": "A painting? No thanks. I'm not buying."
+      },
+      "TABLEAU:MAI": {
+        "id": "C2-HUB-SHOW-TABL-MAI",
+        "fr": "Joli. Mais je ne regarde pas les tableaux. Je fais les crêpes.",
+        "en": "Pretty. But I don't look at paintings. I make crêpes."
+      },
+      "TABLEAU:LEB": {
+        "id": "C2-HUB-SHOW-TABL-LEB",
+        "fr": "Une lune. Un fort. Simple.",
+        "en": "A moon. A fort. Simple."
+      },
+      "MAGNIFIQUE:MAI": {
+        "id": "C2-HUB-SHOW-MAGN-MAI",
+        "fr": "« Magnifique » ? C'est le mot de Monsieur Lucien !",
+        "en": "'Magnificent'? That's Mr Lucien's word!",
+        "clue": "MAI_MOT"
+      },
+      "MAGNIFIQUE:TOT": {
+        "id": "C2-HUB-SHOW-MAGN-TOT",
+        "fr": "Ha ha ! Lucien dit toujours « magnifique » !",
+        "en": "Ha ha! Lucien always says 'magnificent'!"
+      },
+      "MAGNIFIQUE:LUC": {
+        "id": "C2-HUB-SHOW-MAGN-LUC",
+        "fr": "« Magnifique » ? Tout le monde dit « magnifique » !",
+        "en": "'Magnificent'? Everybody says 'magnificent'!"
+      },
+      "MAGNIFIQUE:BRU": {
+        "id": "C2-HUB-SHOW-MAGN-BRU",
+        "fr": "Pas moi ! Moi, je dis « parfait ».",
+        "en": "Not me! I say 'perfect'."
+      },
+      "MAGNIFIQUE:KER": {
+        "id": "C2-HUB-SHOW-MAGN-KER",
+        "fr": "Surcouf répète tout. Tout !",
+        "en": "Surcouf repeats everything. Everything!"
+      },
+      "JOURNAL:LOI": {
+        "id": "C2-HUB-SHOW-JOUR-LOI",
+        "fr": "Oui. Vingt et une heures. La plage ? Sous la mer !",
+        "en": "Yes. Nine p.m. The beach? Under the sea!"
+      },
+      "JOURNAL:LUC": {
+        "id": "C2-HUB-SHOW-JOUR-LUC",
+        "fr": "Les marées ? Je ne comprends pas la mer, moi.",
+        "en": "The tides? I don't understand the sea."
+      },
+      "BOITE:KER": {
+        "id": "C2-HUB-SHOW-BOIT-KER",
+        "fr": "À vingt et une heures, les perles sont dans la boîte. À vingt-deux heures… rien !",
+        "en": "At nine p.m. the pearls are in the box. At ten p.m.… nothing!"
+      },
+      "BOITE:LEB": {
+        "id": "C2-HUB-SHOW-BOIT-LEB",
+        "fr": "Le voleur, c'est Loïc. Simple.",
+        "en": "The thief is Loïc. Simple."
+      },
+      "LUC_PLAGE:TOT": {
+        "id": "C2-HUB-SHOW-LUC_-TOT",
+        "fr": "Sur la plage ? Mais à vingt et une heures, il n'y a pas de plage !",
+        "en": "On the beach? But at nine p.m. there's no beach!"
+      },
+      "LUC_PLAGE:LOI": {
+        "id": "C2-HUB-SHOW-LUC_-LOI",
+        "fr": "Sur la plage ? À vingt et une heures ? Dans la mer, alors !",
+        "en": "On the beach? At nine p.m.? In the sea, then!"
+      },
+      "default": {
+        "id": "C2-HUB-SHOW-DEF",
+        "fr": "Hmm ? Je ne sais pas.",
+        "en": "Hmm? I don't know."
+      }
+    }
+  },
+  "clues": {
+    "JOURNAL": {
+      "icon": "📰",
+      "fr": "Le journal d'hier : « Haute mer : 21 h 00 »",
+      "en": "Yesterday's newspaper: 'High water: 9:00 p.m.'",
+      "showable": true,
+      "label": "le journal"
+    },
+    "TABLEAU": {
+      "icon": "🖼️",
+      "fr": "Le tableau de Lucien : le fort, du sable, la lune. Le phare est noir.",
+      "en": "Lucien's painting: the fort, sand, the moon. The lighthouse is dark.",
+      "showable": true,
+      "label": "le tableau"
+    },
+    "BOITE": {
+      "icon": "📭",
+      "fr": "La boîte de Madame : vide.",
+      "en": "Madame's box: empty.",
+      "showable": true,
+      "label": "la boîte"
+    },
+    "MAGNIFIQUE": {
+      "icon": "🦜",
+      "fr": "Surcouf dit : « Magnifique ! »",
+      "en": "Surcouf says: 'Magnificent!'",
+      "showable": true,
+      "label": "« Magnifique ! »"
+    },
+    "LUC_PLAGE": {
+      "icon": "🎨",
+      "fr": "Lucien : « À vingt et une heures trente, je suis sur la plage. Je peins la lune. »",
+      "en": "Lucien: 'At nine thirty I'm on the beach. I'm painting the moon.'",
+      "showable": true,
+      "label": "Lucien : « sur la plage »"
+    },
+    "BRU_CARTES": {
+      "icon": "🃏",
+      "fr": "Monsieur Brunel : « Je joue aux cartes avec le brigadier. »",
+      "en": "Mr Brunel: 'I'm playing cards with the sergeant.'"
+    },
+    "LEB_CARTES": {
+      "icon": "👮",
+      "fr": "Le brigadier : « Je joue aux cartes avec Monsieur Brunel. Toute l'heure ! »",
+      "en": "The sergeant: 'I'm playing cards with Mr Brunel. The whole hour!'"
+    },
+    "MAI_TOTO": {
+      "icon": "🥞",
+      "fr": "Maïwenn : « Je fais les crêpes. Toto est avec moi. »",
+      "en": "Maïwenn: 'I'm making crêpes. Toto is with me.'"
+    },
+    "TOT_FENETRE": {
+      "icon": "🪟",
+      "fr": "Toto, à la fenêtre : « Il n'y a pas de plage. Il y a la mer ! Et le phare clignote. »",
+      "en": "Toto, at the window: 'There's no beach. There's the sea! And the lighthouse is flashing.'"
+    },
+    "LOI_SEUL": {
+      "icon": "🛟",
+      "fr": "Loïc : « Je dors au poste. Seul. »",
+      "en": "Loïc: 'I'm sleeping at the post. Alone.'"
+    },
+    "TOT_MEME": {
+      "icon": "🧢",
+      "fr": "Toto : « C'est le tableau d'hier, à quinze heures ! Avec une lune. »",
+      "en": "Toto: 'It's yesterday's painting, from three p.m.! With a moon.'"
+    },
+    "LOI_SABLE": {
+      "icon": "🌊",
+      "fr": "Loïc : « Du sable à vingt et une heures ? Impossible ! La mer est haute. »",
+      "en": "Loïc: 'Sand at nine p.m.? Impossible! The sea is high.'"
+    },
+    "KER_PHARE": {
+      "icon": "💡",
+      "fr": "Madame : « À vingt et une heures, le phare est allumé ! »",
+      "en": "Madame: 'At nine p.m. the lighthouse is lit!'"
+    },
+    "MAI_MOT": {
+      "icon": "🗣️",
+      "fr": "Maïwenn : « Magnifique ? C'est le mot de Monsieur Lucien ! »",
+      "en": "Maïwenn: 'Magnificent? That's Mr Lucien's word!'"
+    }
+  },
+  "deductions": [
+    {
+      "id": "M1",
+      "title": "La mer",
+      "requires": [
+        "JOURNAL",
+        "TOT_FENETRE"
+      ],
+      "items": [
+        {
+          "id": "M1a",
+          "text": "Hier, marée haute à ___.",
+          "opts": [
+            "vingt et une heures",
+            "quinze heures",
+            "vingt-deux heures"
+          ],
+          "ans": "vingt et une heures",
+          "hint": "JOURNAL"
+        },
+        {
+          "id": "M1b",
+          "text": "À vingt et une heures, le fort est une ___.",
+          "opts": [
+            "île",
+            "plage",
+            "villa"
+          ],
+          "ans": "île",
+          "hint": "SOUVENIR:C2-S03"
+        },
+        {
+          "id": "M1c",
+          "text": "À vingt et une heures, sur la plage, il n'y a pas de ___.",
+          "opts": [
+            "sable",
+            "mer",
+            "lune"
+          ],
+          "ans": "sable",
+          "hint": "TOT_FENETRE"
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "Le phare",
+      "requires": [
+        "KER_PHARE"
+      ],
+      "items": [
+        {
+          "id": "M2a",
+          "text": "Le phare s'allume à ___.",
+          "opts": [
+            "vingt heures trente",
+            "quinze heures",
+            "vingt-deux heures"
+          ],
+          "ans": "vingt heures trente",
+          "hint": "SOUVENIR:C2-S03"
+        },
+        {
+          "id": "M2b",
+          "text": "À vingt et une heures, le phare est ___.",
+          "opts": [
+            "allumé",
+            "noir"
+          ],
+          "ans": "allumé",
+          "hint": "KER_PHARE"
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "Le tableau de Lucien",
+      "requires": [
+        "TABLEAU",
+        "TOT_MEME"
+      ],
+      "items": [
+        {
+          "id": "M3a",
+          "text": "Sur le tableau, il y a du ___.",
+          "opts": [
+            "sable",
+            "chocolat",
+            "café"
+          ],
+          "ans": "sable",
+          "hint": "TABLEAU"
+        },
+        {
+          "id": "M3b",
+          "text": "Sur le tableau, le phare est ___.",
+          "opts": [
+            "allumé",
+            "noir"
+          ],
+          "ans": "noir",
+          "hint": "TABLEAU"
+        },
+        {
+          "id": "M3c",
+          "text": "Lucien peint le tableau à ___.",
+          "opts": [
+            "quinze heures",
+            "vingt et une heures",
+            "vingt-deux heures"
+          ],
+          "ans": "quinze heures",
+          "hint": "TOT_MEME"
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Vingt et une heures trente",
+      "requires": [
+        "BRU_CARTES",
+        "LEB_CARTES",
+        "MAI_TOTO",
+        "LUC_PLAGE"
+      ],
+      "items": [
+        {
+          "id": "M4a",
+          "text": "Monsieur Brunel joue aux ___ avec le brigadier.",
+          "opts": [
+            "cartes",
+            "crêpes",
+            "perles"
+          ],
+          "ans": "cartes",
+          "hint": "LEB_CARTES"
+        },
+        {
+          "id": "M4b",
+          "text": "Maïwenn est dans la cuisine avec ___.",
+          "opts": [
+            "Toto",
+            "Loïc",
+            "Lucien"
+          ],
+          "ans": "Toto",
+          "hint": "MAI_TOTO"
+        },
+        {
+          "id": "M4c",
+          "text": "Lucien dit : « Je suis sur la ___. »",
+          "opts": [
+            "plage",
+            "terrasse",
+            "cuisine"
+          ],
+          "ans": "plage",
+          "hint": "LUC_PLAGE"
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "Surcouf",
+      "requires": [
+        "MAGNIFIQUE",
+        "MAI_MOT"
+      ],
+      "items": [
+        {
+          "id": "M5a",
+          "text": "Surcouf répète ___.",
+          "opts": [
+            "tout",
+            "rien"
+          ],
+          "ans": "tout",
+          "hint": "SOUVENIR:C2-S02"
+        },
+        {
+          "id": "M5b",
+          "text": "« Magnifique ! », c'est le mot de ___.",
+          "opts": [
+            "Lucien",
+            "Monsieur Brunel",
+            "Loïc"
+          ],
+          "ans": "Lucien",
+          "hint": "MAI_MOT"
+        },
+        {
+          "id": "M5c",
+          "text": "Lucien dit : « Je suis sur la plage. » Lucien ___.",
+          "opts": [
+            "ment",
+            "nage",
+            "dort"
+          ],
+          "ans": "ment",
+          "hint": "LOI_SABLE"
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "Pourquoi ?",
+      "requires": [
+        "LUC_PLAGE"
+      ],
+      "items": [
+        {
+          "id": "M6a",
+          "text": "Personne n'achète les tableaux de Lucien. Il est ___.",
+          "opts": [
+            "pauvre",
+            "riche"
+          ],
+          "ans": "pauvre",
+          "hint": "SOUVENIR:C2-S01"
+        },
+        {
+          "id": "M6b",
+          "text": "Ce matin, à huit heures, Lucien prend le ___.",
+          "opts": [
+            "train",
+            "bateau"
+          ],
+          "ans": "train",
+          "hint": "SOUVENIR:C2-S04"
+        }
+      ],
+      "bonus": true
+    }
+  ],
+  "reunion": {
+    "requires": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ],
+    "intro": {
+      "id": "C2-REU-ISI-01",
+      "who": "ISI",
+      "fr": "Mesdames, messieurs… Regardez bien.",
+      "en": "Ladies and gentlemen… Look carefully."
+    },
+    "qWho": {
+      "id": "C2-REU-Q01",
+      "who": "ISI",
+      "fr": "Qui prend les perles ?",
+      "en": "Who takes the pearls?",
+      "opts": [
+        "KER",
+        "BRU",
+        "MAI",
+        "LOI",
+        "LUC",
+        "LEB"
+      ],
+      "ans": "LUC"
+    },
+    "qWhere": {
+      "id": "C2-REU-Q02",
+      "who": "ISI",
+      "fr": "Et le tableau de Lucien… il le peint à quelle heure ?",
+      "en": "And Lucien's painting… what time does he paint it?",
+      "opts": [
+        {
+          "fr": "quinze heures",
+          "icon": "☀️"
+        },
+        {
+          "fr": "vingt et une heures",
+          "icon": "🌙"
+        },
+        {
+          "fr": "vingt-deux heures",
+          "icon": "🌙"
+        }
+      ],
+      "ans": 0
+    },
+    "wrong": {
+      "id": "C2-REU-ISI-W",
+      "who": "ISI",
+      "fr": "Hmm… non. Regardez le carnet.",
+      "en": "Hmm… no. Look at the notebook."
+    }
+  },
+  "finale": [
+    {
+      "id": "C2-S10",
+      "title": "La solution",
+      "time": "7h45",
+      "timeSay": "Il est sept heures quarante-cinq.",
+      "render": {
+        "place": "villa",
+        "who": [
+          "PER",
+          "TOT",
+          "KER",
+          "MAI",
+          "LUC",
+          "BRU",
+          "LOI",
+          "LEB",
+          "ISI"
+        ],
+        "pose": {
+          "KER": "jour2"
+        },
+        "box": "empty",
+        "journal": true,
+        "canvas": true,
+        "board": {
+          "haute": "9 h 25 · 21 h 50",
+          "basse": "3 h 10 · 15 h 35"
+        }
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-01",
+          "who": "ISI",
+          "fr": "La mer ne ment pas. Hier, à vingt et une heures, c'est la marée haute.",
+          "en": "The sea doesn't lie. Yesterday at nine p.m., it's high tide.",
+          "act": "Slow, savouring it."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-02",
+          "who": "ISI",
+          "fr": "Le fort est une île. Et sur la plage… pas de sable. La mer !",
+          "en": "The fort is an island. And on the beach… no sand. The sea!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-03",
+          "who": "ISI",
+          "fr": "Et le phare ? À vingt heures trente, il s'allume.",
+          "en": "And the lighthouse? At eight thirty it lights up."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-04",
+          "who": "ISI",
+          "fr": "Mais sur le tableau de Lucien : du sable. Et le phare est noir.",
+          "en": "But in Lucien's painting: sand. And the lighthouse is dark."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-05",
+          "who": "ISI",
+          "fr": "Ce tableau, c'est hier, à quinze heures. Sur la plage. Avec Toto et moi !",
+          "en": "This painting is from yesterday at three p.m. On the beach. With Toto and me!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-TOT-01",
+          "who": "TOT",
+          "fr": "C'est vrai ! Avec une lune, maintenant !",
+          "en": "That's true! With a moon, now!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-06",
+          "who": "ISI",
+          "fr": "Monsieur Brunel ? Non. Il joue aux cartes avec le brigadier.",
+          "en": "Mr Brunel? No. He's playing cards with the sergeant."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-BRU-01",
+          "who": "BRU",
+          "fr": "Parfait !",
+          "en": "Perfect!",
+          "act": "Relieved."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-07",
+          "who": "ISI",
+          "fr": "Maïwenn ? Non. Elle fait les crêpes avec Toto.",
+          "en": "Maïwenn? No. She's making crêpes with Toto."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-08",
+          "who": "ISI",
+          "fr": "Loïc ? Il est seul. Mais Loïc ne ment pas.",
+          "en": "Loïc? He's alone. But Loïc doesn't lie."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LOI-01",
+          "who": "LOI",
+          "fr": "Merci, inspecteur !",
+          "en": "Thank you, inspector!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-09",
+          "who": "ISI",
+          "fr": "Et Surcouf répète tout. Hier soir, il dit…",
+          "en": "And Surcouf repeats everything. Last night he says…"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-PER-01",
+          "who": "PER",
+          "fr": "Magnifique ! Magnifique !",
+          "en": "Magnificent! Magnificent!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-10",
+          "who": "ISI",
+          "fr": "« Magnifique. » C'est votre mot, Lucien.",
+          "en": "'Magnificent.' That's your word, Lucien.",
+          "act": "Raises one eyebrow very high."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LUC-01",
+          "who": "LUC",
+          "fr": "Non ! Ce n'est pas moi !",
+          "en": "No! It's not me!",
+          "act": "Panicking."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-ISI-11",
+          "who": "ISI",
+          "fr": "Votre boîte de peinture, s'il vous plaît.",
+          "en": "Your paint box, please.",
+          "act": "Holds out his hand, calm."
+        },
+        {
+          "t": "set",
+          "r": {
+            "pose": {
+              "KER": "jour2",
+              "LUC": "caught"
+            }
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-TOT-02",
+          "who": "TOT",
+          "fr": "Les perles ! Dans la boîte de peinture !",
+          "en": "The pearls! In the paint box!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-KER-01",
+          "who": "KER",
+          "fr": "Mes perles !",
+          "en": "My pearls!",
+          "act": "Joy."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LUC-02",
+          "who": "LUC",
+          "fr": "Pardon, madame… Je suis pauvre. Personne n'achète mes tableaux.",
+          "en": "Sorry, madame… I'm poor. Nobody buys my paintings.",
+          "act": "Ashamed, very quiet."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LEB-01",
+          "who": "LEB",
+          "fr": "Monsieur Lucien… à la gendarmerie !",
+          "en": "Mr Lucien… to the gendarmerie!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-KER-02",
+          "who": "KER",
+          "fr": "Attendez, brigadier.",
+          "en": "Wait, sergeant."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-KER-03",
+          "who": "KER",
+          "fr": "Lucien. Vous êtes pauvre ? Alors… j'achète un tableau.",
+          "en": "Lucien. You're poor? Then… I'm buying a painting."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LUC-03",
+          "who": "LUC",
+          "fr": "Vous… achetez ? Un tableau ?",
+          "en": "You… buy? A painting?",
+          "act": "Can't believe it."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-KER-04",
+          "who": "KER",
+          "fr": "Oui. Le fort. Mais… à la bonne heure !",
+          "en": "Yes. The fort. But… at the right time!",
+          "act": "Mischievous."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LEB-02",
+          "who": "LEB",
+          "fr": "Euh… et la gendarmerie ?",
+          "en": "Er… and the gendarmerie?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-KER-05",
+          "who": "KER",
+          "fr": "Non et non ! J'ai mes perles.",
+          "en": "No and no! I have my pearls."
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-PER-02",
+          "who": "PER",
+          "fr": "Non et non ! Non et non !",
+          "en": "No and no! No and no!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S10-LEB-03",
+          "who": "LEB",
+          "fr": "Hmm. Pas simple… Pas simple du tout.",
+          "en": "Hmm. Not simple… Not simple at all.",
+          "act": "Deflated."
+        }
+      ],
+      "music": "solution2"
+    },
+    {
+      "id": "C2-S11",
+      "title": "À la bonne heure",
+      "time": "21h00",
+      "timeSay": "Il est vingt et une heures.",
+      "render": {
+        "place": "plage",
+        "tide": "coucher",
+        "phare": true,
+        "beachBoard": {
+          "haute": "9 h 25 · 21 h 50",
+          "basse": "3 h 10 · 15 h 35"
+        },
+        "umbrella": false,
+        "castle": false,
+        "who": [
+          "ISI",
+          "TOT",
+          "KER",
+          "MAI",
+          "LUC"
+        ],
+        "pose": {
+          "LUC": "paint",
+          "KER": "jour2"
+        }
+      },
+      "steps": [
+        {
+          "t": "line",
+          "id": "C2-S11-LUC-01",
+          "who": "LUC",
+          "fr": "Vingt et une heures. La mer, le fort… et le phare !",
+          "en": "Nine p.m. The sea, the fort… and the lighthouse!",
+          "act": "Painting happily."
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-KER-01",
+          "who": "KER",
+          "fr": "Bravo, Lucien ! C'est la bonne heure.",
+          "en": "Well done, Lucien! It's the right time."
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-TOT-01",
+          "who": "TOT",
+          "fr": "Et le phare ? Il est allumé !",
+          "en": "And the lighthouse? It's lit!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-LUC-02",
+          "who": "LUC",
+          "fr": "Oui ! Et le fort est une île. Tout est vrai !",
+          "en": "Yes! And the fort is an island. It's all true!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-ISI-01",
+          "who": "ISI",
+          "fr": "La mer ne ment pas. Les tableaux… parfois.",
+          "en": "The sea doesn't lie. Paintings… sometimes.",
+          "act": "Dry, amused."
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-MAI-01",
+          "who": "MAI",
+          "fr": "Une galette, inspecteur ? Une crêpe ?",
+          "en": "A galette, inspector? A crêpe?"
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-ISI-02",
+          "who": "ISI",
+          "fr": "Oh oui ! Une galette… et une crêpe !",
+          "en": "Oh yes! A galette… and a crêpe!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-TOT-02",
+          "who": "TOT",
+          "fr": "Et moi ! Une crêpe au chocolat !",
+          "en": "Me too! A chocolate crêpe!"
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-ISI-03",
+          "who": "ISI",
+          "fr": "Ah… les vacances, enfin !",
+          "en": "Ah… holidays, at last!",
+          "act": "Stretching, blissful."
+        },
+        {
+          "t": "set",
+          "r": {
+            "rain": true
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-ISI-04",
+          "who": "ISI",
+          "fr": "Oh ? Il pleut ?",
+          "en": "Oh? Is it raining?",
+          "act": "Surprised, looking up at the sky."
+        },
+        {
+          "t": "set",
+          "r": {
+            "place": "fin2"
+          }
+        },
+        {
+          "t": "line",
+          "id": "C2-S11-ISI-05",
+          "who": "ISI",
+          "fr": "Il pleut. Toujours. Ah, la Bretagne !",
+          "en": "It's raining. Always. Ah, Brittany!",
+          "act": "A long theatrical sigh of fond exasperation."
+        }
+      ],
+      "music": "fin2"
+    }
+  ],
+  "ui": {
+    "bravo": [
+      {
+        "id": "UI-BRAVO-1",
+        "fr": "Bravo !",
+        "en": "Well done!"
+      },
+      {
+        "id": "UI-BRAVO-2",
+        "fr": "Très bien !",
+        "en": "Very good!"
+      },
+      {
+        "id": "UI-BRAVO-3",
+        "fr": "Exact !",
+        "en": "Exactly!"
+      }
+    ],
+    "look": {
+      "id": "UI-LOOK",
+      "fr": "Regardez bien !",
+      "en": "Look carefully!"
+    },
+    "newClue": {
+      "id": "UI-CLUE",
+      "fr": "Un indice !",
+      "en": "A clue!"
+    },
+    "correct": {
+      "id": "UI-CORRECT",
+      "fr": "Correct ! Très bien !",
+      "en": "Correct! Very good!"
+    },
+    "errors1": {
+      "id": "UI-ERR-1",
+      "fr": "Une erreur.",
+      "en": "One mistake."
+    },
+    "errors2": {
+      "id": "UI-ERR-2",
+      "fr": "Deux erreurs.",
+      "en": "Two mistakes."
+    },
+    "errors3": {
+      "id": "UI-ERR-3",
+      "fr": "Trois erreurs.",
+      "en": "Three mistakes."
+    },
+    "hint": {
+      "id": "UI-HINT",
+      "fr": "Regardez bien :",
+      "en": "Look carefully:"
+    },
+    "hintSouvenir": {
+      "id": "UI-HINT-SOUV",
+      "fr": "Regardez les souvenirs.",
+      "en": "Look at the memories."
+    },
+    "reunionReady": {
+      "id": "UI-REU-READY",
+      "fr": "Bravo ! La réunion… c'est maintenant !",
+      "en": "Well done! The gathering… it's now!"
+    },
+    "fin": {
+      "id": "UI-FIN",
+      "fr": "Affaire résolue !",
+      "en": "Case solved!"
+    },
+    "hubAgain": {
+      "id": "UI-HUB",
+      "fr": "Qui ? Où ? Quoi ?",
+      "en": "Who? Where? What?"
+    },
+    "lookObjects": {
+      "id": "UI-LOOK-OBJ",
+      "fr": "Regardez les objets !",
+      "en": "Look at the objects first!"
+    },
+    "searchMore": {
+      "id": "UI-SEARCH",
+      "fr": "Cherchez encore !",
+      "en": "Keep looking!"
+    }
+  },
+  "bonus": {
+    "id": "M6",
+    "done": "★ Bonus : Pourquoi ? ✔",
+    "todo": "★ Bonus : Pourquoi ? (Carnet → Déductions)"
+  },
+  "times": {
+    "15h00": "Il est quinze heures.",
+    "17h00": "Il est dix-sept heures.",
+    "20h00": "Il est vingt heures.",
+    "20h30": "Il est vingt heures trente.",
+    "21h00": "Il est vingt et une heures.",
+    "22h00": "Il est vingt-deux heures.",
+    "6h45": "Il est six heures quarante-cinq.",
+    "7h00": "Il est sept heures.",
+    "7h45": "Il est sept heures quarante-cinq.",
+    "16h00": "Il est seize heures."
+  }
+}

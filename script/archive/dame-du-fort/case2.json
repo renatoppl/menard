@@ -1,0 +1,448 @@
+{
+  "meta": {
+    "series": "Les Enquêtes de l'inspecteur Ménard",
+    "case": 2,
+    "title": "La Dame du Fort",
+    "level": "A1",
+    "setting": "Saint-Malo, août 1934. Il fait chaud.",
+    "version": "0.1",
+    "saveKey": "dame-du-fort-save-v1",
+    "motto": "La mer ne ment pas.",
+    "notes": "Source of truth for case 2. Every explicit line ID starts with C2- so audio files never collide with case 1 (they share audio/voice/). Deduction items are M1a…, so their engine IDs (DED-M1a) are unique too. {prêt} is replaced by the player's chosen gender."
+  },
+
+  "characters": {
+    "ISI": { "name": "Isidore Ménard", "role": "l'inspecteur", "tap": "Moi ? Je suis l'inspecteur Ménard !", "tapEn": "Me? I'm Inspector Ménard!", "emoji": "🎩", "color": "#6f7a82", "voice": { "pitch": 0.85, "rate": 0.82, "gender": "m" } },
+    "TOT": { "name": "Toto", "role": "l'enfant", "tap": "C'est Toto. Il a sept ans.", "tapEn": "That's Toto. He's seven.", "emoji": "🧢", "color": "#3e7cc2", "voice": { "pitch": 1.9, "rate": 1.05, "gender": "m" } },
+    "KER": { "name": "Madame de Kerbriand", "role": "la dame de la villa", "tap": "C'est Madame de Kerbriand. C'est sa villa.", "tapEn": "That's Madame de Kerbriand. It's her villa.", "emoji": "👒", "color": "#2f4f7a", "voice": { "pitch": 1.1, "rate": 0.9, "gender": "f" } },
+    "GAS": { "name": "Gaspard", "role": "le neveu", "tap": "C'est Gaspard. C'est le neveu de Madame.", "tapEn": "That's Gaspard. He's Madame's nephew.", "emoji": "🎾", "color": "#d8c9a0", "voice": { "pitch": 1.0, "rate": 1.0, "gender": "m" } },
+    "BRU": { "name": "Monsieur Brunel", "role": "l'homme d'affaires", "tap": "C'est Monsieur Brunel. Il est de Paris.", "tapEn": "That's Mr Brunel. He's from Paris.", "emoji": "💼", "color": "#28344a", "voice": { "pitch": 0.8, "rate": 0.95, "gender": "m" } },
+    "MAI": { "name": "Maïwenn", "role": "la cuisinière", "tap": "C'est Maïwenn. Elle fait les crêpes.", "tapEn": "That's Maïwenn. She makes the crêpes.", "emoji": "🥞", "color": "#3a3a3a", "voice": { "pitch": 1.1, "rate": 0.9, "gender": "f" } },
+    "LOI": { "name": "Loïc", "role": "le maître-nageur", "tap": "C'est Loïc. Il est maître-nageur.", "tapEn": "That's Loïc. He's the lifeguard.", "emoji": "🛟", "color": "#c79a3a", "voice": { "pitch": 1.05, "rate": 1.0, "gender": "m" } },
+    "LEB": { "name": "Le brigadier", "role": "le gendarme", "tap": "C'est le brigadier Le Bihan. Il est gendarme.", "tapEn": "That's Sergeant Le Bihan. He's a gendarme.", "emoji": "👮", "color": "#1d2a44", "voice": { "pitch": 0.7, "rate": 0.9, "gender": "m" } },
+    "PER": { "name": "Surcouf", "role": "le perroquet", "tap": "C'est Surcouf. C'est un perroquet !", "tapEn": "That's Surcouf. He's a parrot!", "emoji": "🦜", "color": "#3f9a4a", "voice": { "pitch": 1.8, "rate": 1.1, "gender": "m" } }
+  },
+
+  "words": {
+    "mer": { "fr": "la mer", "en": "the sea", "emoji": "🌊" },
+    "plage": { "fr": "la plage", "en": "the beach", "emoji": "🏖️" },
+    "sable": { "fr": "le sable", "en": "the sand", "emoji": "⏳" },
+    "chateau": { "fr": "le château de sable", "en": "the sandcastle", "emoji": "🏰" },
+    "fort": { "fr": "le fort", "en": "the fort", "emoji": "🏯" },
+    "soleil": { "fr": "le soleil", "en": "the sun", "emoji": "☀️" },
+    "parapluie": { "fr": "le parapluie", "en": "the umbrella", "emoji": "☂️" },
+    "tableau": { "fr": "le tableau", "en": "the board", "emoji": "🪧" },
+    "perroquet": { "fr": "le perroquet", "en": "the parrot", "emoji": "🦜" },
+    "chapeau": { "fr": "le chapeau", "en": "the hat", "emoji": "👒" },
+    "table": { "fr": "la table", "en": "the table", "emoji": "🍽️" },
+    "journal": { "fr": "le journal", "en": "the newspaper", "emoji": "📰" },
+    "horloge": { "fr": "l'horloge", "en": "the clock", "emoji": "🕰️" },
+    "fenetre": { "fr": "la fenêtre", "en": "the window", "emoji": "🪟" },
+    "galette": { "fr": "la galette", "en": "the galette (savoury pancake)", "emoji": "🥞" },
+    "crepe": { "fr": "la crêpe", "en": "the crêpe (sweet pancake)", "emoji": "🍯" },
+    "bateau": { "fr": "le bateau", "en": "the boat", "emoji": "⛵" },
+    "seau": { "fr": "le seau", "en": "the bucket", "emoji": "🪣" },
+    "raquette": { "fr": "la raquette", "en": "the racket", "emoji": "🎾" },
+    "sifflet": { "fr": "le sifflet", "en": "the whistle", "emoji": "📯" },
+    "villa": { "fr": "la villa", "en": "the villa", "emoji": "🏠" },
+    "remparts": { "fr": "les remparts", "en": "the town walls", "emoji": "🧱" },
+    "chale": { "fr": "le châle", "en": "the shawl", "emoji": "🧣" }
+  },
+
+  "placeCues": {
+    "plage": { "music": "plage", "amb": "mer" },
+    "villa": { "music": "villa", "amb": "mer" },
+    "fort": { "music": "plage", "amb": "mer" },
+    "fin2": { "music": "fin2", "amb": "pluie" }
+  },
+  "music": { "title": "titre2", "hub": "enquete2", "hubAmb": "mer", "reunion": "reunion2", "end": "fin2" },
+
+  "scenes": [
+    {
+      "id": "C2-S01", "title": "La plage du Sillon", "time": "15h00", "timeSay": "Il est quinze heures.",
+      "render": { "place": "plage", "tide": "jour", "who": ["ISI", "TOT", "LOI"], "umbrella": false, "castle": true, "beachBoard": "20 h 30" },
+      "steps": [
+        { "t": "line", "id": "C2-S01-ISI-01", "who": "ISI", "fr": "Bonjour ! C'est moi, l'inspecteur Ménard.", "en": "Hello! It's me, Inspector Ménard.", "act": "Tips his bowler hat. Still in his long grey coat, on a blazing beach." },
+        { "t": "line", "id": "C2-S01-ISI-02", "who": "ISI", "fr": "Je suis à Saint-Malo. En Bretagne. En vacances !", "en": "I'm in Saint-Malo. In Brittany. On holiday!", "simple": "Saint-Malo… la Bretagne… les vacances !", "act": "Arms wide, delighted." },
+        { "t": "line", "id": "C2-S01-ISI-03", "who": "ISI", "fr": "Oh là là… Il fait chaud !", "en": "Oh my… It's hot!", "act": "Mops his brow. Does not take off the coat." },
+        { "t": "q", "id": "C2-S01-Q01", "who": "ISI", "fr": "Il fait chaud ou il fait froid ?", "en": "Is it hot or cold?",
+          "opts": [ { "fr": "Il fait chaud.", "icon": "☀️" }, { "fr": "Il fait froid.", "icon": "❄️" } ], "ans": 0,
+          "wrong": { "id": "C2-S01-ISI-W01", "fr": "Non… Regardez : le soleil !", "en": "No… Look: the sun!" } },
+        { "t": "set", "r": { "umbrella": true } },
+        { "t": "line", "id": "C2-S01-ISI-04", "who": "ISI", "fr": "Mon parapluie ? Pour le soleil, bien sûr !", "en": "My umbrella? For the sun, of course!", "act": "Opens his black umbrella as a parasol, very pleased with himself." },
+        { "t": "line", "id": "C2-S01-TOT-01", "who": "TOT", "fr": "Inspecteur ! Inspecteur Ménard !", "en": "Inspector! Inspector Ménard!", "act": "Runs up with a bucket and a spade." },
+        { "t": "line", "id": "C2-S01-ISI-05", "who": "ISI", "fr": "Toto ?! Toto, à Saint-Malo !", "en": "Toto?! Toto, in Saint-Malo!", "act": "Both eyebrows up: delight." },
+        { "t": "line", "id": "C2-S01-TOT-02", "who": "TOT", "fr": "Oui ! Je suis en vacances. Avec maman.", "en": "Yes! I'm on holiday. With mum." },
+        { "t": "line", "id": "C2-S01-TOT-03", "who": "TOT", "fr": "Regardez ! Mon château de sable !", "en": "Look! My sandcastle!" },
+        { "t": "line", "id": "C2-S01-ISI-06", "who": "ISI", "fr": "Oh ! Il est très beau.", "en": "Oh! It's very beautiful." },
+        { "t": "line", "id": "C2-S01-LOI-01", "who": "LOI", "fr": "Attention ! La mer monte !", "en": "Careful! The tide is coming in!", "act": "Blows his whistle from the lifeguard post." },
+        { "t": "line", "id": "C2-S01-LOI-02", "who": "LOI", "fr": "Bonjour. Je suis Loïc. Je suis maître-nageur.", "en": "Hello. I'm Loïc. I'm the lifeguard." },
+        { "t": "line", "id": "C2-S01-LOI-03", "who": "LOI", "fr": "Ici, la mer monte vite. Très vite !", "en": "Here the sea comes in fast. Very fast!", "plant": "la mer monte vite" },
+        { "t": "set", "r": { "castle": false } },
+        { "t": "line", "id": "C2-S01-TOT-04", "who": "TOT", "fr": "Oh non ! Mon château !", "en": "Oh no! My castle!", "act": "A wave flattens the sandcastle." },
+        { "t": "q", "id": "C2-S01-Q02", "who": "ISI", "fr": "La mer monte ou la mer descend ?", "en": "Is the sea coming in or going out?",
+          "opts": [ { "fr": "Elle monte.", "icon": "⬆️" }, { "fr": "Elle descend.", "icon": "⬇️" } ], "ans": 0,
+          "wrong": { "id": "C2-S01-ISI-W02", "fr": "Non… Regardez le château de Toto.", "en": "No… Look at Toto's castle." } },
+        { "t": "line", "id": "C2-S01-ISI-07", "who": "ISI", "fr": "Et le fort, là-bas ?", "en": "And the fort, over there?", "act": "Points his umbrella at Fort National, out in the sea." },
+        { "t": "line", "id": "C2-S01-LOI-04", "who": "LOI", "fr": "C'est le Fort National. Marée basse : on marche. Marée haute : c'est une île !", "en": "That's Fort National. Low tide: you can walk. High tide: it's an island!", "simple": "La mer est basse : on marche. La mer est haute : c'est une île.", "plant": "marée haute / basse" },
+        { "t": "line", "id": "C2-S01-LOI-05", "who": "LOI", "fr": "Regardez le tableau : marée haute à vingt heures trente.", "en": "Look at the board: high tide at eight thirty p.m.", "act": "Taps the board on his lifeguard post.", "plant": "board 20 h 30" },
+        { "t": "line", "id": "C2-S01-LOI-06", "who": "LOI", "fr": "Après dix-neuf heures : pas de fort ! C'est dangereux.", "en": "After seven p.m.: no fort! It's dangerous.", "plant": "no fort after 19 h" },
+        { "t": "q", "id": "C2-S01-Q03", "who": "ISI", "fr": "Marée haute… à quelle heure ?", "en": "High tide… at what time?",
+          "opts": [ { "fr": "dix-neuf heures", "icon": "🕖" }, { "fr": "vingt heures trente", "icon": "🕣" }, { "fr": "vingt-deux heures trente", "icon": "🕥" } ], "ans": 1,
+          "wrong": { "id": "C2-S01-ISI-W03", "fr": "Non… Regardez le tableau.", "en": "No… Look at the board." } },
+        { "t": "line", "id": "C2-S01-ISI-08", "who": "ISI", "fr": "La mer, c'est une horloge. La mer ne ment pas.", "en": "The sea is a clock. The sea doesn't lie.", "act": "Very pleased with his new motto.", "plant": "ment" },
+        { "t": "line", "id": "C2-S01-TOT-05", "who": "TOT", "fr": "Inspecteur ! Venez ! Il y a un perroquet ! Il parle !", "en": "Inspector! Come! There's a parrot! It talks!" },
+        { "t": "line", "id": "C2-S01-ISI-09", "who": "ISI", "fr": "Un perroquet qui parle ? Allons-y !", "en": "A talking parrot? Let's go!" }
+      ]
+    },
+
+    {
+      "id": "C2-S02", "title": "La villa", "time": "17h00", "timeSay": "Il est dix-sept heures.",
+      "render": { "place": "villa", "who": ["PER", "TOT", "KER", "MAI", "GAS", "BRU", "ISI"], "board": "20 h 30", "hat": true, "pose": { "BRU": "nohat" } },
+      "steps": [
+        { "t": "line", "id": "C2-S02-PER-01", "who": "PER", "fr": "Bonjour ! Bonjour !", "en": "Hello! Hello!" },
+        { "t": "line", "id": "C2-S02-TOT-01", "who": "TOT", "fr": "C'est Surcouf ! Il répète tout !", "en": "It's Surcouf! He repeats everything!", "plant": "Surcouf repeats" },
+        { "t": "line", "id": "C2-S02-ISI-01", "who": "ISI", "fr": "Bonjour, Surcouf.", "en": "Hello, Surcouf." },
+        { "t": "line", "id": "C2-S02-PER-02", "who": "PER", "fr": "Bonjour, Surcouf ! Bonjour, Surcouf !", "en": "Hello, Surcouf! Hello, Surcouf!" },
+        { "t": "line", "id": "C2-S02-ISI-02", "who": "ISI", "fr": "Ha ! C'est vrai. Il répète tout.", "en": "Ha! It's true. He repeats everything." },
+        { "t": "line", "id": "C2-S02-KER-01", "who": "KER", "fr": "Bonjour, monsieur ! Je suis Madame de Kerbriand. C'est ma villa.", "en": "Hello, sir! I'm Madame de Kerbriand. This is my villa.", "act": "Taps her cane on the floor." },
+        { "t": "line", "id": "C2-S02-ISI-03", "who": "ISI", "fr": "Isidore Ménard. Inspecteur. En vacances.", "en": "Isidore Ménard. Inspector. On holiday." },
+        { "t": "line", "id": "C2-S02-KER-02", "who": "KER", "fr": "Et voici Gaspard, mon neveu.", "en": "And this is Gaspard, my nephew." },
+        { "t": "line", "id": "C2-S02-GAS-01", "who": "GAS", "fr": "Bonjour. Zut, il fait chaud !", "en": "Hello. Darn, it's hot!", "act": "Fans himself with his tennis racket.", "plant": "Gaspard says « Zut »" },
+        { "t": "line", "id": "C2-S02-PER-03", "who": "PER", "fr": "Zut ! Zut !", "en": "Darn! Darn!" },
+        { "t": "line", "id": "C2-S02-KER-03", "who": "KER", "fr": "Et voici Maïwenn. Elle travaille ici. Trente ans !", "en": "And this is Maïwenn. She works here. Thirty years!" },
+        { "t": "line", "id": "C2-S02-MAI-01", "who": "MAI", "fr": "Bonjour, monsieur. Une galette ? Une crêpe ?", "en": "Hello, sir. A galette? A crêpe?", "act": "Holds out a plate." },
+        { "t": "line", "id": "C2-S02-ISI-04", "who": "ISI", "fr": "Une galette, c'est salé. Une crêpe, c'est sucré. C'est ça ?", "en": "A galette is savoury. A crêpe is sweet. Is that right?" },
+        { "t": "line", "id": "C2-S02-MAI-02", "who": "MAI", "fr": "Oui ! C'est ça.", "en": "Yes! That's it." },
+        { "t": "q", "id": "C2-S02-Q01", "who": "ISI", "fr": "Une crêpe, c'est… ?", "en": "A crêpe is…?",
+          "opts": [ { "fr": "sucré", "icon": "🍯" }, { "fr": "salé", "icon": "🧂" } ], "ans": 0,
+          "wrong": { "id": "C2-S02-ISI-W01", "fr": "Non… Écoutez : une crêpe, c'est sucré.", "en": "No… Listen: a crêpe is sweet." } },
+        { "t": "line", "id": "C2-S02-PER-04", "who": "PER", "fr": "Galette ! Galette !", "en": "Galette! Galette!" },
+        { "t": "line", "id": "C2-S02-BRU-01", "who": "BRU", "fr": "Et moi, je suis Monsieur Brunel. De Paris. Parfait, parfait !", "en": "And I'm Mr Brunel. From Paris. Perfect, perfect!", "act": "Rubs his hands. His straw hat lies on the table.", "plant": "Brunel says « Parfait »" },
+        { "t": "line", "id": "C2-S02-ISI-05", "who": "ISI", "fr": "Votre chapeau, monsieur ? Sur la table ?", "en": "Your hat, sir? On the table?", "act": "Polite, points at the straw hat with his umbrella.", "plant": "hat on the table" },
+        { "t": "line", "id": "C2-S02-BRU-02", "who": "BRU", "fr": "Oui, oui. Parfait !", "en": "Yes, yes. Perfect!" },
+        { "t": "line", "id": "C2-S02-BRU-03", "who": "BRU", "fr": "Madame, j'achète la villa. Pour un hôtel. Un grand hôtel !", "en": "Madame, I'm buying the villa. For a hotel. A big hotel!" },
+        { "t": "line", "id": "C2-S02-KER-04", "who": "KER", "fr": "Non ! Non et non !", "en": "No! No and no!" },
+        { "t": "line", "id": "C2-S02-GAS-02", "who": "GAS", "fr": "Un jour, la villa est à moi. Et moi, je vends la villa à Monsieur Brunel !", "en": "One day, the villa will be mine. And I'll sell the villa to Mr Brunel!", "simple": "Un jour : la villa, c'est pour moi. Et moi… je vends. À Monsieur Brunel !", "plant": "motive" },
+        { "t": "line", "id": "C2-S02-BRU-04", "who": "BRU", "fr": "Parfait !", "en": "Perfect!" },
+        { "t": "line", "id": "C2-S02-KER-05", "who": "KER", "fr": "Ah oui ? Écoute bien, Gaspard.", "en": "Oh really? Listen carefully, Gaspard." },
+        { "t": "line", "id": "C2-S02-KER-06", "who": "KER", "fr": "Demain, à neuf heures, je vais chez le notaire.", "en": "Tomorrow at nine I'm going to the notary.", "simple": "Demain. Neuf heures. Le notaire." },
+        { "t": "line", "id": "C2-S02-KER-07", "who": "KER", "fr": "Je signe. Et la villa est pour Maïwenn !", "en": "I sign. And the villa is for Maïwenn!" },
+        { "t": "line", "id": "C2-S02-MAI-03", "who": "MAI", "fr": "Pour moi ?!", "en": "For me?!" },
+        { "t": "line", "id": "C2-S02-GAS-03", "who": "GAS", "fr": "Quoi ?! Zut alors !", "en": "What?! Oh, darn it!" },
+        { "t": "line", "id": "C2-S02-BRU-05", "who": "BRU", "fr": "Hmm…", "en": "Hmm…", "act": "His smile disappears for one second." },
+        { "t": "q", "id": "C2-S02-Q02", "who": "ISI", "fr": "Le notaire… c'est à quelle heure ?", "en": "The notary… at what time?",
+          "opts": [ { "fr": "neuf heures", "icon": "🕘" }, { "fr": "dix-neuf heures", "icon": "🕖" }, { "fr": "vingt heures trente", "icon": "🕣" } ], "ans": 0,
+          "wrong": { "id": "C2-S02-ISI-W02", "fr": "Non… Écoutez : demain, à neuf heures.", "en": "No… Listen: tomorrow at nine." } },
+        { "t": "line", "id": "C2-S02-KER-08", "who": "KER", "fr": "Et ce soir, je vais au fort. Comme tous les soirs. Je regarde le soleil.", "en": "And this evening I'm going to the fort. Like every evening. I watch the sun.", "plant": "every evening at the fort" },
+        { "t": "line", "id": "C2-S02-TOT-02", "who": "TOT", "fr": "Regardez ! Le tableau ! Marée haute… vingt heures… trente !", "en": "Look! The board! High tide… eight… thirty!", "act": "Reads the chalkboard slowly, very proud.", "plant": "board 20 h 30 at 17 h" },
+        { "t": "line", "id": "C2-S02-ISI-06", "who": "ISI", "fr": "Bravo, Toto ! Tu lis très bien.", "en": "Well done, Toto! You read very well." },
+        { "t": "look", "id": "C2-S02-LOOK", "fr": "Regardez bien !", "en": "Look carefully!" },
+        { "t": "line", "id": "C2-S02-BRU-06", "who": "BRU", "fr": "Bon. Je pars. À l'hôtel. Au revoir… parfait, parfait.", "en": "Right. I'm leaving. To the hotel. Goodbye… perfect, perfect.", "act": "Leaves. His hat stays on the table. Nobody mentions it." },
+        { "t": "set", "r": { "who": ["PER", "TOT", "KER", "MAI", "GAS", "ISI"] } },
+        { "t": "line", "id": "C2-S02-GAS-04", "who": "GAS", "fr": "Moi, je vais nager. Il fait trop chaud !", "en": "I'm going swimming. It's too hot!", "plant": "Gaspard swims" },
+        { "t": "line", "id": "C2-S02-TOT-03", "who": "TOT", "fr": "Et moi, je reste ici. Avec Surcouf !", "en": "And I'm staying here. With Surcouf!", "plant": "Toto stays" },
+        { "t": "line", "id": "C2-S02-PER-05", "who": "PER", "fr": "Avec Surcouf ! Avec Surcouf !", "en": "With Surcouf! With Surcouf!" }
+      ]
+    },
+
+    {
+      "id": "C2-S03", "title": "Le soir", "time": "19h00", "timeSay": "Il est dix-neuf heures.",
+      "render": { "place": "plage", "tide": "soir", "who": ["ISI"], "umbrella": false, "castle": false, "beachBoard": "20 h 30" },
+      "steps": [
+        { "t": "line", "id": "C2-S03-ISI-01", "who": "ISI", "fr": "Dix-neuf heures. Une galette, la mer, le soleil… les vacances !", "en": "Seven p.m. A galette, the sea, the sun… holidays!", "act": "Eats a galette, blissful." },
+        { "t": "set", "r": { "who": ["ISI", "GAS"], "pose": { "GAS": "swim" } } },
+        { "t": "line", "id": "C2-S03-GAS-01", "who": "GAS", "fr": "Bonsoir, inspecteur ! Je nage ! L'eau est bonne !", "en": "Good evening, inspector! I'm swimming! The water's lovely!", "act": "In his striped bathing suit, dripping, very sunburnt.", "plant": "Gaspard swimming at 19 h" },
+        { "t": "line", "id": "C2-S03-ISI-02", "who": "ISI", "fr": "Bonsoir, Gaspard ! Oh là là… vous êtes rouge !", "en": "Good evening, Gaspard! Oh my… you're red!" },
+        { "t": "set", "r": { "who": ["ISI", "GAS", "KER"] } },
+        { "t": "line", "id": "C2-S03-KER-01", "who": "KER", "fr": "Bonsoir ! Je vais au fort. Comme tous les soirs !", "en": "Good evening! I'm going to the fort. Like every evening!", "act": "Walks briskly toward the fort, a basket on her arm." },
+        { "t": "line", "id": "C2-S03-ISI-03", "who": "ISI", "fr": "Au fort ? Maintenant ?", "en": "To the fort? Now?", "act": "One eyebrow up, mouth full of galette." },
+        { "t": "line", "id": "C2-S03-KER-02", "who": "KER", "fr": "Pas de problème, inspecteur ! J'ai le temps !", "en": "No problem, inspector! I have time!", "act": "Already walking away, cane swinging." },
+        { "t": "set", "r": { "who": ["ISI", "GAS"] } },
+        { "t": "q", "id": "C2-S03-Q01", "who": "ISI", "fr": "Madame va où ?", "en": "Where is Madame going?",
+          "opts": [ { "fr": "au fort", "icon": "🏯" }, { "fr": "à l'hôtel", "icon": "🏨" }, { "fr": "chez le notaire", "icon": "📜" } ], "ans": 0,
+          "wrong": { "id": "C2-S03-ISI-W01", "fr": "Non… Écoutez : « Je vais au fort. »", "en": "No… Listen: 'I'm going to the fort.'" } },
+        { "t": "line", "id": "C2-S03-ISI-04", "who": "ISI", "fr": "Hmm… La mer monte, non ?", "en": "Hmm… The tide is coming in, isn't it?", "act": "Looks at the sea. Then at his galette." },
+        { "t": "line", "id": "C2-S03-ISI-05", "who": "ISI", "fr": "Bah ! Je suis en vacances.", "en": "Bah! I'm on holiday.", "act": "Takes another bite. (He will regret this.)" }
+      ]
+    },
+
+    {
+      "id": "C2-S04", "music": "drame2", "title": "Le matin", "time": "9h30", "timeSay": "Il est neuf heures et demie.",
+      "render": { "place": "plage", "tide": "matin", "who": ["ISI", "TOT", "LOI"], "umbrella": false, "castle": false, "beachBoard": "8 h 55" },
+      "steps": [
+        { "t": "line", "id": "C2-S04-ISI-01", "who": "ISI", "fr": "Le lendemain. Neuf heures et demie. La plage est calme…", "en": "The next day. Half past nine. The beach is calm…" },
+        { "t": "line", "id": "C2-S04-TOT-01", "who": "TOT", "fr": "Inspecteur ! Regardez ! Le bateau !", "en": "Inspector! Look! The boat!", "act": "Points at a fishing boat coming back from the fort." },
+        { "t": "set", "r": { "who": ["ISI", "TOT", "KER", "LOI"], "pose": { "KER": "wet" } } },
+        { "t": "line", "id": "C2-S04-KER-01", "who": "KER", "fr": "Toute la nuit ! Toute la nuit au fort !", "en": "All night! All night at the fort!", "act": "Soaked, wrapped in a blanket, furious, shaking her cane." },
+        { "t": "line", "id": "C2-S04-LOI-01", "who": "LOI", "fr": "Madame ! Ça va ?", "en": "Madame! Are you all right?" },
+        { "t": "line", "id": "C2-S04-KER-02", "who": "KER", "fr": "Non, ça ne va pas ! J'ai froid ! J'ai faim !", "en": "No, I'm not all right! I'm cold! I'm hungry!" },
+        { "t": "line", "id": "C2-S04-KER-03", "who": "KER", "fr": "Et le notaire ! Neuf heures ! Il est neuf heures et demie !", "en": "And the notary! Nine o'clock! It's half past nine!" },
+        { "t": "q", "id": "C2-S04-Q01", "who": "ISI", "fr": "Le notaire, c'est à quelle heure ?", "en": "The notary is at what time?",
+          "opts": [ { "fr": "neuf heures", "icon": "🕘" }, { "fr": "neuf heures et demie", "icon": "🕤" }, { "fr": "dix heures", "icon": "🕙" } ], "ans": 0,
+          "wrong": { "id": "C2-S04-ISI-W01", "fr": "Non… Madame dit : « Neuf heures ! »", "en": "No… Madame says: 'Nine o'clock!'" } },
+        { "t": "set", "r": { "who": ["ISI", "TOT", "KER", "LEB", "LOI"] } },
+        { "t": "line", "id": "C2-S04-LEB-01", "who": "LEB", "fr": "Brigadier Le Bihan. Gendarmerie. Un problème ?", "en": "Sergeant Le Bihan. Gendarmerie. A problem?", "act": "Arrives on foot, out of breath, very important." },
+        { "t": "line", "id": "C2-S04-KER-04", "who": "KER", "fr": "Le tableau de la villa dit : marée haute à vingt-deux heures trente !", "en": "The villa's board says: high tide at ten thirty p.m.!", "plant": "Madame read 22 h 30" },
+        { "t": "line", "id": "C2-S04-LOI-02", "who": "LOI", "fr": "Hein ?", "en": "Huh?", "act": "Frowns. Looks at his own board." },
+        { "t": "line", "id": "C2-S04-LEB-02", "who": "LEB", "fr": "Un accident. Simple. Très simple.", "en": "An accident. Simple. Very simple.", "act": "Proudly. He has stolen Isidore's catchphrase." },
+        { "t": "line", "id": "C2-S04-ISI-02", "who": "ISI", "fr": "Hé ! C'est ma phrase !", "en": "Hey! That's my line!" },
+        { "t": "line", "id": "C2-S04-KER-05", "who": "KER", "fr": "Un accident ? Non ! Ce n'est pas un accident !", "en": "An accident? No! It's not an accident!" },
+        { "t": "line", "id": "C2-S04-LEB-03", "who": "LEB", "fr": "Alors… c'est le neveu ! Gaspard ! Il veut la villa !", "en": "Then… it's the nephew! Gaspard! He wants the villa!" },
+        { "t": "line", "id": "C2-S04-TOT-02", "who": "TOT", "fr": "Inspecteur ! Une enquête ! S'il vous plaît !", "en": "Inspector! An investigation! Please!" },
+        { "t": "line", "id": "C2-S04-ISI-03", "who": "ISI", "fr": "Une enquête ? Mais… je suis en vacances !", "en": "An investigation? But… I'm on holiday!" },
+        { "t": "line", "id": "C2-S04-TOT-03", "who": "TOT", "fr": "S'il vous plaît, s'il vous plaît !", "en": "Please, please!" },
+        { "t": "line", "id": "C2-S04-ISI-04", "who": "ISI", "fr": "Bon. D'accord. À la villa !", "en": "Right. All right. To the villa!", "act": "Sighs, then both eyebrows rise: he is secretly delighted." }
+      ]
+    },
+
+    {
+      "id": "C2-S05", "title": "Le tableau", "time": "10h30", "timeSay": "Il est dix heures et demie.",
+      "render": { "place": "villa", "who": ["PER", "TOT", "KER", "MAI", "GAS", "LEB", "ISI"], "board": "22 h 30", "hat": false },
+      "steps": [
+        { "t": "line", "id": "C2-S05-ISI-01", "who": "ISI", "fr": "Bon. Le tableau.", "en": "Right. The board.", "act": "Walks straight to the chalkboard." },
+        { "t": "look", "id": "C2-S05-LOOK", "fr": "Regardez bien !", "en": "Look carefully!" },
+        { "t": "line", "id": "C2-S05-KER-01", "who": "KER", "fr": "Voilà ! Marée haute : vingt-deux heures trente ! C'est écrit !", "en": "There! High tide: ten thirty p.m.! It's written there!" },
+        { "t": "q", "id": "C2-S05-Q01", "who": "ISI", "fr": "Le tableau dit… ?", "en": "The board says…?",
+          "opts": [ { "fr": "vingt heures trente", "icon": "🕣" }, { "fr": "vingt-deux heures trente", "icon": "🕥" } ], "ans": 1,
+          "wrong": { "id": "C2-S05-ISI-W01", "fr": "Non… Regardez le tableau.", "en": "No… Look at the board." } },
+        { "t": "line", "id": "C2-S05-ISI-02", "who": "ISI", "fr": "Hmm. Vingt-deux heures trente.", "en": "Hmm. Ten thirty p.m.", "act": "One eyebrow up. Says nothing else." },
+        { "t": "line", "id": "C2-S05-PER-01", "who": "PER", "fr": "Chut ! Parfait ! Chut !", "en": "Shh! Perfect! Shh!", "act": "Bobs his head." },
+        { "t": "line", "id": "C2-S05-MAI-01", "who": "MAI", "fr": "Oh ! Surcouf dit une nouvelle phrase !", "en": "Oh! Surcouf is saying a new sentence!", "plant": "new parrot phrase" },
+        { "t": "line", "id": "C2-S05-TOT-01", "who": "TOT", "fr": "Ha ha ! Chut, Surcouf !", "en": "Ha ha! Shh, Surcouf!" },
+        { "t": "line", "id": "C2-S05-LEB-01", "who": "LEB", "fr": "Gaspard ! C'est toi ! Tu veux la villa !", "en": "Gaspard! It's you! You want the villa!" },
+        { "t": "line", "id": "C2-S05-GAS-01", "who": "GAS", "fr": "Zut, zut, zut ! Ce n'est pas moi !", "en": "Darn, darn, darn! It's not me!" },
+        { "t": "set", "r": { "who": ["PER", "TOT", "KER", "MAI", "GAS", "BRU", "LEB", "ISI"] } },
+        { "t": "line", "id": "C2-S05-BRU-01", "who": "BRU", "fr": "Bonjour, bonjour ! Oh… un problème ?", "en": "Hello, hello! Oh… a problem?", "act": "Arrives with his straw hat on his head. Nobody mentions it." },
+        { "t": "line", "id": "C2-S05-ISI-03", "who": "ISI", "fr": "Stop ! Tout le monde reste ici.", "en": "Stop! Everyone stays here.", "act": "Raises his umbrella like a baton." },
+        { "t": "line", "id": "C2-S05-ISI-04", "who": "ISI", "fr": "Mais d'abord… le fort. À marée basse.", "en": "But first… the fort. At low tide." }
+      ]
+    },
+
+    {
+      "id": "C2-S06", "title": "Le fort", "time": "16h00", "timeSay": "Il est seize heures.",
+      "render": { "place": "fort", "who": ["ISI", "TOT", "LOI"] },
+      "steps": [
+        { "t": "line", "id": "C2-S06-LOI-01", "who": "LOI", "fr": "Marée basse. On marche. Allez !", "en": "Low tide. We can walk. Come on!" },
+        { "t": "line", "id": "C2-S06-TOT-01", "who": "TOT", "fr": "Le sable est mouillé !", "en": "The sand is wet!" },
+        { "t": "line", "id": "C2-S06-ISI-01", "who": "ISI", "fr": "Voilà le fort. Et Madame est ici… toute la nuit.", "en": "Here's the fort. And Madame is here… all night." },
+        { "t": "line", "id": "C2-S06-TOT-02", "who": "TOT", "fr": "Oh ! Le châle de Madame !", "en": "Oh! Madame's shawl!", "act": "Picks up a wet shawl from the rocks." },
+        { "t": "line", "id": "C2-S06-ISI-02", "who": "ISI", "fr": "Loïc, une question. Hier soir, la mer monte. À quelle heure le chemin est sous l'eau ?", "en": "Loïc, a question. Last night the tide comes in. At what time is the path under water?", "simple": "Hier soir… le chemin… sous l'eau… à quelle heure ?" },
+        { "t": "line", "id": "C2-S06-LOI-02", "who": "LOI", "fr": "À vingt heures. Et à vingt heures trente, c'est la marée haute.", "en": "At eight p.m. And at eight thirty, it's high tide." },
+        { "t": "line", "id": "C2-S06-ISI-03", "who": "ISI", "fr": "Et à vingt-deux heures trente ?", "en": "And at ten thirty p.m.?" },
+        { "t": "line", "id": "C2-S06-LOI-03", "who": "LOI", "fr": "À vingt-deux heures trente ? Ha ! La mer descend !", "en": "At ten thirty p.m.? Ha! The sea is going out!" },
+        { "t": "q", "id": "C2-S06-Q01", "who": "ISI", "fr": "À vingt-deux heures trente, la mer… ?", "en": "At ten thirty p.m., the sea…?",
+          "opts": [ { "fr": "monte", "icon": "⬆️" }, { "fr": "descend", "icon": "⬇️" } ], "ans": 1,
+          "wrong": { "id": "C2-S06-ISI-W01", "fr": "Non… Écoutez Loïc : « La mer descend ! »", "en": "No… Listen to Loïc: 'The sea is going out!'" } },
+        { "t": "line", "id": "C2-S06-ISI-04", "who": "ISI", "fr": "La mer ne ment pas. Les gens… parfois.", "en": "The sea doesn't lie. People… sometimes.", "act": "Looks back at the villa across the bay." },
+        { "t": "line", "id": "C2-S06-LOI-04", "who": "LOI", "fr": "Inspecteur, vite ! La mer monte !", "en": "Inspector, quick! The tide is coming in!", "act": "Blows his whistle." },
+        { "t": "line", "id": "C2-S06-ISI-05", "who": "ISI", "fr": "À la villa ! À vous, maintenant. Vous êtes {prêt} ?", "en": "To the villa! Your turn now. Are you ready?", "act": "Turns to the player." }
+      ]
+    }
+  ],
+
+  "investigation": {
+    "render": { "place": "villa", "time": "17h00", "who": ["PER", "TOT", "KER", "MAI", "GAS", "BRU", "LOI", "ISI"], "board": "22 h 30", "hat": false },
+    "intro": { "id": "C2-HUB-ISI-01", "who": "ISI", "fr": "On rejoue la soirée ! Posez des questions. Regardez les objets. Et le carnet… pensez !", "en": "Let's replay the evening! Ask questions. Look at the objects. And the notebook… think!" },
+    "asks": {
+      "ou":   { "id": "C2-HUB-ISI-OU",   "fr": "Hier, à dix-sept heures trente, vous êtes où ?", "en": "Yesterday at five thirty p.m., where are you?", "icon": "📍", "label": "Où ?" },
+      "quoi": { "id": "C2-HUB-ISI-QUOI", "fr": "Qu'est-ce que vous faites ?", "en": "What are you doing?", "icon": "✋", "label": "Quoi ?" },
+      "qui":  { "id": "C2-HUB-ISI-QUI",  "fr": "Vous voyez qui ?", "en": "Who do you see?", "icon": "👀", "label": "Qui ?" }
+    },
+    "people": {
+      "KER": {
+        "ou":   { "id": "C2-HUB-KER-OU",   "fr": "Dans le jardin. Je lis.", "en": "In the garden. I'm reading." },
+        "quoi": { "id": "C2-HUB-KER-QUOI", "fr": "Je lis. À dix-neuf heures, je regarde le tableau : vingt-deux heures trente. Et je vais au fort.", "en": "I read. At seven p.m. I look at the board: ten thirty. And I go to the fort.", "clue": "KER_19H" },
+        "qui":  { "id": "C2-HUB-KER-QUI",  "fr": "Personne. Je lis mon livre !", "en": "Nobody. I'm reading my book!" }
+      },
+      "GAS": {
+        "ou":   { "id": "C2-HUB-GAS-OU",   "fr": "Dans la mer ! Je nage.", "en": "In the sea! I'm swimming.", "clue": "GAS_MER" },
+        "quoi": { "id": "C2-HUB-GAS-QUOI", "fr": "Je nage. Deux heures ! Regardez : je suis rouge !", "en": "I swim. Two hours! Look: I'm red!" },
+        "qui":  { "id": "C2-HUB-GAS-QUI",  "fr": "Loïc. Il est là, sur la plage.", "en": "Loïc. He's there, on the beach." }
+      },
+      "BRU": {
+        "ou":   { "id": "C2-HUB-BRU-OU",   "fr": "À l'hôtel. Dans ma chambre.", "en": "At the hotel. In my room.", "clue": "BRU_HOTEL" },
+        "quoi": { "id": "C2-HUB-BRU-QUOI", "fr": "Je travaille. Je téléphone à Paris.", "en": "I'm working. I'm phoning Paris." },
+        "qui":  { "id": "C2-HUB-BRU-QUI",  "fr": "Personne. Je suis seul.", "en": "Nobody. I'm alone." }
+      },
+      "MAI": {
+        "ou":   { "id": "C2-HUB-MAI-OU",   "fr": "Dans la cuisine. Je fais les crêpes.", "en": "In the kitchen. I'm making crêpes.", "clue": "MAI_CUISINE" },
+        "quoi": { "id": "C2-HUB-MAI-QUOI", "fr": "Je fais les crêpes. Pour ce soir.", "en": "I'm making crêpes. For tonight." },
+        "qui":  { "id": "C2-HUB-MAI-QUI",  "fr": "Personne. Mais Surcouf parle, parle, parle…", "en": "Nobody. But Surcouf talks and talks and talks…" }
+      },
+      "LOI": {
+        "ou":   { "id": "C2-HUB-LOI-OU",   "fr": "Sur la plage. Je travaille.", "en": "On the beach. I'm working." },
+        "quoi": { "id": "C2-HUB-LOI-QUOI", "fr": "Je regarde la mer. Et Gaspard nage. De dix-sept heures à dix-neuf heures.", "en": "I watch the sea. And Gaspard swims. From five to seven p.m.", "clue": "LOI_GAS" },
+        "qui":  { "id": "C2-HUB-LOI-QUI",  "fr": "Gaspard. Dans l'eau. Deux heures ! Il est fou.", "en": "Gaspard. In the water. Two hours! He's crazy." }
+      },
+      "TOT": {
+        "ou":   { "id": "C2-HUB-TOT-OU",   "fr": "Ici ! Avec Surcouf !", "en": "Here! With Surcouf!" },
+        "quoi": { "id": "C2-HUB-TOT-QUOI", "fr": "Je parle avec Surcouf. Il répète tout !", "en": "I'm talking to Surcouf. He repeats everything!" },
+        "qui":  { "id": "C2-HUB-TOT-QUI",  "fr": "Le monsieur de Paris ! Il revient. Il prend son chapeau.", "en": "The man from Paris! He comes back. He takes his hat.", "clue": "TOT_CHAPEAU" }
+      },
+      "PER": {
+        "ou":   { "id": "C2-HUB-PER-OU",   "fr": "Galette ! Galette !", "en": "Galette! Galette!" },
+        "quoi": { "id": "C2-HUB-PER-QUOI", "fr": "Bonjour ! Zut ! Bonjour !", "en": "Hello! Darn! Hello!" },
+        "qui":  { "id": "C2-HUB-PER-QUI",  "fr": "Chut ! Parfait ! Chut !", "en": "Shh! Perfect! Shh!", "clue": "PARFAIT" }
+      }
+    },
+    "objects": [
+      { "id": "tableau", "word": "tableau", "label": "le tableau", "say": { "id": "C2-OBJ-TABLEAU", "fr": "Le tableau de la villa. Marée haute : vingt-deux heures trente.", "en": "The villa's board. High tide: ten thirty p.m." }, "clue": "TABLEAU" },
+      { "id": "journal", "word": "journal", "label": "le journal", "say": { "id": "C2-OBJ-JOURNAL", "fr": "Le journal d'hier. Les marées : haute mer à vingt heures trente.", "en": "Yesterday's newspaper. The tides: high water at eight thirty p.m." }, "clue": "JOURNAL" },
+      { "id": "chapeau", "word": "chapeau", "label": "le chapeau", "say": { "id": "C2-OBJ-CHAPEAU", "fr": "Le chapeau de Monsieur Brunel. Hier, à dix-sept heures, il est sur la table.", "en": "Mr Brunel's hat. Yesterday at five p.m., it's on the table." }, "clue": "CHAPEAU" },
+      { "id": "chale", "word": "chale", "label": "le châle", "say": { "id": "C2-OBJ-CHALE", "fr": "Le châle de Madame. Il est mouillé. Pauvre Madame !", "en": "Madame's shawl. It's wet. Poor Madame!" } },
+      { "id": "horloge", "word": "horloge", "label": "l'horloge", "say": { "id": "C2-OBJ-HORLOGE", "fr": "L'horloge de la villa. Elle marche bien. Il est dix-sept heures.", "en": "The villa's clock. It works fine. It's five p.m." } }
+    ],
+    "show": {
+      "TABLEAU:KER":  { "id": "C2-SHOW-TAB-KER", "fr": "Vingt-deux heures trente ! C'est écrit !", "en": "Ten thirty p.m.! It's written there!" },
+      "TABLEAU:TOT":  { "id": "C2-SHOW-TAB-TOT", "fr": "Mais non ! Hier, à dix-sept heures, c'est vingt heures trente ! Je lis bien, moi !", "en": "No! Yesterday at five p.m., it says eight thirty! I read well, me!", "clue": "TOT_LIT" },
+      "TABLEAU:MAI":  { "id": "C2-SHOW-TAB-MAI", "fr": "Le tableau ? Je ne regarde pas le tableau. Je fais les crêpes.", "en": "The board? I don't look at the board. I make crêpes." },
+      "TABLEAU:GAS":  { "id": "C2-SHOW-TAB-GAS", "fr": "Zut ! Ce n'est pas moi !", "en": "Darn! It's not me!" },
+      "TABLEAU:BRU":  { "id": "C2-SHOW-TAB-BRU", "fr": "Le tableau ? Je ne sais pas. Je suis de Paris, moi.", "en": "The board? I don't know. I'm from Paris, me." },
+      "TABLEAU:LOI":  { "id": "C2-SHOW-TAB-LOI", "fr": "Vingt-deux heures trente ? Non ! Hier, c'est vingt heures trente !", "en": "Ten thirty? No! Yesterday it's eight thirty!" },
+      "JOURNAL:KER":  { "id": "C2-SHOW-JOU-KER", "fr": "Vingt heures trente ? Mais… le tableau dit vingt-deux heures trente !", "en": "Eight thirty? But… the board says ten thirty!" },
+      "JOURNAL:LOI":  { "id": "C2-SHOW-JOU-LOI", "fr": "Oui. Vingt heures trente. Le journal ne ment pas.", "en": "Yes. Eight thirty. The newspaper doesn't lie." },
+      "CHAPEAU:BRU":  { "id": "C2-SHOW-CHA-BRU", "fr": "Mon chapeau ? Euh… oui. Je reviens. Une minute. Pour mon chapeau. C'est tout !", "en": "My hat? Er… yes. I come back. One minute. For my hat. That's all!", "act": "Nervous.", "clue": "BRU_REVIENT" },
+      "CHAPEAU:TOT":  { "id": "C2-SHOW-CHA-TOT", "fr": "Le monsieur prend son chapeau. Il dit : « Toto, ta maman est dehors ! » Mais non. Maman n'est pas là !", "en": "The man takes his hat. He says: 'Toto, your mum is outside!' But no. Mum isn't there!", "clue": "TOT_DEHORS" },
+      "CHAPEAU:KER":  { "id": "C2-SHOW-CHA-KER", "fr": "Un chapeau ? Moi, je suis dans le jardin.", "en": "A hat? I'm in the garden, me." },
+      "PARFAIT:MAI":  { "id": "C2-SHOW-PAR-MAI", "fr": "« Parfait » ? Hier matin, Surcouf ne dit pas « parfait ». C'est nouveau !", "en": "'Perfect'? Yesterday morning Surcouf doesn't say 'perfect'. It's new!" },
+      "PARFAIT:BRU":  { "id": "C2-SHOW-PAR-BRU", "fr": "Un perroquet ? Pff. Un perroquet, ça répète n'importe quoi.", "en": "A parrot? Pff. A parrot repeats any old thing.", "act": "Laughs, a little too loudly." },
+      "PARFAIT:PER":  { "id": "C2-SHOW-PAR-PER", "fr": "Parfait ! Parfait ! Chut !", "en": "Perfect! Perfect! Shh!" },
+      "default":      { "id": "C2-SHOW-DEFAULT", "fr": "Hmm ? Je ne sais pas.", "en": "Hmm? I don't know." }
+    }
+  },
+
+  "clues": {
+    "TABLEAU":     { "icon": "🪧", "fr": "Le tableau de la villa : « Marée haute : 22 h 30 »", "en": "The villa's board: 'High tide: 10:30 p.m.'", "showable": true, "label": "le tableau" },
+    "JOURNAL":     { "icon": "📰", "fr": "Le journal : « Haute mer : 20 h 30 »", "en": "The newspaper: 'High water: 8:30 p.m.'", "showable": true, "label": "le journal" },
+    "CHAPEAU":     { "icon": "👒", "fr": "Le chapeau de Monsieur Brunel : hier, à dix-sept heures, sur la table.", "en": "Mr Brunel's hat: yesterday at 5 p.m., on the table.", "showable": true, "label": "le chapeau" },
+    "PARFAIT":     { "icon": "🦜", "fr": "Surcouf : « Chut ! Parfait ! Chut ! »", "en": "Surcouf: 'Shh! Perfect! Shh!'", "showable": true, "label": "« Parfait ! »" },
+    "KER_19H":     { "icon": "👒", "fr": "Madame : « À dix-neuf heures, je regarde le tableau : vingt-deux heures trente. »", "en": "Madame: 'At 7 p.m. I look at the board: 10:30.'" },
+    "TOT_LIT":     { "icon": "🧢", "fr": "Toto : « Hier, à dix-sept heures, c'est vingt heures trente ! »", "en": "Toto: 'Yesterday at 5 p.m., it says 8:30!'" },
+    "GAS_MER":     { "icon": "🎾", "fr": "Gaspard : « Dans la mer ! Je nage. »", "en": "Gaspard: 'In the sea! I'm swimming.'" },
+    "LOI_GAS":     { "icon": "🛟", "fr": "Loïc : « Gaspard nage. De dix-sept heures à dix-neuf heures. »", "en": "Loïc: 'Gaspard swims. From 5 to 7 p.m.'" },
+    "MAI_CUISINE": { "icon": "🥞", "fr": "Maïwenn : « Dans la cuisine. Je fais les crêpes. »", "en": "Maïwenn: 'In the kitchen. I'm making crêpes.'" },
+    "BRU_HOTEL":   { "icon": "💼", "fr": "Monsieur Brunel : « À l'hôtel. Dans ma chambre. »", "en": "Mr Brunel: 'At the hotel. In my room.'" },
+    "TOT_CHAPEAU": { "icon": "🧢", "fr": "Toto : « Le monsieur de Paris revient. Il prend son chapeau. »", "en": "Toto: 'The man from Paris comes back. He takes his hat.'" },
+    "BRU_REVIENT": { "icon": "💼", "fr": "Monsieur Brunel : « Je reviens. Une minute. Pour mon chapeau. »", "en": "Mr Brunel: 'I come back. One minute. For my hat.'" },
+    "TOT_DEHORS":  { "icon": "🧢", "fr": "Toto : « Le monsieur dit : Toto, ta maman est dehors ! »", "en": "Toto: 'The man says: Toto, your mum is outside!'" }
+  },
+
+  "deductions": [
+    { "id": "M1", "title": "Le tableau", "requires": ["TABLEAU", "JOURNAL"],
+      "items": [
+        { "id": "M1a", "text": "Le journal dit : marée haute à ___.", "opts": ["vingt heures trente", "vingt-deux heures trente", "neuf heures"], "ans": "vingt heures trente", "hint": "JOURNAL" },
+        { "id": "M1b", "text": "Le tableau dit : marée haute à ___.", "opts": ["vingt heures trente", "vingt-deux heures trente", "neuf heures"], "ans": "vingt-deux heures trente", "hint": "TABLEAU" },
+        { "id": "M1c", "text": "La mer ne ment pas. Quelqu'un ___ le tableau.", "opts": ["change", "mange", "regarde"], "ans": "change", "hint": "SOUVENIR:C2-S06" }
+      ] },
+    { "id": "M2", "title": "Quand ?", "requires": ["TOT_LIT", "KER_19H"],
+      "items": [
+        { "id": "M2a", "text": "À dix-sept heures, le tableau dit ___.", "opts": ["vingt heures trente", "vingt-deux heures trente"], "ans": "vingt heures trente", "hint": "TOT_LIT" },
+        { "id": "M2b", "text": "À dix-neuf heures, le tableau dit ___.", "opts": ["vingt heures trente", "vingt-deux heures trente"], "ans": "vingt-deux heures trente", "hint": "KER_19H" },
+        { "id": "M2c", "text": "Le tableau change entre dix-sept heures et ___ heures.", "opts": ["neuf", "dix-neuf", "vingt-deux"], "ans": "dix-neuf", "hint": "KER_19H" }
+      ] },
+    { "id": "M3", "title": "Dix-sept heures trente", "requires": ["LOI_GAS", "MAI_CUISINE", "BRU_HOTEL"],
+      "items": [
+        { "id": "M3a", "text": "Gaspard est dans la ___.", "opts": ["mer", "cuisine", "chambre"], "ans": "mer", "hint": "LOI_GAS" },
+        { "id": "M3b", "text": "Maïwenn est dans la ___.", "opts": ["mer", "cuisine", "chambre"], "ans": "cuisine", "hint": "MAI_CUISINE" },
+        { "id": "M3c", "text": "Monsieur Brunel dit : « Je suis dans ma ___. »", "opts": ["mer", "cuisine", "chambre"], "ans": "chambre", "hint": "BRU_HOTEL" }
+      ] },
+    { "id": "M4", "title": "Le chapeau", "requires": ["CHAPEAU", "TOT_CHAPEAU", "BRU_REVIENT"],
+      "items": [
+        { "id": "M4a", "text": "Hier, le chapeau de Monsieur Brunel est sur la ___.", "opts": ["table", "plage", "tête"], "ans": "table", "hint": "SOUVENIR:C2-S02" },
+        { "id": "M4b", "text": "Toto dit : le monsieur de Paris ___.", "opts": ["revient", "nage", "dort"], "ans": "revient", "hint": "TOT_CHAPEAU" },
+        { "id": "M4c", "text": "« Je suis à l'hôtel. » Monsieur Brunel ___.", "opts": ["ment", "nage", "chante"], "ans": "ment", "hint": "BRU_REVIENT" }
+      ] },
+    { "id": "M5", "title": "Surcouf", "requires": ["PARFAIT", "TOT_DEHORS"],
+      "items": [
+        { "id": "M5a", "text": "Surcouf répète ___.", "opts": ["tout", "rien"], "ans": "tout", "hint": "SOUVENIR:C2-S02" },
+        { "id": "M5b", "text": "« Parfait ! », c'est le mot de ___.", "opts": ["Monsieur Brunel", "Gaspard", "Maïwenn"], "ans": "Monsieur Brunel", "hint": "SOUVENIR:C2-S02" },
+        { "id": "M5c", "text": "Toto va dehors. Monsieur Brunel est ___ avec le tableau.", "opts": ["seul", "triste", "dans la mer"], "ans": "seul", "hint": "TOT_DEHORS" }
+      ] },
+    { "id": "M6", "title": "Pourquoi ?", "bonus": true, "requires": ["BRU_REVIENT", "GAS_MER"],
+      "items": [
+        { "id": "M6a", "text": "Après le notaire, la villa est pour ___.", "opts": ["Maïwenn", "Gaspard", "Monsieur Brunel"], "ans": "Maïwenn", "hint": "SOUVENIR:C2-S02" },
+        { "id": "M6b", "text": "Pas de notaire… un jour, la villa est pour ___.", "opts": ["Maïwenn", "Gaspard", "Toto"], "ans": "Gaspard", "hint": "SOUVENIR:C2-S02" },
+        { "id": "M6c", "text": "Et Gaspard vend la villa à ___.", "opts": ["Monsieur Brunel", "Loïc", "Toto"], "ans": "Monsieur Brunel", "hint": "SOUVENIR:C2-S02" }
+      ] }
+  ],
+
+  "reunion": {
+    "requires": ["M1", "M2", "M3", "M4", "M5"],
+    "intro": { "id": "C2-REU-ISI-01", "who": "ISI", "fr": "Mesdames, messieurs… Regardez bien.", "en": "Ladies and gentlemen… Look carefully." },
+    "qWho": { "id": "C2-REU-Q01", "who": "ISI", "fr": "Qui change le tableau ?", "en": "Who changes the board?", "opts": ["KER", "GAS", "BRU", "MAI", "LOI", "PER"], "ans": "BRU" },
+    "qWhere": { "id": "C2-REU-Q02", "who": "ISI", "fr": "Et pour Madame… le tableau dit quelle heure ?", "en": "And for Madame… what time does the board say?",
+      "opts": [ { "fr": "vingt heures trente", "icon": "🕣" }, { "fr": "vingt-deux heures trente", "icon": "🕥" }, { "fr": "neuf heures", "icon": "🕘" } ], "ans": 1 },
+    "wrong": { "id": "C2-REU-ISI-W", "who": "ISI", "fr": "Hmm… non. Regardez le carnet.", "en": "Hmm… no. Look at the notebook." }
+  },
+
+  "finale": [
+    {
+      "id": "C2-S10", "music": "solution2", "title": "La solution", "time": "18h00", "timeSay": "Il est dix-huit heures.",
+      "render": { "place": "villa", "who": ["PER", "TOT", "KER", "MAI", "GAS", "BRU", "LEB", "ISI"], "board": "22 h 30", "hat": false },
+      "steps": [
+        { "t": "line", "id": "C2-S10-ISI-01", "who": "ISI", "fr": "Le journal dit : vingt heures trente. Le tableau dit : vingt-deux heures trente.", "en": "The newspaper says eight thirty. The board says ten thirty." },
+        { "t": "line", "id": "C2-S10-ISI-02", "who": "ISI", "fr": "La mer ne ment pas. Quelqu'un change le tableau.", "en": "The sea doesn't lie. Someone changes the board.", "act": "Taps the board with his umbrella." },
+        { "t": "line", "id": "C2-S10-ISI-03", "who": "ISI", "fr": "À dix-sept heures, Toto lit : vingt heures trente. À dix-neuf heures, Madame lit : vingt-deux heures trente.", "en": "At five p.m. Toto reads eight thirty. At seven p.m. Madame reads ten thirty." },
+        { "t": "line", "id": "C2-S10-ISI-04", "who": "ISI", "fr": "Gaspard ? Non. Il nage. Deux heures. Loïc regarde.", "en": "Gaspard? No. He's swimming. Two hours. Loïc is watching." },
+        { "t": "line", "id": "C2-S10-GAS-01", "who": "GAS", "fr": "Merci, inspecteur ! Zut… merci !", "en": "Thank you, inspector! Darn… thank you!" },
+        { "t": "line", "id": "C2-S10-ISI-05", "who": "ISI", "fr": "Maïwenn ? Non. Elle fait les crêpes. Et la villa est pour elle !", "en": "Maïwenn? No. She's making crêpes. And the villa is for her!" },
+        { "t": "line", "id": "C2-S10-MAI-01", "who": "MAI", "fr": "Merci, monsieur.", "en": "Thank you, sir." },
+        { "t": "line", "id": "C2-S10-ISI-06", "who": "ISI", "fr": "Monsieur Brunel dit : « Je suis à l'hôtel. » Mais il revient. Pour son chapeau.", "en": "Mr Brunel says: 'I'm at the hotel.' But he comes back. For his hat." },
+        { "t": "line", "id": "C2-S10-ISI-07", "who": "ISI", "fr": "Il dit : « Toto, ta maman est dehors ! » Toto sort. Et Monsieur Brunel est seul… avec le tableau.", "en": "He says: 'Toto, your mum is outside!' Toto goes out. And Mr Brunel is alone… with the board." },
+        { "t": "set", "r": { "pose": { "BRU": "caught" } } },
+        { "t": "line", "id": "C2-S10-BRU-01", "who": "BRU", "fr": "Non ! Ce n'est pas moi !", "en": "No! It's not me!" },
+        { "t": "line", "id": "C2-S10-PER-01", "who": "PER", "fr": "Chut ! Parfait ! Chut ! Parfait !", "en": "Shh! Perfect! Shh! Perfect!" },
+        { "t": "line", "id": "C2-S10-ISI-08", "who": "ISI", "fr": "Surcouf répète tout. Simple. Très simple.", "en": "Surcouf repeats everything. Simple. Very simple." },
+        { "t": "line", "id": "C2-S10-BRU-02", "who": "BRU", "fr": "Parfait… Non. Pas parfait.", "en": "Perfect… No. Not perfect.", "emo": "cold", "act": "The smile is gone." },
+        { "t": "line", "id": "C2-S10-KER-01", "who": "KER", "fr": "Brunel ! Pour votre hôtel ! Ah, non, non et non !", "en": "Brunel! For your hotel! Oh no, no and no!" },
+        { "t": "line", "id": "C2-S10-LEB-01", "who": "LEB", "fr": "Monsieur Brunel… à la gendarmerie !", "en": "Mr Brunel… to the gendarmerie!" },
+        { "t": "line", "id": "C2-S10-ISI-09", "who": "ISI", "fr": "Un accident, brigadier ?", "en": "An accident, sergeant?", "act": "One eyebrow up, very innocent." },
+        { "t": "line", "id": "C2-S10-LEB-02", "who": "LEB", "fr": "Euh… non. Pas un accident.", "en": "Er… no. Not an accident." }
+      ]
+    },
+    {
+      "id": "C2-S11", "music": "fin2", "title": "La crêperie", "time": "19h30", "timeSay": "Il est dix-neuf heures trente.",
+      "render": { "place": "plage", "tide": "soir", "who": ["ISI", "TOT", "KER", "MAI"], "umbrella": false, "castle": false, "beachBoard": "21 h 20" },
+      "steps": [
+        { "t": "line", "id": "C2-S11-KER-01", "who": "KER", "fr": "Inspecteur, merci ! Et demain, à neuf heures… le notaire !", "en": "Inspector, thank you! And tomorrow at nine… the notary!" },
+        { "t": "line", "id": "C2-S11-MAI-01", "who": "MAI", "fr": "Une galette, inspecteur ? Une crêpe ?", "en": "A galette, inspector? A crêpe?" },
+        { "t": "line", "id": "C2-S11-ISI-01", "who": "ISI", "fr": "Oh oui ! Une galette… et une crêpe !", "en": "Oh yes! A galette… and a crêpe!" },
+        { "t": "line", "id": "C2-S11-TOT-01", "who": "TOT", "fr": "Et moi ! Une crêpe au chocolat !", "en": "Me too! A chocolate crêpe!" },
+        { "t": "line", "id": "C2-S11-ISI-02", "who": "ISI", "fr": "Ah… les vacances, enfin !", "en": "Ah… holidays, at last!" },
+        { "t": "set", "r": { "rain": true } },
+        { "t": "line", "id": "C2-S11-ISI-03", "who": "ISI", "fr": "Oh ? Il pleut ?", "en": "Oh? Is it raining?", "act": "A drop lands on his galette." },
+        { "t": "set", "r": { "place": "fin2", "who": ["ISI"], "pose": {}, "rain": false } },
+        { "t": "line", "id": "C2-S11-ISI-04", "who": "ISI", "fr": "Il pleut. Toujours. Ah, la Bretagne !", "en": "It's raining. Always. Ah, Brittany!", "act": "Opens his umbrella, finally for the rain. Deeply satisfied." }
+      ]
+    }
+  ],
+
+  "ui": {
+    "bravo": [
+      { "id": "UI-BRAVO-1", "fr": "Bravo !", "en": "Well done!" },
+      { "id": "UI-BRAVO-2", "fr": "Très bien !", "en": "Very good!" },
+      { "id": "UI-BRAVO-3", "fr": "Exact !", "en": "Exactly!" }
+    ],
+    "look": { "id": "UI-LOOK", "fr": "Regardez bien !", "en": "Look carefully!" },
+    "newClue": { "id": "UI-CLUE", "fr": "Un indice !", "en": "A clue!" },
+    "correct": { "id": "UI-CORRECT", "fr": "Correct ! Très bien !", "en": "Correct! Very good!" },
+    "errors1": { "id": "UI-ERR-1", "fr": "Une erreur.", "en": "One mistake." },
+    "errors2": { "id": "UI-ERR-2", "fr": "Deux erreurs.", "en": "Two mistakes." },
+    "errors3": { "id": "UI-ERR-3", "fr": "Trois erreurs.", "en": "Three mistakes." },
+    "hint": { "id": "UI-HINT", "fr": "Regardez bien :", "en": "Look carefully:" },
+    "hintSouvenir": { "id": "UI-HINT-SOUV", "fr": "Regardez les souvenirs.", "en": "Look at the memories." },
+    "reunionReady": { "id": "UI-REU-READY", "fr": "Bravo ! La réunion… c'est maintenant !", "en": "Well done! The gathering… it's now!" },
+    "fin": { "id": "UI-FIN", "fr": "Affaire résolue !", "en": "Case solved!" },
+    "hubAgain": { "id": "UI-HUB", "fr": "Qui ? Où ? Quoi ?", "en": "Who? Where? What?" },
+    "lookObjects": { "id": "UI-LOOK-OBJ", "fr": "Regardez les objets !", "en": "Look at the objects first!" },
+    "searchMore": { "id": "UI-SEARCH", "fr": "Cherchez encore !", "en": "Keep looking!" }
+  },
+  "bonus": { "id": "M6", "done": "★ Bonus : Pourquoi ? ✔", "todo": "★ Bonus : Pourquoi ? (Carnet → Déductions)" },
+
+  "times": {
+    "15h00": "Il est quinze heures.", "17h00": "Il est dix-sept heures.", "19h00": "Il est dix-neuf heures.",
+    "9h30": "Il est neuf heures et demie.", "10h30": "Il est dix heures et demie.",
+    "16h00": "Il est seize heures.", "18h00": "Il est dix-huit heures.", "19h30": "Il est dix-neuf heures trente."
+  }
+}

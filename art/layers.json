@@ -1,0 +1,1140 @@
+{
+  "_doc": "Art integration spec. Maps generated art to game layers. Coordinates are in the scene's 1000x560 space (x right, y down). Backgrounds cover the whole scene. Characters/props are anchored at bottom-centre (x, y) and scaled to height h; width follows the image's aspect ratio. Any asset whose file is missing falls back to the placeholder SVG, so art can arrive one piece at a time. After new art lands, Claude tunes the numbers here (hotspots, sign, clock) to match it.",
+  "assets": {
+    "BG-compartiment": {
+      "file": "bg/compartiment.webp",
+      "kind": "bg"
+    },
+    "BG-compartiment-closed": {
+      "file": "bg/compartiment-closed.webp",
+      "kind": "bg"
+    },
+    "BG-compartiment-station": {
+      "file": "bg/compartiment-station.webp",
+      "kind": "bg"
+    },
+    "BG-compartiment-closed-station": {
+      "file": "bg/compartiment-closed-station.webp",
+      "kind": "bg"
+    },
+    "BG-quai-ostende": {
+      "file": "bg/quai-ostende.webp",
+      "kind": "bg"
+    },
+    "BG-quai-bruxelles": {
+      "file": "bg/quai-bruxelles.webp",
+      "kind": "bg"
+    },
+    "BG-restaurant": {
+      "file": "bg/restaurant.webp",
+      "kind": "bg"
+    },
+    "POSE-ISI-seated": {
+      "file": "char/ISI-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-ISI-standing": {
+      "file": "char/ISI-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-ISI-umbrella": {
+      "file": "char/ISI-umbrella.webp",
+      "kind": "cutout"
+    },
+    "POSE-BAS-seated": {
+      "file": "char/BAS-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-BAS-asleep": {
+      "file": "char/BAS-asleep.webp",
+      "kind": "cutout"
+    },
+    "POSE-BAS-standing": {
+      "file": "char/BAS-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-ODE-seated": {
+      "file": "char/ODE-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-ODE-restaurant": {
+      "file": "char/ODE-restaurant.webp",
+      "kind": "cutout"
+    },
+    "POSE-ODE-standing": {
+      "file": "char/ODE-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-MOR-seated": {
+      "file": "char/MOR-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-GER-seated": {
+      "file": "char/GER-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-GER-cold": {
+      "file": "char/GER-cold.webp",
+      "kind": "cutout"
+    },
+    "POSE-GER-standing": {
+      "file": "char/GER-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-TOT-seated": {
+      "file": "char/TOT-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-TOT-asleep": {
+      "file": "char/TOT-asleep.webp",
+      "kind": "cutout"
+    },
+    "POSE-CON-standing": {
+      "file": "char/CON-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-POR-standing": {
+      "file": "char/POR-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-POR-lift": {
+      "file": "char/POR-lift.webp",
+      "kind": "cutout"
+    },
+    "POSE-POR-light": {
+      "file": "char/POR-light.webp",
+      "kind": "cutout"
+    },
+    "POSE-JUL-standing": {
+      "file": "char/JUL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-JUL-shock": {
+      "file": "char/JUL-shock.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-ISI": {
+      "file": "portrait/ISI.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-BAS": {
+      "file": "portrait/BAS.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-ODE": {
+      "file": "portrait/ODE.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MOR": {
+      "file": "portrait/MOR.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-GER": {
+      "file": "portrait/GER.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-TOT": {
+      "file": "portrait/TOT.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-CON": {
+      "file": "portrait/CON.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-POR": {
+      "file": "portrait/POR.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-JUL": {
+      "file": "portrait/JUL.webp",
+      "kind": "portrait"
+    },
+    "PROP-case-red": {
+      "file": "prop/case-red.webp",
+      "kind": "cutout"
+    },
+    "PROP-case-red-open-dress": {
+      "file": "prop/case-red-open-dress.webp",
+      "kind": "cutout"
+    },
+    "PROP-case-red-open-books": {
+      "file": "prop/case-red-open-books.webp",
+      "kind": "cutout"
+    },
+    "PROP-case-black": {
+      "file": "prop/case-black.webp",
+      "kind": "cutout"
+    },
+    "PROP-case-brown": {
+      "file": "prop/case-brown.webp",
+      "kind": "cutout"
+    },
+    "PROP-doctor-bag": {
+      "file": "prop/doctor-bag.webp",
+      "kind": "cutout"
+    },
+    "PROP-knitbag": {
+      "file": "prop/knitbag.webp",
+      "kind": "cutout"
+    },
+    "PROP-basket": {
+      "file": "prop/basket.webp",
+      "kind": "cutout"
+    },
+    "PROP-wool-blue": {
+      "file": "prop/wool-blue.webp",
+      "kind": "cutout"
+    },
+    "PROP-wool-white": {
+      "file": "prop/wool-white.webp",
+      "kind": "cutout"
+    },
+    "PROP-wool-yellow": {
+      "file": "prop/wool-yellow.webp",
+      "kind": "cutout"
+    },
+    "PROP-paper-folded": {
+      "file": "prop/paper-folded.webp",
+      "kind": "cutout"
+    },
+    "PROP-umbrella": {
+      "file": "prop/umbrella.webp",
+      "kind": "cutout"
+    },
+    "PROP-umbrella-open": {
+      "file": "prop/umbrella-open.webp",
+      "kind": "cutout"
+    },
+    "PROP-chocolates": {
+      "file": "prop/chocolates.webp",
+      "kind": "cutout"
+    },
+    "PROP-diamond": {
+      "file": "prop/diamond.webp",
+      "kind": "cutout"
+    },
+    "PROP-coffee": {
+      "file": "prop/coffee.webp",
+      "kind": "cutout"
+    },
+    "PROP-drawing": {
+      "file": "prop/drawing.webp",
+      "kind": "closeup"
+    },
+    "PROP-book-hollow": {
+      "file": "prop/book-hollow.webp",
+      "kind": "closeup"
+    },
+    "KEY-COVER": {
+      "file": "key/cover.webp",
+      "kind": "key"
+    },
+    "KEY-FIN": {
+      "file": "key/fin.webp",
+      "kind": "key"
+    },
+    "KEY-TIROIR": {
+      "file": "key/tiroir.webp",
+      "kind": "key"
+    },
+    "BG-plage": {
+      "file": "bg/plage.webp",
+      "kind": "bg"
+    },
+    "BG-plage-soir": {
+      "file": "bg/plage-soir.webp",
+      "kind": "bg"
+    },
+    "BG-plage-matin": {
+      "file": "bg/plage-matin.webp",
+      "kind": "bg"
+    },
+    "BG-villa": {
+      "file": "bg/villa.webp",
+      "kind": "bg"
+    },
+    "BG-fort": {
+      "file": "bg/fort.webp",
+      "kind": "bg"
+    },
+    "KEY-FIN-2": {
+      "file": "key/fin2.webp",
+      "kind": "key"
+    },
+    "POSE-TOT-standing": {
+      "file": "char/TOT-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-TOT-beach": {
+      "file": "char/TOT-beach.webp",
+      "kind": "cutout"
+    },
+    "POSE-KER-standing": {
+      "file": "char/KER-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-KER-wet": {
+      "file": "char/KER-wet.webp",
+      "kind": "cutout"
+    },
+    "POSE-BRU-standing": {
+      "file": "char/BRU-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-BRU-nohat": {
+      "file": "char/BRU-nohat.webp",
+      "kind": "cutout"
+    },
+    "POSE-BRU-caught": {
+      "file": "char/BRU-caught.webp",
+      "kind": "cutout"
+    },
+    "POSE-MAI-standing": {
+      "file": "char/MAI-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-LOI-standing": {
+      "file": "char/LOI-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-LEB-standing": {
+      "file": "char/LEB-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-PER-perch": {
+      "file": "char/PER-perch.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-KER": {
+      "file": "portrait/KER.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-BRU": {
+      "file": "portrait/BRU.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MAI": {
+      "file": "portrait/MAI.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-LOI": {
+      "file": "portrait/LOI.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-LEB": {
+      "file": "portrait/LEB.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-PER": {
+      "file": "portrait/PER.webp",
+      "kind": "portrait"
+    },
+    "PROP-boater": {
+      "file": "prop/boater.webp",
+      "kind": "cutout"
+    },
+    "PROP-sandcastle": {
+      "file": "prop/sandcastle.webp",
+      "kind": "cutout"
+    },
+    "BG-plage-basse": {
+      "file": "bg/plage-basse.webp",
+      "kind": "bg"
+    },
+    "BG-terrasse": {
+      "file": "bg/terrasse.webp",
+      "kind": "bg"
+    },
+    "BG-villa-nuit": {
+      "file": "bg/villa-nuit.webp",
+      "kind": "bg"
+    },
+    "POSE-KER-night": {
+      "file": "char/KER-night.webp",
+      "kind": "cutout"
+    },
+    "POSE-LUC-standing": {
+      "file": "char/LUC-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-LUC-paint": {
+      "file": "char/LUC-paint.webp",
+      "kind": "cutout"
+    },
+    "POSE-LUC-canvas": {
+      "file": "char/LUC-canvas.webp",
+      "kind": "cutout"
+    },
+    "POSE-LUC-caught": {
+      "file": "char/LUC-caught.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-LUC": {
+      "file": "portrait/LUC.webp",
+      "kind": "portrait"
+    },
+    "BG-plage-montante": {
+      "file": "bg/plage-montante.webp",
+      "kind": "bg"
+    },
+    "BG-villa-mi": {
+      "file": "bg/villa-mi.webp",
+      "kind": "bg"
+    },
+    "PAINT-jour": {
+      "file": "paint/jour.webp",
+      "kind": "closeup"
+    },
+    "PAINT-nuit": {
+      "file": "paint/nuit.webp",
+      "kind": "closeup"
+    },
+    "BG-plage-coucher": {
+      "file": "bg/plage-coucher.webp",
+      "kind": "bg"
+    },
+    "KEY-CARTES": {
+      "file": "key/cartes.webp",
+      "kind": "key"
+    },
+    "POSE-KER-jour2": {
+      "file": "char/KER-jour2.webp",
+      "kind": "cutout"
+    },
+    "POSE-LOI-soir": {
+      "file": "char/LOI-soir.webp",
+      "kind": "cutout"
+    },
+    "POSE-LOI-duty": {
+      "file": "char/LOI-duty.webp",
+      "kind": "cutout"
+    },
+    "PROP-box-shut": {
+      "file": "prop/box-shut.webp",
+      "kind": "cutout"
+    },
+    "PROP-box-empty": {
+      "file": "prop/box-empty.webp",
+      "kind": "cutout"
+    }
+  },
+  "_bgDoc": "Per background: hotspots replace the clickable parts of the SVG placeholder (word = data-w, obj = data-o in the investigation). sign = where the engine writes the station name over the blank enamel sign. clock = where the engine draws clock hands over the hand-less clock. rain = region where the animated rain overlay runs (the window glass). occlude = x ranges [x0, x1] of window frame that pass in front of the sign: the engine clips the station name there.",
+  "backgrounds": {
+    "compartiment": {
+      "rain": [
+        293,
+        97,
+        307,
+        163
+      ],
+      "sign": [
+        393,
+        146,
+        186,
+        50
+      ],
+      "hotspots": [
+        {
+          "w": "fenetre",
+          "o": "fenetre",
+          "r": [
+            293,
+            97,
+            307,
+            163
+          ]
+        },
+        {
+          "w": "rideau",
+          "r": [
+            815,
+            40,
+            185,
+            420
+          ]
+        }
+      ],
+      "occlude": [
+        [
+          440,
+          454
+        ]
+      ]
+    },
+    "quai_ostende": {
+      "rain": [
+        0,
+        0,
+        1000,
+        370
+      ],
+      "sign": [
+        329,
+        55,
+        343,
+        48
+      ],
+      "clock": [
+        870,
+        93,
+        35
+      ],
+      "hotspots": [
+        {
+          "w": "bateau",
+          "r": [
+            40,
+            190,
+            215,
+            95
+          ]
+        },
+        {
+          "w": "train",
+          "r": [
+            263,
+            150,
+            737,
+            217
+          ]
+        },
+        {
+          "w": "quai",
+          "r": [
+            0,
+            370,
+            1000,
+            190
+          ]
+        }
+      ]
+    },
+    "quai_bruxelles": {
+      "rain": [
+        0,
+        0,
+        1000,
+        120
+      ],
+      "sign": [
+        325,
+        52,
+        350,
+        50
+      ],
+      "clock": [
+        879,
+        90,
+        34
+      ],
+      "hotspots": [
+        {
+          "w": "train",
+          "r": [
+            500,
+            140,
+            500,
+            330
+          ]
+        },
+        {
+          "w": "quai",
+          "r": [
+            0,
+            370,
+            780,
+            190
+          ]
+        }
+      ]
+    },
+    "restaurant": {
+      "rain": [
+        297,
+        72,
+        427,
+        187
+      ],
+      "clock": [
+        900,
+        122,
+        40
+      ],
+      "hotspots": [
+        {
+          "w": "fenetre",
+          "r": [
+            297,
+            72,
+            427,
+            187
+          ]
+        },
+        {
+          "w": "table",
+          "r": [
+            355,
+            313,
+            290,
+            130
+          ]
+        }
+      ]
+    },
+    "plage": {
+      "board": [
+        850,
+        209,
+        80,
+        66
+      ],
+      "hotspots": [
+        {
+          "w": "remparts",
+          "r": [
+            0,
+            140,
+            450,
+            90
+          ]
+        },
+        {
+          "w": "fort",
+          "r": [
+            540,
+            170,
+            240,
+            85
+          ]
+        },
+        {
+          "w": "mer",
+          "r": [
+            350,
+            255,
+            450,
+            90
+          ]
+        },
+        {
+          "w": "sable",
+          "r": [
+            0,
+            440,
+            1000,
+            120
+          ]
+        },
+        {
+          "w": "phare",
+          "r": [
+            318,
+            225,
+            22,
+            50
+          ],
+          "tide": "basse"
+        },
+        {
+          "w": "phare",
+          "r": [
+            276,
+            160,
+            24,
+            75
+          ],
+          "tide": "coucher"
+        }
+      ],
+      "phareAt": {
+        "coucher": [
+          288,
+          182,
+          4
+        ]
+      }
+    },
+    "villa": {
+      "board": [
+        58,
+        140,
+        186,
+        128
+      ],
+      "clock": [
+        847,
+        158,
+        34
+      ],
+      "hotspots": [
+        {
+          "w": "fenetre",
+          "r": [
+            305,
+            105,
+            390,
+            240
+          ]
+        },
+        {
+          "w": "table",
+          "r": [
+            760,
+            345,
+            190,
+            140
+          ]
+        }
+      ]
+    },
+    "fort": {
+      "hotspots": [
+        {
+          "w": "fort",
+          "r": [
+            480,
+            0,
+            520,
+            350
+          ]
+        },
+        {
+          "w": "remparts",
+          "r": [
+            120,
+            230,
+            360,
+            75
+          ]
+        },
+        {
+          "w": "mer",
+          "r": [
+            0,
+            305,
+            480,
+            95
+          ]
+        },
+        {
+          "w": "sable",
+          "r": [
+            0,
+            420,
+            1000,
+            140
+          ]
+        }
+      ]
+    },
+    "fin2": {
+      "hotspots": []
+    },
+    "terrasse": {
+      "phare": [
+        255,
+        160,
+        5
+      ],
+      "hotspots": [
+        {
+          "w": "phare",
+          "r": [
+            238,
+            120,
+            36,
+            130
+          ]
+        },
+        {
+          "w": "fort",
+          "r": [
+            470,
+            150,
+            220,
+            70
+          ]
+        },
+        {
+          "w": "mer",
+          "r": [
+            300,
+            225,
+            360,
+            50
+          ]
+        },
+        {
+          "w": "table",
+          "r": [
+            660,
+            280,
+            330,
+            160
+          ]
+        },
+        {
+          "w": "bougie",
+          "r": [
+            712,
+            220,
+            60,
+            70
+          ]
+        }
+      ]
+    },
+    "cartes": {
+      "hotspots": [
+        {
+          "w": "lune",
+          "r": [
+            335,
+            40,
+            90,
+            90
+          ]
+        },
+        {
+          "w": "fort",
+          "r": [
+            555,
+            175,
+            280,
+            62
+          ]
+        },
+        {
+          "w": "mer",
+          "r": [
+            0,
+            222,
+            555,
+            52
+          ]
+        },
+        {
+          "c": "ISI",
+          "r": [
+            110,
+            130,
+            95,
+            285
+          ]
+        },
+        {
+          "c": "LEB",
+          "r": [
+            565,
+            215,
+            150,
+            280
+          ]
+        },
+        {
+          "c": "BRU",
+          "r": [
+            820,
+            212,
+            120,
+            170
+          ]
+        },
+        {
+          "w": "cartes",
+          "r": [
+            710,
+            330,
+            140,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  "_charDoc": "Where each character stands/sits per place, and how tall the cut-out is drawn (scene units, top of hat to feet). Seated poses include legs down to the floor. Optional dy: per-character vertical nudge (negative = up), e.g. a short child whose feet should dangle above the floor.",
+  "characters": {
+    "compartiment": {
+      "y": 548,
+      "x": {
+        "TOT": 143,
+        "GER": 265,
+        "BAS": 388,
+        "ODE": 511,
+        "MOR": 633,
+        "ISI": 755,
+        "CON": 925
+      },
+      "h": {
+        "TOT": 250,
+        "GER": 300,
+        "BAS": 340,
+        "ODE": 320,
+        "MOR": 335,
+        "ISI": 395,
+        "CON": 470
+      },
+      "dy": {
+        "TOT": -22
+      }
+    },
+    "restaurant": {
+      "y": 548,
+      "x": {
+        "ISI": 285,
+        "ODE": 697
+      },
+      "h": {
+        "ISI": 395,
+        "ODE": 352
+      },
+      "dy": {
+        "ODE": -14
+      }
+    },
+    "quai_ostende": {
+      "y": 540,
+      "x": {
+        "ISI": 170,
+        "POR": 400,
+        "BAS": 600,
+        "ODE": 790
+      },
+      "h": {
+        "ISI": 430,
+        "POR": 360,
+        "BAS": 365,
+        "ODE": 320
+      }
+    },
+    "quai_bruxelles": {
+      "y": 540,
+      "x": {
+        "ISI": 170,
+        "BAS": 400,
+        "GER": 580,
+        "CON": 690,
+        "JUL": 830
+      },
+      "h": {
+        "ISI": 430,
+        "BAS": 365,
+        "GER": 300,
+        "CON": 390,
+        "JUL": 365
+      }
+    },
+    "plage": {
+      "y": 545,
+      "x": {
+        "ISI": 150,
+        "TOT": 300,
+        "KER": 690,
+        "MAI": 800,
+        "LEB": 760,
+        "LOI": 770,
+        "LUC": 520
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 345,
+        "MAI": 300,
+        "LEB": 350,
+        "LOI": 385,
+        "LUC": 380
+      },
+      "flip": [
+        "LEB"
+      ],
+      "xPose": {
+        "LOI-duty": 560
+      }
+    },
+    "villa": {
+      "y": 548,
+      "x": {
+        "PER": 60,
+        "TOT": 150,
+        "KER": 245,
+        "MAI": 335,
+        "BRU": 525,
+        "LOI": 615,
+        "LEB": 705,
+        "ISI": 945,
+        "LUC": 430
+      },
+      "h": {
+        "PER": 255,
+        "TOT": 228,
+        "KER": 320,
+        "MAI": 285,
+        "BRU": 345,
+        "LOI": 360,
+        "LEB": 330,
+        "ISI": 400,
+        "LUC": 350
+      }
+    },
+    "fort": {
+      "y": 545,
+      "x": {
+        "ISI": 120,
+        "TOT": 240,
+        "LOI": 560,
+        "KER": 350,
+        "MAI": 460,
+        "LUC": 600
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "LOI": 385,
+        "KER": 345,
+        "MAI": 300,
+        "LUC": 400
+      }
+    },
+    "terrasse": {
+      "y": 548,
+      "x": {
+        "ISI": 70,
+        "TOT": 185,
+        "KER": 255,
+        "MAI": 352,
+        "LUC": 462,
+        "LOI": 565,
+        "LEB": 660,
+        "BRU": 880
+      },
+      "h": {
+        "ISI": 400,
+        "TOT": 228,
+        "KER": 282,
+        "MAI": 285,
+        "LUC": 315,
+        "LOI": 315,
+        "LEB": 330,
+        "BRU": 345
+      },
+      "dy": {
+        "KER": -48,
+        "LUC": -48,
+        "LOI": -48
+      }
+    }
+  },
+  "_propDoc": "Prop placements, bottom-centre anchored. Wool balls are placed one by one by the engine from the 'pelotes' count (never baked into art).",
+  "props": {
+    "rack": {
+      "y": 57,
+      "h": 48,
+      "x": {
+        "GER": 265,
+        "BAS": 388,
+        "ODE": 511,
+        "MOR": 633
+      }
+    },
+    "knitbag": [
+      205,
+      548,
+      50
+    ],
+    "basket": [
+      280,
+      556,
+      66
+    ],
+    "wool": {
+      "dx": 25,
+      "h": 24,
+      "sink": 0.62,
+      "_doc": "balls sit inside the basket: centred on it, bottoms at sink x basket height below its top; the basket front rim is redrawn over them"
+    },
+    "paper_floor": [
+      233,
+      545,
+      22
+    ],
+    "doctor_bag": [
+      588,
+      550,
+      44
+    ],
+    "chocolates": [
+      558,
+      446,
+      28
+    ],
+    "umbrella_bench": [
+      845,
+      472,
+      175
+    ],
+    "open_case_1": [
+      400,
+      556,
+      92
+    ],
+    "open_case_2": [
+      560,
+      556,
+      92
+    ],
+    "diamond": [
+      720,
+      322,
+      44
+    ],
+    "coffee": {
+      "y": 336,
+      "h": 28,
+      "x": [
+        430,
+        570
+      ]
+    },
+    "newspaper": [
+      585,
+      308,
+      118,
+      98
+    ],
+    "porter_lift": {
+      "baked": true,
+      "_doc": "POSE-POR-lift (heavy case, straining) and POSE-POR-light (light case, on one finger) each hold ONE red case, so the engine does not draw the lifted case; it still draws the other one on the ground (count of two stays right)."
+    },
+    "hat": [
+      800,
+      358,
+      40
+    ],
+    "castle": [
+      420,
+      535,
+      80
+    ],
+    "journal": [
+      794,
+      351,
+      44,
+      22
+    ],
+    "box": [
+      836,
+      364,
+      46
+    ],
+    "canvas": [
+      712,
+      112,
+      96,
+      64
+    ],
+    "boxH": {
+      "shut": 40,
+      "empty": 54
+    }
+  }
+}

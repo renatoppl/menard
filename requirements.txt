@@ -1,0 +1,6 @@
+# tooling only — the game itself has no dependencies
+playwright>=1.45      # tools/playtest.py (uses your installed Google Chrome)
+pillow>=10            # tools/art_process.py, tools/build.py (image sizes)
+google-genai>=2.25.0  # tools/voices.py, music.py, batch_images.py, batch_voices.py, batch_music.py
+python-dotenv>=1.0    # loads GEMINI_API_KEY from .env
+pytest>=8             # tests/

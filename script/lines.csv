@@ -1,0 +1,402 @@
+line_id,section,speaker_id,speaker,french,english_gloss,direction,emotion,audio_file,audio_file_slow,status
+S01-ISI-01,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Bonjour !,Hello!,Tips his bowler hat to the player.,,audio/voice/S01-ISI-01.mp3,audio/voice/S01-ISI-01.slow.mp3,done
+S01-ISI-02,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Je suis l'inspecteur Ménard. Isidore Ménard.,I'm Inspector Ménard. Isidore Ménard.,Hand on chest.,,audio/voice/S01-ISI-02.mp3,audio/voice/S01-ISI-02.slow.mp3,done
+S01-ISI-03,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Je suis de Paris.,I'm from Paris.,Points to a little Eiffel Tower sketch in his notebook.,,audio/voice/S01-ISI-03.mp3,audio/voice/S01-ISI-03.slow.mp3,done
+S01-ISI-03.simple,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Moi… Paris. Je suis de Paris.,(simpler rephrase for 'Pardon ?'),,,audio/voice/S01-ISI-03.simple.mp3,audio/voice/S01-ISI-03.simple.slow.mp3,done
+S01-Q01.m,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Et vous ? Vous êtes anglais ?,And you? Are you English? (player: m),,,audio/voice/S01-Q01.m.mp3,audio/voice/S01-Q01.m.slow.mp3,done
+S01-Q01.f,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Et vous ? Vous êtes anglaise ?,And you? Are you English? (player: f),,,audio/voice/S01-Q01.f.mp3,audio/voice/S01-Q01.f.slow.mp3,done
+S01-Q01-O0,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Oui,(answer option),,,audio/voice/S01-Q01-O0.mp3,audio/voice/S01-Q01-O0.slow.mp3,done
+S01-Q01-O1,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Non,(answer option),,,audio/voice/S01-Q01-O1.mp3,audio/voice/S01-Q01-O1.slow.mp3,done
+S01-ISI-04a,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,"Très bien ! Moi, je suis français.","Very good! Me, I'm French.",,,audio/voice/S01-ISI-04a.mp3,audio/voice/S01-ISI-04a.slow.mp3,done
+S01-ISI-04b,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,"Non ? Hmm… Bon. Moi, je suis français.","No? Hmm… OK. Me, I'm French.",,,audio/voice/S01-ISI-04b.mp3,audio/voice/S01-ISI-04b.slow.mp3,done
+S01-ISI-05,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Il pleut.,It's raining.,"Opens his umbrella, looks up at the rain.",,audio/voice/S01-ISI-05.mp3,audio/voice/S01-ISI-05.slow.mp3,done
+S01-ISI-06,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,"Il pleut. Toujours. Ah, la Belgique !","It's raining. Always. Ah, Belgium!",Sighs theatrically.,,audio/voice/S01-ISI-06.mp3,audio/voice/S01-ISI-06.slow.mp3,done
+S01-POR-01,S01 · Le quai d'Ostende · 9h50,POR,Le porteur,Oh là là ! Elle est lourde !,Oof! It's heavy!,Struggles to lift the first red suitcase.,,audio/voice/S01-POR-01.mp3,audio/voice/S01-POR-01.slow.mp3,done
+S01-BAS-01,S01 · Le quai d'Ostende · 9h50,BAS,Henri Bastin,Attention ! C'est ma valise !,Careful! That's my suitcase!,,,audio/voice/S01-BAS-01.mp3,audio/voice/S01-BAS-01.slow.mp3,done
+S01-BAS-02,S01 · Le quai d'Ostende · 9h50,BAS,Henri Bastin,Elle est très importante.,It's very important.,,,audio/voice/S01-BAS-02.mp3,audio/voice/S01-BAS-02.slow.mp3,done
+S01-POR-02,S01 · Le quai d'Ostende · 9h50,POR,Le porteur,Et elle… elle est légère.,And this one… it's light.,Lifts the second red suitcase with one finger.,,audio/voice/S01-POR-02.mp3,audio/voice/S01-POR-02.slow.mp3,done
+S01-ODE-01,S01 · Le quai d'Ostende · 9h50,ODE,Odette Lavigne,Ha ha ! Deux valises rouges !,Ha ha! Two red suitcases!,,,audio/voice/S01-ODE-01.mp3,audio/voice/S01-ODE-01.slow.mp3,done
+S01-Q02,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Regardez. Combien de valises rouges ?,Look. How many red suitcases?,,,audio/voice/S01-Q02.mp3,audio/voice/S01-Q02.slow.mp3,done
+S01-Q02-O0,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,une,(answer option),,,audio/voice/S01-Q02-O0.mp3,audio/voice/S01-Q02-O0.slow.mp3,done
+S01-Q02-O1,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,deux,(answer option),,,audio/voice/S01-Q02-O1.mp3,audio/voice/S01-Q02-O1.slow.mp3,done
+S01-Q02-O2,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,trois,(answer option),,,audio/voice/S01-Q02-O2.mp3,audio/voice/S01-Q02-O2.slow.mp3,done
+S01-ISI-W02,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Non… Regardez bien. Une… deux…,No… Look carefully. One… two…,,,audio/voice/S01-ISI-W02.mp3,audio/voice/S01-ISI-W02.slow.mp3,done
+S01-BAS-03,S01 · Le quai d'Ostende · 9h50,BAS,Henri Bastin,Vous êtes parisien ? Pourquoi Bruxelles ?,You're Parisian? Why Brussels?,,,audio/voice/S01-BAS-03.mp3,audio/voice/S01-BAS-03.slow.mp3,done
+S01-ISI-07,S01 · Le quai d'Ostende · 9h50,ISI,Isidore Ménard,Pour les frites !,For the fries!,"Delighted, eyebrows up.",,audio/voice/S01-ISI-07.mp3,audio/voice/S01-ISI-07.slow.mp3,done
+S01-BAS-04,S01 · Le quai d'Ostende · 9h50,BAS,Henri Bastin,"Moi aussi, je vais à Bruxelles. Mon assistant, Jules, est à la gare.","I'm going to Brussels too. My assistant, Jules, is at the station.",,,audio/voice/S01-BAS-04.mp3,audio/voice/S01-BAS-04.slow.mp3,done
+S01-BAS-04.simple,S01 · Le quai d'Ostende · 9h50,BAS,Henri Bastin,"Moi… Bruxelles. Jules, mon assistant, est à Bruxelles. À la gare.",(simpler rephrase for 'Pardon ?'),,,audio/voice/S01-BAS-04.simple.mp3,audio/voice/S01-BAS-04.simple.slow.mp3,done
+S01-CON-01,S01 · Le quai d'Ostende · 9h50,CON,Le contrôleur,En voiture ! En voiture !,All aboard!,Blows his whistle.,,audio/voice/S01-CON-01.mp3,audio/voice/S01-CON-01.slow.mp3,done
+S02-ISI-01,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Compartiment sept. Voilà !,Compartment seven. Here we are!,,,audio/voice/S02-ISI-01.mp3,audio/voice/S02-ISI-01.slow.mp3,done
+S02-ISI-02,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Une valise rouge… deux valises rouges. Une valise noire. Une valise marron. Quatre valises.,One red suitcase… two red suitcases. A black suitcase. A brown suitcase. Four suitcases.,Counts the luggage rack with his pencil.,,audio/voice/S02-ISI-02.mp3,audio/voice/S02-ISI-02.slow.mp3,done
+S02-MOR-01,S02 · Compartiment 7 · 10h00,MOR,Docteur Moreau,Bonjour. Je suis docteur. Docteur Moreau.,Hello. I'm a doctor. Doctor Moreau.,,,audio/voice/S02-MOR-01.mp3,audio/voice/S02-MOR-01.slow.mp3,done
+S02-ODE-01,S02 · Compartiment 7 · 10h00,ODE,Odette Lavigne,"Et moi, je suis chanteuse ! Odette Lavigne. La la laaa !",And I'm a singer! Odette Lavigne. La la laaa!,,,audio/voice/S02-ODE-01.mp3,audio/voice/S02-ODE-01.slow.mp3,done
+S02-BAS-01,S02 · Compartiment 7 · 10h00,BAS,Henri Bastin,Henri Bastin. Je suis bijoutier.,Henri Bastin. I'm a jeweler.,,,audio/voice/S02-BAS-01.mp3,audio/voice/S02-BAS-01.slow.mp3,done
+S02-GER-01,S02 · Compartiment 7 · 10h00,GER,Madame Germaine,Bonjour. Je suis Madame Germaine.,Hello. I'm Madame Germaine.,,,audio/voice/S02-GER-01.mp3,audio/voice/S02-GER-01.slow.mp3,done
+S02-GER-02,S02 · Compartiment 7 · 10h00,GER,Madame Germaine,Et voilà Toto. C'est mon petit-fils.,And this is Toto. He's my grandson.,,,audio/voice/S02-GER-02.mp3,audio/voice/S02-GER-02.slow.mp3,done
+S02-TOT-01,S02 · Compartiment 7 · 10h00,TOT,Toto,Bonjour !,Hello!,,,audio/voice/S02-TOT-01.mp3,audio/voice/S02-TOT-01.slow.mp3,done
+S02-Q01,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Qui est docteur ?,Who is a doctor?,,,audio/voice/S02-Q01.mp3,audio/voice/S02-Q01.slow.mp3,done
+S02-ISI-W01,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Non. Écoutez : « Je suis docteur. »… Qui ?,No. Listen: 'I'm a doctor.'… Who?,,,audio/voice/S02-ISI-W01.mp3,audio/voice/S02-ISI-W01.slow.mp3,done
+S02-ISI-06,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,"Un homme, deux hommes, trois hommes.","One man, two men, three men.","Counts the passengers with his pencil, exactly as he counted the suitcases.",,audio/voice/S02-ISI-06.mp3,audio/voice/S02-ISI-06.slow.mp3,done
+S02-ISI-07,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,"Une femme, deux femmes.","One woman, two women.",,,audio/voice/S02-ISI-07.mp3,audio/voice/S02-ISI-07.slow.mp3,done
+S02-ISI-08,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Et un enfant.,And one child.,,,audio/voice/S02-ISI-08.mp3,audio/voice/S02-ISI-08.slow.mp3,done
+S02-Q03,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Combien de femmes ?,How many women?,,,audio/voice/S02-Q03.mp3,audio/voice/S02-Q03.slow.mp3,done
+S02-Q03-O0,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,une,(answer option),,,audio/voice/S02-Q03-O0.mp3,audio/voice/S02-Q03-O0.slow.mp3,done
+S02-Q03-O1,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,deux,(answer option),,,audio/voice/S02-Q03-O1.mp3,audio/voice/S02-Q03-O1.slow.mp3,done
+S02-Q03-O2,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,trois,(answer option),,,audio/voice/S02-Q03-O2.mp3,audio/voice/S02-Q03-O2.slow.mp3,done
+S02-ISI-W03,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Non… Regardez : une femme… deux femmes.,No… Look: one woman… two women.,,,audio/voice/S02-ISI-W03.mp3,audio/voice/S02-ISI-W03.slow.mp3,done
+S02-ISI-03,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Oh ! Vous tricotez ?,Oh! You're knitting?,,,audio/voice/S02-ISI-03.mp3,audio/voice/S02-ISI-03.slow.mp3,done
+S02-GER-03,S02 · Compartiment 7 · 10h00,GER,Madame Germaine,Oui. C'est une écharpe. Pour Toto.,Yes. It's a scarf. For Toto.,,,audio/voice/S02-GER-03.mp3,audio/voice/S02-GER-03.slow.mp3,done
+S02-ISI-04,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,"Une pelote bleue, une pelote blanche, une pelote jaune. Trois pelotes.","A blue ball of wool, a white one, a yellow one. Three balls of wool.",Counts the wool in Germaine's basket. Does not comment.,,audio/voice/S02-ISI-04.mp3,audio/voice/S02-ISI-04.slow.mp3,done
+S02-LOOK,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/S02-LOOK.mp3,audio/voice/S02-LOOK.slow.mp3,done
+S02-TOT-02,S02 · Compartiment 7 · 10h00,TOT,Toto,"Madame Germaine, j'ai faim !","Madame Germaine, I'm hungry!",,,audio/voice/S02-TOT-02.mp3,audio/voice/S02-TOT-02.slow.mp3,done
+S02-GER-04,S02 · Compartiment 7 · 10h00,GER,Madame Germaine,"Chut, Toto !","Shh, Toto!",,,audio/voice/S02-GER-04.mp3,audio/voice/S02-GER-04.slow.mp3,done
+S02-TOT-03,S02 · Compartiment 7 · 10h00,TOT,Toto,"Monsieur, qu'est-ce qu'il y a dans la valise ?","Sir, what's in the suitcase?",,,audio/voice/S02-TOT-03.mp3,audio/voice/S02-TOT-03.slow.mp3,done
+S02-BAS-02,S02 · Compartiment 7 · 10h00,BAS,Henri Bastin,"Des livres, mon petit. Des livres.","Books, little one. Books.",,,audio/voice/S02-BAS-02.mp3,audio/voice/S02-BAS-02.slow.mp3,done
+S02-CON-01,S02 · Compartiment 7 · 10h00,CON,Le contrôleur,"Bonjour ! Les billets, s'il vous plaît ! Vous êtes prêts ?","Hello! Tickets, please! Are you ready?",,,audio/voice/S02-CON-01.mp3,audio/voice/S02-CON-01.slow.mp3,done
+S02-MOR-02,S02 · Compartiment 7 · 10h00,MOR,Docteur Moreau,"Oui, je suis prêt. Voilà.","Yes, I'm ready. Here.",,,audio/voice/S02-MOR-02.mp3,audio/voice/S02-MOR-02.slow.mp3,done
+S02-ODE-02,S02 · Compartiment 7 · 10h00,ODE,Odette Lavigne,Un moment… Voilà ! Je suis prête !,One moment… There! I'm ready!,,,audio/voice/S02-ODE-02.mp3,audio/voice/S02-ODE-02.slow.mp3,done
+S02-GER-05,S02 · Compartiment 7 · 10h00,GER,Madame Germaine,Voilà. Je suis prête.,Here. I'm ready.,,,audio/voice/S02-GER-05.mp3,audio/voice/S02-GER-05.slow.mp3,done
+S02-ISI-05.m,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Et vous ? Vous êtes prêt ?,And you? Are you ready? (player: m),,,audio/voice/S02-ISI-05.m.mp3,audio/voice/S02-ISI-05.m.slow.mp3,done
+S02-ISI-05.f,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,Et vous ? Vous êtes prête ?,And you? Are you ready? (player: f),,,audio/voice/S02-ISI-05.f.mp3,audio/voice/S02-ISI-05.f.slow.mp3,done
+S02-Q02,S02 · Compartiment 7 · 10h00,CON,Le contrôleur,"Votre billet, s'il vous plaît !","Your ticket, please!",,,audio/voice/S02-Q02.mp3,audio/voice/S02-Q02.slow.mp3,done
+S02-Q02-O0,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,le parapluie,(answer option),,,audio/voice/S02-Q02-O0.mp3,audio/voice/S02-Q02-O0.slow.mp3,done
+S02-Q02-O1,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,le billet,(answer option),,,audio/voice/S02-Q02-O1.mp3,audio/voice/S02-Q02-O1.slow.mp3,done
+S02-Q02-O2,S02 · Compartiment 7 · 10h00,ISI,Isidore Ménard,la valise,(answer option),,,audio/voice/S02-Q02-O2.mp3,audio/voice/S02-Q02-O2.slow.mp3,done
+S02-CON-W02,S02 · Compartiment 7 · 10h00,CON,Le contrôleur,"Non, non ! Le billet ! Le billet !","No, no! The ticket!",,,audio/voice/S02-CON-W02.mp3,audio/voice/S02-CON-W02.slow.mp3,done
+S02-CON-02,S02 · Compartiment 7 · 10h00,CON,Le contrôleur,Merci. Bon voyage !,Thank you. Have a good trip!,,,audio/voice/S02-CON-02.mp3,audio/voice/S02-CON-02.slow.mp3,done
+S03-CON-01,S03 · Bruges · 10h30,CON,Le contrôleur,Bruges ! Bruges ! Dix minutes !,Bruges! Ten minutes!,Voice from the corridor.,,audio/voice/S03-CON-01.mp3,audio/voice/S03-CON-01.slow.mp3,done
+S03-ODE-01,S03 · Bruges · 10h30,ODE,Odette Lavigne,Bruges ! Le chocolat !,Bruges! Chocolate!,Jumps up and leaves.,,audio/voice/S03-ODE-01.mp3,audio/voice/S03-ODE-01.slow.mp3,done
+S03-MOR-01,S03 · Bruges · 10h30,MOR,Docteur Moreau,"Moi, j'achète un journal.",I'm buying a newspaper.,Leaves too.,,audio/voice/S03-MOR-01.mp3,audio/voice/S03-MOR-01.slow.mp3,done
+S03-GER-01,S03 · Bruges · 10h30,GER,Madame Germaine,"Ma pelote… où est ma pelote ? Ah, voilà !","My wool… where's my wool? Ah, there!",Rummages in her bag. A small folded paper falls to the floor. NOT mentioned.,,audio/voice/S03-GER-01.mp3,audio/voice/S03-GER-01.slow.mp3,done
+S03-LOOK,S03 · Bruges · 10h30,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/S03-LOOK.mp3,audio/voice/S03-LOOK.slow.mp3,done
+S03-TOT-01,S03 · Bruges · 10h30,TOT,Toto,Oh ! Un papier !,Oh! A piece of paper!,Picks it up from the floor.,,audio/voice/S03-TOT-01.mp3,audio/voice/S03-TOT-01.slow.mp3,done
+S03-TOT-02,S03 · Bruges · 10h30,TOT,Toto,Je dessine !,I'm drawing!,Draws a train on the blank side.,,audio/voice/S03-TOT-02.mp3,audio/voice/S03-TOT-02.slow.mp3,done
+S03-ODE-02,S03 · Bruges · 10h30,ODE,Odette Lavigne,Voilà ! Du chocolat de Bruges ! Un chocolat ?,Here! Bruges chocolate! A chocolate?,,,audio/voice/S03-ODE-02.mp3,audio/voice/S03-ODE-02.slow.mp3,done
+S03-BAS-01,S03 · Bruges · 10h30,BAS,Henri Bastin,"Oh, merci !","Oh, thanks!",,,audio/voice/S03-BAS-01.mp3,audio/voice/S03-BAS-01.slow.mp3,done
+S03-TOT-03,S03 · Bruges · 10h30,TOT,Toto,"Oui ! Merci, madame !","Yes! Thank you, madam!",,,audio/voice/S03-TOT-03.mp3,audio/voice/S03-TOT-03.slow.mp3,done
+S03-MOR-02,S03 · Bruges · 10h30,MOR,Docteur Moreau,Voilà mon journal.,Here's my newspaper.,,,audio/voice/S03-MOR-02.mp3,audio/voice/S03-MOR-02.slow.mp3,done
+S03-Q01,S03 · Bruges · 10h30,ISI,Isidore Ménard,Toto dessine. Il dessine sur… ?,Toto is drawing. He's drawing on…?,,,audio/voice/S03-Q01.mp3,audio/voice/S03-Q01.slow.mp3,done
+S03-Q01-O0,S03 · Bruges · 10h30,ISI,Isidore Ménard,un papier,(answer option),,,audio/voice/S03-Q01-O0.mp3,audio/voice/S03-Q01-O0.slow.mp3,done
+S03-Q01-O1,S03 · Bruges · 10h30,ISI,Isidore Ménard,une valise,(answer option),,,audio/voice/S03-Q01-O1.mp3,audio/voice/S03-Q01-O1.slow.mp3,done
+S03-Q01-O2,S03 · Bruges · 10h30,ISI,Isidore Ménard,un journal,(answer option),,,audio/voice/S03-Q01-O2.mp3,audio/voice/S03-Q01-O2.slow.mp3,done
+S03-ISI-W01,S03 · Bruges · 10h30,ISI,Isidore Ménard,Non… Regardez Toto.,No… Look at Toto.,,,audio/voice/S03-ISI-W01.mp3,audio/voice/S03-ISI-W01.slow.mp3,done
+S04-BAS-01,S04 · Le comprimé · 10h45,BAS,Henri Bastin,Oh… J'ai mal à la tête.,Oh… I have a headache.,Hand on forehead.,,audio/voice/S04-BAS-01.mp3,audio/voice/S04-BAS-01.slow.mp3,done
+S04-BAS-01.simple,S04 · Le comprimé · 10h45,BAS,Henri Bastin,Aïe… la tête… J'ai mal !,(simpler rephrase for 'Pardon ?'),,,audio/voice/S04-BAS-01.simple.mp3,audio/voice/S04-BAS-01.simple.slow.mp3,done
+S04-MOR-01,S04 · Le comprimé · 10h45,MOR,Docteur Moreau,Je suis docteur. Voilà : un comprimé.,I'm a doctor. Here: a pill.,Takes a pill from his black bag.,,audio/voice/S04-MOR-01.mp3,audio/voice/S04-MOR-01.slow.mp3,done
+S04-BAS-02,S04 · Le comprimé · 10h45,BAS,Henri Bastin,"Merci, docteur.","Thank you, doctor.",,,audio/voice/S04-BAS-02.mp3,audio/voice/S04-BAS-02.slow.mp3,done
+S04-BAS-03,S04 · Le comprimé · 10h45,BAS,Henri Bastin,Je suis fatigué…,I'm tired…,,,audio/voice/S04-BAS-03.mp3,audio/voice/S04-BAS-03.slow.mp3,done
+S04-BAS-04,S04 · Le comprimé · 10h45,BAS,Henri Bastin,Zzzz… Zzzz…,(snores),,,audio/voice/S04-BAS-04.mp3,audio/voice/S04-BAS-04.slow.mp3,todo
+S04-Q01,S04 · Le comprimé · 10h45,ISI,Isidore Ménard,Monsieur Bastin… il dort ?,Mr Bastin… is he sleeping?,,,audio/voice/S04-Q01.mp3,audio/voice/S04-Q01.slow.mp3,done
+S04-Q01-O0,S04 · Le comprimé · 10h45,ISI,Isidore Ménard,"Oui, il dort.",(answer option),,,audio/voice/S04-Q01-O0.mp3,audio/voice/S04-Q01-O0.slow.mp3,done
+S04-Q01-O1,S04 · Le comprimé · 10h45,ISI,Isidore Ménard,"Non, il chante.",(answer option),,,audio/voice/S04-Q01-O1.mp3,audio/voice/S04-Q01-O1.slow.mp3,done
+S04-ISI-W01,S04 · Le comprimé · 10h45,ISI,Isidore Ménard,Non… Écoutez : « Zzzz… »,No… Listen: 'Zzzz…',,,audio/voice/S04-ISI-W01.mp3,audio/voice/S04-ISI-W01.slow.mp3,done
+S04-ISI-01,S04 · Le comprimé · 10h45,ISI,Isidore Ménard,Un café ?,A coffee?,,,audio/voice/S04-ISI-01.mp3,audio/voice/S04-ISI-01.slow.mp3,done
+S04-ODE-01,S04 · Le comprimé · 10h45,ODE,Odette Lavigne,Oh oui ! Moi aussi !,Oh yes! Me too!,,,audio/voice/S04-ODE-01.mp3,audio/voice/S04-ODE-01.slow.mp3,done
+S04-MOR-02,S04 · Le comprimé · 10h45,MOR,Docteur Moreau,"Non, merci. Je fume. Dans le couloir.",No thanks. I'm going to smoke. In the corridor.,,,audio/voice/S04-MOR-02.mp3,audio/voice/S04-MOR-02.slow.mp3,done
+S04-GER-01,S04 · Le comprimé · 10h45,GER,Madame Germaine,"Moi, je reste ici. Je tricote.",I'm staying here. I'm knitting.,,,audio/voice/S04-GER-01.mp3,audio/voice/S04-GER-01.slow.mp3,done
+S04-TOT-01,S04 · Le comprimé · 10h45,TOT,Toto,"Et moi, je dessine !",And I'm drawing!,,,audio/voice/S04-TOT-01.mp3,audio/voice/S04-TOT-01.slow.mp3,done
+S04-ISI-02,S04 · Le comprimé · 10h45,ISI,Isidore Ménard,Venez ! Le wagon-restaurant !,Come! The dining car!,Waves the player along.,,audio/voice/S04-ISI-02.mp3,audio/voice/S04-ISI-02.slow.mp3,done
+S05-ISI-01,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Il est dix heures cinquante.,It's ten fifty.,Checks his pocket watch.,,audio/voice/S05-ISI-01.mp3,audio/voice/S05-ISI-01.slow.mp3,done
+S05-ODE-01,S05 · Le wagon-restaurant · 10h50,ODE,Odette Lavigne,"Un café, s'il vous plaît ! Avec du sucre !","A coffee, please! With sugar!",,,audio/voice/S05-ODE-01.mp3,audio/voice/S05-ODE-01.slow.mp3,done
+S05-Q01,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Un café pour moi aussi. Et vous ?,A coffee for me too. And you?,,,audio/voice/S05-Q01.mp3,audio/voice/S05-Q01.slow.mp3,done
+S05-Q01-O0,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,un café,(answer option),,,audio/voice/S05-Q01-O0.mp3,audio/voice/S05-Q01-O0.slow.mp3,done
+S05-Q01-O1,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,un thé,(answer option),,,audio/voice/S05-Q01-O1.mp3,audio/voice/S05-Q01-O1.slow.mp3,done
+S05-Q01-O2,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,un chocolat chaud,(answer option),,,audio/voice/S05-Q01-O2.mp3,audio/voice/S05-Q01-O2.slow.mp3,done
+S05-ISI-02a,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Trois cafés ! Très bien.,Three coffees! Very good.,,,audio/voice/S05-ISI-02a.mp3,audio/voice/S05-ISI-02a.slow.mp3,done
+S05-ISI-02b,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Un thé ? Ah… « Tea » ! Yes !,A tea? Ah… 'Tea'! Yes!,Proudly uses one of his two English words.,,audio/voice/S05-ISI-02b.mp3,audio/voice/S05-ISI-02b.slow.mp3,done
+S05-ISI-02c,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Un chocolat chaud ! Très bien.,A hot chocolate! Very good.,,,audio/voice/S05-ISI-02c.mp3,audio/voice/S05-ISI-02c.slow.mp3,done
+S05-ODE-02,S05 · Le wagon-restaurant · 10h50,ODE,Odette Lavigne,J'aime le chocolat. J'aime le café. Et j'aime Paris !,I love chocolate. I love coffee. And I love Paris!,,,audio/voice/S05-ODE-02.mp3,audio/voice/S05-ODE-02.slow.mp3,done
+S05-ODE-03,S05 · Le wagon-restaurant · 10h50,ODE,Odette Lavigne,"Vous êtes de Paris, inspecteur ?","Are you from Paris, inspector?",,,audio/voice/S05-ODE-03.mp3,audio/voice/S05-ODE-03.slow.mp3,done
+S05-ISI-03,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,"Oui. Paris, c'est très beau. Mais la Belgique… les frites !",Yes. Paris is very beautiful. But Belgium… the fries!,,,audio/voice/S05-ISI-03.mp3,audio/voice/S05-ISI-03.slow.mp3,done
+S05-CON-01,S05 · Le wagon-restaurant · 10h50,CON,Le contrôleur,Gand ! Gand !,Ghent! Ghent!,Voice from the corridor.,,audio/voice/S05-CON-01.mp3,audio/voice/S05-CON-01.slow.mp3,done
+S05-ISI-04,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Il est onze heures.,It's eleven o'clock.,,,audio/voice/S05-ISI-04.mp3,audio/voice/S05-ISI-04.slow.mp3,done
+S05-ODE-04,S05 · Le wagon-restaurant · 10h50,ODE,Odette Lavigne,"La la la, la la laaa…",(sings),,,audio/voice/S05-ODE-04.mp3,audio/voice/S05-ODE-04.slow.mp3,done
+S05-ISI-05,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Onze heures dix.,Ten past eleven.,,,audio/voice/S05-ISI-05.mp3,audio/voice/S05-ISI-05.slow.mp3,done
+S05-ISI-06,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Onze heures vingt ! On rentre.,Eleven twenty! Let's go back.,,,audio/voice/S05-ISI-06.mp3,audio/voice/S05-ISI-06.slow.mp3,done
+S05-Q02,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,"Qui est ici, avec nous ?","Who is here, with us?",,,audio/voice/S05-Q02.mp3,audio/voice/S05-Q02.slow.mp3,done
+S05-ISI-W02,S05 · Le wagon-restaurant · 10h50,ISI,Isidore Ménard,Non… Regardez bien. Qui est ici ?,No… Look carefully. Who is here?,,,audio/voice/S05-ISI-W02.mp3,audio/voice/S05-ISI-W02.slow.mp3,done
+S06-ISI-01,S06 · Le rideau · 11h20,ISI,Isidore Ménard,Oh ? Le rideau est fermé.,Oh? The curtain is closed.,,,audio/voice/S06-ISI-01.mp3,audio/voice/S06-ISI-01.slow.mp3,done
+S06-GER-01,S06 · Le rideau · 11h20,GER,Madame Germaine,Chut ! Toto dort. Monsieur Bastin dort.,Shh! Toto is asleep. Mr Bastin is asleep.,,,audio/voice/S06-GER-01.mp3,audio/voice/S06-GER-01.slow.mp3,done
+S06-ISI-02,S06 · Le rideau · 11h20,ISI,Isidore Ménard,"Un, deux, trois, quatre valises. Bon.","One, two, three, four suitcases. Good.",,,audio/voice/S06-ISI-02.mp3,audio/voice/S06-ISI-02.slow.mp3,done
+S06-ISI-03,S06 · Le rideau · 11h20,ISI,Isidore Ménard,"Et… une, deux, trois, quatre pelotes. Hmm.","And… one, two, three, four balls of wool. Hmm.",One eyebrow up. Says nothing else.,,audio/voice/S06-ISI-03.mp3,audio/voice/S06-ISI-03.slow.mp3,done
+S06-LOOK,S06 · Le rideau · 11h20,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/S06-LOOK.mp3,audio/voice/S06-LOOK.slow.mp3,done
+S06-GER-02,S06 · Le rideau · 11h20,GER,Madame Germaine,"Je tricote, je tricote…","I knit, I knit…",Sweet smile.,,audio/voice/S06-GER-02.mp3,audio/voice/S06-GER-02.slow.mp3,done
+S07-CON-01,S07 · Bruxelles ! · 11h30,CON,Le contrôleur,Bruxelles ! Bruxelles ! Terminus !,Brussels! Last stop!,,,audio/voice/S07-CON-01.mp3,audio/voice/S07-CON-01.slow.mp3,done
+S07-BAS-01,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,Hein ? Bruxelles ?,Huh? Brussels?,Wakes up.,,audio/voice/S07-BAS-01.mp3,audio/voice/S07-BAS-01.slow.mp3,done
+S07-BAS-02,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,Ma valise… Hein ? Elle est légère !,My suitcase… Huh? It's light!,Lifts 'his' red suitcase. Surprised.,,audio/voice/S07-BAS-02.mp3,audio/voice/S07-BAS-02.slow.mp3,done
+S07-BAS-03,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,Une robe rose ? Un chapeau ?,A pink dress? A hat?,,,audio/voice/S07-BAS-03.mp3,audio/voice/S07-BAS-03.slow.mp3,done
+S07-BAS-04,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,Ce n'est pas ma valise !,This isn't my suitcase!,,,audio/voice/S07-BAS-04.mp3,audio/voice/S07-BAS-04.slow.mp3,done
+S07-ODE-01,S07 · Bruxelles ! · 11h30,ODE,Odette Lavigne,Une pipe ? Des livres ? Ce n'est pas ma valise !,A pipe? Books? This isn't my suitcase!,,,audio/voice/S07-ODE-01.mp3,audio/voice/S07-ODE-01.slow.mp3,done
+S07-BAS-05,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,Le livre… Mon diamant ! Le diamant bleu !,The book… My diamond! The blue diamond!,Opens a hollow book. Empty.,,audio/voice/S07-BAS-05.mp3,audio/voice/S07-BAS-05.slow.mp3,done
+S07-BAS-06,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,Il n'est pas là !,It's not here!,,,audio/voice/S07-BAS-06.mp3,audio/voice/S07-BAS-06.slow.mp3,done
+S07-Q01,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,Le diamant est bleu ou rouge ?,Is the diamond blue or red?,,,audio/voice/S07-Q01.mp3,audio/voice/S07-Q01.slow.mp3,done
+S07-Q01-O0,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,bleu,(answer option),,,audio/voice/S07-Q01-O0.mp3,audio/voice/S07-Q01-O0.slow.mp3,done
+S07-Q01-O1,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,rouge,(answer option),,,audio/voice/S07-Q01-O1.mp3,audio/voice/S07-Q01-O1.slow.mp3,done
+S07-ISI-W01,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,Non. Écoutez : « Le diamant bleu ! »,No. Listen: 'The blue diamond!',,,audio/voice/S07-ISI-W01.mp3,audio/voice/S07-ISI-W01.slow.mp3,done
+S07-BAS-07,S07 · Bruxelles ! · 11h30,BAS,Henri Bastin,C'est elle ! Mademoiselle ! C'est elle !,It's her! Mademoiselle! It's her!,Points furiously at Odette.,,audio/voice/S07-BAS-07.mp3,audio/voice/S07-BAS-07.slow.mp3,done
+S07-ODE-02,S07 · Bruxelles ! · 11h30,ODE,Odette Lavigne,"Moi ? Non ! Non, non, non !","Me? No! No, no, no!",,,audio/voice/S07-ODE-02.mp3,audio/voice/S07-ODE-02.slow.mp3,done
+S07-ISI-01,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,Stop ! Restez ici. Tout le monde !,Stop! Stay here. Everyone!,Raises his umbrella like a baton.,,audio/voice/S07-ISI-01.mp3,audio/voice/S07-ISI-01.slow.mp3,done
+S07-ISI-02,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,Une valise rouge. Un diamant bleu. Qui ?,A red suitcase. A blue diamond. Who?,Turns to the player.,,audio/voice/S07-ISI-02.mp3,audio/voice/S07-ISI-02.slow.mp3,done
+S07-ISI-03,S07 · Bruxelles ! · 11h30,ISI,Isidore Ménard,À vous ! Regardez. Écoutez. Pensez.,Your turn! Look. Listen. Think.,,,audio/voice/S07-ISI-03.mp3,audio/voice/S07-ISI-03.slow.mp3,done
+HUB-ISI-01,HUB · L'enquête,ISI,Isidore Ménard,Posez des questions. Regardez les objets. Et le carnet… pensez !,Ask questions. Look at the objects. And the notebook… think!,,,audio/voice/HUB-ISI-01.mp3,audio/voice/HUB-ISI-01.slow.mp3,done
+HUB-ISI-OU,HUB · L'enquête,ISI,Isidore Ménard,"À onze heures, vous êtes où ?","At eleven o'clock, where are you?",,,audio/voice/HUB-ISI-OU.mp3,audio/voice/HUB-ISI-OU.slow.mp3,done
+HUB-ISI-QUOI,HUB · L'enquête,ISI,Isidore Ménard,Qu'est-ce que vous faites ?,What are you doing?,,,audio/voice/HUB-ISI-QUOI.mp3,audio/voice/HUB-ISI-QUOI.slow.mp3,done
+HUB-ISI-QUI,HUB · L'enquête,ISI,Isidore Ménard,Vous voyez qui ?,Who do you see?,,,audio/voice/HUB-ISI-QUI.mp3,audio/voice/HUB-ISI-QUI.slow.mp3,done
+HUB-BAS-OU,HUB · L'enquête,BAS,Henri Bastin,Ici ! Je dors !,Here! I'm asleep!,,,audio/voice/HUB-BAS-OU.mp3,audio/voice/HUB-BAS-OU.slow.mp3,done
+HUB-BAS-QUOI,HUB · L'enquête,BAS,Henri Bastin,Je dors ! J'ai mal à la tête. Le comprimé du docteur…,I'm sleeping! I have a headache. The doctor's pill…,,,audio/voice/HUB-BAS-QUOI.mp3,audio/voice/HUB-BAS-QUOI.slow.mp3,done
+HUB-BAS-QUI,HUB · L'enquête,BAS,Henri Bastin,Personne ! Je dors !,Nobody! I'm asleep!,,,audio/voice/HUB-BAS-QUI.mp3,audio/voice/HUB-BAS-QUI.slow.mp3,done
+HUB-ODE-OU,HUB · L'enquête,ODE,Odette Lavigne,Au wagon-restaurant… avec vous !,In the dining car… with you!,,,audio/voice/HUB-ODE-OU.mp3,audio/voice/HUB-ODE-OU.slow.mp3,done
+HUB-ODE-QUOI,HUB · L'enquête,ODE,Odette Lavigne,Je bois un café. Je chante.,I'm drinking a coffee. I'm singing.,,,audio/voice/HUB-ODE-QUOI.mp3,audio/voice/HUB-ODE-QUOI.slow.mp3,done
+HUB-ODE-QUI,HUB · L'enquête,ODE,Odette Lavigne,Vous ! Et l'inspecteur !,You! And the inspector!,,,audio/voice/HUB-ODE-QUI.mp3,audio/voice/HUB-ODE-QUI.slow.mp3,done
+HUB-MOR-OU,HUB · L'enquête,MOR,Docteur Moreau,Dans le couloir.,In the corridor.,,,audio/voice/HUB-MOR-OU.mp3,audio/voice/HUB-MOR-OU.slow.mp3,done
+HUB-MOR-QUOI,HUB · L'enquête,MOR,Docteur Moreau,Je fume. Je lis le journal.,I'm smoking. I'm reading the paper.,,,audio/voice/HUB-MOR-QUOI.mp3,audio/voice/HUB-MOR-QUOI.slow.mp3,done
+HUB-MOR-QUI,HUB · L'enquête,MOR,Docteur Moreau,Personne. Le rideau est fermé. Je ne vois pas.,Nobody. The curtain is closed. I can't see.,,,audio/voice/HUB-MOR-QUI.mp3,audio/voice/HUB-MOR-QUI.slow.mp3,done
+HUB-GER-OU,HUB · L'enquête,GER,Madame Germaine,Ici. Dans le compartiment.,Here. In the compartment.,,,audio/voice/HUB-GER-OU.mp3,audio/voice/HUB-GER-OU.slow.mp3,done
+HUB-GER-QUOI,HUB · L'enquête,GER,Madame Germaine,"Je tricote. Je suis vieille, monsieur l'inspecteur…","I'm knitting. I'm old, inspector…",,,audio/voice/HUB-GER-QUOI.mp3,audio/voice/HUB-GER-QUOI.slow.mp3,done
+HUB-GER-QUI,HUB · L'enquête,GER,Madame Germaine,Monsieur Bastin dort. Toto dort. C'est tout.,Mr Bastin is asleep. Toto is asleep. That's all.,,,audio/voice/HUB-GER-QUI.mp3,audio/voice/HUB-GER-QUI.slow.mp3,done
+HUB-TOT-OU,HUB · L'enquête,TOT,Toto,Ici !,Here!,,,audio/voice/HUB-TOT-OU.mp3,audio/voice/HUB-TOT-OU.slow.mp3,done
+HUB-TOT-QUOI,HUB · L'enquête,TOT,Toto,"Je dessine ! Après, je dors.",I'm drawing! Then I sleep.,,,audio/voice/HUB-TOT-QUOI.mp3,audio/voice/HUB-TOT-QUOI.slow.mp3,done
+HUB-TOT-QUI,HUB · L'enquête,TOT,Toto,Madame Germaine ferme le rideau. Elle dit : « Le soleil ! »,Madame Germaine closes the curtain. She says: 'The sun!',,,audio/voice/HUB-TOT-QUI.mp3,audio/voice/HUB-TOT-QUI.slow.mp3,done
+HUB-CON-OU,HUB · L'enquête,CON,Le contrôleur,Dans le couloir. Je travaille.,In the corridor. I'm working.,,,audio/voice/HUB-CON-OU.mp3,audio/voice/HUB-CON-OU.slow.mp3,done
+HUB-CON-QUOI,HUB · L'enquête,CON,Le contrôleur,Je regarde les billets.,I'm checking tickets.,,,audio/voice/HUB-CON-QUOI.mp3,audio/voice/HUB-CON-QUOI.slow.mp3,done
+HUB-CON-QUI,HUB · L'enquête,CON,Le contrôleur,Le docteur. Il fume. Vingt minutes.,The doctor. He's smoking. Twenty minutes.,,,audio/voice/HUB-CON-QUI.mp3,audio/voice/HUB-CON-QUI.slow.mp3,done
+OBJ-DESSIN-1,HUB · L'enquête,ISI,Isidore Ménard,Le dessin de Toto. C'est le train.,Toto's drawing. It's the train.,,,audio/voice/OBJ-DESSIN-1.mp3,audio/voice/OBJ-DESSIN-1.slow.mp3,done
+OBJ-DESSIN-2,HUB · L'enquête,ISI,Isidore Ménard,Oh ! Un télégramme !,Oh! A telegram!,,,audio/voice/OBJ-DESSIN-2.mp3,audio/voice/OBJ-DESSIN-2.slow.mp3,done
+OBJ-FENETRE,HUB · L'enquête,ISI,Isidore Ménard,La fenêtre. Il pleut. Il pleut toujours.,The window. It's raining. Still raining.,,,audio/voice/OBJ-FENETRE.mp3,audio/voice/OBJ-FENETRE.slow.mp3,done
+OBJ-PELOTES,HUB · L'enquête,ISI,Isidore Ménard,"Une, deux, trois, quatre pelotes. Deux pelotes bleues.","One, two, three, four balls of wool. Two blue ones.",,,audio/voice/OBJ-PELOTES.mp3,audio/voice/OBJ-PELOTES.slow.mp3,done
+OBJ-VALISES,HUB · L'enquête,ISI,Isidore Ménard,La valise de Monsieur Bastin : la robe rose. La valise d'Odette : les livres.,Mr Bastin's suitcase: the pink dress. Odette's suitcase: the books.,,,audio/voice/OBJ-VALISES.mp3,audio/voice/OBJ-VALISES.slow.mp3,done
+OBJ-LIVRE,HUB · L'enquête,ISI,Isidore Ménard,Le livre. Il est vide.,The book. It's empty.,,,audio/voice/OBJ-LIVRE.mp3,audio/voice/OBJ-LIVRE.slow.mp3,done
+OBJ-COMPRIME,HUB · L'enquête,ISI,Isidore Ménard,Le comprimé du docteur : aspirine.,The doctor's pill: aspirin.,,,audio/voice/OBJ-COMPRIME.mp3,audio/voice/OBJ-COMPRIME.slow.mp3,done
+OBJ-BILLET,HUB · L'enquête,ISI,Isidore Ménard,Le billet de Monsieur Bastin. Compartiment sept. Réservation : J. Grosjean.,Mr Bastin's ticket. Compartment seven. Booked by: J. Grosjean.,,,audio/voice/OBJ-BILLET.mp3,audio/voice/OBJ-BILLET.slow.mp3,done
+OBJ-ETIQUETTE,HUB · L'enquête,ISI,Isidore Ménard,La valise marron de Madame Germaine. L'étiquette : G. Grosjean.,Madame Germaine's brown suitcase. The label: G. Grosjean.,,,audio/voice/OBJ-ETIQUETTE.mp3,audio/voice/OBJ-ETIQUETTE.slow.mp3,done
+SHOW-TEL-GER,HUB · L'enquête,GER,Madame Germaine,Un télégramme ? Je… je ne sais pas…,A telegram? I… I don't know…,Nervous. Drops a stitch.,,audio/voice/SHOW-TEL-GER.mp3,audio/voice/SHOW-TEL-GER.slow.mp3,done
+SHOW-TEL-ODE,HUB · L'enquête,ODE,Odette Lavigne,Un télégramme ? Ce n'est pas à moi !,A telegram? It's not mine!,,,audio/voice/SHOW-TEL-ODE.mp3,audio/voice/SHOW-TEL-ODE.slow.mp3,done
+SHOW-TEL-TOT,HUB · L'enquête,TOT,Toto,C'est mon dessin ! Le papier ? Il est par terre. À Bruges.,It's my drawing! The paper? It was on the floor. At Bruges.,,,audio/voice/SHOW-TEL-TOT.mp3,audio/voice/SHOW-TEL-TOT.slow.mp3,done
+SHOW-TEL-BAS,HUB · L'enquête,BAS,Henri Bastin,« Diamant bleu »… « compartiment sept »… C'est mon diamant !,'Blue diamond'… 'compartment seven'… That's my diamond!,,,audio/voice/SHOW-TEL-BAS.mp3,audio/voice/SHOW-TEL-BAS.slow.mp3,done
+SHOW-TEL-MOR,HUB · L'enquête,MOR,Docteur Moreau,« Tu es prête ? » Hmm. Ce n'est pas pour moi.,'Are you ready (f.)?' Hmm. It's not for me.,,,audio/voice/SHOW-TEL-MOR.mp3,audio/voice/SHOW-TEL-MOR.slow.mp3,done
+SHOW-PEL-TOT,HUB · L'enquête,TOT,Toto,"Elle est lourde, la pelote bleue !","It's heavy, the blue ball!",,,audio/voice/SHOW-PEL-TOT.mp3,audio/voice/SHOW-PEL-TOT.slow.mp3,done
+SHOW-PEL-GER,HUB · L'enquête,GER,Madame Germaine,C'est une pelote… pour l'écharpe.,It's a ball of wool… for the scarf.,,,audio/voice/SHOW-PEL-GER.mp3,audio/voice/SHOW-PEL-GER.slow.mp3,done
+SHOW-PLU-GER,HUB · L'enquête,GER,Madame Germaine,Le soleil… euh… oui… non…,The sun… er… yes… no…,Flustered.,,audio/voice/SHOW-PLU-GER.mp3,audio/voice/SHOW-PLU-GER.slow.mp3,done
+SHOW-PLU-TOT,HUB · L'enquête,TOT,Toto,Il pleut ! Pas de soleil !,It's raining! No sun!,,,audio/voice/SHOW-PLU-TOT.mp3,audio/voice/SHOW-PLU-TOT.slow.mp3,done
+SHOW-COM-MOR,HUB · L'enquête,MOR,Docteur Moreau,C'est de l'aspirine. Pour la tête. C'est normal.,It's aspirin. For the head. It's normal.,,,audio/voice/SHOW-COM-MOR.mp3,audio/voice/SHOW-COM-MOR.slow.mp3,done
+SHOW-BIL-BAS,HUB · L'enquête,BAS,Henri Bastin,"C'est mon billet. Jules, mon assistant, fait la réservation.","That's my ticket. Jules, my assistant, makes the booking.",,,audio/voice/SHOW-BIL-BAS.mp3,audio/voice/SHOW-BIL-BAS.slow.mp3,done
+SHOW-ETI-GER,HUB · L'enquête,GER,Madame Germaine,Grosjean… c'est mon nom. Et alors ?,Grosjean… that's my name. So what?,,,audio/voice/SHOW-ETI-GER.mp3,audio/voice/SHOW-ETI-GER.slow.mp3,done
+SHOW-LIV-BAS,HUB · L'enquête,BAS,Henri Bastin,Le diamant est dans le livre. Toujours !,The diamond is in the book. Always!,,,audio/voice/SHOW-LIV-BAS.mp3,audio/voice/SHOW-LIV-BAS.slow.mp3,done
+SHOW-DEFAULT,HUB · L'enquête,ISI,Isidore Ménard,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT.mp3,audio/voice/SHOW-DEFAULT.slow.mp3,done
+REU-ISI-01,REU · La réunion,ISI,Isidore Ménard,"Mesdames, messieurs… Regardez bien.",Ladies and gentlemen… Look carefully.,,,audio/voice/REU-ISI-01.mp3,audio/voice/REU-ISI-01.slow.mp3,done
+REU-Q01,REU · La réunion,ISI,Isidore Ménard,Qui prend le diamant ?,Who takes the diamond?,,,audio/voice/REU-Q01.mp3,audio/voice/REU-Q01.slow.mp3,done
+REU-Q02,REU · La réunion,ISI,Isidore Ménard,Et le diamant… il est où ?,And the diamond… where is it?,,,audio/voice/REU-Q02.mp3,audio/voice/REU-Q02.slow.mp3,done
+REU-ISI-W,REU · La réunion,ISI,Isidore Ménard,Hmm… non. Regardez le carnet.,Hmm… no. Look at the notebook.,,,audio/voice/REU-ISI-W.mp3,audio/voice/REU-ISI-W.slow.mp3,done
+REU-Q02-O0,REU · La réunion,ISI,Isidore Ménard,dans la pelote,(answer option),,,audio/voice/REU-Q02-O0.mp3,audio/voice/REU-Q02-O0.slow.mp3,done
+REU-Q02-O1,REU · La réunion,ISI,Isidore Ménard,dans la valise,(answer option),,,audio/voice/REU-Q02-O1.mp3,audio/voice/REU-Q02-O1.slow.mp3,done
+REU-Q02-O2,REU · La réunion,ISI,Isidore Ménard,dans le chapeau,(answer option),,,audio/voice/REU-Q02-O2.mp3,audio/voice/REU-Q02-O2.slow.mp3,done
+REU-Q02-O3,REU · La réunion,ISI,Isidore Ménard,dans le journal,(answer option),,,audio/voice/REU-Q02-O3.mp3,audio/voice/REU-Q02-O3.slow.mp3,done
+S09-ISI-01,S09 · La solution · 11h45,ISI,Isidore Ménard,"Le télégramme dit : « Tu es prête ? » Prête, avec un E. C'est une femme.","The telegram says: 'Are you ready?' Prête, with an E. It's a woman.",Writes a big E in the air with his pencil.,,audio/voice/S09-ISI-01.mp3,audio/voice/S09-ISI-01.slow.mp3,done
+S09-ISI-02,S09 · La solution · 11h45,ISI,Isidore Ménard,Le docteur ? Non. C'est un homme.,The doctor? No. He's a man.,,,audio/voice/S09-ISI-02.mp3,audio/voice/S09-ISI-02.slow.mp3,done
+S09-MOR-01,S09 · La solution · 11h45,MOR,Docteur Moreau,"Merci, inspecteur.","Thank you, inspector.",,,audio/voice/S09-MOR-01.mp3,audio/voice/S09-MOR-01.slow.mp3,done
+S09-ISI-03,S09 · La solution · 11h45,ISI,Isidore Ménard,"Mademoiselle Lavigne ? Non. À onze heures, elle est avec nous. Au wagon-restaurant.","Miss Lavigne? No. At eleven, she's with us. In the dining car.",,,audio/voice/S09-ISI-03.mp3,audio/voice/S09-ISI-03.slow.mp3,done
+S09-ODE-01,S09 · La solution · 11h45,ODE,Odette Lavigne,"Merci, merci, inspecteur !","Thank you, thank you, inspector!",,,audio/voice/S09-ODE-01.mp3,audio/voice/S09-ODE-01.slow.mp3,done
+S09-ISI-04,S09 · La solution · 11h45,ISI,Isidore Ménard,Madame Germaine ferme le rideau. Elle dit : « Le soleil ! »,Madame Germaine closes the curtain. She says: 'The sun!',,,audio/voice/S09-ISI-04.mp3,audio/voice/S09-ISI-04.slow.mp3,done
+S09-ISI-05,S09 · La solution · 11h45,ISI,Isidore Ménard,Mais regardez : il pleut. Toujours !,But look: it's raining. Always!,Points at the window with his umbrella.,,audio/voice/S09-ISI-05.mp3,audio/voice/S09-ISI-05.slow.mp3,done
+S09-ISI-06,S09 · La solution · 11h45,ISI,Isidore Ménard,"À Ostende : une, deux, trois pelotes. À Bruxelles : une, deux, trois… quatre pelotes.","At Ostend: one, two, three balls of wool. At Brussels: one, two, three… four.",,,audio/voice/S09-ISI-06.mp3,audio/voice/S09-ISI-06.slow.mp3,done
+S09-ISI-07,S09 · La solution · 11h45,ISI,Isidore Ménard,Et dans la pelote… voilà !,And inside the ball of wool… there!,Unwinds the second blue ball. The blue diamond drops into his palm.,,audio/voice/S09-ISI-07.mp3,audio/voice/S09-ISI-07.slow.mp3,done
+S09-BAS-01,S09 · La solution · 11h45,BAS,Henri Bastin,Mon diamant !,My diamond!,,,audio/voice/S09-BAS-01.mp3,audio/voice/S09-BAS-01.slow.mp3,done
+S09-ISI-08,S09 · La solution · 11h45,ISI,Isidore Ménard,Simple. Très simple.,Simple. Very simple.,,,audio/voice/S09-ISI-08.mp3,audio/voice/S09-ISI-08.slow.mp3,done
+S09-GER-01,S09 · La solution · 11h45,GER,Madame Germaine,"Bravo, inspecteur. Bravo.","Bravo, inspector. Bravo.","The sweet-granny voice is gone: cold, steely.",cold,audio/voice/S09-GER-01.mp3,audio/voice/S09-GER-01.slow.mp3,done
+S09-ISI-09,S09 · La solution · 11h45,ISI,Isidore Ménard,"Toto… Madame Germaine, c'est ta grand-mère ?",Toto… is Madame Germaine your grandmother?,,,audio/voice/S09-ISI-09.mp3,audio/voice/S09-ISI-09.slow.mp3,done
+S09-TOT-01,S09 · La solution · 11h45,TOT,Toto,Non ! C'est la voisine !,No! She's the neighbour!,,,audio/voice/S09-TOT-01.mp3,audio/voice/S09-TOT-01.slow.mp3,done
+S10-JUL-01,S10 · Le quai de Bruxelles · 11h50,JUL,Jules,Monsieur Bastin ! Bonjour ! Bon voyage ?,Mr Bastin! Hello! Good trip?,"Runs up, all smiles.",,audio/voice/S10-JUL-01.mp3,audio/voice/S10-JUL-01.slow.mp3,done
+S10-JUL-02,S10 · Le quai de Bruxelles · 11h50,JUL,Jules,… Maman ?,… Mum?,Sees Germaine held by the conductor. Freezes.,,audio/voice/S10-JUL-02.mp3,audio/voice/S10-JUL-02.slow.mp3,done
+S10-ISI-01,S10 · Le quai de Bruxelles · 11h50,ISI,Isidore Ménard,J. … Jules.,J. … Jules.,,,audio/voice/S10-ISI-01.mp3,audio/voice/S10-ISI-01.slow.mp3,done
+S10-BAS-01,S10 · Le quai de Bruxelles · 11h50,BAS,Henri Bastin,Jules ?! Mon assistant ?!,Jules?! My assistant?!,,,audio/voice/S10-BAS-01.mp3,audio/voice/S10-BAS-01.slow.mp3,done
+S10-ISI-02,S10 · Le quai de Bruxelles · 11h50,ISI,Isidore Ménard,Prête. Un petit « e »… un grand secret.,Prête. A little 'e'… a big secret.,Turns to the player.,,audio/voice/S10-ISI-02.mp3,audio/voice/S10-ISI-02.slow.mp3,done
+S10-ISI-03,S10 · Le quai de Bruxelles · 11h50,ISI,Isidore Ménard,Les mots ne mentent pas.,Words don't lie.,,,audio/voice/S10-ISI-03.mp3,audio/voice/S10-ISI-03.slow.mp3,done
+S10-ISI-04,S10 · Le quai de Bruxelles · 11h50,ISI,Isidore Ménard,Et maintenant… les frites !,And now… the fries!,,,audio/voice/S10-ISI-04.mp3,audio/voice/S10-ISI-04.slow.mp3,done
+UI-BRAVO-1,UI · Isidore's reactions,ISI,Isidore Ménard,Bravo !,Well done!,,,audio/voice/UI-BRAVO-1.mp3,audio/voice/UI-BRAVO-1.slow.mp3,done
+UI-BRAVO-2,UI · Isidore's reactions,ISI,Isidore Ménard,Très bien !,Very good!,,,audio/voice/UI-BRAVO-2.mp3,audio/voice/UI-BRAVO-2.slow.mp3,done
+UI-BRAVO-3,UI · Isidore's reactions,ISI,Isidore Ménard,Exact !,Exactly!,,,audio/voice/UI-BRAVO-3.mp3,audio/voice/UI-BRAVO-3.slow.mp3,done
+UI-LOOK,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/UI-LOOK.mp3,audio/voice/UI-LOOK.slow.mp3,done
+UI-CLUE,UI · Isidore's reactions,ISI,Isidore Ménard,Un indice !,A clue!,,,audio/voice/UI-CLUE.mp3,audio/voice/UI-CLUE.slow.mp3,done
+UI-CORRECT,UI · Isidore's reactions,ISI,Isidore Ménard,Correct ! Très bien !,Correct! Very good!,,,audio/voice/UI-CORRECT.mp3,audio/voice/UI-CORRECT.slow.mp3,done
+UI-ERR-1,UI · Isidore's reactions,ISI,Isidore Ménard,Une erreur.,One mistake.,,,audio/voice/UI-ERR-1.mp3,audio/voice/UI-ERR-1.slow.mp3,done
+UI-ERR-2,UI · Isidore's reactions,ISI,Isidore Ménard,Deux erreurs.,Two mistakes.,,,audio/voice/UI-ERR-2.mp3,audio/voice/UI-ERR-2.slow.mp3,done
+UI-ERR-3,UI · Isidore's reactions,ISI,Isidore Ménard,Trois erreurs.,Three mistakes.,,,audio/voice/UI-ERR-3.mp3,audio/voice/UI-ERR-3.slow.mp3,done
+UI-HINT,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez bien :,Look carefully:,,,audio/voice/UI-HINT.mp3,audio/voice/UI-HINT.slow.mp3,done
+UI-HINT-SOUV,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez les souvenirs.,Look at the memories.,,,audio/voice/UI-HINT-SOUV.mp3,audio/voice/UI-HINT-SOUV.slow.mp3,done
+UI-REU-READY,UI · Isidore's reactions,ISI,Isidore Ménard,Bravo ! La réunion… c'est maintenant !,Well done! The gathering… it's now!,,,audio/voice/UI-REU-READY.mp3,audio/voice/UI-REU-READY.slow.mp3,done
+UI-FIN,UI · Isidore's reactions,ISI,Isidore Ménard,Affaire résolue !,Case solved!,,,audio/voice/UI-FIN.mp3,audio/voice/UI-FIN.slow.mp3,done
+UI-HUB,UI · Isidore's reactions,ISI,Isidore Ménard,Qui ? Où ? Quoi ?,Who? Where? What?,,,audio/voice/UI-HUB.mp3,audio/voice/UI-HUB.slow.mp3,done
+UI-LOOK-OBJ,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez les objets !,Look at the objects first!,,,audio/voice/UI-LOOK-OBJ.mp3,audio/voice/UI-LOOK-OBJ.slow.mp3,done
+UI-SEARCH,UI · Isidore's reactions,ISI,Isidore Ménard,Cherchez encore !,Keep looking!,,,audio/voice/UI-SEARCH.mp3,audio/voice/UI-SEARCH.slow.mp3,done
+W-train,WORDS · tap an object,ISI,Isidore Ménard,le train,the train,,,audio/voice/W-train.mp3,audio/voice/W-train.slow.mp3,done
+W-bateau,WORDS · tap an object,ISI,Isidore Ménard,le bateau,the boat (ferry),,,audio/voice/W-bateau.mp3,audio/voice/W-bateau.slow.mp3,done
+W-pluie,WORDS · tap an object,ISI,Isidore Ménard,la pluie,the rain,,,audio/voice/W-pluie.mp3,audio/voice/W-pluie.slow.mp3,done
+W-parapluie,WORDS · tap an object,ISI,Isidore Ménard,le parapluie,the umbrella,,,audio/voice/W-parapluie.mp3,audio/voice/W-parapluie.slow.mp3,done
+W-horloge,WORDS · tap an object,ISI,Isidore Ménard,l'horloge,the clock,,,audio/voice/W-horloge.mp3,audio/voice/W-horloge.slow.mp3,done
+W-quai,WORDS · tap an object,ISI,Isidore Ménard,le quai,the platform,,,audio/voice/W-quai.mp3,audio/voice/W-quai.slow.mp3,done
+W-valise_rouge,WORDS · tap an object,ISI,Isidore Ménard,la valise rouge,the red suitcase,,,audio/voice/W-valise_rouge.mp3,audio/voice/W-valise_rouge.slow.mp3,done
+W-valise_noire,WORDS · tap an object,ISI,Isidore Ménard,la valise noire,the black suitcase,,,audio/voice/W-valise_noire.mp3,audio/voice/W-valise_noire.slow.mp3,done
+W-valise_marron,WORDS · tap an object,ISI,Isidore Ménard,la valise marron,the brown suitcase,,,audio/voice/W-valise_marron.mp3,audio/voice/W-valise_marron.slow.mp3,done
+W-fenetre,WORDS · tap an object,ISI,Isidore Ménard,la fenêtre,the window,,,audio/voice/W-fenetre.mp3,audio/voice/W-fenetre.slow.mp3,done
+W-rideau,WORDS · tap an object,ISI,Isidore Ménard,le rideau,the curtain,,,audio/voice/W-rideau.mp3,audio/voice/W-rideau.slow.mp3,done
+W-porte,WORDS · tap an object,ISI,Isidore Ménard,la porte,the door,,,audio/voice/W-porte.mp3,audio/voice/W-porte.slow.mp3,done
+W-couloir,WORDS · tap an object,ISI,Isidore Ménard,le couloir,the corridor,,,audio/voice/W-couloir.mp3,audio/voice/W-couloir.slow.mp3,done
+W-pelote_bleue,WORDS · tap an object,ISI,Isidore Ménard,la pelote bleue,the blue ball of wool,,,audio/voice/W-pelote_bleue.mp3,audio/voice/W-pelote_bleue.slow.mp3,done
+W-pelote_blanche,WORDS · tap an object,ISI,Isidore Ménard,la pelote blanche,the white ball of wool,,,audio/voice/W-pelote_blanche.mp3,audio/voice/W-pelote_blanche.slow.mp3,done
+W-pelote_jaune,WORDS · tap an object,ISI,Isidore Ménard,la pelote jaune,the yellow ball of wool,,,audio/voice/W-pelote_jaune.mp3,audio/voice/W-pelote_jaune.slow.mp3,done
+W-echarpe,WORDS · tap an object,ISI,Isidore Ménard,l'écharpe,the scarf,,,audio/voice/W-echarpe.mp3,audio/voice/W-echarpe.slow.mp3,done
+W-sac,WORDS · tap an object,ISI,Isidore Ménard,le sac,the bag,,,audio/voice/W-sac.mp3,audio/voice/W-sac.slow.mp3,done
+W-papier,WORDS · tap an object,ISI,Isidore Ménard,le papier,the paper,,,audio/voice/W-papier.mp3,audio/voice/W-papier.slow.mp3,done
+W-journal,WORDS · tap an object,ISI,Isidore Ménard,le journal,the newspaper,,,audio/voice/W-journal.mp3,audio/voice/W-journal.slow.mp3,done
+W-chocolat,WORDS · tap an object,ISI,Isidore Ménard,le chocolat,the chocolate,,,audio/voice/W-chocolat.mp3,audio/voice/W-chocolat.slow.mp3,done
+W-cafe,WORDS · tap an object,ISI,Isidore Ménard,le café,the coffee,,,audio/voice/W-cafe.mp3,audio/voice/W-cafe.slow.mp3,done
+W-table,WORDS · tap an object,ISI,Isidore Ménard,la table,the table,,,audio/voice/W-table.mp3,audio/voice/W-table.slow.mp3,done
+W-chapeau,WORDS · tap an object,ISI,Isidore Ménard,le chapeau,the hat,,,audio/voice/W-chapeau.mp3,audio/voice/W-chapeau.slow.mp3,done
+W-comprime,WORDS · tap an object,ISI,Isidore Ménard,le comprimé,the pill,,,audio/voice/W-comprime.mp3,audio/voice/W-comprime.slow.mp3,done
+W-livre,WORDS · tap an object,ISI,Isidore Ménard,le livre,the book,,,audio/voice/W-livre.mp3,audio/voice/W-livre.slow.mp3,done
+W-robe,WORDS · tap an object,ISI,Isidore Ménard,la robe rose,the pink dress,,,audio/voice/W-robe.mp3,audio/voice/W-robe.slow.mp3,done
+W-pipe,WORDS · tap an object,ISI,Isidore Ménard,la pipe,the pipe,,,audio/voice/W-pipe.mp3,audio/voice/W-pipe.slow.mp3,done
+W-diamant,WORDS · tap an object,ISI,Isidore Ménard,le diamant,the diamond,,,audio/voice/W-diamant.mp3,audio/voice/W-diamant.slow.mp3,done
+W-billet,WORDS · tap an object,ISI,Isidore Ménard,le billet,the ticket,,,audio/voice/W-billet.mp3,audio/voice/W-billet.slow.mp3,done
+W-dessin,WORDS · tap an object,ISI,Isidore Ménard,le dessin,the drawing,,,audio/voice/W-dessin.mp3,audio/voice/W-dessin.slow.mp3,done
+TAP-ISI,TAPS · tap a character,ISI,Isidore Ménard,Moi ? Je suis l'inspecteur Ménard !,Me? I'm Inspector Ménard!,,,audio/voice/TAP-ISI.mp3,audio/voice/TAP-ISI.slow.mp3,done
+TAP-BAS,TAPS · tap a character,ISI,Isidore Ménard,C'est Monsieur Bastin. Il est bijoutier.,That's Mr Bastin. He's a jeweler.,,,audio/voice/TAP-BAS.mp3,audio/voice/TAP-BAS.slow.mp3,done
+TAP-ODE,TAPS · tap a character,ISI,Isidore Ménard,C'est Odette. Elle est chanteuse.,That's Odette. She's a singer.,,,audio/voice/TAP-ODE.mp3,audio/voice/TAP-ODE.slow.mp3,done
+TAP-MOR,TAPS · tap a character,ISI,Isidore Ménard,C'est le docteur Moreau.,That's Doctor Moreau.,,,audio/voice/TAP-MOR.mp3,audio/voice/TAP-MOR.slow.mp3,done
+TAP-GER,TAPS · tap a character,ISI,Isidore Ménard,C'est Madame Germaine. Elle tricote.,That's Madame Germaine. She's knitting.,,,audio/voice/TAP-GER.mp3,audio/voice/TAP-GER.slow.mp3,done
+TAP-TOT,TAPS · tap a character,ISI,Isidore Ménard,C'est Toto. Il a sept ans.,That's Toto. He's seven.,,,audio/voice/TAP-TOT.mp3,audio/voice/TAP-TOT.slow.mp3,done
+TAP-CON,TAPS · tap a character,ISI,Isidore Ménard,C'est le contrôleur.,That's the conductor.,,,audio/voice/TAP-CON.mp3,audio/voice/TAP-CON.slow.mp3,done
+TAP-POR,TAPS · tap a character,ISI,Isidore Ménard,C'est le porteur.,That's the porter.,,,audio/voice/TAP-POR.mp3,audio/voice/TAP-POR.slow.mp3,done
+TAP-JUL,TAPS · tap a character,ISI,Isidore Ménard,C'est Jules.,That's Jules.,,,audio/voice/TAP-JUL.mp3,audio/voice/TAP-JUL.slow.mp3,done
+CLUE-TELEGRAMME,CLUES · notebook,ISI,Isidore Ménard,Le télégramme : « Diamant bleu. Valise rouge. Train 10 h. Compartiment 7. Tu es prête ? — J. »,The telegram: 'Blue diamond. Red suitcase. Train 10:00. Compartment 7. Are you ready (f.)? — J.',,,audio/voice/CLUE-TELEGRAMME.mp3,audio/voice/CLUE-TELEGRAMME.slow.mp3,done
+CLUE-ALIBI_ODE,CLUES · notebook,ISI,Isidore Ménard,Odette : « Au wagon-restaurant… avec vous ! »,Odette: 'In the dining car… with you!',,,audio/voice/CLUE-ALIBI_ODE.mp3,audio/voice/CLUE-ALIBI_ODE.slow.mp3,done
+CLUE-MOR_COULOIR,CLUES · notebook,ISI,Isidore Ménard,Le docteur : « Dans le couloir. »,The doctor: 'In the corridor.',,,audio/voice/CLUE-MOR_COULOIR.mp3,audio/voice/CLUE-MOR_COULOIR.slow.mp3,done
+CLUE-CON_DOCTEUR,CLUES · notebook,ISI,Isidore Ménard,Le contrôleur : « Le docteur. Il fume. Vingt minutes. »,The conductor: 'The doctor. Smoking. Twenty minutes.',,,audio/voice/CLUE-CON_DOCTEUR.mp3,audio/voice/CLUE-CON_DOCTEUR.slow.mp3,done
+CLUE-RIDEAU,CLUES · notebook,ISI,Isidore Ménard,Le docteur : « Le rideau est fermé. Je ne vois pas. »,The doctor: 'The curtain is closed. I can't see.',,,audio/voice/CLUE-RIDEAU.mp3,audio/voice/CLUE-RIDEAU.slow.mp3,done
+CLUE-GER_ICI,CLUES · notebook,ISI,Isidore Ménard,Madame Germaine : « Ici. Dans le compartiment. »,Madame Germaine: 'Here. In the compartment.',,,audio/voice/CLUE-GER_ICI.mp3,audio/voice/CLUE-GER_ICI.slow.mp3,done
+CLUE-SOLEIL,CLUES · notebook,ISI,Isidore Ménard,Toto : « Madame Germaine ferme le rideau. Elle dit : « Le soleil ! » »,"Toto: 'Madame Germaine closes the curtain. She says: ""The sun!""'",,,audio/voice/CLUE-SOLEIL.mp3,audio/voice/CLUE-SOLEIL.slow.mp3,done
+CLUE-PLUIE,CLUES · notebook,ISI,Isidore Ménard,La fenêtre : il pleut.,The window: it's raining.,,,audio/voice/CLUE-PLUIE.mp3,audio/voice/CLUE-PLUIE.slow.mp3,done
+CLUE-PELOTES,CLUES · notebook,ISI,Isidore Ménard,Quatre pelotes. Deux pelotes bleues.,Four balls of wool. Two blue ones.,,,audio/voice/CLUE-PELOTES.mp3,audio/voice/CLUE-PELOTES.slow.mp3,done
+CLUE-LOURDE,CLUES · notebook,ISI,Isidore Ménard,"Toto : « Elle est lourde, la pelote bleue ! »","Toto: 'It's heavy, the blue ball!'",,,audio/voice/CLUE-LOURDE.mp3,audio/voice/CLUE-LOURDE.slow.mp3,done
+CLUE-VALISES,CLUES · notebook,ISI,Isidore Ménard,Les deux valises rouges : changées.,The two red suitcases: swapped.,,,audio/voice/CLUE-VALISES.mp3,audio/voice/CLUE-VALISES.slow.mp3,done
+CLUE-LIVRE,CLUES · notebook,ISI,Isidore Ménard,Le livre de Monsieur Bastin : vide.,Mr Bastin's book: empty.,,,audio/voice/CLUE-LIVRE.mp3,audio/voice/CLUE-LIVRE.slow.mp3,done
+CLUE-COMPRIME,CLUES · notebook,ISI,Isidore Ménard,Le comprimé : aspirine.,The pill: aspirin.,,,audio/voice/CLUE-COMPRIME.mp3,audio/voice/CLUE-COMPRIME.slow.mp3,done
+CLUE-BILLET,CLUES · notebook,ISI,Isidore Ménard,Billet de Monsieur Bastin : « Réservation : J. Grosjean »,Mr Bastin's ticket: 'Booked by: J. Grosjean',,,audio/voice/CLUE-BILLET.mp3,audio/voice/CLUE-BILLET.slow.mp3,done
+CLUE-ETIQUETTE,CLUES · notebook,ISI,Isidore Ménard,Valise de Madame Germaine : « G. Grosjean »,Madame Germaine's suitcase: 'G. Grosjean',,,audio/voice/CLUE-ETIQUETTE.mp3,audio/voice/CLUE-ETIQUETTE.slow.mp3,done
+DED-D1a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le télégramme dit : « Tu es prête ? »,(solved sentence),,,audio/voice/DED-D1a.mp3,audio/voice/DED-D1a.slow.mp3,done
+DED-D1a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,prêt,(tile),,,audio/voice/DED-D1a-O0.mp3,audio/voice/DED-D1a-O0.slow.mp3,done
+DED-D1a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,prête,(tile),,,audio/voice/DED-D1a-O1.mp3,audio/voice/DED-D1a-O1.slow.mp3,done
+DED-D1b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Donc, le télégramme est pour une femme.",(solved sentence),,,audio/voice/DED-D1b.mp3,audio/voice/DED-D1b.slow.mp3,done
+DED-D1b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,un homme,(tile),,,audio/voice/DED-D1b-O0.mp3,audio/voice/DED-D1b-O0.slow.mp3,done
+DED-D1b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,une femme,(tile),,,audio/voice/DED-D1b-O1.mp3,audio/voice/DED-D1b-O1.slow.mp3,done
+DED-D1b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,un enfant,(tile),,,audio/voice/DED-D1b-O2.mp3,audio/voice/DED-D1b-O2.slow.mp3,done
+DED-D2a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À onze heures, Odette est dans le wagon-restaurant.",(solved sentence),,,audio/voice/DED-D2a.mp3,audio/voice/DED-D2a.slow.mp3,done
+DED-D2a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,wagon-restaurant,(tile),,,audio/voice/DED-D2a-O0.mp3,audio/voice/DED-D2a-O0.slow.mp3,done
+DED-D2a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,couloir,(tile),,,audio/voice/DED-D2a-O1.mp3,audio/voice/DED-D2a-O1.slow.mp3,done
+DED-D2a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,compartiment,(tile),,,audio/voice/DED-D2a-O2.mp3,audio/voice/DED-D2a-O2.slow.mp3,done
+DED-D2b,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le docteur est dans le couloir.,(solved sentence),,,audio/voice/DED-D2b.mp3,audio/voice/DED-D2b.slow.mp3,done
+DED-D2b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,wagon-restaurant,(tile),,,audio/voice/DED-D2b-O0.mp3,audio/voice/DED-D2b-O0.slow.mp3,done
+DED-D2b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,couloir,(tile),,,audio/voice/DED-D2b-O1.mp3,audio/voice/DED-D2b-O1.slow.mp3,done
+DED-D2b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,compartiment,(tile),,,audio/voice/DED-D2b-O2.mp3,audio/voice/DED-D2b-O2.slow.mp3,done
+DED-D2c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Madame Germaine est dans le compartiment.,(solved sentence),,,audio/voice/DED-D2c.mp3,audio/voice/DED-D2c.slow.mp3,done
+DED-D2c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,wagon-restaurant,(tile),,,audio/voice/DED-D2c-O0.mp3,audio/voice/DED-D2c-O0.slow.mp3,done
+DED-D2c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,couloir,(tile),,,audio/voice/DED-D2c-O1.mp3,audio/voice/DED-D2c-O1.slow.mp3,done
+DED-D2c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,compartiment,(tile),,,audio/voice/DED-D2c-O2.mp3,audio/voice/DED-D2c-O2.slow.mp3,done
+DED-D3a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Madame Germaine dit : « Le soleil ! »,(solved sentence),,,audio/voice/DED-D3a.mp3,audio/voice/DED-D3a.slow.mp3,done
+DED-D3a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,soleil,(tile),,,audio/voice/DED-D3a-O0.mp3,audio/voice/DED-D3a-O0.slow.mp3,done
+DED-D3a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,chocolat,(tile),,,audio/voice/DED-D3a-O1.mp3,audio/voice/DED-D3a-O1.slow.mp3,done
+DED-D3a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,train,(tile),,,audio/voice/DED-D3a-O2.mp3,audio/voice/DED-D3a-O2.slow.mp3,done
+DED-D3b,DEDUCTIONS · notebook,ISI,Isidore Ménard,Mais il pleut.,(solved sentence),,,audio/voice/DED-D3b.mp3,audio/voice/DED-D3b.slow.mp3,done
+DED-D3b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,pleut,(tile),,,audio/voice/DED-D3b-O0.mp3,audio/voice/DED-D3b-O0.slow.mp3,done
+DED-D3b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,dort,(tile),,,audio/voice/DED-D3b-O1.mp3,audio/voice/DED-D3b-O1.slow.mp3,done
+DED-D3b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,chante,(tile),,,audio/voice/DED-D3b-O2.mp3,audio/voice/DED-D3b-O2.slow.mp3,done
+DED-D3c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le rideau est fermé. Le docteur ne voit pas.,(solved sentence),,,audio/voice/DED-D3c.mp3,audio/voice/DED-D3c.slow.mp3,done
+DED-D3c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,voit,(tile),,,audio/voice/DED-D3c-O0.mp3,audio/voice/DED-D3c-O0.slow.mp3,done
+DED-D3c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,fume,(tile),,,audio/voice/DED-D3c-O1.mp3,audio/voice/DED-D3c-O1.slow.mp3,done
+DED-D3c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,dort,(tile),,,audio/voice/DED-D3c-O2.mp3,audio/voice/DED-D3c-O2.slow.mp3,done
+DED-D4a,DEDUCTIONS · notebook,ISI,Isidore Ménard,À Ostende : trois pelotes.,(solved sentence),,,audio/voice/DED-D4a.mp3,audio/voice/DED-D4a.slow.mp3,done
+DED-D4a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,deux,(tile),,,audio/voice/DED-D4a-O0.mp3,audio/voice/DED-D4a-O0.slow.mp3,done
+DED-D4a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,trois,(tile),,,audio/voice/DED-D4a-O1.mp3,audio/voice/DED-D4a-O1.slow.mp3,done
+DED-D4a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,quatre,(tile),,,audio/voice/DED-D4a-O2.mp3,audio/voice/DED-D4a-O2.slow.mp3,done
+DED-D4b,DEDUCTIONS · notebook,ISI,Isidore Ménard,À Bruxelles : quatre pelotes.,(solved sentence),,,audio/voice/DED-D4b.mp3,audio/voice/DED-D4b.slow.mp3,done
+DED-D4b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,deux,(tile),,,audio/voice/DED-D4b-O0.mp3,audio/voice/DED-D4b-O0.slow.mp3,done
+DED-D4b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,trois,(tile),,,audio/voice/DED-D4b-O1.mp3,audio/voice/DED-D4b-O1.slow.mp3,done
+DED-D4b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,quatre,(tile),,,audio/voice/DED-D4b-O2.mp3,audio/voice/DED-D4b-O2.slow.mp3,done
+DED-D4c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le diamant est dans la pelote.,(solved sentence),,,audio/voice/DED-D4c.mp3,audio/voice/DED-D4c.slow.mp3,done
+DED-D4c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,pelote,(tile),,,audio/voice/DED-D4c-O0.mp3,audio/voice/DED-D4c-O0.slow.mp3,done
+DED-D4c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,valise,(tile),,,audio/voice/DED-D4c-O1.mp3,audio/voice/DED-D4c-O1.slow.mp3,done
+DED-D4c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,robe,(tile),,,audio/voice/DED-D4c-O2.mp3,audio/voice/DED-D4c-O2.slow.mp3,done
+DED-D5a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le billet : « Réservation : J. Grosjean ».,(solved sentence),,,audio/voice/DED-D5a.mp3,audio/voice/DED-D5a.slow.mp3,done
+DED-D5a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Grosjean,(tile),,,audio/voice/DED-D5a-O0.mp3,audio/voice/DED-D5a-O0.slow.mp3,done
+DED-D5a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lavigne,(tile),,,audio/voice/DED-D5a-O1.mp3,audio/voice/DED-D5a-O1.slow.mp3,done
+DED-D5a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Moreau,(tile),,,audio/voice/DED-D5a-O2.mp3,audio/voice/DED-D5a-O2.slow.mp3,done
+DED-D5b,DEDUCTIONS · notebook,ISI,Isidore Ménard,La valise de Madame Germaine : « G. Grosjean ».,(solved sentence),,,audio/voice/DED-D5b.mp3,audio/voice/DED-D5b.slow.mp3,done
+DED-D5b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Grosjean,(tile),,,audio/voice/DED-D5b-O0.mp3,audio/voice/DED-D5b-O0.slow.mp3,done
+DED-D5b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Lavigne,(tile),,,audio/voice/DED-D5b-O1.mp3,audio/voice/DED-D5b-O1.slow.mp3,done
+DED-D5b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Moreau,(tile),,,audio/voice/DED-D5b-O2.mp3,audio/voice/DED-D5b-O2.slow.mp3,done
+DED-D5c,DEDUCTIONS · notebook,ISI,Isidore Ménard,"J., c'est Jules.",(solved sentence),,,audio/voice/DED-D5c.mp3,audio/voice/DED-D5c.slow.mp3,done
+DED-D5c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Jules,(tile),,,audio/voice/DED-D5c-O0.mp3,audio/voice/DED-D5c-O0.slow.mp3,done
+DED-D5c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Toto,(tile),,,audio/voice/DED-D5c-O1.mp3,audio/voice/DED-D5c-O1.slow.mp3,done
+DED-D5c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,le docteur,(tile),,,audio/voice/DED-D5c-O2.mp3,audio/voice/DED-D5c-O2.slow.mp3,done
+E-j-ai-mal-a-la-tete,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai mal à la tête,I have a headache,,,audio/voice/E-j-ai-mal-a-la-tete.mp3,audio/voice/E-j-ai-mal-a-la-tete.slow.mp3,done
+E-qu-est-ce-qu-il-y-a,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce qu'il y a,what is there,,,audio/voice/E-qu-est-ce-qu-il-y-a.mp3,audio/voice/E-qu-est-ce-qu-il-y-a.slow.mp3,done
+E-je-ne-sais-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne sais pas,I don't know,,,audio/voice/E-je-ne-sais-pas.mp3,audio/voice/E-je-ne-sais-pas.slow.mp3,done
+E-je-ne-vois-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne vois pas,I can't see,,,audio/voice/E-je-ne-vois-pas.mp3,audio/voice/E-je-ne-vois-pas.slow.mp3,done
+E-dix-heures-moins-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures moins dix,ten to ten (9:50),,,audio/voice/E-dix-heures-moins-dix.mp3,audio/voice/E-dix-heures-moins-dix.slow.mp3,done
+E-dix-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures et demie,half past ten,,,audio/voice/E-dix-heures-et-demie.mp3,audio/voice/E-dix-heures-et-demie.slow.mp3,done
+E-onze-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures et demie,half past eleven,,,audio/voice/E-onze-heures-et-demie.mp3,audio/voice/E-onze-heures-et-demie.slow.mp3,done
+E-oh-la-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,oh là là,oh dear!,,,audio/voice/E-oh-la-la.mp3,audio/voice/E-oh-la-la.slow.mp3,done
+E-s-il-vous-plait,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,s'il vous plaît,please,,,audio/voice/E-s-il-vous-plait.mp3,audio/voice/E-s-il-vous-plait.slow.mp3,done
+E-tout-le-monde,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tout le monde,everyone,,,audio/voice/E-tout-le-monde.mp3,audio/voice/E-tout-le-monde.slow.mp3,done
+E-ce-n-est-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ce n'est pas,it isn't / this isn't,,,audio/voice/E-ce-n-est-pas.mp3,audio/voice/E-ce-n-est-pas.slow.mp3,done
+E-ne-mentent-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne mentent pas,don't lie,,,audio/voice/E-ne-mentent-pas.mp3,audio/voice/E-ne-mentent-pas.slow.mp3,done
+E-a-sept-ans,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,a sept ans,is seven years old,,,audio/voice/E-a-sept-ans.mp3,audio/voice/E-a-sept-ans.slow.mp3,done
+E-il-est-ou,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il est où,where is it?,,,audio/voice/E-il-est-ou.mp3,audio/voice/E-il-est-ou.slow.mp3,done
+E-dix-heures-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures quarante-cinq,ten forty-five,,,audio/voice/E-dix-heures-quarante-cinq.mp3,audio/voice/E-dix-heures-quarante-cinq.slow.mp3,done
+E-dix-heures-cinquante,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures cinquante,ten fifty,,,audio/voice/E-dix-heures-cinquante.mp3,audio/voice/E-dix-heures-cinquante.slow.mp3,done
+E-onze-heures-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures quarante-cinq,eleven forty-five,,,audio/voice/E-onze-heures-quarante-cinq.mp3,audio/voice/E-onze-heures-quarante-cinq.slow.mp3,done
+E-onze-heures-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures dix,ten past eleven,,,audio/voice/E-onze-heures-dix.mp3,audio/voice/E-onze-heures-dix.slow.mp3,done
+E-onze-heures-vingt,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures vingt,eleven twenty,,,audio/voice/E-onze-heures-vingt.mp3,audio/voice/E-onze-heures-vingt.slow.mp3,done
+E-midi-moins-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,midi moins dix,ten to twelve (11:50),,,audio/voice/E-midi-moins-dix.mp3,audio/voice/E-midi-moins-dix.slow.mp3,done
+E-la-la-laaa,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la la laaa,(singing),,,audio/voice/E-la-la-laaa.mp3,audio/voice/E-la-la-laaa.slow.mp3,done
+E-la-la-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la la la,(singing),,,audio/voice/E-la-la-la.mp3,audio/voice/E-la-la-la.slow.mp3,done
+E-qu-est-ce-que,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que,what,,,audio/voice/E-qu-est-ce-que.mp3,audio/voice/E-qu-est-ce-que.slow.mp3,done
+E-j-ai-faim,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai faim,I'm hungry,,,audio/voice/E-j-ai-faim.mp3,audio/voice/E-j-ai-faim.slow.mp3,done
+E-j-ai-mal,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai mal,it hurts,,,audio/voice/E-j-ai-mal.mp3,audio/voice/E-j-ai-mal.slow.mp3,done
+E-en-voiture,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en voiture,all aboard!,,,audio/voice/E-en-voiture.mp3,audio/voice/E-en-voiture.slow.mp3,done
+E-bon-voyage,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bon voyage,have a good trip,,,audio/voice/E-bon-voyage.mp3,audio/voice/E-bon-voyage.slow.mp3,done
+E-mon-petit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,mon petit,my boy (little one),,,audio/voice/E-mon-petit.mp3,audio/voice/E-mon-petit.slow.mp3,done
+E-tres-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,très bien,very good,,,audio/voice/E-tres-bien.mp3,audio/voice/E-tres-bien.slow.mp3,done
+E-regardez-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,regardez bien,look carefully,,,audio/voice/E-regardez-bien.mp3,audio/voice/E-regardez-bien.slow.mp3,done
+E-et-alors,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,et alors,so what?,,,audio/voice/E-et-alors.mp3,audio/voice/E-et-alors.slow.mp3,done
+E-c-est-tout,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est tout,that's all,,,audio/voice/E-c-est-tout.mp3,audio/voice/E-c-est-tout.slow.mp3,done
+E-c-est-elle,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est elle,it's her,,,audio/voice/E-c-est-elle.mp3,audio/voice/E-c-est-elle.slow.mp3,done
+E-n-est-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'est pas,is not,,,audio/voice/E-n-est-pas.mp3,audio/voice/E-n-est-pas.slow.mp3,done
+E-pas-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas de,no (not any),,,audio/voice/E-pas-de.mp3,audio/voice/E-pas-de.slow.mp3,done
+E-par-terre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,par terre,on the floor,,,audio/voice/E-par-terre.mp3,audio/voice/E-par-terre.slow.mp3,done
+E-a-vous,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à vous,your turn!,,,audio/voice/E-a-vous.mp3,audio/voice/E-a-vous.slow.mp3,done
+E-a-moi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à moi,mine (to me),,,audio/voice/E-a-moi.mp3,audio/voice/E-a-moi.slow.mp3,done
+E-moi-aussi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,moi aussi,me too,,,audio/voice/E-moi-aussi.mp3,audio/voice/E-moi-aussi.slow.mp3,done
+E-et-vous,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,et vous,and you?,,,audio/voice/E-et-vous.mp3,audio/voice/E-et-vous.slow.mp3,done
+E-un-moment,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,un moment,one moment,,,audio/voice/E-un-moment.mp3,audio/voice/E-un-moment.slow.mp3,done
+E-chocolat-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,chocolat chaud,hot chocolate,,,audio/voice/E-chocolat-chaud.mp3,audio/voice/E-chocolat-chaud.slow.mp3,done
+E-du-sucre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,du sucre,(some) sugar,,,audio/voice/E-du-sucre.mp3,audio/voice/E-du-sucre.slow.mp3,done
+E-du-chocolat,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,du chocolat,(some) chocolate,,,audio/voice/E-du-chocolat.mp3,audio/voice/E-du-chocolat.slow.mp3,done
+E-de-l-aspirine,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,de l'aspirine,(some) aspirin,,,audio/voice/E-de-l-aspirine.mp3,audio/voice/E-de-l-aspirine.slow.mp3,done
+E-combien-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,combien de,how many,,,audio/voice/E-combien-de.mp3,audio/voice/E-combien-de.slow.mp3,done
+E-on-rentre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,on rentre,let's go back,,,audio/voice/E-on-rentre.mp3,audio/voice/E-on-rentre.slow.mp3,done
+E-ou-est,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,où est,where is,,,audio/voice/E-ou-est.mp3,audio/voice/E-ou-est.slow.mp3,done
+E-monsieur-l-inspecteur,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,monsieur l'inspecteur,Inspector (polite),,,audio/voice/E-monsieur-l-inspecteur.mp3,audio/voice/E-monsieur-l-inspecteur.slow.mp3,done
+E-dix-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures,ten o'clock,,,audio/voice/E-dix-heures.mp3,audio/voice/E-dix-heures.slow.mp3,done
+E-onze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures,eleven o'clock,,,audio/voice/E-onze-heures.mp3,audio/voice/E-onze-heures.slow.mp3,done
+TIME-9h50,TIME · the clock,ISI,Isidore Ménard,Il est dix heures moins dix.,9h50,,,audio/voice/TIME-9h50.mp3,audio/voice/TIME-9h50.slow.mp3,done
+TIME-10h00,TIME · the clock,ISI,Isidore Ménard,Il est dix heures.,10h00,,,audio/voice/TIME-10h00.mp3,audio/voice/TIME-10h00.slow.mp3,done
+TIME-10h30,TIME · the clock,ISI,Isidore Ménard,Il est dix heures et demie.,10h30,,,audio/voice/TIME-10h30.mp3,audio/voice/TIME-10h30.slow.mp3,done
+TIME-10h45,TIME · the clock,ISI,Isidore Ménard,Il est dix heures quarante-cinq.,10h45,,,audio/voice/TIME-10h45.mp3,audio/voice/TIME-10h45.slow.mp3,done
+TIME-10h50,TIME · the clock,ISI,Isidore Ménard,Il est dix heures cinquante.,10h50,,,audio/voice/TIME-10h50.mp3,audio/voice/TIME-10h50.slow.mp3,done
+TIME-11h00,TIME · the clock,ISI,Isidore Ménard,Il est onze heures.,11h00,,,audio/voice/TIME-11h00.mp3,audio/voice/TIME-11h00.slow.mp3,done
+TIME-11h10,TIME · the clock,ISI,Isidore Ménard,Il est onze heures dix.,11h10,,,audio/voice/TIME-11h10.mp3,audio/voice/TIME-11h10.slow.mp3,done
+TIME-11h20,TIME · the clock,ISI,Isidore Ménard,Il est onze heures vingt.,11h20,,,audio/voice/TIME-11h20.mp3,audio/voice/TIME-11h20.slow.mp3,done
+TIME-11h30,TIME · the clock,ISI,Isidore Ménard,Il est onze heures et demie.,11h30,,,audio/voice/TIME-11h30.mp3,audio/voice/TIME-11h30.slow.mp3,done
+TIME-11h45,TIME · the clock,ISI,Isidore Ménard,Il est onze heures quarante-cinq.,11h45,,,audio/voice/TIME-11h45.mp3,audio/voice/TIME-11h45.slow.mp3,done
+TIME-11h50,TIME · the clock,ISI,Isidore Ménard,Il est midi moins dix.,11h50,,,audio/voice/TIME-11h50.mp3,audio/voice/TIME-11h50.slow.mp3,done
