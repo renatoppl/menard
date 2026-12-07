@@ -606,6 +606,16 @@
   }
 
   // ---------------- boot ----------------
+  // Phones: the game is played sideways. Starting (or ⛶) goes full screen and turns the picture to landscape where the
+  // browser allows it (Android Chrome; iPhone Safari has no full screen, the CSS landscape layout still applies there).
+  const PHONE = matchMedia('(hover: none) and (pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600;
+  const CAN_FS = PHONE && !!document.documentElement.requestFullscreen;
+  function goLandscape() {
+    if (!CAN_FS || document.fullscreenElement) return;
+    document.documentElement.requestFullscreen({ navigationUI: 'hide' })
+      .then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape').catch(() => {}))
+      .catch(() => {});
+  }
   function titleScreen() {
     const saved = load();
     modal(`<div class="title">
@@ -620,9 +630,9 @@
         <a class="t-back" href="index.html">🗄 Les dossiers</a>
       </div>`, 'title-modal');
     Music.scene({ music: CUES.title, amb: null });
-    $$('[data-g]').forEach(b => b.onclick = () => { G = fresh(); G.gender = b.dataset.g; mark('progress'); closeModal(); startScene(0, 'story'); });
+    $$('[data-g]').forEach(b => b.onclick = () => { goLandscape(); G = fresh(); G.gender = b.dataset.g; mark('progress'); closeModal(); startScene(0, 'story'); });
     const cont = $('#cont');
-    if (cont) cont.onclick = () => { G = Object.assign(fresh(), saved); closeModal(); renderScene(); resume(); };
+    if (cont) cont.onclick = () => { goLandscape(); G =Object.assign(fresh(), saved); closeModal(); renderScene(); resume(); };
   }
 
   // Keyboard: Space/Enter/→ next · R repeat · P pardon · 1–4 choose · C carnet · Esc close
@@ -652,6 +662,8 @@
       else play(l, current.who, { slow: true });
     };
     $('#carnetBtn').onclick = () => openCarnet();
+    $('#fsBtn').hidden = !CAN_FS;
+    $('#fsBtn').onclick = () => document.fullscreenElement ? document.exitFullscreen().catch(() => {}) : goLandscape();
     $('#closeModal').onclick = () => { if (!$('#modal').classList.contains('title-modal')) closeModal(); };
     $('#slowBtn').onclick = () => { settings.slow = !settings.slow; $('#slowBtn').classList.toggle('on', settings.slow); save(); };
     $('#enBtn').onclick = () => { settings.en = !settings.en; $('#enBtn').classList.toggle('on', settings.en); if (!settings.en) clearGloss(); save(); };

@@ -7,6 +7,9 @@ Fails on any JS error. Screenshots go to tools/shots/.
 
 Usage: python3 tools/playtest.py          # case 1
        python3 tools/playtest.py --case 2 # case 2 (screenshots in tools/shots/case2/)
+       python3 tools/playtest.py --phone  # the same play-through on a phone held sideways (Pixel-sized touch screen,
+                                          # 915×360): checks at every step that the whole game fits on the screen
+                                          # (no scrolling; dialogue box, ▶ and answers fully visible). Shots in …/phone/
 """
 import json, os, pathlib, shutil, sys
 from playwright.sync_api import sync_playwright
@@ -24,15 +27,37 @@ CASE_NO = int(sys.argv[sys.argv.index("--case") + 1]) if __name__ == "__main__" 
 CASE = json.loads((ROOT / f"script/case{CASE_NO}.json").read_text(encoding="utf-8"))
 HTML = ROOT / f"game/dist/case{CASE_NO}.html"
 DRAWER = ROOT / "game/dist/index.html"  # the entry screen
-SHOTS = ROOT / ("tools/shots" if CASE_NO == 1 else f"tools/shots/case{CASE_NO}"); SHOTS.mkdir(parents=True, exist_ok=True)
+PHONE = __name__ == "__main__" and "--phone" in sys.argv
+VIEW = {"width": 915, "height": 360} if PHONE else {"width": 1100, "height": 900}
+SHOTS = ROOT / ("tools/shots" if CASE_NO == 1 else f"tools/shots/case{CASE_NO}") / ("phone" if PHONE else ""); SHOTS.mkdir(parents=True, exist_ok=True)
 errors = []
+# phone mode: everything the player needs is on the screen, nothing scrolls the page
+FIT_JS = """() => {
+  const W = innerWidth, H = innerHeight, d = document.documentElement, bad = [];
+  if (d.scrollWidth > W + 1 || d.scrollHeight > H + 1) bad.push(`page scrolls: ${d.scrollWidth}x${d.scrollHeight} > ${W}x${H}`);
+  const m = document.querySelector('#modal'), modal = !!m && !m.hidden;
+  for (const s of modal ? ['.modal-in'] : ['#stage', '#box', '#next', '#opts', '#bar']) {
+    const e = document.querySelector(s); if (!e || e.closest('[hidden]') || !e.offsetParent) continue;
+    const r = e.getBoundingClientRect(), t = s === '#stage' ? 10 : 1;  // (the picture shakes a few pixels on a wrong answer)
+    if (r.left < -t || r.top < -t || r.right > W + t || r.bottom > H + t) bad.push(`${s} off screen: ${Math.round(r.left)},${Math.round(r.top)} → ${Math.round(r.right)},${Math.round(r.bottom)}`);
+  }
+  const hub = document.querySelector('#hub');
+  if (hub && !modal && !hub.hidden && hub.getBoundingClientRect().top > H - 40) bad.push('investigation panel below the screen');
+  return bad;
+}"""
 
 
 def main():
     with sync_playwright() as p:
         # uses your installed Chrome; set CHROME_PATH to override (or run `playwright install chromium`)
         b = p.chromium.launch(executable_path=CHROME, args=["--no-sandbox"]) if CHROME else p.chromium.launch()
-        pg = b.new_page(viewport={"width": 1100, "height": 900})
+        ctx = b.new_context(viewport=VIEW, is_mobile=True, has_touch=True, device_scale_factor=2) if PHONE else b.new_context(viewport=VIEW)
+        pg = ctx.new_page()
+        fit_fails = {}
+
+        def fit(where):
+            if not PHONE: return
+            for msg in pg.evaluate(FIT_JS): fit_fails.setdefault(msg.split(':')[0], f"{where}: {msg}")
         pg.on("pageerror", lambda e: errors.append(str(e)))
         pg.on("console", lambda m: m.type == "error" and errors.append(m.text))
         # ---- entry screen: the drawer has one folder per case; this case's folder opens its card and its page
@@ -41,10 +66,10 @@ def main():
         assert n >= CASE_NO, f"drawer shows {n} folders, expected at least {CASE_NO}"
         pg.click(f'.tab[data-i="{CASE_NO - 1}"]')
         assert pg.get_attribute("#card .go", "href") == HTML.name, "the folder's card should link to " + HTML.name
-        pg.screenshot(path=str(SHOTS / "00-drawer.png"))
+        fit("drawer"); pg.screenshot(path=str(SHOTS / "00-drawer.png"))
         pg.click("#card .go"); pg.wait_for_selector('[data-g="f"]')
         assert pg.url.endswith(HTML.name), pg.url
-        pg.screenshot(path=str(SHOTS / "00-title.png"))
+        fit("title"); pg.screenshot(path=str(SHOTS / "00-title.png"))
         pg.click('[data-g="f"]')
         shot_scenes = set()
 
@@ -63,6 +88,7 @@ def main():
             pg.wait_for_selector("#card", state="hidden", timeout=5000)
             g = G()
             sc = CASE["scenes"][g["si"]]
+            fit(f'{sc["id"]} step {g["st"]}')
             if sc["id"] not in shot_scenes and g["st"] > 2:
                 shot_scenes.add(sc["id"]); pg.screenshot(path=str(SHOTS / f"{sc['id']}.png"))
             step = sc["steps"][g["st"]] if g["st"] < len(sc["steps"]) else None
@@ -70,7 +96,7 @@ def main():
                 btns = opts()
                 if not step.get("any"):
                     btns[(step["ans"] + 1) % len(btns)].click()  # one wrong answer first
-                    btns = opts()
+                    btns = opts(); fit(f'{sc["id"]} step {g["st"]} options')
                     assert pg.is_visible("#opts"), "options should stay after a wrong answer"
                     btns[step["ans"]].click()
                 else:
@@ -83,7 +109,7 @@ def main():
                 pg.click("#next")
         assert G()["phase"] == "hub", f"expected hub, got {G()['phase']}"
         pg.wait_for_timeout(300)
-        pg.screenshot(path=str(SHOTS / "hub.png"))
+        fit("hub"); pg.screenshot(path=str(SHOTS / "hub.png"))
         pg.click("#fr .w >> nth=0")  # tap a word of the line
         # EN mode: tapping a word shows ONLY that word's English (no full-line translation anywhere)
         pg.click("#enBtn"); pg.click("#fr .w >> nth=0")
@@ -95,13 +121,13 @@ def main():
         for who, qs in CASE["investigation"]["people"].items():
             pg.click(f'.person[data-p="{who}"]')
             for k in CASE["investigation"]["asks"]:
-                pg.click(f'.act[data-a="{k}"]'); pg.wait_for_selector("#fr br", state="attached", timeout=9000)
+                pg.click(f'.act[data-a="{k}"]'); pg.wait_for_selector("#fr br", state="attached", timeout=9000); fit(f"ask {who} {k}")
         for o in CASE["investigation"]["objects"]:
             pg.click(f'.obj[data-o="{o["id"]}"]')
             if o.get("back"):
                 pg.click("#flip"); pg.wait_for_timeout(200)
                 if o["id"] == "dessin": pg.screenshot(path=str(SHOTS / "telegram.png"))
-            pg.screenshot(path=str(SHOTS / f"obj-{o['id']}.png"))
+            fit(f"object {o['id']}"); pg.screenshot(path=str(SHOTS / f"obj-{o['id']}.png"))
             pg.click("#closeModal")
         # show every item that has a reaction (clue-giving ones included)
         for key in CASE["investigation"]["show"]:
@@ -115,7 +141,7 @@ def main():
         # ---- deductions ----
         pg.click("#carnetBtn")
         pg.click('.tab[data-t="ded"]')
-        pg.screenshot(path=str(SHOTS / "carnet-empty.png"))
+        fit("carnet"); pg.screenshot(path=str(SHOTS / "carnet-empty.png"))
         for d in CASE["deductions"]:
             # first: deliberately check with nothing filled -> must not solve
             pg.click(f'.check[data-d="{d["id"]}"]')
@@ -147,7 +173,7 @@ def main():
         # ---- réunion ----
         pg.wait_for_selector("#reuBtn:not([disabled])")
         pg.click("#reuBtn", force=True); pg.click("#next")
-        pg.screenshot(path=str(SHOTS / "reunion.png"))
+        fit("reunion"); pg.screenshot(path=str(SHOTS / "reunion.png"))
         R = CASE["reunion"]
         whos = R["qWho"]["opts"]
         opts()[0].click()  # wrong (Bastin)
@@ -161,26 +187,37 @@ def main():
             g = G()
             if g["phase"] == "end": break
             pg.wait_for_selector("#card", state="hidden", timeout=5000)
+            fit(f'finale {g["si"]} step {g["st"]}')
             if g["phase"] == "finale" and g["st"] == 9 and g["si"] == 0: pg.screenshot(path=str(SHOTS / "finale-1.png"))
             if g["phase"] == "finale" and g["st"] == 2 and g["si"] == 1: pg.screenshot(path=str(SHOTS / "finale-2.png"))
             if g["phase"] == "finale" and g["si"] == len(CASE["finale"]) - 1 and g["st"] == len(CASE["finale"][-1]["steps"]) - 1: pg.screenshot(path=str(SHOTS / "finale-last.png"))
             pg.click("#next")
         assert G()["phase"] == "end"
-        pg.screenshot(path=str(SHOTS / "end.png"))
-        # mobile layout
+        fit("end"); pg.screenshot(path=str(SHOTS / "end.png"))
+        # mobile layout (phone held upright): no sideways scrolling
         pg.set_viewport_size({"width": 390, "height": 844}); pg.wait_for_timeout(200)
         pg.screenshot(path=str(SHOTS / "mobile.png"))
+        if PHONE:
+            sw = pg.evaluate("[document.documentElement.scrollWidth, innerWidth]")
+            if sw[0] > sw[1] + 1: fit_fails["upright"] = f"upright phone: page {sw[0]} wide on a {sw[1]} screen"
         # ---- back to the drawer: this case is now RÉSOLUE
-        pg.set_viewport_size({"width": 1100, "height": 900})
+        pg.set_viewport_size(VIEW)
         pg.click("#home"); pg.wait_for_selector(".tab")
         st = {c["n"]: c["status"] for c in pg.evaluate("window.__drawer()")["cases"]}
         assert st.get(CASE_NO) == "solved", f"drawer status after the end: {st}"
         pg.click(f'.tab[data-i="{CASE_NO - 1}"]'); assert pg.is_visible("#card .stamp"), "solved case should show RÉSOLUE"
-        pg.screenshot(path=str(SHOTS / "zz-drawer-solved.png"))
+        fit("drawer (solved)"); pg.screenshot(path=str(SHOTS / "zz-drawer-solved.png"))
+        if PHONE:  # the entry screen held upright: the zoomed picture must not widen the page
+            pg.set_viewport_size({"width": 412, "height": 780}); pg.wait_for_timeout(200)
+            sw = pg.evaluate("[document.documentElement.scrollWidth, innerWidth]")
+            if sw[0] > sw[1] + 1 or sw[1] != 412: fit_fails["drawer upright"] = f"upright drawer: page {sw[0]} wide, screen {sw[1]}"
+            pg.screenshot(path=str(SHOTS / "zz-drawer-upright.png"))
         b.close()
+    if fit_fails:
+        errors.append("PHONE LAYOUT (first failure of each kind):\n  " + "\n  ".join(fit_fails.values()))
     if errors:
         print("JS ERRORS:\n" + "\n".join(errors)); sys.exit(1)
-    print(f"PLAYTEST OK — case {CASE_NO} completed. Screenshots in {SHOTS.relative_to(ROOT)}/")
+    print(f"PLAYTEST OK — case {CASE_NO} completed{' on a phone held sideways (fits at every step)' if PHONE else ''}. Screenshots in {SHOTS.relative_to(ROOT)}/")
 
 
 if __name__ == "__main__":

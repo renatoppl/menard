@@ -53,7 +53,7 @@ audio/voice|music|amb|sfx/ ← game audio (any file present is used; missing →
 ## Commands
 - Setup once: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
 - Build: `python3 tools/build.py` (every case; `python3 tools/build.py 2` for one). It warns if two cases use one audio ID for different French.
-- Test: `.venv/bin/python tools/playtest.py` and `--case 2` (each must print `PLAYTEST OK`; fix any JS error it reports) · `.venv/bin/python -m pytest -q tests` (batch tool, mocked)
+- Test: `.venv/bin/python tools/playtest.py` and `--case 2` (each must print `PLAYTEST OK`; fix any JS error it reports) · `--phone` (also with `--case 2`) replays it on a phone held sideways and fails if anything needs scrolling · `.venv/bin/python -m pytest -q tests` (batch tool, mocked)
 - Case 2 audio: `python3 tools/game_audio_csv.py --case 2` → audio/voices2.csv, music2.csv (then the batch tools with `--input`); placement: `tools/scene_states.py --case script/case2.json` → tools/shots/states2/
 - Publish: push `main` to GitHub (`renatoppl/menard`, public; pushes use the repo's deploy key `~/.ssh/menard_deploy` via `core.sshCommand`) → `.github/workflows/pages.yml` runs `tools/build.py` and publishes `game/dist` to https://renatoppl.github.io/menard/. Push only `main`, never `archive-before-github` (it holds the full 480 MB history).
 - Play: open `game/dist/index.html` (the drawer; each folder opens `caseN.html`) in Chrome or Safari (browser TTS needs a French system voice until audio exists).
@@ -75,6 +75,7 @@ audio/voice|music|amb|sfx/ ← game audio (any file present is used; missing →
 - Placement tweaks live in `art/layers.json`: per-character `dy`, sign `occlude` (window bars in front of the station name), `props.porter_lift.baked` (the lift pose holds one case).
 - Poses: `basePose()` (seated / asleep / standing / umbrella / lift) + `R.pose = {ID: 'cold'}` set-steps for expressions.
 - Every word of the dialogue line is tappable (hear it alone; notebook words get collected). Expressions from `script/gloss.json` are one tap target (heard whole, ID `E-<slug>`); EN mode shows that tap's English only. Keyboard: Space/Enter/→, R, P, 1–9, C, Esc.
+- Phones: a short, wide screen (`orientation: landscape` and height ≤ 520px in style.css) gets the side layout (picture left, bar/dialogue/investigation right); touch-only rules sit under `pointer: coarse`, so the desktop layout is untouched. On Android, starting a case (or ⛶) goes full screen and locks landscape (`goLandscape` in engine.js).
 - Save: localStorage key `valise-rouge-save-v1` (case 2: `meta.saveKey`), wrapped in try/catch.
 - Entry screen: `game/src/drawer.html` → `game/dist/index.html` (built from `CASES` in tools/build.py, in play order). Each case's title is written on a folder tab of art KEY-TIROIR at that tab's angle (`TABS` in drawer.html: 8 tabs, front = case 1). The engine records `menard-affaires-v1` = {case number: progress|solved} for it; browser only, no login.
 
