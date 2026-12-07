@@ -1,6 +1,7 @@
 # Builds the game from the sources on every push to main and publishes
 # game/dist to GitHub Pages (https://renatoppl.github.io/menard/).
-# tools/build.py uses the Python standard library only.
+# tools/build.py needs Pillow to read the art sizes: without it every picture
+# is skipped and the game falls back to its placeholder shapes.
 name: Publish game
 
 on:
@@ -25,8 +26,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install Pillow
+        run: python3 -m pip install "pillow>=10"
       - name: Build the game
-        run: python3 tools/build.py
+        run: |
+          python3 tools/build.py | tee build.log
+          # fail instead of publishing placeholders if any picture was skipped
+          if grep -q "cannot read" build.log; then echo "Art was skipped"; exit 1; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
