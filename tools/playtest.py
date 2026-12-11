@@ -27,6 +27,9 @@ CASE_NO = int(sys.argv[sys.argv.index("--case") + 1]) if __name__ == "__main__" 
 CASE = json.loads((ROOT / f"script/case{CASE_NO}.json").read_text(encoding="utf-8"))
 HTML = ROOT / f"game/dist/case{CASE_NO}.html"
 DRAWER = ROOT / "game/dist/index.html"  # the entry screen
+sys.path.insert(0, str(ROOT / "tools"))
+import build as _build  # noqa: E402  (CASES: a "hidden" case has its own page but no folder in the drawer yet)
+HIDDEN = bool(_build.CASES.get(CASE_NO, {}).get("hidden"))
 PHONE = __name__ == "__main__" and "--phone" in sys.argv
 VIEW = {"width": 915, "height": 360} if PHONE else {"width": 1100, "height": 900}
 SHOTS = ROOT / ("tools/shots" if CASE_NO == 1 else f"tools/shots/case{CASE_NO}") / ("phone" if PHONE else ""); SHOTS.mkdir(parents=True, exist_ok=True)
@@ -61,13 +64,16 @@ def main():
         pg.on("pageerror", lambda e: errors.append(str(e)))
         pg.on("console", lambda m: m.type == "error" and errors.append(m.text))
         # ---- entry screen: the drawer has one folder per case; this case's folder opens its card and its page
-        pg.goto(DRAWER.as_uri())
-        n = len(pg.query_selector_all(".tab"))
-        assert n >= CASE_NO, f"drawer shows {n} folders, expected at least {CASE_NO}"
-        pg.click(f'.tab[data-i="{CASE_NO - 1}"]')
-        assert pg.get_attribute("#card .go", "href") == HTML.name, "the folder's card should link to " + HTML.name
-        fit("drawer"); pg.screenshot(path=str(SHOTS / "00-drawer.png"))
-        pg.click("#card .go"); pg.wait_for_selector('[data-g="f"]')
+        if HIDDEN:  # not filed in the drawer yet: open its page directly
+            pg.goto(HTML.as_uri()); pg.wait_for_selector('[data-g="f"]')
+        else:
+            pg.goto(DRAWER.as_uri())
+            n = len(pg.query_selector_all(".tab"))
+            assert n >= CASE_NO, f"drawer shows {n} folders, expected at least {CASE_NO}"
+            pg.click(f'.tab[data-i="{CASE_NO - 1}"]')
+            assert pg.get_attribute("#card .go", "href") == HTML.name, "the folder's card should link to " + HTML.name
+            fit("drawer"); pg.screenshot(path=str(SHOTS / "00-drawer.png"))
+            pg.click("#card .go"); pg.wait_for_selector('[data-g="f"]')
         assert pg.url.endswith(HTML.name), pg.url
         fit("title"); pg.screenshot(path=str(SHOTS / "00-title.png"))
         pg.click('[data-g="f"]')
@@ -183,7 +189,7 @@ def main():
         opts()[R["qWhere"]["ans"]].click()
         pg.wait_for_function("window.__G().phase === 'finale'", timeout=6000)
         # ---- finale ----
-        for _ in range(80):
+        for _ in range(240):
             g = G()
             if g["phase"] == "end": break
             pg.wait_for_selector("#card", state="hidden", timeout=5000)
@@ -191,6 +197,14 @@ def main():
             if g["phase"] == "finale" and g["st"] == 9 and g["si"] == 0: pg.screenshot(path=str(SHOTS / "finale-1.png"))
             if g["phase"] == "finale" and g["st"] == 2 and g["si"] == 1: pg.screenshot(path=str(SHOTS / "finale-2.png"))
             if g["phase"] == "finale" and g["si"] == len(CASE["finale"]) - 1 and g["st"] == len(CASE["finale"][-1]["steps"]) - 1: pg.screenshot(path=str(SHOTS / "finale-last.png"))
+            fstep = CASE["finale"][g["si"]]["steps"][g["st"]] if g["phase"] == "finale" and g["st"] < len(CASE["finale"][g["si"]]["steps"]) else None
+            if fstep and fstep["t"] == "q" and pg.is_visible("#opts"):  # an interactive finale (case 3: directions in the dark)
+                btns = opts()
+                if not fstep.get("any"):
+                    btns[(fstep["ans"] + 1) % len(btns)].click(); btns = opts(); btns[fstep["ans"]].click()
+                else:
+                    btns[-1].click()
+                pg.wait_for_selector("#next:not([hidden])", timeout=6000)
             pg.click("#next")
         assert G()["phase"] == "end"
         fit("end"); pg.screenshot(path=str(SHOTS / "end.png"))
@@ -202,12 +216,13 @@ def main():
             if sw[0] > sw[1] + 1: fit_fails["upright"] = f"upright phone: page {sw[0]} wide on a {sw[1]} screen"
         # ---- back to the drawer: this case is now RÉSOLUE
         pg.set_viewport_size(VIEW)
-        pg.click("#home"); pg.wait_for_selector(".tab")
-        st = {c["n"]: c["status"] for c in pg.evaluate("window.__drawer()")["cases"]}
-        assert st.get(CASE_NO) == "solved", f"drawer status after the end: {st}"
-        pg.click(f'.tab[data-i="{CASE_NO - 1}"]'); assert pg.is_visible("#card .stamp"), "solved case should show RÉSOLUE"
-        fit("drawer (solved)"); pg.screenshot(path=str(SHOTS / "zz-drawer-solved.png"))
-        if PHONE:  # the entry screen held upright: the zoomed picture must not widen the page
+        if not HIDDEN:
+            pg.click("#home"); pg.wait_for_selector(".tab")
+            st = {c["n"]: c["status"] for c in pg.evaluate("window.__drawer()")["cases"]}
+            assert st.get(CASE_NO) == "solved", f"drawer status after the end: {st}"
+            pg.click(f'.tab[data-i="{CASE_NO - 1}"]'); assert pg.is_visible("#card .stamp"), "solved case should show RÉSOLUE"
+            fit("drawer (solved)"); pg.screenshot(path=str(SHOTS / "zz-drawer-solved.png"))
+        if PHONE and not HIDDEN:  # the entry screen held upright: the zoomed picture must not widen the page
             pg.set_viewport_size({"width": 412, "height": 780}); pg.wait_for_timeout(200)
             sw = pg.evaluate("[document.documentElement.scrollWidth, innerWidth]")
             if sw[0] > sw[1] + 1 or sw[1] != 412: fit_fails["drawer upright"] = f"upright drawer: page {sw[0]} wide, screen {sw[1]}"

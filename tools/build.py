@@ -23,6 +23,13 @@ CASES = {
         "vocab": "script/vocab.md", "gloss": ["script/gloss.json"], "art": ["game/src/art.js"]},
     2: {"json": "script/case2.json", "html": "game/dist/case2.html", "md": "script/perles-de-madame.md", "csv": "script/lines2.csv",
         "vocab": "script/vocab2.md", "gloss": ["script/gloss.json", "script/gloss2.json"], "art": ["game/src/art.js", "game/src/art2.js"]},
+    # "hidden": built as its own page but not yet filed in the drawer (index.html); remove the flag to publish the link
+    3: {"json": "script/case3.json", "html": "game/dist/case3.html", "md": "script/bruit-dans-la-cave.md", "csv": "script/lines3.csv",
+        "vocab": "script/vocab3.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss3.json"], "art": ["game/src/art.js", "game/src/art3.js"],
+        "hidden": True},
+    4: {"json": "script/case4.json", "html": "game/dist/case4.html", "md": "script/treize-desserts.md", "csv": "script/lines4.csv",
+        "vocab": "script/vocab4.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json"], "art": ["game/src/art.js", "game/src/art4.js"],
+        "hidden": True},
 }
 CFG, CASE, CH, GLOSS = None, None, None, None
 
@@ -179,6 +186,8 @@ def collect_art():
     layers = json.loads((ROOT / "art/layers.json").read_text(encoding="utf-8"))
     avail = {}
     for aid, a in layers["assets"].items():
+        if a.get("kind") == "sheet":  # source sheets are cut into their parts; only the parts ship
+            continue
         f = ROOT / "art/final" / a["file"]
         if f.exists():
             size = image_size(f)
@@ -229,6 +238,8 @@ def build_drawer():
     """game/dist/index.html: the entry screen. One folder per case in CASES order (= play order), linking to its page."""
     cases = []
     for n, cfg in CASES.items():
+        if cfg.get("hidden"):
+            continue
         meta = json.loads((ROOT / cfg["json"]).read_text(encoding="utf-8"))["meta"]
         cases.append({"n": meta["case"], "title": meta["title"], "level": meta["level"], "href": pathlib.Path(cfg["html"]).name,
                       "saveKey": meta.get("saveKey", "valise-rouge-save-v1")})  # engine.js uses the same default

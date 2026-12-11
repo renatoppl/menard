@@ -1,0 +1,665 @@
+line_id,section,speaker_id,speaker,french,english_gloss,direction,emotion,audio_file,audio_file_slow,status
+C4-S01-ISI-01,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,"Bonjour ! C'est moi, l'inspecteur Ménard.","Hello! It's me, Inspector Ménard.","Tips his bowler hat, and immediately has to hold it on: a gust of wind.",,audio/voice/C4-S01-ISI-01.mp3,audio/voice/C4-S01-ISI-01.slow.mp3,done
+C4-S01-ISI-02,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Je suis en Provence. À Aubagne. Et c'est Noël !,I'm in Provence. In Aubagne. And it's Christmas!,Arms wide.,,audio/voice/C4-S01-ISI-02.mp3,audio/voice/C4-S01-ISI-02.slow.mp3,done
+C4-S01-ISI-02.simple,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,La Provence… Aubagne… Noël !,(simpler rephrase for 'Pardon ?'),,,audio/voice/C4-S01-ISI-02.simple.mp3,audio/voice/C4-S01-ISI-02.simple.slow.mp3,done
+C4-S01-ISI-03,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Et regardez : le soleil ! Il ne pleut pas ! Incroyable !,And look: the sun! It's not raining! Incredible!,"Looks up at the hard blue sky, amazed.",,audio/voice/C4-S01-ISI-03.mp3,audio/voice/C4-S01-ISI-03.slow.mp3,done
+C4-S01-TOT-01,C4-S01 · La gare d'Aubagne · 15h00,TOT,Toto,Inspecteur ! Votre chapeau !,Inspector! Your hat!,A huge gust: the bowler takes off. Toto jumps and catches it.,,audio/voice/C4-S01-TOT-01.mp3,audio/voice/C4-S01-TOT-01.slow.mp3,done
+C4-S01-ISI-04,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,"Oh là là ! Quel vent ! Merci, Toto.","Oh my! What a wind! Thank you, Toto.",Jams the hat back on with both hands.,,audio/voice/C4-S01-ISI-04.mp3,audio/voice/C4-S01-ISI-04.slow.mp3,done
+C4-S01-TOT-02,C4-S01 · La gare d'Aubagne · 15h00,TOT,Toto,"C'est le mistral ! Maman dit : en Provence, il y a le mistral.",It's the mistral! Mum says: in Provence there's the mistral.,,,audio/voice/C4-S01-TOT-02.mp3,audio/voice/C4-S01-TOT-02.slow.mp3,done
+C4-S01-Q01,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Il pleut ? Ou il y a du vent ?,Is it raining? Or is it windy?,,,audio/voice/C4-S01-Q01.mp3,audio/voice/C4-S01-Q01.slow.mp3,done
+C4-S01-Q01-O0,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Il pleut.,(answer option),,,audio/voice/C4-S01-Q01-O0.mp3,audio/voice/C4-S01-Q01-O0.slow.mp3,done
+C4-S01-Q01-O1,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Il y a du vent.,(answer option),,,audio/voice/C4-S01-Q01-O1.mp3,audio/voice/C4-S01-Q01-O1.slow.mp3,done
+C4-S01-ISI-W01,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Non… Regardez : le soleil. Et le vent !,No… Look: the sun. And the wind!,,,audio/voice/C4-S01-ISI-W01.mp3,audio/voice/C4-S01-ISI-W01.slow.mp3,done
+C4-S01-ISI-05,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Toto va chez son grand-père. Pour Noël.,Toto is going to his grandfather's. For Christmas.,"To the player, confidentially.",,audio/voice/C4-S01-ISI-05.mp3,audio/voice/C4-S01-ISI-05.slow.mp3,done
+C4-S01-TOT-03,C4-S01 · La gare d'Aubagne · 15h00,TOT,Toto,Mon grand-père… Pépé. Je ne connais pas Pépé.,My grandfather… Pépé. I don't know Pépé.,Suddenly shy.,,audio/voice/C4-S01-TOT-03.mp3,audio/voice/C4-S01-TOT-03.slow.mp3,done
+C4-S01-ISI-06,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,"Moi, je suis professeur. Et aujourd'hui… je suis le taxi de Toto !","Me, I'm a teacher. And today… I'm Toto's taxi!",Very pleased with his joke.,,audio/voice/C4-S01-ISI-06.mp3,audio/voice/C4-S01-ISI-06.slow.mp3,done
+C4-S01-TIT-01,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,Bonjour ! Je suis Titin. Le berger. Et voilà mon agneau !,Hello! I'm Titin. The shepherd. And here's my lamb!,"Warm, rough, slow. The lamb bleats.",,audio/voice/C4-S01-TIT-01.mp3,audio/voice/C4-S01-TIT-01.slow.mp3,done
+C4-S01-TOT-04,C4-S01 · La gare d'Aubagne · 15h00,TOT,Toto,"Un agneau ! Bonjour, l'agneau !","A lamb! Hello, lamb!",,,audio/voice/C4-S01-TOT-04.mp3,audio/voice/C4-S01-TOT-04.slow.mp3,done
+C4-S01-TIT-02,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,"Ce soir, l'agneau va à la messe de minuit. Pour le petit Jésus.",Tonight the lamb is going to midnight mass. For the baby Jesus.,,,audio/voice/C4-S01-TIT-02.mp3,audio/voice/C4-S01-TIT-02.slow.mp3,done
+C4-S01-TIT-02.simple,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,Ce soir… l'agneau… la messe… le petit Jésus.,(simpler rephrase for 'Pardon ?'),,,audio/voice/C4-S01-TIT-02.simple.mp3,audio/voice/C4-S01-TIT-02.simple.slow.mp3,done
+C4-S01-TIT-03,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,"Et vous, Toto ? Peuchère ! Pépé vous attend !","And you, Toto? Goodness! Pépé is waiting for you!",,,audio/voice/C4-S01-TIT-03.mp3,audio/voice/C4-S01-TIT-03.slow.mp3,done
+C4-S01-ISI-07,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,"Le mas, c'est loin ?",Is the farmhouse far?,,,audio/voice/C4-S01-ISI-07.mp3,audio/voice/C4-S01-ISI-07.slow.mp3,done
+C4-S01-TIT-04,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,"Le mas, c'est la maison de Pépé. Par la route : quinze minutes.",The mas is Pépé's house. By the road: fifteen minutes.,Points along the white road.,,audio/voice/C4-S01-TIT-04.mp3,audio/voice/C4-S01-TIT-04.slow.mp3,done
+C4-S01-TOT-05,C4-S01 · La gare d'Aubagne · 15h00,TOT,Toto,Et ce petit chemin ?,And this little path?,Points to a narrow path between the olive trees.,,audio/voice/C4-S01-TOT-05.mp3,audio/voice/C4-S01-TOT-05.slow.mp3,done
+C4-S01-TIT-05,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,Le chemin des oliviers ? Plus court : dix minutes.,The olive-grove path? Shorter: ten minutes.,,,audio/voice/C4-S01-TIT-05.mp3,audio/voice/C4-S01-TIT-05.slow.mp3,done
+C4-S01-Q02,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Le chemin des oliviers : dix minutes ou quinze minutes ?,The olive-grove path: ten minutes or fifteen minutes?,,,audio/voice/C4-S01-Q02.mp3,audio/voice/C4-S01-Q02.slow.mp3,done
+C4-S01-Q02-O0,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,dix minutes,(answer option),,,audio/voice/C4-S01-Q02-O0.mp3,audio/voice/C4-S01-Q02-O0.slow.mp3,done
+C4-S01-Q02-O1,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,quinze minutes,(answer option),,,audio/voice/C4-S01-Q02-O1.mp3,audio/voice/C4-S01-Q02-O1.slow.mp3,done
+C4-S01-ISI-W02,C4-S01 · La gare d'Aubagne · 15h00,ISI,Isidore Ménard,Non… Titin dit : plus court. Dix minutes.,No… Titin says: shorter. Ten minutes.,,,audio/voice/C4-S01-ISI-W02.mp3,audio/voice/C4-S01-ISI-W02.slow.mp3,done
+C4-S01-TIT-06,C4-S01 · La gare d'Aubagne · 15h00,TIT,Titin,Mais avec l'agneau… la route ! En route !,But with the lamb… the road! Let's go!,,,audio/voice/C4-S01-TIT-06.mp3,audio/voice/C4-S01-TIT-06.slow.mp3,done
+C4-S02-PEP-01,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,Toto ? Mon petit Toto !,Toto? My little Toto!,"Pépé gets up from his armchair, slowly. A silence. Then he opens his arms.",,audio/voice/C4-S02-PEP-01.mp3,audio/voice/C4-S02-PEP-01.slow.mp3,done
+C4-S02-TOT-01,C4-S02 · Le mas · 16h00,TOT,Toto,…Pépé ?,…Pépé?,"Shy, then he runs to him.",,audio/voice/C4-S02-TOT-01.mp3,audio/voice/C4-S02-TOT-01.slow.mp3,done
+C4-S02-PEP-02,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,"Neuf ans… Neuf ans, je ne parle pas à ta maman. Et maintenant… tu es là.",Nine years… For nine years I haven't spoken to your mum. And now… you're here.,"Gruff, moved, hiding it.",,audio/voice/C4-S02-PEP-02.mp3,audio/voice/C4-S02-PEP-02.slow.mp3,done
+C4-S02-PEP-02.simple,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,"Ta maman et moi… fâchés. Neuf ans. Mais toi, tu es là !",(simpler rephrase for 'Pardon ?'),,,audio/voice/C4-S02-PEP-02.simple.mp3,audio/voice/C4-S02-PEP-02.simple.slow.mp3,done
+C4-S02-PEP-03,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,Regarde ! Pour toi. Un sapin ! Comme dans le Nord !,Look! For you. A Christmas tree! Like in the North!,Points at the huge bare tree that reaches the beams.,,audio/voice/C4-S02-PEP-03.mp3,audio/voice/C4-S02-PEP-03.slow.mp3,done
+C4-S02-TOT-02,C4-S02 · Le mas · 16h00,TOT,Toto,Il est grand ! Très grand !,It's big! Very big!,,,audio/voice/C4-S02-TOT-02.mp3,audio/voice/C4-S02-TOT-02.slow.mp3,done
+C4-S02-Q01,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,Le sapin est grand ou petit ?,Is the tree big or small?,,,audio/voice/C4-S02-Q01.mp3,audio/voice/C4-S02-Q01.slow.mp3,done
+C4-S02-Q01-O0,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,grand,(answer option),,,audio/voice/C4-S02-Q01-O0.mp3,audio/voice/C4-S02-Q01-O0.slow.mp3,done
+C4-S02-Q01-O1,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,petit,(answer option),,,audio/voice/C4-S02-Q01-O1.mp3,audio/voice/C4-S02-Q01-O1.slow.mp3,done
+C4-S02-ISI-W01,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,Petit ? Regardez ! Il touche le plafond !,Small? Look! It touches the ceiling!,,,audio/voice/C4-S02-ISI-W01.mp3,audio/voice/C4-S02-ISI-W01.slow.mp3,done
+C4-S02-CLA-01,C4-S02 · Le mas · 16h00,CLA,Tante Clarisse,"Un sapin… En Provence, c'est la crèche. Pas le sapin.",A Christmas tree… In Provence it's the crib. Not the tree.,"Disapproving, but she smiles at Toto.",,audio/voice/C4-S02-CLA-01.mp3,audio/voice/C4-S02-CLA-01.slow.mp3,done
+C4-S02-PEP-04,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,C'est pour Toto ! Zou !,It's for Toto! Come on!,Taps his cane on the floor. End of discussion.,,audio/voice/C4-S02-PEP-04.mp3,audio/voice/C4-S02-PEP-04.slow.mp3,done
+C4-S02-PEP-05,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,"Voilà ma famille. Clarisse, ma fille. Elle fait tout ici.","Here's my family. Clarisse, my daughter. She does everything here.",,,audio/voice/C4-S02-PEP-05.mp3,audio/voice/C4-S02-PEP-05.slow.mp3,done
+C4-S02-CLA-02,C4-S02 · Le mas · 16h00,CLA,Tante Clarisse,"Bonjour, monsieur l'inspecteur. Bonjour, Toto.","Hello, inspector. Hello, Toto.","Precise, polite.",,audio/voice/C4-S02-CLA-02.mp3,audio/voice/C4-S02-CLA-02.slow.mp3,done
+C4-S02-GTN-01,C4-S02 · Le mas · 16h00,GTN,Oncle Gaston,"Et moi, c'est Gaston ! Le fils. De Marseille ! Vous aimez le nougat ?",And I'm Gaston! The son. From Marseille! Do you like nougat?,"Mouth full, offering a piece.",,audio/voice/C4-S02-GTN-01.mp3,audio/voice/C4-S02-GTN-01.slow.mp3,done
+C4-S02-MIR-01,C4-S02 · Le mas · 16h00,MIR,Mireille,Bonjour… Je suis Mireille. La fille de Gaston.,Hello… I'm Mireille. Gaston's daughter.,Shy.,,audio/voice/C4-S02-MIR-01.mp3,audio/voice/C4-S02-MIR-01.slow.mp3,done
+C4-S02-PEP-06,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,"Et ça, c'est mon coffre. Et voilà ma clé.",And that's my strongbox. And here's my key.,"Taps the small iron key on a red ribbon round his neck, then the strongbox at the foot of the tree.",,audio/voice/C4-S02-PEP-06.mp3,audio/voice/C4-S02-PEP-06.slow.mp3,done
+C4-S02-PEP-07,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,Ma clé est toujours sur moi. Toujours !,My key is always on me. Always!,,,audio/voice/C4-S02-PEP-07.mp3,audio/voice/C4-S02-PEP-07.slow.mp3,done
+C4-S02-ISI-01,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,Toujours ? La nuit aussi ?,Always? At night too?,One eyebrow up.,,audio/voice/C4-S02-ISI-01.mp3,audio/voice/C4-S02-ISI-01.slow.mp3,done
+C4-S02-PEP-08,C4-S02 · Le mas · 16h00,PEP,Pépé Fortuné,"La nuit aussi ! Dans le coffre, il y a mes papiers. Mon testament.",At night too! In the strongbox there are my papers. My will.,,,audio/voice/C4-S02-PEP-08.mp3,audio/voice/C4-S02-PEP-08.slow.mp3,done
+C4-S02-ISI-02,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,"Un testament… C'est un papier. Après Pépé, le mas est à… qui ?","A will… It's a paper. After Pépé, the mas belongs to… whom?","Teacher's voice, to the player.",,audio/voice/C4-S02-ISI-02.mp3,audio/voice/C4-S02-ISI-02.slow.mp3,done
+C4-S02-Q02,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,Où est la clé de Pépé ?,Where is Pépé's key?,,,audio/voice/C4-S02-Q02.mp3,audio/voice/C4-S02-Q02.slow.mp3,done
+C4-S02-Q02-O0,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,sur Pépé,(answer option),,,audio/voice/C4-S02-Q02-O0.mp3,audio/voice/C4-S02-Q02-O0.slow.mp3,done
+C4-S02-Q02-O1,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,sur la table,(answer option),,,audio/voice/C4-S02-Q02-O1.mp3,audio/voice/C4-S02-Q02-O1.slow.mp3,done
+C4-S02-Q02-O2,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,dans le coffre,(answer option),,,audio/voice/C4-S02-Q02-O2.mp3,audio/voice/C4-S02-Q02-O2.slow.mp3,done
+C4-S02-ISI-W02,C4-S02 · Le mas · 16h00,ISI,Isidore Ménard,Non… Regardez : le ruban rouge. Sur Pépé !,No… Look: the red ribbon. On Pépé!,,,audio/voice/C4-S02-ISI-W02.mp3,audio/voice/C4-S02-ISI-W02.slow.mp3,done
+C4-S03-ISI-01,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,"Toto, on décore le sapin ! Voilà les boules dorées.","Toto, let's decorate the tree! Here are the gold baubles.",Opens a box of gold glass baubles on red ribbons.,,audio/voice/C4-S03-ISI-01.mp3,audio/voice/C4-S03-ISI-01.slow.mp3,done
+C4-S03-ISI-02,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,"Comptons. Une, deux, trois…","Let's count. One, two, three…",,,audio/voice/C4-S03-ISI-02.mp3,audio/voice/C4-S03-ISI-02.slow.mp3,done
+C4-S03-TOT-01,C4-S03 · Le sapin · 17h00,TOT,Toto,"…quatre, cinq, six, sept…","…four, five, six, seven…",Hangs each one as he counts.,,audio/voice/C4-S03-TOT-01.mp3,audio/voice/C4-S03-TOT-01.slow.mp3,done
+C4-S03-TOT-02,C4-S03 · Le sapin · 17h00,TOT,Toto,"…huit, neuf, dix, onze, douze ! Douze boules !","…eight, nine, ten, eleven, twelve! Twelve baubles!",,,audio/voice/C4-S03-TOT-02.mp3,audio/voice/C4-S03-TOT-02.slow.mp3,done
+C4-S03-ISI-03,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,Douze boules dorées. Très bien.,Twelve gold baubles. Very good.,,,audio/voice/C4-S03-ISI-03.mp3,audio/voice/C4-S03-ISI-03.slow.mp3,done
+C4-S03-Q01,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,Combien de boules dorées ?,How many gold baubles?,,,audio/voice/C4-S03-Q01.mp3,audio/voice/C4-S03-Q01.slow.mp3,done
+C4-S03-Q01-O0,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,dix,(answer option),,,audio/voice/C4-S03-Q01-O0.mp3,audio/voice/C4-S03-Q01-O0.slow.mp3,done
+C4-S03-Q01-O1,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,douze,(answer option),,,audio/voice/C4-S03-Q01-O1.mp3,audio/voice/C4-S03-Q01-O1.slow.mp3,done
+C4-S03-Q01-O2,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,treize,(answer option),,,audio/voice/C4-S03-Q01-O2.mp3,audio/voice/C4-S03-Q01-O2.slow.mp3,done
+C4-S03-ISI-W01,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,"Non… Comptez encore : une, deux, trois…","No… Count again: one, two, three…",,,audio/voice/C4-S03-ISI-W01.mp3,audio/voice/C4-S03-ISI-W01.slow.mp3,done
+C4-S03-ISI-04,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,Et douze bougies.,And twelve candles.,Clips small white wax candles onto the branches.,,audio/voice/C4-S03-ISI-04.mp3,audio/voice/C4-S03-ISI-04.slow.mp3,done
+C4-S03-ISI-05,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,Et l'étoile… en haut !,And the star… on top!,Everyone would need a ladder. Isidore simply reaches up and sets the star on the very top.,,audio/voice/C4-S03-ISI-05.mp3,audio/voice/C4-S03-ISI-05.slow.mp3,done
+C4-S03-TOT-03,C4-S03 · Le sapin · 17h00,TOT,Toto,Inspecteur ! Vous êtes grand comme le sapin !,Inspector! You're as tall as the tree!,Delighted.,,audio/voice/C4-S03-TOT-03.mp3,audio/voice/C4-S03-TOT-03.slow.mp3,done
+C4-S03-ISI-06,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,"Grand comme le sapin… Merci, Toto.","As tall as the tree… Thank you, Toto.",Dry.,,audio/voice/C4-S03-ISI-06.mp3,audio/voice/C4-S03-ISI-06.slow.mp3,done
+C4-S03-CLA-01,C4-S03 · Le sapin · 17h00,CLA,Tante Clarisse,Toto. Un jeu. Ferme les yeux.,Toto. A game. Close your eyes.,"She unhooks the little gold thimble from her belt. Light, playful.",,audio/voice/C4-S03-CLA-01.mp3,audio/voice/C4-S03-CLA-01.slow.mp3,done
+C4-S03-TOT-04,C4-S03 · Le sapin · 17h00,TOT,Toto,Ils sont fermés !,They're closed!,Hands over his eyes.,,audio/voice/C4-S03-TOT-04.mp3,audio/voice/C4-S03-TOT-04.slow.mp3,done
+C4-S03-CLA-02,C4-S03 · Le sapin · 17h00,CLA,Tante Clarisse,Où est mon dé ? Cherche !,Where's my thimble? Look for it!,She has hung it among the baubles.,,audio/voice/C4-S03-CLA-02.mp3,audio/voice/C4-S03-CLA-02.slow.mp3,done
+C4-S03-LOOK,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/C4-S03-LOOK.mp3,audio/voice/C4-S03-LOOK.slow.mp3,done
+C4-S03-TOT-05,C4-S03 · Le sapin · 17h00,TOT,Toto,Là ! Dans le sapin ! Comme une boule !,There! In the tree! Like a bauble!,Triumphant.,,audio/voice/C4-S03-TOT-05.mp3,audio/voice/C4-S03-TOT-05.slow.mp3,done
+C4-S03-CLA-03,C4-S03 · Le sapin · 17h00,CLA,Tante Clarisse,"Bravo, Toto !","Well done, Toto!",Back to business at once.,,audio/voice/C4-S03-CLA-03.mp3,audio/voice/C4-S03-CLA-03.slow.mp3,done
+C4-S03-CLA-04,C4-S03 · Le sapin · 17h00,CLA,Tante Clarisse,Les bougies : on les allume ce soir. Pas avant !,The candles: we light them tonight. Not before!,,,audio/voice/C4-S03-CLA-04.mp3,audio/voice/C4-S03-CLA-04.slow.mp3,done
+C4-S03-TOT-06,C4-S03 · Le sapin · 17h00,TOT,Toto,Je dessine le sapin. Pour maman !,I'm drawing the tree. For mum!,"Crayons out, tongue between his teeth.",,audio/voice/C4-S03-TOT-06.mp3,audio/voice/C4-S03-TOT-06.slow.mp3,done
+C4-S03-ISI-07,C4-S03 · Le sapin · 17h00,ISI,Isidore Ménard,Un très beau dessin. Avec douze boules.,A very nice drawing. With twelve baubles.,,,audio/voice/C4-S03-ISI-07.mp3,audio/voice/C4-S03-ISI-07.slow.mp3,done
+C4-S04-PEP-01,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,"Mon atelier. Ici, je fais les santons.",My workshop. Here I make the santons.,"Proud, gentle.",,audio/voice/C4-S04-PEP-01.mp3,audio/voice/C4-S04-PEP-01.slow.mp3,done
+C4-S04-ISI-01,C4-S04 · L'atelier de Pépé · 17h30,ISI,Isidore Ménard,Les santons… Ce sont les petits personnages de la crèche.,Santons… They're the little figures of the Christmas crib.,To the player.,,audio/voice/C4-S04-ISI-01.mp3,audio/voice/C4-S04-ISI-01.slow.mp3,done
+C4-S04-TOT-01,C4-S04 · L'atelier de Pépé · 17h30,TOT,Toto,Un berger ! Un boulanger ! Un mouton !,A shepherd! A baker! A sheep!,Running along the shelves.,,audio/voice/C4-S04-TOT-01.mp3,audio/voice/C4-S04-TOT-01.slow.mp3,done
+C4-S04-LOOK,C4-S04 · L'atelier de Pépé · 17h30,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/C4-S04-LOOK.mp3,audio/voice/C4-S04-LOOK.slow.mp3,done
+C4-S04-TOT-02,C4-S04 · L'atelier de Pépé · 17h30,TOT,Toto,Et là ? Sous le drap ?,And there? Under the cloth?,Points at a tall figure hidden under a white cloth on a high shelf.,,audio/voice/C4-S04-TOT-02.mp3,audio/voice/C4-S04-TOT-02.slow.mp3,done
+C4-S04-PEP-02,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,Ça ? Secret ! C'est pour demain.,That? Secret! It's for tomorrow.,A wink.,,audio/voice/C4-S04-PEP-02.mp3,audio/voice/C4-S04-PEP-02.slow.mp3,done
+C4-S04-TOT-03,C4-S04 · L'atelier de Pépé · 17h30,TOT,Toto,Oh ! Regardez ce santon ! Il est très beau !,Oh! Look at this santon! It's very beautiful!,He has found a small figure hidden behind a lump of clay.,,audio/voice/C4-S04-TOT-03.mp3,audio/voice/C4-S04-TOT-03.slow.mp3,done
+C4-S04-PEP-03,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,Ce santon… ce n'est pas moi. Qui fait ce santon ?,This santon… it isn't mine. Who makes this santon?,"Turns it in his fingers, astonished.",,audio/voice/C4-S04-PEP-03.mp3,audio/voice/C4-S04-PEP-03.slow.mp3,done
+C4-S04-MIR-01,C4-S04 · L'atelier de Pépé · 17h30,MIR,Mireille,"…C'est moi, Pépé.","…It's me, Pépé.",Blushing.,,audio/voice/C4-S04-MIR-01.mp3,audio/voice/C4-S04-MIR-01.slow.mp3,done
+C4-S04-PEP-04,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,"Toi, Mireille ? Tu fais des santons ?","You, Mireille? You make santons?",,,audio/voice/C4-S04-PEP-04.mp3,audio/voice/C4-S04-PEP-04.slow.mp3,done
+C4-S04-MIR-02,C4-S04 · L'atelier de Pépé · 17h30,MIR,Mireille,Oui. La nuit. En secret.,Yes. At night. In secret.,,,audio/voice/C4-S04-MIR-02.mp3,audio/voice/C4-S04-MIR-02.slow.mp3,done
+C4-S04-PEP-05,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,"Il est beau. Très beau. Tu es une santonnière, Mireille !","It's beautiful. Very beautiful. You're a santon-maker, Mireille!","Moved, tears in his eyes.",,audio/voice/C4-S04-PEP-05.mp3,audio/voice/C4-S04-PEP-05.slow.mp3,done
+C4-S04-Q01,C4-S04 · L'atelier de Pépé · 17h30,ISI,Isidore Ménard,Qui fait ce santon ?,Who makes this santon?,,,audio/voice/C4-S04-Q01.mp3,audio/voice/C4-S04-Q01.slow.mp3,done
+C4-S04-ISI-W01,C4-S04 · L'atelier de Pépé · 17h30,ISI,Isidore Ménard,"Non… Écoutez : « C'est moi, Pépé. »","No… Listen: 'It's me, Pépé.'",,,audio/voice/C4-S04-ISI-W01.mp3,audio/voice/C4-S04-ISI-W01.slow.mp3,done
+C4-S04-CLA-01,C4-S04 · L'atelier de Pépé · 17h30,CLA,Tante Clarisse,"Bravo, Mireille.","Well done, Mireille.","She claps, like everyone.",,audio/voice/C4-S04-CLA-01.mp3,audio/voice/C4-S04-CLA-01.slow.mp3,done
+C4-S04-GTN-01,C4-S04 · L'atelier de Pépé · 17h30,GTN,Oncle Gaston,Pépé ! Une lettre de Marseille. Un monsieur veut acheter le mas. Dix mille francs !,Pépé! A letter from Marseille. A gentleman wants to buy the mas. Ten thousand francs!,Waving a letter.,,audio/voice/C4-S04-GTN-01.mp3,audio/voice/C4-S04-GTN-01.slow.mp3,done
+C4-S04-PEP-06,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,Vendre le mas ? Jamais !,Sell the mas? Never!,Thundering.,,audio/voice/C4-S04-PEP-06.mp3,audio/voice/C4-S04-PEP-06.slow.mp3,done
+C4-S04-GTN-02,C4-S04 · L'atelier de Pépé · 17h30,GTN,Oncle Gaston,"Bon, bon… Et ta clé, Pépé… tu dors avec ?","All right, all right… And your key, Pépé… do you sleep with it?",Joking. But his eyes stay on the key.,,audio/voice/C4-S04-GTN-02.mp3,audio/voice/C4-S04-GTN-02.slow.mp3,done
+C4-S04-PEP-07,C4-S04 · L'atelier de Pépé · 17h30,PEP,Pépé Fortuné,Oui ! Je dors avec !,Yes! I sleep with it!,,,audio/voice/C4-S04-PEP-07.mp3,audio/voice/C4-S04-PEP-07.slow.mp3,done
+C4-S05-CLA-01,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Le programme de la veillée.,The programme for Christmas Eve.,"She reads from her handwritten card, very precise.",,audio/voice/C4-S05-CLA-01.mp3,audio/voice/C4-S05-CLA-01.slow.mp3,done
+C4-S05-CLA-02,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,"À dix-neuf heures, Pépé et Toto vont porter la bûche.","At seven p.m., Pépé and Toto are going to carry the Yule log.",,,audio/voice/C4-S05-CLA-02.mp3,audio/voice/C4-S05-CLA-02.slow.mp3,done
+C4-S05-TOT-01,C4-S05 · Le gros souper · 19h00,TOT,Toto,Moi ?!,Me?!,,,audio/voice/C4-S05-TOT-01.mp3,audio/voice/C4-S05-TOT-01.slow.mp3,done
+C4-S05-CLA-03,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,"À dix-neuf heures trente, nous allons manger le gros souper.","At seven thirty, we're going to eat the big supper.",,,audio/voice/C4-S05-CLA-03.mp3,audio/voice/C4-S05-CLA-03.slow.mp3,done
+C4-S05-CLA-04,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,"À vingt-trois heures, nous allons partir à la messe.","At eleven p.m., we're going to leave for mass.",,,audio/voice/C4-S05-CLA-04.mp3,audio/voice/C4-S05-CLA-04.slow.mp3,done
+C4-S05-CLA-05,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Et à minuit… Toto va mettre le petit Jésus dans la crèche.,And at midnight… Toto is going to put the baby Jesus in the crib.,"Warmly, looking at Toto.",,audio/voice/C4-S05-CLA-05.mp3,audio/voice/C4-S05-CLA-05.slow.mp3,done
+C4-S05-TOT-02,C4-S05 · Le gros souper · 19h00,TOT,Toto,Je vais mettre le petit Jésus ! Moi ! Moi !,I'm going to put the baby Jesus in! Me! Me!,Jumping.,,audio/voice/C4-S05-TOT-02.mp3,audio/voice/C4-S05-TOT-02.slow.mp3,done
+C4-S05-Q01,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,Toto va mettre le petit Jésus. C'est maintenant ? Ou c'est à minuit ?,Toto is going to put the baby Jesus in. Is it now? Or at midnight?,,,audio/voice/C4-S05-Q01.mp3,audio/voice/C4-S05-Q01.slow.mp3,done
+C4-S05-Q01-O0,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,maintenant,(answer option),,,audio/voice/C4-S05-Q01-O0.mp3,audio/voice/C4-S05-Q01-O0.slow.mp3,done
+C4-S05-Q01-O1,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,à minuit,(answer option),,,audio/voice/C4-S05-Q01-O1.mp3,audio/voice/C4-S05-Q01-O1.slow.mp3,done
+C4-S05-ISI-W01,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,Non… « Il va mettre » : pas maintenant. Plus tard. À minuit !,No… 'He's going to put': not now. Later. At midnight!,,,audio/voice/C4-S05-ISI-W01.mp3,audio/voice/C4-S05-ISI-W01.slow.mp3,done
+C4-S05-ISI-01,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,Très bien. « Il va mettre » : pas maintenant. Plus tard.,Very good. 'He's going to put': not now. Later.,,,audio/voice/C4-S05-ISI-01.mp3,audio/voice/C4-S05-ISI-01.slow.mp3,done
+C4-S05-PEP-01,C4-S05 · Le gros souper · 19h00,PEP,Pépé Fortuné,"La bûche ! Toto, avec moi. Trois fois autour de la table !","The log! Toto, with me. Three times round the table!",The oldest and the youngest carry the olive log three times round the table.,,audio/voice/C4-S05-PEP-01.mp3,audio/voice/C4-S05-PEP-01.slow.mp3,done
+C4-S05-TOT-03,C4-S05 · Le gros souper · 19h00,TOT,Toto,Une… deux… trois !,One… two… three!,,,audio/voice/C4-S05-TOT-03.mp3,audio/voice/C4-S05-TOT-03.slow.mp3,done
+C4-S05-CLA-06,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Le vin cuit. Pour tout le monde.,The cooked wine. For everyone.,She pours sweet cooked wine for everyone (a drop for Toto) and hands Pépé his glass like all the others.,,audio/voice/C4-S05-CLA-06.mp3,audio/voice/C4-S05-CLA-06.slow.mp3,done
+C4-S05-PEP-02,C4-S05 · Le gros souper · 19h00,PEP,Pépé Fortuné,"Et un, et deux, et trois ! Joyeux Noël !","And one, and two, and three! Merry Christmas!","He pours a little wine on the log three times, then drinks his glass.",,audio/voice/C4-S05-PEP-02.mp3,audio/voice/C4-S05-PEP-02.slow.mp3,done
+C4-S05-ISI-02,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,"Ah ! Du pain ! Un couteau, s'il vous plaît.","Ah! Bread! A knife, please.",He takes a knife to cut the round olive-oil bread.,,audio/voice/C4-S05-ISI-02.mp3,audio/voice/C4-S05-ISI-02.slow.mp3,done
+C4-S05-GTN-01,C4-S05 · Le gros souper · 19h00,GTN,Oncle Gaston,Non ! Pas le couteau !,No! Not the knife!,,,audio/voice/C4-S05-GTN-01.mp3,audio/voice/C4-S05-GTN-01.slow.mp3,done
+C4-S05-MIR-01,C4-S05 · Le gros souper · 19h00,MIR,Mireille,La pompe… avec la main !,The pompe… by hand!,,,audio/voice/C4-S05-MIR-01.mp3,audio/voice/C4-S05-MIR-01.slow.mp3,done
+C4-S05-CLA-07,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,"Avec un couteau, vous allez être pauvre. Toute l'année.","With a knife, you're going to be poor. All year.",,,audio/voice/C4-S05-CLA-07.mp3,audio/voice/C4-S05-CLA-07.slow.mp3,done
+C4-S05-CLA-07.simple,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Un couteau… pauvre… toute l'année.,(simpler rephrase for 'Pardon ?'),,,audio/voice/C4-S05-CLA-07.simple.mp3,audio/voice/C4-S05-CLA-07.simple.slow.mp3,done
+C4-S05-ISI-03,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,Je suis professeur. Je suis déjà pauvre.,I'm a teacher. I'm already poor.,Puts the knife down very slowly.,,audio/voice/C4-S05-ISI-03.mp3,audio/voice/C4-S05-ISI-03.slow.mp3,done
+C4-S05-TOT-04,C4-S05 · Le gros souper · 19h00,TOT,Toto,Les desserts ! Il y a beaucoup de desserts !,The desserts! There are lots of desserts!,,,audio/voice/C4-S05-TOT-04.mp3,audio/voice/C4-S05-TOT-04.slow.mp3,done
+C4-S05-CLA-08,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Treize desserts. Comme toujours.,Thirteen desserts. As always.,,,audio/voice/C4-S05-CLA-08.mp3,audio/voice/C4-S05-CLA-08.slow.mp3,done
+C4-S05-ISI-04,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,"Comptons. Un, deux, trois… treize !","Let's count. One, two, three… thirteen!",,,audio/voice/C4-S05-ISI-04.mp3,audio/voice/C4-S05-ISI-04.slow.mp3,done
+C4-S05-Q02,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,Combien de desserts ?,How many desserts?,,,audio/voice/C4-S05-Q02.mp3,audio/voice/C4-S05-Q02.slow.mp3,done
+C4-S05-Q02-O0,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,douze,(answer option),,,audio/voice/C4-S05-Q02-O0.mp3,audio/voice/C4-S05-Q02-O0.slow.mp3,done
+C4-S05-Q02-O1,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,treize,(answer option),,,audio/voice/C4-S05-Q02-O1.mp3,audio/voice/C4-S05-Q02-O1.slow.mp3,done
+C4-S05-Q02-O2,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,quatorze,(answer option),,,audio/voice/C4-S05-Q02-O2.mp3,audio/voice/C4-S05-Q02-O2.slow.mp3,done
+C4-S05-ISI-W02,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,"Non… Comptez : un, deux, trois…","No… Count: one, two, three…",,,audio/voice/C4-S05-ISI-W02.mp3,audio/voice/C4-S05-ISI-W02.slow.mp3,done
+C4-S05-PEP-03,C4-S05 · Le gros souper · 19h00,PEP,Pépé Fortuné,Silence !,Silence!,Taps his cane on the table.,,audio/voice/C4-S05-PEP-03.mp3,audio/voice/C4-S05-PEP-03.slow.mp3,done
+C4-S05-PEP-04,C4-S05 · Le gros souper · 19h00,PEP,Pépé Fortuné,Demain… je vais lire mon nouveau testament.,Tomorrow… I'm going to read my new will.,Slowly. Nobody speaks.,,audio/voice/C4-S05-PEP-04.mp3,audio/voice/C4-S05-PEP-04.slow.mp3,done
+C4-S05-GTN-02,C4-S05 · Le gros souper · 19h00,GTN,Oncle Gaston,…Un nouveau testament ?,…A new will?,Stops chewing and looks at the strongbox.,,audio/voice/C4-S05-GTN-02.mp3,audio/voice/C4-S05-GTN-02.slow.mp3,done
+C4-S05-MIR-02,C4-S05 · Le gros souper · 19h00,MIR,Mireille,Oh !,Oh!,Drops her spoon.,,audio/voice/C4-S05-MIR-02.mp3,audio/voice/C4-S05-MIR-02.slow.mp3,done
+C4-S05-CLA-09,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,"Encore un peu de pain, Pépé ?","A little more bread, Pépé?",Calm. She goes on serving.,,audio/voice/C4-S05-CLA-09.mp3,audio/voice/C4-S05-CLA-09.slow.mp3,done
+C4-S05-CLA-10,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,"Pépé, vos gouttes ? Cinq gouttes, comme tous les soirs.","Pépé, your drops? Five drops, as every evening.",Holds out the little bottle of sleeping drops.,,audio/voice/C4-S05-CLA-10.mp3,audio/voice/C4-S05-CLA-10.slow.mp3,done
+C4-S05-PEP-05,C4-S05 · Le gros souper · 19h00,PEP,Pépé Fortuné,Non ! Pas ce soir ! C'est Noël ! La messe !,No! Not tonight! It's Christmas! Mass!,,,audio/voice/C4-S05-PEP-05.mp3,audio/voice/C4-S05-PEP-05.slow.mp3,done
+C4-S05-PEP-06,C4-S05 · Le gros souper · 19h00,PEP,Pépé Fortuné,Allez… allez à la messe. Moi… je dors…,Go… go to mass. Me… I'm sleeping…,Ten minutes later he is fast asleep in his armchair. Everyone looks at each other: he never misses midnight mass.,,audio/voice/C4-S05-PEP-06.mp3,audio/voice/C4-S05-PEP-06.slow.mp3,done
+C4-S05-TOT-05,C4-S05 · Le gros souper · 19h00,TOT,Toto,Pépé dort ?,Is Pépé asleep?,,,audio/voice/C4-S05-TOT-05.mp3,audio/voice/C4-S05-TOT-05.slow.mp3,done
+C4-S05-CLA-11,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Il est fatigué. Laissez-le.,He's tired. Leave him.,,,audio/voice/C4-S05-CLA-11.mp3,audio/voice/C4-S05-CLA-11.slow.mp3,done
+C4-S05-CLA-12,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Il fait froid. Mon châle !,It's cold. My shawl!,She puts on her thick white wool shawl.,,audio/voice/C4-S05-CLA-12.mp3,audio/voice/C4-S05-CLA-12.slow.mp3,done
+C4-S05-CLA-13,C4-S05 · Le gros souper · 19h00,CLA,Tante Clarisse,Les bougies du sapin : on les éteint.,The tree candles: we put them out.,She blows out the candles one by one.,,audio/voice/C4-S05-CLA-13.mp3,audio/voice/C4-S05-CLA-13.slow.mp3,done
+C4-S05-LOOK,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/C4-S05-LOOK.mp3,audio/voice/C4-S05-LOOK.slow.mp3,done
+C4-S05-ISI-05,C4-S05 · Le gros souper · 19h00,ISI,Isidore Ménard,En route. À la messe !,Off we go. To mass!,,,audio/voice/C4-S05-ISI-05.mp3,audio/voice/C4-S05-ISI-05.slow.mp3,done
+C4-S06-ISI-01,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,L'église du village. Toutes les bougies… C'est beau.,The village church. All the candles… It's beautiful.,Whispering.,,audio/voice/C4-S06-ISI-01.mp3,audio/voice/C4-S06-ISI-01.slow.mp3,done
+C4-S06-CLA-01,C4-S06 · La messe de minuit · 23h10,CLA,Tante Clarisse,"Moi, je reste derrière. Près de la porte.","Me, I'm staying at the back. Near the door.",,,audio/voice/C4-S06-CLA-01.mp3,audio/voice/C4-S06-CLA-01.slow.mp3,done
+C4-S06-MIR-01,C4-S06 · La messe de minuit · 23h10,MIR,Mireille,"Moi, je suis Marie. Et j'ai le petit Jésus. À minuit, Toto va le mettre dans la crèche.",I'm Mary. And I have the baby Jesus. At midnight Toto is going to put him in the crib.,"Proud, in her blue cloak, holding the little clay baby.",,audio/voice/C4-S06-MIR-01.mp3,audio/voice/C4-S06-MIR-01.slow.mp3,done
+C4-S06-GTN-01,C4-S06 · La messe de minuit · 23h10,GTN,Oncle Gaston,Oh là là… La messe est longue. Et j'ai faim !,Oh my… Mass is long. And I'm hungry!,He slips out of the door.,,audio/voice/C4-S06-GTN-01.mp3,audio/voice/C4-S06-GTN-01.slow.mp3,done
+C4-S06-TOT-01,C4-S06 · La messe de minuit · 23h10,TOT,Toto,Tonton Gaston part !,Uncle Gaston's leaving!,,,audio/voice/C4-S06-TOT-01.mp3,audio/voice/C4-S06-TOT-01.slow.mp3,done
+C4-S06-ISI-02,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,"Chut, Toto.","Shh, Toto.",,,audio/voice/C4-S06-ISI-02.mp3,audio/voice/C4-S06-ISI-02.slow.mp3,done
+C4-S06-LOOK,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/C4-S06-LOOK.mp3,audio/voice/C4-S06-LOOK.slow.mp3,done
+C4-S06-ISI-03,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,Écoutez ! Les cloches. Minuit !,Listen! The bells. Midnight!,Twelve strokes ring out.,,audio/voice/C4-S06-ISI-03.mp3,audio/voice/C4-S06-ISI-03.slow.mp3,done
+C4-S06-TOT-02,C4-S06 · La messe de minuit · 23h10,TOT,Toto,"Un, deux, trois… douze ! Minuit !","One, two, three… twelve! Midnight!",,,audio/voice/C4-S06-TOT-02.mp3,audio/voice/C4-S06-TOT-02.slow.mp3,done
+C4-S06-TIT-01,C4-S06 · La messe de minuit · 23h10,TIT,Titin,"Voilà mon agneau, pour le petit Jésus…","Here's my lamb, for the baby Jesus…",The shepherds come up the aisle with pipe and drum. Titin carries the lamb.,,audio/voice/C4-S06-TIT-01.mp3,audio/voice/C4-S06-TIT-01.slow.mp3,done
+C4-S06-TIT-02,C4-S06 · La messe de minuit · 23h10,TIT,Titin,Oh ! Peuchère ! L'agneau !,Oh! Goodness! The lamb!,The lamb wriggles free.,,audio/voice/C4-S06-TIT-02.mp3,audio/voice/C4-S06-TIT-02.slow.mp3,done
+C4-S06-TOT-03,C4-S06 · La messe de minuit · 23h10,TOT,Toto,L'agneau court ! Je cours aussi !,The lamb is running! I'm running too!,"Toto runs after the lamb, out towards the door.",,audio/voice/C4-S06-TOT-03.mp3,audio/voice/C4-S06-TOT-03.slow.mp3,done
+C4-S06-GTN-03,C4-S06 · La messe de minuit · 23h10,GTN,Oncle Gaston,Mmf ! Un agneau !,Mmf! A lamb!,"Gaston comes back in through the door, his mouth full: the lamb runs straight into his arms.",,audio/voice/C4-S06-GTN-03.mp3,audio/voice/C4-S06-GTN-03.slow.mp3,done
+C4-S06-TOT-04,C4-S06 · La messe de minuit · 23h10,TOT,Toto,Tonton Gaston ! Tu manges ?!,Uncle Gaston! Are you eating?!,,,audio/voice/C4-S06-TOT-04.mp3,audio/voice/C4-S06-TOT-04.slow.mp3,done
+C4-S06-MIR-02,C4-S06 · La messe de minuit · 23h10,MIR,Mireille,Alors… c'est moi.,Then… it's me.,"Mary, alone at the crib, gently lays the little Jesus in the manger.",,audio/voice/C4-S06-MIR-02.mp3,audio/voice/C4-S06-MIR-02.slow.mp3,done
+C4-S06-Q01,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,Qui met le petit Jésus dans la crèche ?,Who puts the baby Jesus in the crib?,,,audio/voice/C4-S06-Q01.mp3,audio/voice/C4-S06-Q01.slow.mp3,done
+C4-S06-ISI-W01,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,Non… Regardez la crèche. Et Marie !,No… Look at the crib. And Mary!,,,audio/voice/C4-S06-ISI-W01.mp3,audio/voice/C4-S06-ISI-W01.slow.mp3,done
+C4-S06-ISI-04,C4-S06 · La messe de minuit · 23h10,ISI,Isidore Ménard,Le dernier chant… « Il est né le divin enfant ».,"The last carol… 'He is born, the divine child'.","Everyone sings. At the back, by the door, Clarisse sings too.",,audio/voice/C4-S06-ISI-04.mp3,audio/voice/C4-S06-ISI-04.slow.mp3,done
+C4-S07-ISI-01,C4-S07 · La route · 0h45,ISI,Isidore Ménard,Le mistral ! Mon chapeau !,The mistral! My hat!,He holds his hat on with both hands. Nobody can talk in this wind.,,audio/voice/C4-S07-ISI-01.mp3,audio/voice/C4-S07-ISI-01.slow.mp3,done
+C4-S07-MIR-01,C4-S07 · La route · 0h45,MIR,Mireille,On ne parle pas ! Le vent !,We can't talk! The wind!,"Shouting, laughing.",,audio/voice/C4-S07-MIR-01.mp3,audio/voice/C4-S07-MIR-01.slow.mp3,done
+C4-S07-GTN-01,C4-S07 · La route · 0h45,GTN,Oncle Gaston,Quoi ?,What?,He hasn't heard a word.,,audio/voice/C4-S07-GTN-01.mp3,audio/voice/C4-S07-GTN-01.slow.mp3,done
+C4-S07-ISI-02,C4-S07 · La route · 0h45,ISI,Isidore Ménard,"Et Toto dort. Il court beaucoup, ce soir.",And Toto's asleep. He ran a lot tonight.,"Toto sleeps on Titin's back, the lamb in his arms.",,audio/voice/C4-S07-ISI-02.mp3,audio/voice/C4-S07-ISI-02.slow.mp3,done
+C4-S08-PEP-01,C4-S08 · Ma clé ! · 1h00,PEP,Pépé Fortuné,Hmm ? Quoi ?… Ma clé ! Ma clé !,Hmm? What?… My key! My key!,"Pépé wakes up, feels his neck: the red ribbon is cut. The key is gone.",,audio/voice/C4-S08-PEP-01.mp3,audio/voice/C4-S08-PEP-01.slow.mp3,done
+C4-S08-CLA-01,C4-S08 · Ma clé ! · 1h00,CLA,Tante Clarisse,Pépé ! Calmez-vous !,Pépé! Calm down!,,,audio/voice/C4-S08-CLA-01.mp3,audio/voice/C4-S08-CLA-01.slow.mp3,done
+C4-S08-PEP-02,C4-S08 · Ma clé ! · 1h00,PEP,Pépé Fortuné,Le ruban est coupé ! Et le coffre… fermé. Et ma clé… pas là !,The ribbon is cut! And the strongbox… locked. And my key… not here!,,,audio/voice/C4-S08-PEP-02.mp3,audio/voice/C4-S08-PEP-02.slow.mp3,done
+C4-S08-GTN-01,C4-S08 · Ma clé ! · 1h00,GTN,Oncle Gaston,Un voleur ! Ici ? À Noël ?,A thief! Here? At Christmas?,,,audio/voice/C4-S08-GTN-01.mp3,audio/voice/C4-S08-GTN-01.slow.mp3,done
+C4-S08-ISI-01,C4-S08 · Ma clé ! · 1h00,ISI,Isidore Ménard,Silence ! Personne ne parle. Un par un.,Silence! Nobody talks. One at a time.,He raises one hand. Everyone freezes.,,audio/voice/C4-S08-ISI-01.mp3,audio/voice/C4-S08-ISI-01.slow.mp3,done
+C4-S08-ISI-02,C4-S08 · Ma clé ! · 1h00,ISI,Isidore Ménard,"Pépé, le testament est dans le coffre ?","Pépé, is the will in the strongbox?",,,audio/voice/C4-S08-ISI-02.mp3,audio/voice/C4-S08-ISI-02.slow.mp3,done
+C4-S08-PEP-03,C4-S08 · Ma clé ! · 1h00,PEP,Pépé Fortuné,Oui ! Mon nouveau testament. Et mon vieux testament.,Yes! My new will. And my old will.,,,audio/voice/C4-S08-PEP-03.mp3,audio/voice/C4-S08-PEP-03.slow.mp3,done
+C4-S08-ISI-03,C4-S08 · Ma clé ! · 1h00,ISI,Isidore Ménard,Une heure du matin… Au travail.,One in the morning… To work.,Takes out his notebook.,,audio/voice/C4-S08-ISI-03.mp3,audio/voice/C4-S08-ISI-03.slow.mp3,done
+C4-HUB-ISI-01,HUB · L'enquête,ISI,Isidore Ménard,"Une heure du matin. La clé, le coffre, le testament… Posez des questions. Regardez bien. Et le carnet… pensez !","One in the morning. The key, the strongbox, the will… Ask questions. Look carefully. And the notebook… think!",,,audio/voice/C4-HUB-ISI-01.mp3,audio/voice/C4-HUB-ISI-01.slow.mp3,done
+C4-HUB-ISI-OU,HUB · L'enquête,ISI,Isidore Ménard,"À minuit, vous êtes où ?","At midnight, where are you?",,,audio/voice/C4-HUB-ISI-OU.mp3,audio/voice/C4-HUB-ISI-OU.slow.mp3,done
+C4-HUB-ISI-QUOI,HUB · L'enquête,ISI,Isidore Ménard,Qu'est-ce que vous faites ?,What are you doing?,,,audio/voice/C4-HUB-ISI-QUOI.mp3,audio/voice/C4-HUB-ISI-QUOI.slow.mp3,done
+C4-HUB-ISI-QUI,HUB · L'enquête,ISI,Isidore Ménard,Vous voyez qui ?,Who do you see?,,,audio/voice/C4-HUB-ISI-QUI.mp3,audio/voice/C4-HUB-ISI-QUI.slow.mp3,done
+C4-HUB-PEP-OU,HUB · L'enquête,PEP,Pépé Fortuné,Ici. Dans mon fauteuil.,Here. In my armchair.,,,audio/voice/C4-HUB-PEP-OU.mp3,audio/voice/C4-HUB-PEP-OU.slow.mp3,done
+C4-HUB-PEP-QUOI,HUB · L'enquête,PEP,Pépé Fortuné,Je dors… Mais j'entends les cloches. Minuit. Et une main… sur mon cou !,I'm sleeping… But I hear the bells. Midnight. And a hand… on my neck!,,,audio/voice/C4-HUB-PEP-QUOI.mp3,audio/voice/C4-HUB-PEP-QUOI.slow.mp3,done
+C4-HUB-PEP-QUI,HUB · L'enquête,PEP,Pépé Fortuné,"Personne. Je dors, je vous dis ! Moi ! Avant la messe ! Jamais !","Nobody. I'm asleep, I tell you! Me! Before mass! Never!",,,audio/voice/C4-HUB-PEP-QUI.mp3,audio/voice/C4-HUB-PEP-QUI.slow.mp3,done
+C4-HUB-CLA-OU,HUB · L'enquête,CLA,Tante Clarisse,"À l'église. Derrière, près de la porte.","In church. At the back, near the door.",,,audio/voice/C4-HUB-CLA-OU.mp3,audio/voice/C4-HUB-CLA-OU.slow.mp3,done
+C4-HUB-CLA-QUOI,HUB · L'enquête,CLA,Tante Clarisse,Je regarde la crèche. Toto met le petit Jésus. C'est très beau.,I'm looking at the crib. Toto puts the baby Jesus in. It's very beautiful.,,,audio/voice/C4-HUB-CLA-QUOI.mp3,audio/voice/C4-HUB-CLA-QUOI.slow.mp3,done
+C4-HUB-CLA-QUI,HUB · L'enquête,CLA,Tante Clarisse,"Gaston ! Il part à onze heures et quart. Pour manger, bien sûr.","Gaston! He leaves at quarter past eleven. To eat, of course.",,,audio/voice/C4-HUB-CLA-QUI.mp3,audio/voice/C4-HUB-CLA-QUI.slow.mp3,done
+C4-HUB-GTN-OU,HUB · L'enquête,GTN,Oncle Gaston,À l'église ! … Bon. À la porte de l'église.,In church! … All right. At the church door.,,,audio/voice/C4-HUB-GTN-OU.mp3,audio/voice/C4-HUB-GTN-OU.slow.mp3,done
+C4-HUB-GTN-QUOI,HUB · L'enquête,GTN,Oncle Gaston,J'ai un agneau dans les bras ! Avec Titin.,I've got a lamb in my arms! With Titin.,,,audio/voice/C4-HUB-GTN-QUOI.mp3,audio/voice/C4-HUB-GTN-QUOI.slow.mp3,done
+C4-HUB-GTN-QUI,HUB · L'enquête,GTN,Oncle Gaston,Titin. Et l'agneau !,Titin. And the lamb!,,,audio/voice/C4-HUB-GTN-QUI.mp3,audio/voice/C4-HUB-GTN-QUI.slow.mp3,done
+C4-HUB-MIR-OU,HUB · L'enquête,MIR,Mireille,À la crèche. Je suis Marie.,At the crib. I'm Mary.,,,audio/voice/C4-HUB-MIR-OU.mp3,audio/voice/C4-HUB-MIR-OU.slow.mp3,done
+C4-HUB-MIR-QUOI,HUB · L'enquête,MIR,Mireille,Je mets le petit Jésus dans la crèche. Toto court après l'agneau !,I put the baby Jesus in the crib. Toto is running after the lamb!,,,audio/voice/C4-HUB-MIR-QUOI.mp3,audio/voice/C4-HUB-MIR-QUOI.slow.mp3,done
+C4-HUB-MIR-QUI,HUB · L'enquête,MIR,Mireille,"Tout le monde… devant. Derrière, je ne regarde pas.","Everyone… at the front. At the back, I don't look.",,,audio/voice/C4-HUB-MIR-QUI.mp3,audio/voice/C4-HUB-MIR-QUI.slow.mp3,done
+C4-HUB-TIT-OU,HUB · L'enquête,TIT,Titin,"À la porte, avec Gaston. Après minuit, toujours avec Gaston.","At the door, with Gaston. After midnight, always with Gaston.",,,audio/voice/C4-HUB-TIT-OU.mp3,audio/voice/C4-HUB-TIT-OU.slow.mp3,done
+C4-HUB-TIT-QUOI,HUB · L'enquête,TIT,Titin,Mon agneau court ! Peuchère ! Gaston prend l'agneau.,My lamb runs! Goodness! Gaston catches the lamb.,,,audio/voice/C4-HUB-TIT-QUOI.mp3,audio/voice/C4-HUB-TIT-QUOI.slow.mp3,done
+C4-HUB-TIT-QUI,HUB · L'enquête,TIT,Titin,Gaston. Avec du nougat dans la bouche !,Gaston. With nougat in his mouth!,,,audio/voice/C4-HUB-TIT-QUI.mp3,audio/voice/C4-HUB-TIT-QUI.slow.mp3,done
+C4-HUB-TOT-OU,HUB · L'enquête,TOT,Toto,Dans l'église ! Je cours !,In the church! I'm running!,,,audio/voice/C4-HUB-TOT-OU.mp3,audio/voice/C4-HUB-TOT-OU.slow.mp3,done
+C4-HUB-TOT-QUOI,HUB · L'enquête,TOT,Toto,Je cours après l'agneau… Je ne mets pas le petit Jésus.,I'm running after the lamb… I don't put the baby Jesus in.,,,audio/voice/C4-HUB-TOT-QUOI.mp3,audio/voice/C4-HUB-TOT-QUOI.slow.mp3,done
+C4-HUB-TOT-QUI,HUB · L'enquête,TOT,Toto,"Tonton Gaston, à la porte ! Avec du nougat !","Uncle Gaston, at the door! With nougat!",,,audio/voice/C4-HUB-TOT-QUI.mp3,audio/voice/C4-HUB-TOT-QUI.slow.mp3,done
+C4-HUB-OBJ-SAPIN,HUB · L'enquête,ISI,Isidore Ménard,"Le sapin. Comptons les boules : une, deux… onze, douze… treize ? Ce n'est pas une boule. C'est une clé !","The tree. Let's count the baubles: one, two… eleven, twelve… thirteen? That's not a bauble. It's a key!",,,audio/voice/C4-HUB-OBJ-SAPIN.mp3,audio/voice/C4-HUB-OBJ-SAPIN.slow.mp3,done
+C4-HUB-OBJ-RUBAN,HUB · L'enquête,ISI,Isidore Ménard,Le ruban de Pépé. Il est coupé. Avec des ciseaux.,Pépé's ribbon. It's cut. With scissors.,,,audio/voice/C4-HUB-OBJ-RUBAN.mp3,audio/voice/C4-HUB-OBJ-RUBAN.slow.mp3,done
+C4-HUB-OBJ-COFFRE,HUB · L'enquête,ISI,Isidore Ménard,Avec la clé… Le coffre est ouvert. Le vieux testament est là : « Le mas à Clarisse. » Et le nouveau testament ? Il n'est pas là !,With the key… The strongbox is open. The old will is here: 'The mas to Clarisse.' And the new will? It isn't here!,,,audio/voice/C4-HUB-OBJ-COFFRE.mp3,audio/voice/C4-HUB-OBJ-COFFRE.slow.mp3,done
+C4-HUB-OBJ-CHEM,HUB · L'enquête,ISI,Isidore Ménard,"Dans la cheminée, un petit papier brûlé : « … le mas à Mirei… »","In the fireplace, a small burnt paper: '… the mas to Mirei…'",,,audio/voice/C4-HUB-OBJ-CHEM.mp3,audio/voice/C4-HUB-OBJ-CHEM.slow.mp3,done
+C4-HUB-OBJ-DESS,HUB · L'enquête,ISI,Isidore Ménard,"Les desserts. Un, deux… douze. Hier soir, treize ! Il manque le nougat noir.","The desserts. One, two… twelve. Last night, thirteen! The black nougat is missing.",,,audio/voice/C4-HUB-OBJ-DESS.mp3,audio/voice/C4-HUB-OBJ-DESS.slow.mp3,done
+C4-HUB-OBJ-PROG,HUB · L'enquête,ISI,Isidore Ménard,"Le programme de Clarisse. « À minuit, Toto va mettre le petit Jésus dans la crèche. »","Clarisse's programme. 'At midnight, Toto is going to put the baby Jesus in the crib.'",,,audio/voice/C4-HUB-OBJ-PROG.mp3,audio/voice/C4-HUB-OBJ-PROG.slow.mp3,done
+C4-HUB-OBJ-BOUT,HUB · L'enquête,ISI,Isidore Ménard,"Les gouttes de Pépé : « Cinq gouttes, le soir. » Hier, la bouteille est pleine. Maintenant, il manque dix gouttes !","Pépé's drops: 'Five drops, in the evening.' Yesterday the bottle was full. Now ten drops are missing!",,,audio/voice/C4-HUB-OBJ-BOUT.mp3,audio/voice/C4-HUB-OBJ-BOUT.slow.mp3,done
+C4-HUB-OBJ-DESSIN,HUB · L'enquête,ISI,Isidore Ménard,"Le dessin de Toto. Le sapin, avec douze boules.","Toto's drawing. The tree, with twelve baubles.",,,audio/voice/C4-HUB-OBJ-DESSIN.mp3,audio/voice/C4-HUB-OBJ-DESSIN.slow.mp3,done
+C4-HUB-OBJ-SANTON,HUB · L'enquête,ISI,Isidore Ménard,"Dans l'atelier, sous le drap… un santon très grand. Avec un chapeau melon !","In the workshop, under the cloth… a very tall santon. With a bowler hat!",,,audio/voice/C4-HUB-OBJ-SANTON.mp3,audio/voice/C4-HUB-OBJ-SANTON.slow.mp3,done
+C4-HUB-SHOW-CLESAP-TOT,HUB · L'enquête,TOT,Toto,Une clé dans le sapin ? Ha ! C'est le jeu de Tante Clarisse !,A key in the tree? Ha! That's Aunt Clarisse's game!,,,audio/voice/C4-HUB-SHOW-CLESAP-TOT.mp3,audio/voice/C4-HUB-SHOW-CLESAP-TOT.slow.mp3,done
+C4-HUB-SHOW-CLESAP-CLA,HUB · L'enquête,CLA,Tante Clarisse,"Dans le sapin ? Les enfants… Toto, peut-être ?","In the tree? Children… Toto, perhaps?",,,audio/voice/C4-HUB-SHOW-CLESAP-CLA.mp3,audio/voice/C4-HUB-SHOW-CLESAP-CLA.slow.mp3,done
+C4-HUB-SHOW-CLESAP-GTN,HUB · L'enquête,GTN,Oncle Gaston,"Moi, je ne touche pas le sapin. Je touche le nougat !",I don't touch the tree. I touch the nougat!,,,audio/voice/C4-HUB-SHOW-CLESAP-GTN.mp3,audio/voice/C4-HUB-SHOW-CLESAP-GTN.slow.mp3,done
+C4-HUB-SHOW-CLESAP-PEP,HUB · L'enquête,PEP,Pépé Fortuné,Ma clé ! Dans le sapin ? Qui fait ça ?,My key! In the tree? Who does that?,,,audio/voice/C4-HUB-SHOW-CLESAP-PEP.mp3,audio/voice/C4-HUB-SHOW-CLESAP-PEP.slow.mp3,done
+C4-HUB-SHOW-CLESAP-MIR,HUB · L'enquête,MIR,Mireille,Dans le sapin ? Comme une boule… Je ne comprends pas.,In the tree? Like a bauble… I don't understand.,,,audio/voice/C4-HUB-SHOW-CLESAP-MIR.mp3,audio/voice/C4-HUB-SHOW-CLESAP-MIR.slow.mp3,done
+C4-HUB-SHOW-DESSER-GTN,HUB · L'enquête,GTN,Oncle Gaston,"Bon… À onze heures et demie, je rentre. J'ai faim ! Je mange le nougat noir. Pépé dort. La clé ? Sur Pépé, avec le ruban rouge.","All right… At half past eleven I go home. I'm hungry! I eat the black nougat. Pépé's asleep. The key? On Pépé, with the red ribbon.",,,audio/voice/C4-HUB-SHOW-DESSER-GTN.mp3,audio/voice/C4-HUB-SHOW-DESSER-GTN.slow.mp3,done
+C4-HUB-SHOW-DESSER-TOT,HUB · L'enquête,TOT,Toto,Treize… douze ! Tonton Gaston ! Il a du nougat à la porte de l'église !,Thirteen… twelve! Uncle Gaston! He's got nougat at the church door!,,,audio/voice/C4-HUB-SHOW-DESSER-TOT.mp3,audio/voice/C4-HUB-SHOW-DESSER-TOT.slow.mp3,done
+C4-HUB-SHOW-DESSER-CLA,HUB · L'enquête,CLA,Tante Clarisse,"Douze ? Gaston, bien sûr. Toujours Gaston.","Twelve? Gaston, of course. Always Gaston.",,,audio/voice/C4-HUB-SHOW-DESSER-CLA.mp3,audio/voice/C4-HUB-SHOW-DESSER-CLA.slow.mp3,done
+C4-HUB-SHOW-PROGRA-MIR,HUB · L'enquête,MIR,Mireille,« Toto va mettre le petit Jésus » ? Non ! C'est moi ! L'agneau court !,'Toto is going to put the baby Jesus in'? No! It's me! The lamb runs!,,,audio/voice/C4-HUB-SHOW-PROGRA-MIR.mp3,audio/voice/C4-HUB-SHOW-PROGRA-MIR.slow.mp3,done
+C4-HUB-SHOW-PROGRA-TOT,HUB · L'enquête,TOT,Toto,Je vais mettre le petit Jésus… et je cours après l'agneau !,I'm going to put the baby Jesus in… and I run after the lamb!,,,audio/voice/C4-HUB-SHOW-PROGRA-TOT.mp3,audio/voice/C4-HUB-SHOW-PROGRA-TOT.slow.mp3,done
+C4-HUB-SHOW-PROGRA-CLA,HUB · L'enquête,CLA,Tante Clarisse,"Mon programme. Tout est parfait, comme toujours. À minuit, Toto met le petit Jésus. Parfait.","My programme. Everything is perfect, as always. At midnight Toto puts the baby Jesus in. Perfect.",,,audio/voice/C4-HUB-SHOW-PROGRA-CLA.mp3,audio/voice/C4-HUB-SHOW-PROGRA-CLA.slow.mp3,done
+C4-HUB-SHOW-PAPIER-MIR,HUB · L'enquête,MIR,Mireille,Le mas… à Mireille ? À moi ?,The mas… to Mireille? To me?,,,audio/voice/C4-HUB-SHOW-PAPIER-MIR.mp3,audio/voice/C4-HUB-SHOW-PAPIER-MIR.slow.mp3,done
+C4-HUB-SHOW-PAPIER-PEP,HUB · L'enquête,PEP,Pépé Fortuné,Mon nouveau testament ! Le mas à Mireille. Elle fait des santons. Comme moi !,My new will! The mas to Mireille. She makes santons. Like me!,,,audio/voice/C4-HUB-SHOW-PAPIER-PEP.mp3,audio/voice/C4-HUB-SHOW-PAPIER-PEP.slow.mp3,done
+C4-HUB-SHOW-PAPIER-CLA,HUB · L'enquête,CLA,Tante Clarisse,Mireille veut le mas ! C'est elle !,Mireille wants the mas! It's her!,,,audio/voice/C4-HUB-SHOW-PAPIER-CLA.mp3,audio/voice/C4-HUB-SHOW-PAPIER-CLA.slow.mp3,done
+C4-HUB-SHOW-PAPIER-GTN,HUB · L'enquête,GTN,Oncle Gaston,À Mireille ? Ma fille ? Ha ! … Et moi ?,To Mireille? My daughter? Ha! … And me?,,,audio/voice/C4-HUB-SHOW-PAPIER-GTN.mp3,audio/voice/C4-HUB-SHOW-PAPIER-GTN.slow.mp3,done
+C4-HUB-SHOW-VIEUXT-CLA,HUB · L'enquête,CLA,Tante Clarisse,"Trente ans. Je fais tout, ici. Tout !",Thirty years. I do everything here. Everything!,,,audio/voice/C4-HUB-SHOW-VIEUXT-CLA.mp3,audio/voice/C4-HUB-SHOW-VIEUXT-CLA.slow.mp3,done
+C4-HUB-SHOW-VIEUXT-PEP,HUB · L'enquête,PEP,Pépé Fortuné,Mon vieux testament. Le mas à Clarisse. Mais le nouveau… où est-il ?,My old will. The mas to Clarisse. But the new one… where is it?,,,audio/voice/C4-HUB-SHOW-VIEUXT-PEP.mp3,audio/voice/C4-HUB-SHOW-VIEUXT-PEP.slow.mp3,done
+C4-HUB-SHOW-VIEUXT-GTN,HUB · L'enquête,GTN,Oncle Gaston,"Le mas à Clarisse ? Et moi, toujours rien !","The mas to Clarisse? And me, still nothing!",,,audio/voice/C4-HUB-SHOW-VIEUXT-GTN.mp3,audio/voice/C4-HUB-SHOW-VIEUXT-GTN.slow.mp3,done
+C4-HUB-SHOW-GOUTTE-PEP,HUB · L'enquête,PEP,Pépé Fortuné,"Cinq gouttes ! Pas dix ! Et hier soir, je ne prends pas mes gouttes. Clarisse, tu es témoin !","Five drops! Not ten! And last night I don't take my drops. Clarisse, you're my witness!",,,audio/voice/C4-HUB-SHOW-GOUTTE-PEP.mp3,audio/voice/C4-HUB-SHOW-GOUTTE-PEP.slow.mp3,done
+C4-HUB-SHOW-GOUTTE-TOT,HUB · L'enquête,TOT,Toto,La petite bouteille ? Elle est dans la cuisine. Avant la bûche.,The little bottle? It's in the kitchen. Before the log.,,,audio/voice/C4-HUB-SHOW-GOUTTE-TOT.mp3,audio/voice/C4-HUB-SHOW-GOUTTE-TOT.slow.mp3,done
+C4-HUB-SHOW-GOUTTE-CLA,HUB · L'enquête,CLA,Tante Clarisse,"Ses gouttes ? Oui, tous les soirs. Cinq. Mais hier soir, non. Il dit non !","His drops? Yes, every evening. Five. But last night, no. He says no!",,,audio/voice/C4-HUB-SHOW-GOUTTE-CLA.mp3,audio/voice/C4-HUB-SHOW-GOUTTE-CLA.slow.mp3,done
+C4-HUB-SHOW-GOUTTE-GTN,HUB · L'enquête,GTN,Oncle Gaston,"Des gouttes ? Moi, je prends du nougat.","Drops? Me, I take nougat.",,,audio/voice/C4-HUB-SHOW-GOUTTE-GTN.mp3,audio/voice/C4-HUB-SHOW-GOUTTE-GTN.slow.mp3,done
+C4-HUB-SHOW-RUBAN-CLA,HUB · L'enquête,CLA,Tante Clarisse,Des ciseaux ? Tout le monde a des ciseaux !,Scissors? Everybody has scissors!,,,audio/voice/C4-HUB-SHOW-RUBAN-CLA.mp3,audio/voice/C4-HUB-SHOW-RUBAN-CLA.slow.mp3,done
+C4-HUB-SHOW-RUBAN-GTN,HUB · L'enquête,GTN,Oncle Gaston,"Coupé ? Moi, j'ai un couteau. Pour le nougat. Pas pour les rubans !",Cut? I've got a knife. For nougat. Not for ribbons!,,,audio/voice/C4-HUB-SHOW-RUBAN-GTN.mp3,audio/voice/C4-HUB-SHOW-RUBAN-GTN.slow.mp3,done
+C4-HUB-SHOW-RUBAN-PEP,HUB · L'enquête,PEP,Pépé Fortuné,Mon ruban ! Ma clé ! Trouvez ma clé !,My ribbon! My key! Find my key!,,,audio/voice/C4-HUB-SHOW-RUBAN-PEP.mp3,audio/voice/C4-HUB-SHOW-RUBAN-PEP.slow.mp3,done
+C4-HUB-SHOW-DEFAULT,HUB · L'enquête,ISI,Isidore Ménard,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT.mp3,audio/voice/C4-HUB-SHOW-DEFAULT.slow.mp3,done
+C4-REU-ISI-01,REU · La réunion,ISI,Isidore Ménard,"Mesdames, messieurs… Regardez bien.",Ladies and gentlemen… Look carefully.,,,audio/voice/C4-REU-ISI-01.mp3,audio/voice/C4-REU-ISI-01.slow.mp3,done
+C4-REU-Q01,REU · La réunion,ISI,Isidore Ménard,Qui ouvre le coffre ?,Who opens the strongbox?,,,audio/voice/C4-REU-Q01.mp3,audio/voice/C4-REU-Q01.slow.mp3,done
+C4-REU-Q02,REU · La réunion,ISI,Isidore Ménard,"Et cette nuit, la clé du coffre… elle est où ?","And tonight, the strongbox key… where is it?",,,audio/voice/C4-REU-Q02.mp3,audio/voice/C4-REU-Q02.slow.mp3,done
+C4-REU-ISI-W,REU · La réunion,ISI,Isidore Ménard,Hmm… non. Regardez le carnet.,Hmm… no. Look at the notebook.,,,audio/voice/C4-REU-ISI-W.mp3,audio/voice/C4-REU-ISI-W.slow.mp3,done
+C4-REU-Q02-O0,REU · La réunion,ISI,Isidore Ménard,dans le sapin,(answer option),,,audio/voice/C4-REU-Q02-O0.mp3,audio/voice/C4-REU-Q02-O0.slow.mp3,done
+C4-REU-Q02-O1,REU · La réunion,ISI,Isidore Ménard,sur Pépé,(answer option),,,audio/voice/C4-REU-Q02-O1.mp3,audio/voice/C4-REU-Q02-O1.slow.mp3,done
+C4-REU-Q02-O2,REU · La réunion,ISI,Isidore Ménard,dans la cheminée,(answer option),,,audio/voice/C4-REU-Q02-O2.mp3,audio/voice/C4-REU-Q02-O2.slow.mp3,done
+C4-S10-ISI-01,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"Mesdames, messieurs… Les mots ne mentent pas.",Ladies and gentlemen… Words don't lie.,"Slow, savouring it.",,audio/voice/C4-S10-ISI-01.mp3,audio/voice/C4-S10-ISI-01.slow.mp3,done
+C4-S10-ISI-02,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"Hier soir, Pépé dort. Il ne dort jamais avant la messe. Jamais !",Last night Pépé sleeps. He never sleeps before mass. Never!,,,audio/voice/C4-S10-ISI-02.mp3,audio/voice/C4-S10-ISI-02.slow.mp3,done
+C4-S10-ISI-03,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"Dans la bouteille, il manque dix gouttes. Quelqu'un met les gouttes dans le vin cuit de Pépé.",Ten drops are missing from the bottle. Someone puts the drops in Pépé's cooked wine.,,,audio/voice/C4-S10-ISI-03.mp3,audio/voice/C4-S10-ISI-03.slow.mp3,done
+C4-S10-ISI-03.simple,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,Dix gouttes… dans le vin cuit de Pépé.,(simpler rephrase for 'Pardon ?'),,,audio/voice/C4-S10-ISI-03.simple.mp3,audio/voice/C4-S10-ISI-03.simple.slow.mp3,done
+C4-S10-PEP-01,C4-S10 · La solution · 3h00,PEP,Pépé Fortuné,Dix gouttes ?!,Ten drops?!,,,audio/voice/C4-S10-PEP-01.mp3,audio/voice/C4-S10-PEP-01.slow.mp3,done
+C4-S10-ISI-04,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"À onze heures et demie, Gaston mange le nougat. Et la clé est sur Pépé.","At half past eleven, Gaston eats the nougat. And the key is on Pépé.",,,audio/voice/C4-S10-ISI-04.mp3,audio/voice/C4-S10-ISI-04.slow.mp3,done
+C4-S10-GTN-01,C4-S10 · La solution · 3h00,GTN,Oncle Gaston,"C'est vrai ! Le nougat, c'est moi. Mais la clé… non !",That's true! The nougat was me. But the key… no!,,,audio/voice/C4-S10-GTN-01.mp3,audio/voice/C4-S10-GTN-01.slow.mp3,done
+C4-S10-ISI-05,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"À minuit, les cloches. Pépé sent une main sur son cou. Le ruban est coupé. Avec des ciseaux.","At midnight, the bells. Pépé feels a hand on his neck. The ribbon is cut. With scissors.",,,audio/voice/C4-S10-ISI-05.mp3,audio/voice/C4-S10-ISI-05.slow.mp3,done
+C4-S10-ISI-06,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"Et à minuit, Gaston est à la porte de l'église. Avec un agneau dans les bras !",And at midnight Gaston is at the church door. With a lamb in his arms!,,,audio/voice/C4-S10-ISI-06.mp3,audio/voice/C4-S10-ISI-06.slow.mp3,done
+C4-S10-TIT-01,C4-S10 · La solution · 3h00,TIT,Titin,C'est vrai ! Peuchère !,That's true! Goodness!,,,audio/voice/C4-S10-TIT-01.mp3,audio/voice/C4-S10-TIT-01.slow.mp3,done
+C4-S10-ISI-07,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,Et la clé ? Dans le sapin. Comme un dé. Comme une boule dorée.,And the key? In the tree. Like a thimble. Like a gold bauble.,,,audio/voice/C4-S10-ISI-07.mp3,audio/voice/C4-S10-ISI-07.slow.mp3,done
+C4-S10-TOT-01,C4-S10 · La solution · 3h00,TOT,Toto,Le jeu de Tante Clarisse…,Aunt Clarisse's game…,In a very small voice.,,audio/voice/C4-S10-TOT-01.mp3,audio/voice/C4-S10-TOT-01.slow.mp3,done
+C4-S10-ISI-08,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"Madame Clarisse. À minuit, vous êtes où ?","Madame Clarisse. At midnight, where are you?",,,audio/voice/C4-S10-ISI-08.mp3,audio/voice/C4-S10-ISI-08.slow.mp3,done
+C4-S10-CLA-01,C4-S10 · La solution · 3h00,CLA,Tante Clarisse,À l'église. Je regarde la crèche. Toto met le petit Jésus. C'est très beau.,In church. I'm looking at the crib. Toto puts the baby Jesus in. It's very beautiful.,Calm.,,audio/voice/C4-S10-CLA-01.mp3,audio/voice/C4-S10-CLA-01.slow.mp3,done
+C4-S10-ISI-09,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,"Toto. À minuit, tu mets le petit Jésus ?","Toto. At midnight, do you put the baby Jesus in?",,,audio/voice/C4-S10-ISI-09.mp3,audio/voice/C4-S10-ISI-09.slow.mp3,done
+C4-S10-TOT-02,C4-S10 · La solution · 3h00,TOT,Toto,…Non. Je cours après l'agneau.,…No. I'm running after the lamb.,,,audio/voice/C4-S10-TOT-02.mp3,audio/voice/C4-S10-TOT-02.slow.mp3,done
+C4-S10-MIR-01,C4-S10 · La solution · 3h00,MIR,Mireille,C'est moi. Je mets le petit Jésus.,It's me. I put the baby Jesus in.,,,audio/voice/C4-S10-MIR-01.mp3,audio/voice/C4-S10-MIR-01.slow.mp3,done
+C4-S10-ISI-10,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,Votre programme dit : « Toto va mettre le petit Jésus. » Mais à minuit… Mireille met le petit Jésus.,Your programme says: 'Toto is going to put the baby Jesus in.' But at midnight… Mireille puts the baby Jesus in.,,,audio/voice/C4-S10-ISI-10.mp3,audio/voice/C4-S10-ISI-10.slow.mp3,done
+C4-S10-ISI-11,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,Vous ne voyez pas l'agneau. Vous ne voyez pas Mireille. Vous voyez… votre programme.,You don't see the lamb. You don't see Mireille. You see… your programme.,,,audio/voice/C4-S10-ISI-11.mp3,audio/voice/C4-S10-ISI-11.slow.mp3,done
+C4-S10-ISI-12,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,Le vieux testament : le mas à Clarisse. Le nouveau testament : le mas à Mireille. Et le nouveau testament… dans le feu.,The old will: the mas to Clarisse. The new will: the mas to Mireille. And the new will… in the fire.,,,audio/voice/C4-S10-ISI-12.mp3,audio/voice/C4-S10-ISI-12.slow.mp3,done
+C4-S10-CLA-02,C4-S10 · La solution · 3h00,CLA,Tante Clarisse,…Trente ans.,…Thirty years.,A long silence. She unhooks the scissors from her belt and puts them on the table.,,audio/voice/C4-S10-CLA-02.mp3,audio/voice/C4-S10-CLA-02.slow.mp3,done
+C4-S10-CLA-03,C4-S10 · La solution · 3h00,CLA,Tante Clarisse,"Trente ans, je fais tout ici. Le pain, le linge, les poules, Pépé… Et le mas ? À Mireille. Elle a dix-sept ans.","For thirty years I've done everything here. The bread, the washing, the hens, Pépé… And the mas? To Mireille. She's seventeen.","Tired, very dignified.",,audio/voice/C4-S10-CLA-03.mp3,audio/voice/C4-S10-CLA-03.slow.mp3,done
+C4-S10-CLA-03.simple,C4-S10 · La solution · 3h00,CLA,Tante Clarisse,Trente ans… je fais tout. Et le mas ? À Mireille.,(simpler rephrase for 'Pardon ?'),,,audio/voice/C4-S10-CLA-03.simple.mp3,audio/voice/C4-S10-CLA-03.simple.slow.mp3,done
+C4-S10-MIR-02,C4-S10 · La solution · 3h00,MIR,Mireille,"Tante Clarisse… Moi, je ne veux pas le mas. Je veux faire des santons.",Aunt Clarisse… I don't want the mas. I want to make santons.,,,audio/voice/C4-S10-MIR-02.mp3,audio/voice/C4-S10-MIR-02.slow.mp3,done
+C4-S10-PEP-02,C4-S10 · La solution · 3h00,PEP,Pépé Fortuné,…Clarisse. Trente ans. Et moi… je ne dis jamais merci.,…Clarisse. Thirty years. And I… I never say thank you.,"Ashamed, the tyrant gone quiet.",,audio/voice/C4-S10-PEP-02.mp3,audio/voice/C4-S10-PEP-02.slow.mp3,done
+C4-S10-ISI-13,C4-S10 · La solution · 3h00,ISI,Isidore Ménard,Ce n'est pas une affaire pour la police. C'est une affaire de famille. Et c'est Noël.,This isn't a case for the police. It's a family matter. And it's Christmas.,,,audio/voice/C4-S10-ISI-13.mp3,audio/voice/C4-S10-ISI-13.slow.mp3,done
+C4-S11-PEP-01,C4-S11 · Noël · 12h00,PEP,Pépé Fortuné,"Un nouveau testament. Ici, devant tout le monde.","A new will. Here, in front of everyone.","Christmas noon. Under the tree, Pépé writes on a sheet of paper, his key back on a new red ribbon.",,audio/voice/C4-S11-PEP-01.mp3,audio/voice/C4-S11-PEP-01.slow.mp3,done
+C4-S11-PEP-02,C4-S11 · Noël · 12h00,PEP,Pépé Fortuné,La maison… à Clarisse. L'atelier… à Mireille.,The house… to Clarisse. The workshop… to Mireille.,,,audio/voice/C4-S11-PEP-02.mp3,audio/voice/C4-S11-PEP-02.slow.mp3,done
+C4-S11-CLA-01,C4-S11 · Noël · 12h00,CLA,Tante Clarisse,Pépé… merci.,Pépé… thank you.,Her voice breaks a little.,,audio/voice/C4-S11-CLA-01.mp3,audio/voice/C4-S11-CLA-01.slow.mp3,done
+C4-S11-GTN-01,C4-S11 · Noël · 12h00,GTN,Oncle Gaston,Et moi ?,And me?,,,audio/voice/C4-S11-GTN-01.mp3,audio/voice/C4-S11-GTN-01.slow.mp3,done
+C4-S11-PEP-03,C4-S11 · Noël · 12h00,PEP,Pépé Fortuné,Toi ? Le nougat !,You? The nougat!,"Everyone laughs, Gaston loudest.",,audio/voice/C4-S11-PEP-03.mp3,audio/voice/C4-S11-PEP-03.slow.mp3,done
+C4-S11-TOT-01,C4-S11 · Noël · 12h00,TOT,Toto,Pépé ! Un cadeau ?,Pépé! A present?,,,audio/voice/C4-S11-TOT-01.mp3,audio/voice/C4-S11-TOT-01.slow.mp3,done
+C4-S11-PEP-04,C4-S11 · Noël · 12h00,PEP,Pépé Fortuné,"Pour toi, Toto. Regarde.","For you, Toto. Look.",A small santon of a boy in a blue cap.,,audio/voice/C4-S11-PEP-04.mp3,audio/voice/C4-S11-PEP-04.slow.mp3,done
+C4-S11-TOT-02,C4-S11 · Noël · 12h00,TOT,Toto,C'est moi ! Un santon de moi !,It's me! A santon of me!,,,audio/voice/C4-S11-TOT-02.mp3,audio/voice/C4-S11-TOT-02.slow.mp3,done
+C4-S11-PEP-05,C4-S11 · Noël · 12h00,PEP,Pépé Fortuné,"Et pour vous, monsieur l'inspecteur… regardez la crèche.","And for you, inspector… look at the crib.",,,audio/voice/C4-S11-PEP-05.mp3,audio/voice/C4-S11-PEP-05.slow.mp3,done
+C4-S11-ISI-01,C4-S11 · Noël · 12h00,ISI,Isidore Ménard,Moi ? Dans la crèche ? Avec mon chapeau ?,Me? In the crib? With my hat?,"Bends down to the crib: among the santons, a tall thin clay figure in a bowler hat.",,audio/voice/C4-S11-ISI-01.mp3,audio/voice/C4-S11-ISI-01.slow.mp3,done
+C4-S11-TOT-03,C4-S11 · Noël · 12h00,TOT,Toto,Et votre parapluie !,And your umbrella!,,,audio/voice/C4-S11-TOT-03.mp3,audio/voice/C4-S11-TOT-03.slow.mp3,done
+C4-S11-ISI-02,C4-S11 · Noël · 12h00,ISI,Isidore Ménard,Treize desserts… douze. Douze boules… treize. Simple. Très simple.,Thirteen desserts… twelve. Twelve baubles… thirteen. Simple. Very simple.,,,audio/voice/C4-S11-ISI-02.mp3,audio/voice/C4-S11-ISI-02.slow.mp3,done
+C4-S11-ISI-03,C4-S11 · Noël · 12h00,ISI,Isidore Ménard,Joyeux Noël !,Merry Christmas!,"To the player, raising his glass of cooked wine.",,audio/voice/C4-S11-ISI-03.mp3,audio/voice/C4-S11-ISI-03.slow.mp3,done
+UI-BRAVO-1,UI · Isidore's reactions,ISI,Isidore Ménard,Bravo !,Well done!,,,audio/voice/UI-BRAVO-1.mp3,audio/voice/UI-BRAVO-1.slow.mp3,done
+UI-BRAVO-2,UI · Isidore's reactions,ISI,Isidore Ménard,Très bien !,Very good!,,,audio/voice/UI-BRAVO-2.mp3,audio/voice/UI-BRAVO-2.slow.mp3,done
+UI-BRAVO-3,UI · Isidore's reactions,ISI,Isidore Ménard,Exact !,Exactly!,,,audio/voice/UI-BRAVO-3.mp3,audio/voice/UI-BRAVO-3.slow.mp3,done
+UI-LOOK,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez bien !,Look carefully!,,,audio/voice/UI-LOOK.mp3,audio/voice/UI-LOOK.slow.mp3,done
+UI-CLUE,UI · Isidore's reactions,ISI,Isidore Ménard,Un indice !,A clue!,,,audio/voice/UI-CLUE.mp3,audio/voice/UI-CLUE.slow.mp3,done
+UI-CORRECT,UI · Isidore's reactions,ISI,Isidore Ménard,Correct ! Très bien !,Correct! Very good!,,,audio/voice/UI-CORRECT.mp3,audio/voice/UI-CORRECT.slow.mp3,done
+UI-ERR-1,UI · Isidore's reactions,ISI,Isidore Ménard,Une erreur.,One mistake.,,,audio/voice/UI-ERR-1.mp3,audio/voice/UI-ERR-1.slow.mp3,done
+UI-ERR-2,UI · Isidore's reactions,ISI,Isidore Ménard,Deux erreurs.,Two mistakes.,,,audio/voice/UI-ERR-2.mp3,audio/voice/UI-ERR-2.slow.mp3,done
+UI-ERR-3,UI · Isidore's reactions,ISI,Isidore Ménard,Trois erreurs.,Three mistakes.,,,audio/voice/UI-ERR-3.mp3,audio/voice/UI-ERR-3.slow.mp3,done
+UI-HINT,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez bien :,Look carefully:,,,audio/voice/UI-HINT.mp3,audio/voice/UI-HINT.slow.mp3,done
+UI-HINT-SOUV,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez les souvenirs.,Look at the memories.,,,audio/voice/UI-HINT-SOUV.mp3,audio/voice/UI-HINT-SOUV.slow.mp3,done
+UI-REU-READY,UI · Isidore's reactions,ISI,Isidore Ménard,Bravo ! La réunion… c'est maintenant !,Well done! The gathering… it's now!,,,audio/voice/UI-REU-READY.mp3,audio/voice/UI-REU-READY.slow.mp3,done
+UI-FIN,UI · Isidore's reactions,ISI,Isidore Ménard,Affaire résolue !,Case solved!,,,audio/voice/UI-FIN.mp3,audio/voice/UI-FIN.slow.mp3,done
+UI-HUB,UI · Isidore's reactions,ISI,Isidore Ménard,Qui ? Où ? Quoi ?,Who? Where? What?,,,audio/voice/UI-HUB.mp3,audio/voice/UI-HUB.slow.mp3,done
+UI-LOOK-OBJ,UI · Isidore's reactions,ISI,Isidore Ménard,Regardez les objets !,Look at the objects first!,,,audio/voice/UI-LOOK-OBJ.mp3,audio/voice/UI-LOOK-OBJ.slow.mp3,done
+UI-SEARCH,UI · Isidore's reactions,ISI,Isidore Ménard,Cherchez encore !,Keep looking!,,,audio/voice/UI-SEARCH.mp3,audio/voice/UI-SEARCH.slow.mp3,done
+W-sapin,WORDS · tap an object,ISI,Isidore Ménard,le sapin,the Christmas tree,,,audio/voice/W-sapin.mp3,audio/voice/W-sapin.slow.mp3,done
+W-boule,WORDS · tap an object,ISI,Isidore Ménard,la boule,the bauble,,,audio/voice/W-boule.mp3,audio/voice/W-boule.slow.mp3,done
+W-bougie,WORDS · tap an object,ISI,Isidore Ménard,la bougie,the candle,,,audio/voice/W-bougie.mp3,audio/voice/W-bougie.slow.mp3,done
+W-etoile,WORDS · tap an object,ISI,Isidore Ménard,l'étoile,the star,,,audio/voice/W-etoile.mp3,audio/voice/W-etoile.slow.mp3,done
+W-creche,WORDS · tap an object,ISI,Isidore Ménard,la crèche,the Christmas crib,,,audio/voice/W-creche.mp3,audio/voice/W-creche.slow.mp3,done
+W-santon,WORDS · tap an object,ISI,Isidore Ménard,le santon,the santon (clay crib figure),,,audio/voice/W-santon.mp3,audio/voice/W-santon.slow.mp3,done
+W-buche,WORDS · tap an object,ISI,Isidore Ménard,la bûche,the Yule log,,,audio/voice/W-buche.mp3,audio/voice/W-buche.slow.mp3,done
+W-coffre,WORDS · tap an object,ISI,Isidore Ménard,le coffre,the strongbox,,,audio/voice/W-coffre.mp3,audio/voice/W-coffre.slow.mp3,done
+W-cle,WORDS · tap an object,ISI,Isidore Ménard,la clé,the key,,,audio/voice/W-cle.mp3,audio/voice/W-cle.slow.mp3,done
+W-ruban,WORDS · tap an object,ISI,Isidore Ménard,le ruban,the ribbon,,,audio/voice/W-ruban.mp3,audio/voice/W-ruban.slow.mp3,done
+W-testament,WORDS · tap an object,ISI,Isidore Ménard,le testament,the will,,,audio/voice/W-testament.mp3,audio/voice/W-testament.slow.mp3,done
+W-cheminee,WORDS · tap an object,ISI,Isidore Ménard,la cheminée,the fireplace,,,audio/voice/W-cheminee.mp3,audio/voice/W-cheminee.slow.mp3,done
+W-agneau,WORDS · tap an object,ISI,Isidore Ménard,l'agneau,the lamb,,,audio/voice/W-agneau.mp3,audio/voice/W-agneau.slow.mp3,done
+W-eglise,WORDS · tap an object,ISI,Isidore Ménard,l'église,the church,,,audio/voice/W-eglise.mp3,audio/voice/W-eglise.slow.mp3,done
+W-nougat,WORDS · tap an object,ISI,Isidore Ménard,le nougat,the nougat,,,audio/voice/W-nougat.mp3,audio/voice/W-nougat.slow.mp3,done
+W-desserts,WORDS · tap an object,ISI,Isidore Ménard,les desserts,the desserts,,,audio/voice/W-desserts.mp3,audio/voice/W-desserts.slow.mp3,done
+W-programme,WORDS · tap an object,ISI,Isidore Ménard,le programme,the programme,,,audio/voice/W-programme.mp3,audio/voice/W-programme.slow.mp3,done
+W-bouteille,WORDS · tap an object,ISI,Isidore Ménard,la bouteille,the bottle,,,audio/voice/W-bouteille.mp3,audio/voice/W-bouteille.slow.mp3,done
+W-dessin,WORDS · tap an object,ISI,Isidore Ménard,le dessin,the drawing,,,audio/voice/W-dessin.mp3,audio/voice/W-dessin.slow.mp3,done
+W-chale,WORDS · tap an object,ISI,Isidore Ménard,le châle,the shawl,,,audio/voice/W-chale.mp3,audio/voice/W-chale.slow.mp3,done
+W-banc,WORDS · tap an object,ISI,Isidore Ménard,le banc,the bench,,,audio/voice/W-banc.mp3,audio/voice/W-banc.slow.mp3,done
+W-horloge,WORDS · tap an object,ISI,Isidore Ménard,l'horloge,the clock,,,audio/voice/W-horloge.mp3,audio/voice/W-horloge.slow.mp3,done
+W-table,WORDS · tap an object,ISI,Isidore Ménard,la table,the table,,,audio/voice/W-table.mp3,audio/voice/W-table.slow.mp3,done
+W-fenetre,WORDS · tap an object,ISI,Isidore Ménard,la fenêtre,the window,,,audio/voice/W-fenetre.mp3,audio/voice/W-fenetre.slow.mp3,done
+W-mas,WORDS · tap an object,ISI,Isidore Ménard,le mas,the farmhouse,,,audio/voice/W-mas.mp3,audio/voice/W-mas.slow.mp3,done
+W-gare,WORDS · tap an object,ISI,Isidore Ménard,la gare,the station,,,audio/voice/W-gare.mp3,audio/voice/W-gare.slow.mp3,done
+W-oliviers,WORDS · tap an object,ISI,Isidore Ménard,les oliviers,the olive trees,,,audio/voice/W-oliviers.mp3,audio/voice/W-oliviers.slow.mp3,done
+W-route,WORDS · tap an object,ISI,Isidore Ménard,la route,the road,,,audio/voice/W-route.mp3,audio/voice/W-route.slow.mp3,done
+W-cloche,WORDS · tap an object,ISI,Isidore Ménard,la cloche,the bell,,,audio/voice/W-cloche.mp3,audio/voice/W-cloche.slow.mp3,done
+W-fauteuil,WORDS · tap an object,ISI,Isidore Ménard,le fauteuil,the armchair,,,audio/voice/W-fauteuil.mp3,audio/voice/W-fauteuil.slow.mp3,done
+W-drap,WORDS · tap an object,ISI,Isidore Ménard,le drap,the cloth,,,audio/voice/W-drap.mp3,audio/voice/W-drap.slow.mp3,done
+W-atelier,WORDS · tap an object,ISI,Isidore Ménard,l'atelier,the workshop,,,audio/voice/W-atelier.mp3,audio/voice/W-atelier.slow.mp3,done
+W-pompe,WORDS · tap an object,ISI,Isidore Ménard,la pompe,the olive-oil bread,,,audio/voice/W-pompe.mp3,audio/voice/W-pompe.slow.mp3,done
+W-vincuit,WORDS · tap an object,ISI,Isidore Ménard,le vin cuit,the cooked wine,,,audio/voice/W-vincuit.mp3,audio/voice/W-vincuit.slow.mp3,done
+W-chapeau,WORDS · tap an object,ISI,Isidore Ménard,le chapeau,the hat,,,audio/voice/W-chapeau.mp3,audio/voice/W-chapeau.slow.mp3,done
+W-de,WORDS · tap an object,ISI,Isidore Ménard,le dé,the thimble,,,audio/voice/W-de.mp3,audio/voice/W-de.slow.mp3,done
+W-cypres,WORDS · tap an object,ISI,Isidore Ménard,le cyprès,the cypress,,,audio/voice/W-cypres.mp3,audio/voice/W-cypres.slow.mp3,done
+W-montagne,WORDS · tap an object,ISI,Isidore Ménard,la montagne,the mountain,,,audio/voice/W-montagne.mp3,audio/voice/W-montagne.slow.mp3,done
+W-porte,WORDS · tap an object,ISI,Isidore Ménard,la porte,the door,,,audio/voice/W-porte.mp3,audio/voice/W-porte.slow.mp3,done
+W-argile,WORDS · tap an object,ISI,Isidore Ménard,l'argile,the clay,,,audio/voice/W-argile.mp3,audio/voice/W-argile.slow.mp3,done
+W-four,WORDS · tap an object,ISI,Isidore Ménard,le four,the kiln,,,audio/voice/W-four.mp3,audio/voice/W-four.slow.mp3,done
+W-etagere,WORDS · tap an object,ISI,Isidore Ménard,l'étagère,the shelf,,,audio/voice/W-etagere.mp3,audio/voice/W-etagere.slow.mp3,done
+W-papier,WORDS · tap an object,ISI,Isidore Ménard,le papier,the paper,,,audio/voice/W-papier.mp3,audio/voice/W-papier.slow.mp3,done
+W-bougies_eglise,WORDS · tap an object,ISI,Isidore Ménard,les bougies,the candles,,,audio/voice/W-bougies_eglise.mp3,audio/voice/W-bougies_eglise.slow.mp3,done
+W-panneau,WORDS · tap an object,ISI,Isidore Ménard,le panneau,the sign,,,audio/voice/W-panneau.mp3,audio/voice/W-panneau.slow.mp3,done
+TAP-ISI,TAPS · tap a character,ISI,Isidore Ménard,Moi ? Je suis l'inspecteur Ménard !,Me? I'm Inspector Ménard!,,,audio/voice/TAP-ISI.mp3,audio/voice/TAP-ISI.slow.mp3,done
+TAP-TOT,TAPS · tap a character,ISI,Isidore Ménard,C'est Toto. Il a sept ans.,That's Toto. He's seven.,,,audio/voice/TAP-TOT.mp3,audio/voice/TAP-TOT.slow.mp3,done
+TAP-PEP,TAPS · tap a character,ISI,Isidore Ménard,C'est Pépé. Il fait les santons.,That's Pépé. He makes the santons.,,,audio/voice/TAP-PEP.mp3,audio/voice/TAP-PEP.slow.mp3,done
+TAP-CLA,TAPS · tap a character,ISI,Isidore Ménard,"C'est Clarisse. Elle fait tout, ici.",That's Clarisse. She does everything here.,,,audio/voice/TAP-CLA.mp3,audio/voice/TAP-CLA.slow.mp3,done
+TAP-GTN,TAPS · tap a character,ISI,Isidore Ménard,C'est Gaston. Il est de Marseille. Il a toujours faim.,That's Gaston. He's from Marseille. He's always hungry.,,,audio/voice/TAP-GTN.mp3,audio/voice/TAP-GTN.slow.mp3,done
+TAP-MIR,TAPS · tap a character,ISI,Isidore Ménard,C'est Mireille. Elle a dix-sept ans.,That's Mireille. She's seventeen.,,,audio/voice/TAP-MIR.mp3,audio/voice/TAP-MIR.slow.mp3,done
+TAP-TIT,TAPS · tap a character,ISI,Isidore Ménard,"C'est Titin, le berger. Et son agneau !","That's Titin, the shepherd. And his lamb!",,,audio/voice/TAP-TIT.mp3,audio/voice/TAP-TIT.slow.mp3,done
+CLUE-CLE_SAPIN,CLUES · notebook,ISI,Isidore Ménard,Dans le sapin : douze boules… et une clé. La clé du coffre !,In the tree: twelve baubles… and a key. The strongbox key!,,,audio/voice/CLUE-CLE_SAPIN.mp3,audio/voice/CLUE-CLE_SAPIN.slow.mp3,done
+CLUE-RUBAN,CLUES · notebook,ISI,Isidore Ménard,Le ruban rouge de Pépé : coupé. Avec des ciseaux.,Pépé's red ribbon: cut. With scissors.,,,audio/voice/CLUE-RUBAN.mp3,audio/voice/CLUE-RUBAN.slow.mp3,done
+CLUE-VIEUX_TEST,CLUES · notebook,ISI,Isidore Ménard,Le vieux testament : « Le mas à Clarisse. » Le nouveau testament n'est pas dans le coffre.,The old will: 'The mas to Clarisse.' The new will isn't in the strongbox.,,,audio/voice/CLUE-VIEUX_TEST.mp3,audio/voice/CLUE-VIEUX_TEST.slow.mp3,done
+CLUE-PAPIER_FEU,CLUES · notebook,ISI,Isidore Ménard,"Dans la cheminée, un papier brûlé : « … le mas à Mirei… »","In the fireplace, a burnt paper: '… the mas to Mirei…'",,,audio/voice/CLUE-PAPIER_FEU.mp3,audio/voice/CLUE-PAPIER_FEU.slow.mp3,done
+CLUE-DESSERTS_12,CLUES · notebook,ISI,Isidore Ménard,Hier soir : treize desserts. Cette nuit : douze. Il manque le nougat noir.,Last night: thirteen desserts. Tonight: twelve. The black nougat is missing.,,,audio/voice/CLUE-DESSERTS_12.mp3,audio/voice/CLUE-DESSERTS_12.slow.mp3,done
+CLUE-PROGRAMME,CLUES · notebook,ISI,Isidore Ménard,"Le programme : « À minuit, Toto va mettre le petit Jésus dans la crèche. »","The programme: 'At midnight, Toto is going to put the baby Jesus in the crib.'",,,audio/voice/CLUE-PROGRAMME.mp3,audio/voice/CLUE-PROGRAMME.slow.mp3,done
+CLUE-GOUTTES,CLUES · notebook,ISI,Isidore Ménard,La bouteille de Pépé : « Cinq gouttes. » Il manque dix gouttes.,Pépé's bottle: 'Five drops.' Ten drops are missing.,,,audio/voice/CLUE-GOUTTES.mp3,audio/voice/CLUE-GOUTTES.slow.mp3,done
+CLUE-DESSIN,CLUES · notebook,ISI,Isidore Ménard,"Le dessin de Toto : le sapin, douze boules.","Toto's drawing: the tree, twelve baubles.",,,audio/voice/CLUE-DESSIN.mp3,audio/voice/CLUE-DESSIN.slow.mp3,done
+CLUE-SANTON_DRAP,CLUES · notebook,ISI,Isidore Ménard,"Dans l'atelier, sous le drap : un santon avec un chapeau melon !","In the workshop, under the cloth: a santon with a bowler hat!",,,audio/voice/CLUE-SANTON_DRAP.mp3,audio/voice/CLUE-SANTON_DRAP.slow.mp3,done
+CLUE-PEPE_DORT,CLUES · notebook,ISI,Isidore Ménard,Pépé : « J'entends les cloches. Minuit. Et une main sur mon cou ! »,Pépé: 'I hear the bells. Midnight. And a hand on my neck!',,,audio/voice/CLUE-PEPE_DORT.mp3,audio/voice/CLUE-PEPE_DORT.slow.mp3,done
+CLUE-CLA_MINUIT,CLUES · notebook,ISI,Isidore Ménard,"Clarisse : « À minuit, je regarde la crèche. Toto met le petit Jésus. »",Clarisse: 'At midnight I'm looking at the crib. Toto puts the baby Jesus in.',,,audio/voice/CLUE-CLA_MINUIT.mp3,audio/voice/CLUE-CLA_MINUIT.slow.mp3,done
+CLUE-CLA_GASTON,CLUES · notebook,ISI,Isidore Ménard,Clarisse : « Gaston part à onze heures et quart. »,Clarisse: 'Gaston leaves at quarter past eleven.',,,audio/voice/CLUE-CLA_GASTON.mp3,audio/voice/CLUE-CLA_GASTON.slow.mp3,done
+CLUE-MIR_JESUS,CLUES · notebook,ISI,Isidore Ménard,Mireille : « Je mets le petit Jésus. Toto court après l'agneau. »,Mireille: 'I put the baby Jesus in. Toto runs after the lamb.',,,audio/voice/CLUE-MIR_JESUS.mp3,audio/voice/CLUE-MIR_JESUS.slow.mp3,done
+CLUE-TOT_AGNEAU,CLUES · notebook,ISI,Isidore Ménard,Toto : « Je cours après l'agneau. Je ne mets pas le petit Jésus. »,Toto: 'I run after the lamb. I don't put the baby Jesus in.',,,audio/voice/CLUE-TOT_AGNEAU.mp3,audio/voice/CLUE-TOT_AGNEAU.slow.mp3,done
+CLUE-TIT_GASTON,CLUES · notebook,ISI,Isidore Ménard,"Titin : « Gaston, à la porte, avec du nougat. Après minuit, toujours avec moi. »","Titin: 'Gaston, at the door, with nougat. After midnight, always with me.'",,,audio/voice/CLUE-TIT_GASTON.mp3,audio/voice/CLUE-TIT_GASTON.slow.mp3,done
+CLUE-GAS_NOUGAT,CLUES · notebook,ISI,Isidore Ménard,"Gaston : « À onze heures et demie, je mange le nougat. Pépé dort. La clé est sur Pépé. »",Gaston: 'At half past eleven I eat the nougat. Pépé's asleep. The key is on Pépé.',,,audio/voice/CLUE-GAS_NOUGAT.mp3,audio/voice/CLUE-GAS_NOUGAT.slow.mp3,done
+CLUE-TOT_JEU,CLUES · notebook,ISI,Isidore Ménard,Toto : « Une clé dans le sapin ? C'est le jeu de Tante Clarisse ! »,Toto: 'A key in the tree? That's Aunt Clarisse's game!',,,audio/voice/CLUE-TOT_JEU.mp3,audio/voice/CLUE-TOT_JEU.slow.mp3,done
+CLUE-MIR_SURPRISE,CLUES · notebook,ISI,Isidore Ménard,Mireille : « Le mas… à moi ? »,Mireille: 'The mas… to me?',,,audio/voice/CLUE-MIR_SURPRISE.mp3,audio/voice/CLUE-MIR_SURPRISE.slow.mp3,done
+CLUE-PEPE_GOUTTES,CLUES · notebook,ISI,Isidore Ménard,"Pépé : « Hier soir, je ne prends pas mes gouttes ! »",Pépé: 'Last night I don't take my drops!',,,audio/voice/CLUE-PEPE_GOUTTES.mp3,audio/voice/CLUE-PEPE_GOUTTES.slow.mp3,done
+CLUE-TOT_BOUTEILLE,CLUES · notebook,ISI,Isidore Ménard,Toto : « La petite bouteille est dans la cuisine. Avant la bûche. »,Toto: 'The little bottle is in the kitchen. Before the log.',,,audio/voice/CLUE-TOT_BOUTEILLE.mp3,audio/voice/CLUE-TOT_BOUTEILLE.slow.mp3,done
+DED-N1a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Le programme dit : à minuit, Toto va mettre le petit Jésus.",(solved sentence),,,audio/voice/DED-N1a.mp3,audio/voice/DED-N1a.slow.mp3,done
+DED-N1a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,va mettre,(tile),,,audio/voice/DED-N1a-O0.mp3,audio/voice/DED-N1a-O0.slow.mp3,done
+DED-N1a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,met,(tile),,,audio/voice/DED-N1a-O1.mp3,audio/voice/DED-N1a-O1.slow.mp3,done
+DED-N1a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,mange,(tile),,,audio/voice/DED-N1a-O2.mp3,audio/voice/DED-N1a-O2.slow.mp3,done
+DED-N1b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"« Toto va mettre », c'est plus tard.",(solved sentence),,,audio/voice/DED-N1b.mp3,audio/voice/DED-N1b.slow.mp3,done
+DED-N1b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,plus tard,(tile),,,audio/voice/DED-N1b-O0.mp3,audio/voice/DED-N1b-O0.slow.mp3,done
+DED-N1b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,maintenant,(tile),,,audio/voice/DED-N1b-O1.mp3,audio/voice/DED-N1b-O1.slow.mp3,done
+DED-N1b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,hier,(tile),,,audio/voice/DED-N1b-O2.mp3,audio/voice/DED-N1b-O2.slow.mp3,done
+DED-N1c,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Mais à minuit, Toto court après l'agneau.",(solved sentence),,,audio/voice/DED-N1c.mp3,audio/voice/DED-N1c.slow.mp3,done
+DED-N1c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,court,(tile),,,audio/voice/DED-N1c-O0.mp3,audio/voice/DED-N1c-O0.slow.mp3,done
+DED-N1c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,dort,(tile),,,audio/voice/DED-N1c-O1.mp3,audio/voice/DED-N1c-O1.slow.mp3,done
+DED-N1c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,mange,(tile),,,audio/voice/DED-N1c-O2.mp3,audio/voice/DED-N1c-O2.slow.mp3,done
+DED-N1d,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À minuit, Mireille met le petit Jésus.",(solved sentence),,,audio/voice/DED-N1d.mp3,audio/voice/DED-N1d.slow.mp3,done
+DED-N1d-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Mireille,(tile),,,audio/voice/DED-N1d-O0.mp3,audio/voice/DED-N1d-O0.slow.mp3,done
+DED-N1d-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Toto,(tile),,,audio/voice/DED-N1d-O1.mp3,audio/voice/DED-N1d-O1.slow.mp3,done
+DED-N1d-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Clarisse,(tile),,,audio/voice/DED-N1d-O2.mp3,audio/voice/DED-N1d-O2.slow.mp3,done
+DED-N2a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Hier soir, la clé est sur Pépé.",(solved sentence),,,audio/voice/DED-N2a.mp3,audio/voice/DED-N2a.slow.mp3,done
+DED-N2a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Pépé,(tile),,,audio/voice/DED-N2a-O0.mp3,audio/voice/DED-N2a-O0.slow.mp3,done
+DED-N2a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,le sapin,(tile),,,audio/voice/DED-N2a-O1.mp3,audio/voice/DED-N2a-O1.slow.mp3,done
+DED-N2a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,la table,(tile),,,audio/voice/DED-N2a-O2.mp3,audio/voice/DED-N2a-O2.slow.mp3,done
+DED-N2b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Cette nuit, le ruban est coupé.",(solved sentence),,,audio/voice/DED-N2b.mp3,audio/voice/DED-N2b.slow.mp3,done
+DED-N2b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,coupé,(tile),,,audio/voice/DED-N2b-O0.mp3,audio/voice/DED-N2b-O0.slow.mp3,done
+DED-N2b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,rouge,(tile),,,audio/voice/DED-N2b-O1.mp3,audio/voice/DED-N2b-O1.slow.mp3,done
+DED-N2b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,long,(tile),,,audio/voice/DED-N2b-O2.mp3,audio/voice/DED-N2b-O2.slow.mp3,done
+DED-N2c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Dans le sapin : douze boules et une clé.,(solved sentence),,,audio/voice/DED-N2c.mp3,audio/voice/DED-N2c.slow.mp3,done
+DED-N2c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,clé,(tile),,,audio/voice/DED-N2c-O0.mp3,audio/voice/DED-N2c-O0.slow.mp3,done
+DED-N2c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,étoile,(tile),,,audio/voice/DED-N2c-O1.mp3,audio/voice/DED-N2c-O1.slow.mp3,done
+DED-N2c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,bougie,(tile),,,audio/voice/DED-N2c-O2.mp3,audio/voice/DED-N2c-O2.slow.mp3,done
+DED-N2d,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Cacher dans le sapin, c'est le jeu de Tante Clarisse.",(solved sentence),,,audio/voice/DED-N2d.mp3,audio/voice/DED-N2d.slow.mp3,done
+DED-N2d-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Tante Clarisse,(tile),,,audio/voice/DED-N2d-O0.mp3,audio/voice/DED-N2d-O0.slow.mp3,done
+DED-N2d-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Gaston,(tile),,,audio/voice/DED-N2d-O1.mp3,audio/voice/DED-N2d-O1.slow.mp3,done
+DED-N2d-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Mireille,(tile),,,audio/voice/DED-N2d-O2.mp3,audio/voice/DED-N2d-O2.slow.mp3,done
+DED-N3a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Pépé entend les cloches. La main sur son cou, c'est à minuit.",(solved sentence),,,audio/voice/DED-N3a.mp3,audio/voice/DED-N3a.slow.mp3,done
+DED-N3a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,minuit,(tile),,,audio/voice/DED-N3a-O0.mp3,audio/voice/DED-N3a-O0.slow.mp3,done
+DED-N3a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,onze heures,(tile),,,audio/voice/DED-N3a-O1.mp3,audio/voice/DED-N3a-O1.slow.mp3,done
+DED-N3a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,une heure,(tile),,,audio/voice/DED-N3a-O2.mp3,audio/voice/DED-N3a-O2.slow.mp3,done
+DED-N3b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À onze heures et demie, Gaston mange le nougat. La clé est encore sur Pépé.",(solved sentence),,,audio/voice/DED-N3b.mp3,audio/voice/DED-N3b.slow.mp3,done
+DED-N3b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,nougat,(tile),,,audio/voice/DED-N3b-O0.mp3,audio/voice/DED-N3b-O0.slow.mp3,done
+DED-N3b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,pain,(tile),,,audio/voice/DED-N3b-O1.mp3,audio/voice/DED-N3b-O1.slow.mp3,done
+DED-N3b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,poisson,(tile),,,audio/voice/DED-N3b-O2.mp3,audio/voice/DED-N3b-O2.slow.mp3,done
+DED-N3c,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À minuit, Gaston est à la porte de l'église, avec l'agneau.",(solved sentence),,,audio/voice/DED-N3c.mp3,audio/voice/DED-N3c.slow.mp3,done
+DED-N3c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,agneau,(tile),,,audio/voice/DED-N3c-O0.mp3,audio/voice/DED-N3c-O0.slow.mp3,done
+DED-N3c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,âne,(tile),,,audio/voice/DED-N3c-O1.mp3,audio/voice/DED-N3c-O1.slow.mp3,done
+DED-N3c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,étoile,(tile),,,audio/voice/DED-N3c-O2.mp3,audio/voice/DED-N3c-O2.slow.mp3,done
+DED-N4a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À minuit, Mireille est à la crèche.",(solved sentence),,,audio/voice/DED-N4a.mp3,audio/voice/DED-N4a.slow.mp3,done
+DED-N4a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,crèche,(tile),,,audio/voice/DED-N4a-O0.mp3,audio/voice/DED-N4a-O0.slow.mp3,done
+DED-N4a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,porte,(tile),,,audio/voice/DED-N4a-O1.mp3,audio/voice/DED-N4a-O1.slow.mp3,done
+DED-N4a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,maison,(tile),,,audio/voice/DED-N4a-O2.mp3,audio/voice/DED-N4a-O2.slow.mp3,done
+DED-N4b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À vingt-trois heures cinquante, sur le banc, derrière, il y a le châle de Clarisse.",(solved sentence),,,audio/voice/DED-N4b.mp3,audio/voice/DED-N4b.slow.mp3,done
+DED-N4b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,châle,(tile),,,audio/voice/DED-N4b-O0.mp3,audio/voice/DED-N4b-O0.slow.mp3,done
+DED-N4b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,chapeau,(tile),,,audio/voice/DED-N4b-O1.mp3,audio/voice/DED-N4b-O1.slow.mp3,done
+DED-N4b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,dé,(tile),,,audio/voice/DED-N4b-O2.mp3,audio/voice/DED-N4b-O2.slow.mp3,done
+DED-N4c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Clarisse dit : « Toto met le petit Jésus. » C'est le programme.,(solved sentence),,,audio/voice/DED-N4c.mp3,audio/voice/DED-N4c.slow.mp3,done
+DED-N4c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,programme,(tile),,,audio/voice/DED-N4c-O0.mp3,audio/voice/DED-N4c-O0.slow.mp3,done
+DED-N4c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,souvenir,(tile),,,audio/voice/DED-N4c-O1.mp3,audio/voice/DED-N4c-O1.slow.mp3,done
+DED-N4c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,testament,(tile),,,audio/voice/DED-N4c-O2.mp3,audio/voice/DED-N4c-O2.slow.mp3,done
+DED-N4d,DEDUCTIONS · notebook,ISI,Isidore Ménard,"À minuit, Clarisse n'est pas à l'église.",(solved sentence),,,audio/voice/DED-N4d.mp3,audio/voice/DED-N4d.slow.mp3,done
+DED-N4d-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,église,(tile),,,audio/voice/DED-N4d-O0.mp3,audio/voice/DED-N4d-O0.slow.mp3,done
+DED-N4d-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,atelier,(tile),,,audio/voice/DED-N4d-O1.mp3,audio/voice/DED-N4d-O1.slow.mp3,done
+DED-N4d-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,école,(tile),,,audio/voice/DED-N4d-O2.mp3,audio/voice/DED-N4d-O2.slow.mp3,done
+DED-N5a,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le vieux testament : le mas à Clarisse.,(solved sentence),,,audio/voice/DED-N5a.mp3,audio/voice/DED-N5a.slow.mp3,done
+DED-N5a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Clarisse,(tile),,,audio/voice/DED-N5a-O0.mp3,audio/voice/DED-N5a-O0.slow.mp3,done
+DED-N5a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Gaston,(tile),,,audio/voice/DED-N5a-O1.mp3,audio/voice/DED-N5a-O1.slow.mp3,done
+DED-N5a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Mireille,(tile),,,audio/voice/DED-N5a-O2.mp3,audio/voice/DED-N5a-O2.slow.mp3,done
+DED-N5b,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le nouveau testament : le mas à Mireille.,(solved sentence),,,audio/voice/DED-N5b.mp3,audio/voice/DED-N5b.slow.mp3,done
+DED-N5b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Mireille,(tile),,,audio/voice/DED-N5b-O0.mp3,audio/voice/DED-N5b-O0.slow.mp3,done
+DED-N5b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Clarisse,(tile),,,audio/voice/DED-N5b-O1.mp3,audio/voice/DED-N5b-O1.slow.mp3,done
+DED-N5b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Toto,(tile),,,audio/voice/DED-N5b-O2.mp3,audio/voice/DED-N5b-O2.slow.mp3,done
+DED-N5c,DEDUCTIONS · notebook,ISI,Isidore Ménard,Le nouveau testament est dans le feu.,(solved sentence),,,audio/voice/DED-N5c.mp3,audio/voice/DED-N5c.slow.mp3,done
+DED-N5c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,feu,(tile),,,audio/voice/DED-N5c-O0.mp3,audio/voice/DED-N5c-O0.slow.mp3,done
+DED-N5c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,coffre,(tile),,,audio/voice/DED-N5c-O1.mp3,audio/voice/DED-N5c-O1.slow.mp3,done
+DED-N5c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,sapin,(tile),,,audio/voice/DED-N5c-O2.mp3,audio/voice/DED-N5c-O2.slow.mp3,done
+DED-N6a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Pépé prend cinq gouttes, le soir.",(solved sentence),,,audio/voice/DED-N6a.mp3,audio/voice/DED-N6a.slow.mp3,done
+DED-N6a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,cinq,(tile),,,audio/voice/DED-N6a-O0.mp3,audio/voice/DED-N6a-O0.slow.mp3,done
+DED-N6a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,dix,(tile),,,audio/voice/DED-N6a-O1.mp3,audio/voice/DED-N6a-O1.slow.mp3,done
+DED-N6a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,treize,(tile),,,audio/voice/DED-N6a-O2.mp3,audio/voice/DED-N6a-O2.slow.mp3,done
+DED-N6b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Cette nuit, il manque dix gouttes.",(solved sentence),,,audio/voice/DED-N6b.mp3,audio/voice/DED-N6b.slow.mp3,done
+DED-N6b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,dix,(tile),,,audio/voice/DED-N6b-O0.mp3,audio/voice/DED-N6b-O0.slow.mp3,done
+DED-N6b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,cinq,(tile),,,audio/voice/DED-N6b-O1.mp3,audio/voice/DED-N6b-O1.slow.mp3,done
+DED-N6b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,treize,(tile),,,audio/voice/DED-N6b-O2.mp3,audio/voice/DED-N6b-O2.slow.mp3,done
+DED-N6c,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Les gouttes de Pépé, tous les soirs, c'est Clarisse.",(solved sentence),,,audio/voice/DED-N6c.mp3,audio/voice/DED-N6c.slow.mp3,done
+DED-N6c-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,Clarisse,(tile),,,audio/voice/DED-N6c-O0.mp3,audio/voice/DED-N6c-O0.slow.mp3,done
+DED-N6c-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Gaston,(tile),,,audio/voice/DED-N6c-O1.mp3,audio/voice/DED-N6c-O1.slow.mp3,done
+DED-N6c-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Toto,(tile),,,audio/voice/DED-N6c-O2.mp3,audio/voice/DED-N6c-O2.slow.mp3,done
+DED-N7a,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Sous le drap, il y a un santon avec un chapeau melon.",(solved sentence),,,audio/voice/DED-N7a.mp3,audio/voice/DED-N7a.slow.mp3,done
+DED-N7a-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,chapeau melon,(tile),,,audio/voice/DED-N7a-O0.mp3,audio/voice/DED-N7a-O0.slow.mp3,done
+DED-N7a-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,agneau,(tile),,,audio/voice/DED-N7a-O1.mp3,audio/voice/DED-N7a-O1.slow.mp3,done
+DED-N7a-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,sapin,(tile),,,audio/voice/DED-N7a-O2.mp3,audio/voice/DED-N7a-O2.slow.mp3,done
+DED-N7b,DEDUCTIONS · notebook,ISI,Isidore Ménard,"Ce santon, c'est l'inspecteur.",(solved sentence),,,audio/voice/DED-N7b.mp3,audio/voice/DED-N7b.slow.mp3,done
+DED-N7b-O0,DEDUCTIONS · notebook,ISI,Isidore Ménard,l'inspecteur,(tile),,,audio/voice/DED-N7b-O0.mp3,audio/voice/DED-N7b-O0.slow.mp3,done
+DED-N7b-O1,DEDUCTIONS · notebook,ISI,Isidore Ménard,Toto,(tile),,,audio/voice/DED-N7b-O1.mp3,audio/voice/DED-N7b-O1.slow.mp3,done
+DED-N7b-O2,DEDUCTIONS · notebook,ISI,Isidore Ménard,Pépé,(tile),,,audio/voice/DED-N7b-O2.mp3,audio/voice/DED-N7b-O2.slow.mp3,done
+E-il-est-ne-le-divin-enfant,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il est né le divin enfant,"He is born, the divine child (a carol)",,,audio/voice/E-il-est-ne-le-divin-enfant.mp3,audio/voice/E-il-est-ne-le-divin-enfant.slow.mp3,done
+E-j-ai-mal-a-la-tete,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai mal à la tête,I have a headache,,,audio/voice/E-j-ai-mal-a-la-tete.mp3,audio/voice/E-j-ai-mal-a-la-tete.slow.mp3,done
+E-tout-le-monde-reste-ici,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tout le monde reste ici,everyone stays here,,,audio/voice/E-tout-le-monde-reste-ici.mp3,audio/voice/E-tout-le-monde-reste-ici.slow.mp3,done
+E-il-n-y-a-pas-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il n'y a pas de,there is no,,,audio/voice/E-il-n-y-a-pas-de.mp3,audio/voice/E-il-n-y-a-pas-de.slow.mp3,done
+E-il-y-a-du-vent,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il y a du vent,it's windy,,,audio/voice/E-il-y-a-du-vent.mp3,audio/voice/E-il-y-a-du-vent.slow.mp3,done
+E-qu-est-ce-qu-il-y-a,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce qu'il y a,what's the matter?,,,audio/voice/E-qu-est-ce-qu-il-y-a.mp3,audio/voice/E-qu-est-ce-qu-il-y-a.slow.mp3,done
+E-je-ne-sais-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne sais pas,I don't know,,,audio/voice/E-je-ne-sais-pas.mp3,audio/voice/E-je-ne-sais-pas.slow.mp3,done
+E-je-ne-vois-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne vois pas,I can't see,,,audio/voice/E-je-ne-vois-pas.mp3,audio/voice/E-je-ne-vois-pas.slow.mp3,done
+E-dix-heures-moins-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures moins dix,ten to ten (9:50),,,audio/voice/E-dix-heures-moins-dix.mp3,audio/voice/E-dix-heures-moins-dix.slow.mp3,done
+E-dix-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures et demie,half past ten,,,audio/voice/E-dix-heures-et-demie.mp3,audio/voice/E-dix-heures-et-demie.slow.mp3,done
+E-onze-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures et demie,half past eleven,,,audio/voice/E-onze-heures-et-demie.mp3,audio/voice/E-onze-heures-et-demie.slow.mp3,done
+E-il-fait-trop-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il fait trop chaud,it's too hot,,,audio/voice/E-il-fait-trop-chaud.mp3,audio/voice/E-il-fait-trop-chaud.slow.mp3,done
+E-comme-tous-les-soirs,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,comme tous les soirs,like every evening,,,audio/voice/E-comme-tous-les-soirs.mp3,audio/voice/E-comme-tous-les-soirs.slow.mp3,done
+E-ca-ne-va-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ça ne va pas,I'm not OK,,,audio/voice/E-ca-ne-va-pas.mp3,audio/voice/E-ca-ne-va-pas.slow.mp3,done
+E-je-ne-regarde-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne regarde pas,I don't look at,,,audio/voice/E-je-ne-regarde-pas.mp3,audio/voice/E-je-ne-regarde-pas.slow.mp3,done
+E-qu-est-ce-que-vous-faites,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que vous faites,what are you doing?,,,audio/voice/E-qu-est-ce-que-vous-faites.mp3,audio/voice/E-qu-est-ce-que-vous-faites.slow.mp3,done
+E-je-fais-les-crepes,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je fais les crêpes,I'm making crêpes,,,audio/voice/E-je-fais-les-crepes.mp3,audio/voice/E-je-fais-les-crepes.slow.mp3,done
+E-neuf-heures-et-demie,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,neuf heures et demie,half past nine,,,audio/voice/E-neuf-heures-et-demie.mp3,audio/voice/E-neuf-heures-et-demie.slow.mp3,done
+E-a-la-bonne-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à la bonne heure,at the right time (also: well done!),,,audio/voice/E-a-la-bonne-heure.mp3,audio/voice/E-a-la-bonne-heure.slow.mp3,done
+E-deux-fois-par-jour,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,deux fois par jour,twice a day,,,audio/voice/E-deux-fois-par-jour.mp3,audio/voice/E-deux-fois-par-jour.slow.mp3,done
+E-qu-est-ce-que-tu-dis,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que tu dis,what are you saying?,,,audio/voice/E-qu-est-ce-que-tu-dis.mp3,audio/voice/E-qu-est-ce-que-tu-dis.slow.mp3,done
+E-il-ne-pleut-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il ne pleut pas,it isn't raining,,,audio/voice/E-il-ne-pleut-pas.mp3,audio/voice/E-il-ne-pleut-pas.slow.mp3,done
+E-une-heure-du-matin,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,une heure du matin,one in the morning,,,audio/voice/E-une-heure-du-matin.mp3,audio/voice/E-une-heure-du-matin.slow.mp3,done
+E-trois-heures-du-matin,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,trois heures du matin,three in the morning,,,audio/voice/E-trois-heures-du-matin.mp3,audio/voice/E-trois-heures-du-matin.slow.mp3,done
+E-onze-heures-et-quart,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures et quart,quarter past eleven,,,audio/voice/E-onze-heures-et-quart.mp3,audio/voice/E-onze-heures-et-quart.slow.mp3,done
+E-je-ne-veux-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je ne veux pas,I don't want,,,audio/voice/E-je-ne-veux-pas.mp3,audio/voice/E-je-ne-veux-pas.slow.mp3,done
+E-une-affaire-de-famille,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,une affaire de famille,a family matter,,,audio/voice/E-une-affaire-de-famille.mp3,audio/voice/E-une-affaire-de-famille.slow.mp3,done
+E-oh-la-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,oh là là,oh dear!,,,audio/voice/E-oh-la-la.mp3,audio/voice/E-oh-la-la.slow.mp3,done
+E-s-il-vous-plait,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,s'il vous plaît,please,,,audio/voice/E-s-il-vous-plait.mp3,audio/voice/E-s-il-vous-plait.slow.mp3,done
+E-tout-le-monde,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tout le monde,everyone,,,audio/voice/E-tout-le-monde.mp3,audio/voice/E-tout-le-monde.slow.mp3,done
+E-ce-n-est-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ce n'est pas,it isn't / this isn't,,,audio/voice/E-ce-n-est-pas.mp3,audio/voice/E-ce-n-est-pas.slow.mp3,done
+E-ne-mentent-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne mentent pas,don't lie,,,audio/voice/E-ne-mentent-pas.mp3,audio/voice/E-ne-mentent-pas.slow.mp3,done
+E-a-sept-ans,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,a sept ans,is seven years old,,,audio/voice/E-a-sept-ans.mp3,audio/voice/E-a-sept-ans.slow.mp3,done
+E-il-est-ou,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il est où,where is it?,,,audio/voice/E-il-est-ou.mp3,audio/voice/E-il-est-ou.slow.mp3,done
+E-dix-heures-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures quarante-cinq,ten forty-five,,,audio/voice/E-dix-heures-quarante-cinq.mp3,audio/voice/E-dix-heures-quarante-cinq.slow.mp3,done
+E-dix-heures-cinquante,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures cinquante,ten fifty,,,audio/voice/E-dix-heures-cinquante.mp3,audio/voice/E-dix-heures-cinquante.slow.mp3,done
+E-onze-heures-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures quarante-cinq,eleven forty-five,,,audio/voice/E-onze-heures-quarante-cinq.mp3,audio/voice/E-onze-heures-quarante-cinq.slow.mp3,done
+E-onze-heures-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures dix,ten past eleven,,,audio/voice/E-onze-heures-dix.mp3,audio/voice/E-onze-heures-dix.slow.mp3,done
+E-onze-heures-vingt,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures vingt,eleven twenty,,,audio/voice/E-onze-heures-vingt.mp3,audio/voice/E-onze-heures-vingt.slow.mp3,done
+E-midi-moins-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,midi moins dix,ten to twelve (11:50),,,audio/voice/E-midi-moins-dix.mp3,audio/voice/E-midi-moins-dix.slow.mp3,done
+E-la-la-laaa,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la la laaa,(singing),,,audio/voice/E-la-la-laaa.mp3,audio/voice/E-la-la-laaa.slow.mp3,done
+E-la-la-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la la la,(singing),,,audio/voice/E-la-la-la.mp3,audio/voice/E-la-la-la.slow.mp3,done
+E-il-fait-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il fait chaud,it's hot,,,audio/voice/E-il-fait-chaud.mp3,audio/voice/E-il-fait-chaud.slow.mp3,done
+E-il-fait-froid,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il fait froid,it's cold,,,audio/voice/E-il-fait-froid.mp3,audio/voice/E-il-fait-froid.slow.mp3,done
+E-chateau-de-sable,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,château de sable,sandcastle,,,audio/voice/E-chateau-de-sable.mp3,audio/voice/E-chateau-de-sable.slow.mp3,done
+E-la-mer-monte,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la mer monte,the tide is coming in,,,audio/voice/E-la-mer-monte.mp3,audio/voice/E-la-mer-monte.slow.mp3,done
+E-la-mer-descend,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la mer descend,the tide is going out,,,audio/voice/E-la-mer-descend.mp3,audio/voice/E-la-mer-descend.slow.mp3,done
+E-a-quelle-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à quelle heure,at what time,,,audio/voice/E-a-quelle-heure.mp3,audio/voice/E-a-quelle-heure.slow.mp3,done
+E-pas-de-probleme,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas de problème,no problem,,,audio/voice/E-pas-de-probleme.mp3,audio/voice/E-pas-de-probleme.slow.mp3,done
+E-j-ai-le-temps,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai le temps,I have time,,,audio/voice/E-j-ai-le-temps.mp3,audio/voice/E-j-ai-le-temps.slow.mp3,done
+E-tous-les-soirs,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tous les soirs,every evening,,,audio/voice/E-tous-les-soirs.mp3,audio/voice/E-tous-les-soirs.slow.mp3,done
+E-ne-va-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne va pas,is not OK,,,audio/voice/E-ne-va-pas.mp3,audio/voice/E-ne-va-pas.slow.mp3,done
+E-c-est-ma-phrase,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est ma phrase,that's my line!,,,audio/voice/E-c-est-ma-phrase.mp3,audio/voice/E-c-est-ma-phrase.slow.mp3,done
+E-ne-ment-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne ment pas,doesn't lie,,,audio/voice/E-ne-ment-pas.mp3,audio/voice/E-ne-ment-pas.slow.mp3,done
+E-ne-dit-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne dit pas,doesn't say,,,audio/voice/E-ne-dit-pas.mp3,audio/voice/E-ne-dit-pas.slow.mp3,done
+E-n-est-pas-la,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'est pas là,isn't there,,,audio/voice/E-n-est-pas-la.mp3,audio/voice/E-n-est-pas-la.slow.mp3,done
+E-pas-un-accident,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas un accident,not an accident,,,audio/voice/E-pas-un-accident.mp3,audio/voice/E-pas-un-accident.slow.mp3,done
+E-une-nouvelle-phrase,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,une nouvelle phrase,a new sentence,,,audio/voice/E-une-nouvelle-phrase.mp3,audio/voice/E-une-nouvelle-phrase.slow.mp3,done
+E-crepe-au-chocolat,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,crêpe au chocolat,chocolate crêpe,,,audio/voice/E-crepe-au-chocolat.mp3,audio/voice/E-crepe-au-chocolat.slow.mp3,done
+E-vous-voyez-qui,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vous voyez qui,who do you see?,,,audio/voice/E-vous-voyez-qui.mp3,audio/voice/E-vous-voyez-qui.slow.mp3,done
+E-vous-etes-ou,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vous êtes où,where are you?,,,audio/voice/E-vous-etes-ou.mp3,audio/voice/E-vous-etes-ou.slow.mp3,done
+E-fait-les-crepes,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,fait les crêpes,makes / is making crêpes,,,audio/voice/E-fait-les-crepes.mp3,audio/voice/E-fait-les-crepes.slow.mp3,done
+E-il-y-a,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il y a,there is / there are,,,audio/voice/E-il-y-a.mp3,audio/voice/E-il-y-a.slow.mp3,done
+E-dix-sept-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-sept heures trente,5:30 p.m.,,,audio/voice/E-dix-sept-heures-trente.mp3,audio/voice/E-dix-sept-heures-trente.slow.mp3,done
+E-dix-neuf-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-neuf heures trente,7:30 p.m.,,,audio/voice/E-dix-neuf-heures-trente.mp3,audio/voice/E-dix-neuf-heures-trente.slow.mp3,done
+E-vingt-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt heures trente,8:30 p.m.,,,audio/voice/E-vingt-heures-trente.mp3,audio/voice/E-vingt-heures-trente.slow.mp3,done
+E-vingt-deux-heures-trente,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-deux heures trente,10:30 p.m.,,,audio/voice/E-vingt-deux-heures-trente.mp3,audio/voice/E-vingt-deux-heures-trente.slow.mp3,done
+E-a-dix-sept-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à dix-sept heures,at 5 p.m.,,,audio/voice/E-a-dix-sept-heures.mp3,audio/voice/E-a-dix-sept-heures.slow.mp3,done
+E-a-dix-neuf-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à dix-neuf heures,at 7 p.m.,,,audio/voice/E-a-dix-neuf-heures.mp3,audio/voice/E-a-dix-neuf-heures.slow.mp3,done
+E-la-bonne-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,la bonne heure,the right time,,,audio/voice/E-la-bonne-heure.mp3,audio/voice/E-la-bonne-heure.slow.mp3,done
+E-boite-de-peinture,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,boîte de peinture,paint box,,,audio/voice/E-boite-de-peinture.mp3,audio/voice/E-boite-de-peinture.slow.mp3,done
+E-pas-du-tout,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas du tout,not at all,,,audio/voice/E-pas-du-tout.mp3,audio/voice/E-pas-du-tout.slow.mp3,done
+E-tableau-des-marees,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tableau des marées,tide board,,,audio/voice/E-tableau-des-marees.mp3,audio/voice/E-tableau-des-marees.slow.mp3,done
+E-le-petit-phare,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,le petit phare,the little lighthouse,,,audio/voice/E-le-petit-phare.mp3,audio/voice/E-le-petit-phare.slow.mp3,done
+E-messe-de-minuit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,messe de minuit,midnight mass,,,audio/voice/E-messe-de-minuit.mp3,audio/voice/E-messe-de-minuit.slow.mp3,done
+E-par-la-route,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,par la route,by the road,,,audio/voice/E-par-la-route.mp3,audio/voice/E-par-la-route.slow.mp3,done
+E-minuit-et-demi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,minuit et demi,half past midnight,,,audio/voice/E-minuit-et-demi.mp3,audio/voice/E-minuit-et-demi.slow.mp3,done
+E-vingt-trois-heures-dix,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-trois heures dix,eleven ten p.m.,,,audio/voice/E-vingt-trois-heures-dix.mp3,audio/voice/E-vingt-trois-heures-dix.slow.mp3,done
+E-vingt-trois-heures-quinze,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-trois heures quinze,eleven fifteen p.m.,,,audio/voice/E-vingt-trois-heures-quinze.mp3,audio/voice/E-vingt-trois-heures-quinze.slow.mp3,done
+E-vingt-trois-heures-cinquante,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-trois heures cinquante,eleven fifty p.m.,,,audio/voice/E-vingt-trois-heures-cinquante.mp3,audio/voice/E-vingt-trois-heures-cinquante.slow.mp3,done
+E-a-vingt-trois-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à vingt-trois heures,at eleven p.m.,,,audio/voice/E-a-vingt-trois-heures.mp3,audio/voice/E-a-vingt-trois-heures.slow.mp3,done
+E-dix-mille-francs,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix mille francs,ten thousand francs,,,audio/voice/E-dix-mille-francs.mp3,audio/voice/E-dix-mille-francs.slow.mp3,done
+E-ferme-les-yeux,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ferme les yeux,close your eyes,,,audio/voice/E-ferme-les-yeux.mp3,audio/voice/E-ferme-les-yeux.slow.mp3,done
+E-tu-dors-avec,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,tu dors avec,do you sleep with it,,,audio/voice/E-tu-dors-avec.mp3,audio/voice/E-tu-dors-avec.slow.mp3,done
+E-je-dors-avec,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,je dors avec,I sleep with it,,,audio/voice/E-je-dors-avec.mp3,audio/voice/E-je-dors-avec.slow.mp3,done
+E-un-par-un,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,un par un,one at a time,,,audio/voice/E-un-par-un.mp3,audio/voice/E-un-par-un.slow.mp3,done
+E-personne-ne-parle,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,personne ne parle,nobody talks,,,audio/voice/E-personne-ne-parle.mp3,audio/voice/E-personne-ne-parle.slow.mp3,done
+E-de-la-veillee,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,de la veillée,for Christmas Eve,,,audio/voice/E-de-la-veillee.mp3,audio/voice/E-de-la-veillee.slow.mp3,done
+E-ne-dis-jamais,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ne dis jamais,never say,,,audio/voice/E-ne-dis-jamais.mp3,audio/voice/E-ne-dis-jamais.slow.mp3,done
+E-dans-les-bras,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dans les bras,in his/my arms,,,audio/voice/E-dans-les-bras.mp3,audio/voice/E-dans-les-bras.slow.mp3,done
+E-qu-est-ce-que,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,qu'est-ce que,what,,,audio/voice/E-qu-est-ce-que.mp3,audio/voice/E-qu-est-ce-que.slow.mp3,done
+E-j-ai-faim,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai faim,I'm hungry,,,audio/voice/E-j-ai-faim.mp3,audio/voice/E-j-ai-faim.slow.mp3,done
+E-j-ai-mal,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai mal,it hurts,,,audio/voice/E-j-ai-mal.mp3,audio/voice/E-j-ai-mal.slow.mp3,done
+E-en-voiture,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en voiture,all aboard!,,,audio/voice/E-en-voiture.mp3,audio/voice/E-en-voiture.slow.mp3,done
+E-bon-voyage,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bon voyage,have a good trip,,,audio/voice/E-bon-voyage.mp3,audio/voice/E-bon-voyage.slow.mp3,done
+E-mon-petit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,mon petit,my boy (little one),,,audio/voice/E-mon-petit.mp3,audio/voice/E-mon-petit.slow.mp3,done
+E-tres-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,très bien,very good,,,audio/voice/E-tres-bien.mp3,audio/voice/E-tres-bien.slow.mp3,done
+E-regardez-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,regardez bien,look carefully,,,audio/voice/E-regardez-bien.mp3,audio/voice/E-regardez-bien.slow.mp3,done
+E-et-alors,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,et alors,so what?,,,audio/voice/E-et-alors.mp3,audio/voice/E-et-alors.slow.mp3,done
+E-c-est-tout,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est tout,that's all,,,audio/voice/E-c-est-tout.mp3,audio/voice/E-c-est-tout.slow.mp3,done
+E-c-est-elle,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est elle,it's her,,,audio/voice/E-c-est-elle.mp3,audio/voice/E-c-est-elle.slow.mp3,done
+E-n-est-pas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'est pas,is not,,,audio/voice/E-n-est-pas.mp3,audio/voice/E-n-est-pas.slow.mp3,done
+E-pas-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas de,no (not any),,,audio/voice/E-pas-de.mp3,audio/voice/E-pas-de.slow.mp3,done
+E-par-terre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,par terre,on the floor,,,audio/voice/E-par-terre.mp3,audio/voice/E-par-terre.slow.mp3,done
+E-a-vous,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à vous,your turn!,,,audio/voice/E-a-vous.mp3,audio/voice/E-a-vous.slow.mp3,done
+E-a-moi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,à moi,mine (to me),,,audio/voice/E-a-moi.mp3,audio/voice/E-a-moi.slow.mp3,done
+E-moi-aussi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,moi aussi,me too,,,audio/voice/E-moi-aussi.mp3,audio/voice/E-moi-aussi.slow.mp3,done
+E-et-vous,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,et vous,and you?,,,audio/voice/E-et-vous.mp3,audio/voice/E-et-vous.slow.mp3,done
+E-un-moment,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,un moment,one moment,,,audio/voice/E-un-moment.mp3,audio/voice/E-un-moment.slow.mp3,done
+E-chocolat-chaud,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,chocolat chaud,hot chocolate,,,audio/voice/E-chocolat-chaud.mp3,audio/voice/E-chocolat-chaud.slow.mp3,done
+E-du-sucre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,du sucre,(some) sugar,,,audio/voice/E-du-sucre.mp3,audio/voice/E-du-sucre.slow.mp3,done
+E-du-chocolat,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,du chocolat,(some) chocolate,,,audio/voice/E-du-chocolat.mp3,audio/voice/E-du-chocolat.slow.mp3,done
+E-de-l-aspirine,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,de l'aspirine,(some) aspirin,,,audio/voice/E-de-l-aspirine.mp3,audio/voice/E-de-l-aspirine.slow.mp3,done
+E-combien-de,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,combien de,how many,,,audio/voice/E-combien-de.mp3,audio/voice/E-combien-de.slow.mp3,done
+E-on-rentre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,on rentre,let's go back,,,audio/voice/E-on-rentre.mp3,audio/voice/E-on-rentre.slow.mp3,done
+E-ou-est,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,où est,where is,,,audio/voice/E-ou-est.mp3,audio/voice/E-ou-est.slow.mp3,done
+E-monsieur-l-inspecteur,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,monsieur l'inspecteur,Inspector (polite),,,audio/voice/E-monsieur-l-inspecteur.mp3,audio/voice/E-monsieur-l-inspecteur.slow.mp3,done
+E-dix-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix heures,ten o'clock,,,audio/voice/E-dix-heures.mp3,audio/voice/E-dix-heures.slow.mp3,done
+E-onze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,onze heures,eleven o'clock,,,audio/voice/E-onze-heures.mp3,audio/voice/E-onze-heures.slow.mp3,done
+E-bien-sur,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bien sûr,of course,,,audio/voice/E-bien-sur.mp3,audio/voice/E-bien-sur.slow.mp3,done
+E-en-vacances,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en vacances,on holiday,,,audio/voice/E-en-vacances.mp3,audio/voice/E-en-vacances.slow.mp3,done
+E-maree-haute,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,marée haute,high tide,,,audio/voice/E-maree-haute.mp3,audio/voice/E-maree-haute.slow.mp3,done
+E-maree-basse,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,marée basse,low tide,,,audio/voice/E-maree-basse.mp3,audio/voice/E-maree-basse.slow.mp3,done
+E-haute-mer,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,haute mer,high water,,,audio/voice/E-haute-mer.mp3,audio/voice/E-haute-mer.slow.mp3,done
+E-basse-mer,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,basse mer,low water,,,audio/voice/E-basse-mer.mp3,audio/voice/E-basse-mer.slow.mp3,done
+E-quelle-heure,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quelle heure,what time,,,audio/voice/E-quelle-heure.mp3,audio/voice/E-quelle-heure.slow.mp3,done
+E-ce-soir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ce soir,this evening,,,audio/voice/E-ce-soir.mp3,audio/voice/E-ce-soir.slow.mp3,done
+E-hier-soir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,hier soir,last night,,,audio/voice/E-hier-soir.mp3,audio/voice/E-hier-soir.slow.mp3,done
+E-hier-matin,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,hier matin,yesterday morning,,,audio/voice/E-hier-matin.mp3,audio/voice/E-hier-matin.slow.mp3,done
+E-le-lendemain,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,le lendemain,the next day,,,audio/voice/E-le-lendemain.mp3,audio/voice/E-le-lendemain.slow.mp3,done
+E-un-jour,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,un jour,one day,,,audio/voice/E-un-jour.mp3,audio/voice/E-un-jour.slow.mp3,done
+E-zut-alors,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,zut alors,"oh, darn it!",,,audio/voice/E-zut-alors.mp3,audio/voice/E-zut-alors.slow.mp3,done
+E-ca-va,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,ça va,are you OK? / it's OK,,,audio/voice/E-ca-va.mp3,audio/voice/E-ca-va.slow.mp3,done
+E-j-ai-froid,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,j'ai froid,I'm cold,,,audio/voice/E-j-ai-froid.mp3,audio/voice/E-j-ai-froid.slow.mp3,done
+E-c-est-ca,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est ça,that's it / that's right,,,audio/voice/E-c-est-ca.mp3,audio/voice/E-c-est-ca.slow.mp3,done
+E-c-est-vrai,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est vrai,it's true,,,audio/voice/E-c-est-vrai.mp3,audio/voice/E-c-est-vrai.slow.mp3,done
+E-c-est-ecrit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est écrit,it's written (there),,,audio/voice/E-c-est-ecrit.mp3,audio/voice/E-c-est-ecrit.slow.mp3,done
+E-c-est-moi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est moi,it's me,,,audio/voice/E-c-est-moi.mp3,audio/voice/E-c-est-moi.slow.mp3,done
+E-c-est-toi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,c'est toi,it's you,,,audio/voice/E-c-est-toi.mp3,audio/voice/E-c-est-toi.slow.mp3,done
+E-sous-l-eau,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,sous l'eau,under water,,,audio/voice/E-sous-l-eau.mp3,audio/voice/E-sous-l-eau.slow.mp3,done
+E-les-gens,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,les gens,people,,,audio/voice/E-les-gens.mp3,audio/voice/E-les-gens.slow.mp3,done
+E-n-importe-quoi,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,n'importe quoi,any old thing / nonsense,,,audio/voice/E-n-importe-quoi.mp3,audio/voice/E-n-importe-quoi.slow.mp3,done
+E-pas-parfait,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,pas parfait,not perfect,,,audio/voice/E-pas-parfait.mp3,audio/voice/E-pas-parfait.slow.mp3,done
+E-au-revoir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,au revoir,goodbye,,,audio/voice/E-au-revoir.mp3,audio/voice/E-au-revoir.slow.mp3,done
+E-ecoute-bien,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,écoute bien,listen carefully,,,audio/voice/E-ecoute-bien.mp3,audio/voice/E-ecoute-bien.slow.mp3,done
+E-quinze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quinze heures,3 p.m. (fifteen o'clock),,,audio/voice/E-quinze-heures.mp3,audio/voice/E-quinze-heures.slow.mp3,done
+E-quatorze-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quatorze heures,2 p.m.,,,audio/voice/E-quatorze-heures.mp3,audio/voice/E-quatorze-heures.slow.mp3,done
+E-seize-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,seize heures,4 p.m.,,,audio/voice/E-seize-heures.mp3,audio/voice/E-seize-heures.slow.mp3,done
+E-dix-sept-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-sept heures,5 p.m.,,,audio/voice/E-dix-sept-heures.mp3,audio/voice/E-dix-sept-heures.slow.mp3,done
+E-dix-huit-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-huit heures,6 p.m.,,,audio/voice/E-dix-huit-heures.mp3,audio/voice/E-dix-huit-heures.slow.mp3,done
+E-dix-neuf-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix-neuf heures,7 p.m.,,,audio/voice/E-dix-neuf-heures.mp3,audio/voice/E-dix-neuf-heures.slow.mp3,done
+E-vingt-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt heures,8 p.m.,,,audio/voice/E-vingt-heures.mp3,audio/voice/E-vingt-heures.slow.mp3,done
+E-neuf-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,neuf heures,nine o'clock,,,audio/voice/E-neuf-heures.mp3,audio/voice/E-neuf-heures.slow.mp3,done
+E-deux-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,deux heures,two hours,,,audio/voice/E-deux-heures.mp3,audio/voice/E-deux-heures.slow.mp3,done
+E-trente-ans,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,trente ans,thirty years,,,audio/voice/E-trente-ans.mp3,audio/voice/E-trente-ans.slow.mp3,done
+E-petit-dejeuner,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,petit déjeuner,breakfast,,,audio/voice/E-petit-dejeuner.mp3,audio/voice/E-petit-dejeuner.slow.mp3,done
+E-dix-mille,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix mille,ten thousand,,,audio/voice/E-dix-mille.mp3,audio/voice/E-dix-mille.slow.mp3,done
+E-au-lit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,au lit,to bed,,,audio/voice/E-au-lit.mp3,audio/voice/E-au-lit.slow.mp3,done
+E-bonne-nuit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,bonne nuit,good night,,,audio/voice/E-bonne-nuit.mp3,audio/voice/E-bonne-nuit.slow.mp3,done
+E-personne-n-achete,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,personne n'achète,nobody buys,,,audio/voice/E-personne-n-achete.mp3,audio/voice/E-personne-n-achete.slow.mp3,done
+E-avec-plaisir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,avec plaisir,with pleasure,,,audio/voice/E-avec-plaisir.mp3,audio/voice/E-avec-plaisir.slow.mp3,done
+E-petit-jesus,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,petit Jésus,baby Jesus,,,audio/voice/E-petit-jesus.mp3,audio/voice/E-petit-jesus.slow.mp3,done
+E-gros-souper,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,gros souper,big Christmas Eve supper (meatless),,,audio/voice/E-gros-souper.mp3,audio/voice/E-gros-souper.slow.mp3,done
+E-vin-cuit,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vin cuit,cooked wine (sweet Christmas wine),,,audio/voice/E-vin-cuit.mp3,audio/voice/E-vin-cuit.slow.mp3,done
+E-chapeau-melon,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,chapeau melon,bowler hat,,,audio/voice/E-chapeau-melon.mp3,audio/voice/E-chapeau-melon.slow.mp3,done
+E-il-manque,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,il manque,is missing,,,audio/voice/E-il-manque.mp3,audio/voice/E-il-manque.slow.mp3,done
+E-en-route,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en route,off we go / let's go,,,audio/voice/E-en-route.mp3,audio/voice/E-en-route.slow.mp3,done
+E-plus-court,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,plus court,shorter,,,audio/voice/E-plus-court.mp3,audio/voice/E-plus-court.slow.mp3,done
+E-plus-tard,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,plus tard,later,,,audio/voice/E-plus-tard.mp3,audio/voice/E-plus-tard.slow.mp3,done
+E-en-secret,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,en secret,in secret,,,audio/voice/E-en-secret.mp3,audio/voice/E-en-secret.slow.mp3,done
+E-comme-toujours,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,comme toujours,as always,,,audio/voice/E-comme-toujours.mp3,audio/voice/E-comme-toujours.slow.mp3,done
+E-joyeux-noel,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,joyeux Noël,Merry Christmas,,,audio/voice/E-joyeux-noel.mp3,audio/voice/E-joyeux-noel.slow.mp3,done
+E-minuit-quarante-cinq,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,minuit quarante-cinq,twelve forty-five,,,audio/voice/E-minuit-quarante-cinq.mp3,audio/voice/E-minuit-quarante-cinq.slow.mp3,done
+E-vingt-trois-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-trois heures,eleven p.m.,,,audio/voice/E-vingt-trois-heures.mp3,audio/voice/E-vingt-trois-heures.slow.mp3,done
+E-vingt-deux-heures,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vingt-deux heures,ten p.m.,,,audio/voice/E-vingt-deux-heures.mp3,audio/voice/E-vingt-deux-heures.slow.mp3,done
+E-dix-minutes,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,dix minutes,ten minutes,,,audio/voice/E-dix-minutes.mp3,audio/voice/E-dix-minutes.slow.mp3,done
+E-quinze-minutes,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,quinze minutes,fifteen minutes,,,audio/voice/E-quinze-minutes.mp3,audio/voice/E-quinze-minutes.slow.mp3,done
+E-va-mettre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,va mettre,is going to put,,,audio/voice/E-va-mettre.mp3,audio/voice/E-va-mettre.slow.mp3,done
+E-vont-porter,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vont porter,are going to carry,,,audio/voice/E-vont-porter.mp3,audio/voice/E-vont-porter.slow.mp3,done
+E-allons-manger,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,allons manger,are going to eat,,,audio/voice/E-allons-manger.mp3,audio/voice/E-allons-manger.slow.mp3,done
+E-allons-partir,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,allons partir,are going to leave,,,audio/voice/E-allons-partir.mp3,audio/voice/E-allons-partir.slow.mp3,done
+E-allons-chanter,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,allons chanter,are going to sing,,,audio/voice/E-allons-chanter.mp3,audio/voice/E-allons-chanter.slow.mp3,done
+E-vais-mettre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vais mettre,am going to put,,,audio/voice/E-vais-mettre.mp3,audio/voice/E-vais-mettre.slow.mp3,done
+E-vais-lire,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,vais lire,am going to read,,,audio/voice/E-vais-lire.mp3,audio/voice/E-vais-lire.slow.mp3,done
+E-allez-etre,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,allez être,are going to be,,,audio/voice/E-allez-etre.mp3,audio/voice/E-allez-etre.slow.mp3,done
+E-toute-l-annee,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,toute l'année,all year,,,audio/voice/E-toute-l-annee.mp3,audio/voice/E-toute-l-annee.slow.mp3,done
+E-au-travail,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,au travail,to work,,,audio/voice/E-au-travail.mp3,audio/voice/E-au-travail.slow.mp3,done
+E-apres-l-agneau,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,après l'agneau,after the lamb,,,audio/voice/E-apres-l-agneau.mp3,audio/voice/E-apres-l-agneau.slow.mp3,done
+E-grand-comme,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,grand comme,as tall as,,,audio/voice/E-grand-comme.mp3,audio/voice/E-grand-comme.slow.mp3,done
+E-le-mas,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,le mas,the farmhouse,,,audio/voice/E-le-mas.mp3,audio/voice/E-le-mas.slow.mp3,done
+E-tante-clarisse,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,Tante Clarisse,Aunt Clarisse,,,audio/voice/E-tante-clarisse.mp3,audio/voice/E-tante-clarisse.slow.mp3,done
+E-oncle-gaston,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,Oncle Gaston,Uncle Gaston,,,audio/voice/E-oncle-gaston.mp3,audio/voice/E-oncle-gaston.slow.mp3,done
+E-tonton-gaston,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,Tonton Gaston,Uncle Gaston,,,audio/voice/E-tonton-gaston.mp3,audio/voice/E-tonton-gaston.slow.mp3,done
+E-d-accord,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,d'accord,all right / OK,,,audio/voice/E-d-accord.mp3,audio/voice/E-d-accord.slow.mp3,done
+E-allons-y,EXPRESSIONS · tap a phrase (EN mode glosses it),ISI,Isidore Ménard,allons-y,let's go!,,,audio/voice/E-allons-y.mp3,audio/voice/E-allons-y.slow.mp3,done
+TIME-15h00,TIME · the clock,ISI,Isidore Ménard,Il est quinze heures.,15h00,,,audio/voice/TIME-15h00.mp3,audio/voice/TIME-15h00.slow.mp3,done
+TIME-16h00,TIME · the clock,ISI,Isidore Ménard,Il est seize heures.,16h00,,,audio/voice/TIME-16h00.mp3,audio/voice/TIME-16h00.slow.mp3,done
+TIME-17h00,TIME · the clock,ISI,Isidore Ménard,Il est dix-sept heures.,17h00,,,audio/voice/TIME-17h00.mp3,audio/voice/TIME-17h00.slow.mp3,done
+TIME-17h30,TIME · the clock,ISI,Isidore Ménard,Il est dix-sept heures trente.,17h30,,,audio/voice/TIME-17h30.mp3,audio/voice/TIME-17h30.slow.mp3,done
+TIME-19h00,TIME · the clock,ISI,Isidore Ménard,Il est dix-neuf heures.,19h00,,,audio/voice/TIME-19h00.mp3,audio/voice/TIME-19h00.slow.mp3,done
+TIME-23h10,TIME · the clock,ISI,Isidore Ménard,Il est vingt-trois heures dix.,23h10,,,audio/voice/TIME-23h10.mp3,audio/voice/TIME-23h10.slow.mp3,done
+TIME-0h45,TIME · the clock,ISI,Isidore Ménard,Il est minuit quarante-cinq.,0h45,,,audio/voice/TIME-0h45.mp3,audio/voice/TIME-0h45.slow.mp3,done
+TIME-1h00,TIME · the clock,ISI,Isidore Ménard,Il est une heure du matin.,1h00,,,audio/voice/TIME-1h00.mp3,audio/voice/TIME-1h00.slow.mp3,done
+TIME-3h00,TIME · the clock,ISI,Isidore Ménard,Il est trois heures du matin.,3h00,,,audio/voice/TIME-3h00.mp3,audio/voice/TIME-3h00.slow.mp3,done
+TIME-12h00,TIME · the clock,ISI,Isidore Ménard,Il est midi.,12h00,,,audio/voice/TIME-12h00.mp3,audio/voice/TIME-12h00.slow.mp3,done
+TIME-22h00,TIME · the clock,ISI,Isidore Ménard,Il est vingt-deux heures.,22h00,,,audio/voice/TIME-22h00.mp3,audio/voice/TIME-22h00.slow.mp3,done
+TIME-23h00,TIME · the clock,ISI,Isidore Ménard,Il est vingt-trois heures.,23h00,,,audio/voice/TIME-23h00.mp3,audio/voice/TIME-23h00.slow.mp3,done
+TIME-23h15,TIME · the clock,ISI,Isidore Ménard,Il est vingt-trois heures quinze.,23h15,,,audio/voice/TIME-23h15.mp3,audio/voice/TIME-23h15.slow.mp3,done
+TIME-23h50,TIME · the clock,ISI,Isidore Ménard,Il est vingt-trois heures cinquante.,23h50,,,audio/voice/TIME-23h50.mp3,audio/voice/TIME-23h50.slow.mp3,done
+TIME-0h00,TIME · the clock,ISI,Isidore Ménard,Il est minuit.,0h00,,,audio/voice/TIME-0h00.mp3,audio/voice/TIME-0h00.slow.mp3,done
+TIME-0h30,TIME · the clock,ISI,Isidore Ménard,Il est minuit et demi.,0h30,,,audio/voice/TIME-0h30.mp3,audio/voice/TIME-0h30.slow.mp3,done

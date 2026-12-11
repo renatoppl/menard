@@ -1,0 +1,3432 @@
+{
+ "meta": {
+  "series": "Les Enquêtes de l'inspecteur Ménard",
+  "case": 4,
+  "title": "Les Treize Desserts",
+  "level": "A1+",
+  "setting": "Aubagne, Noël 1934. Il fait froid. Le mistral souffle.",
+  "version": "0.1",
+  "saveKey": "treize-desserts-save-v1",
+  "motto": "Treize desserts… douze. Douze boules… treize.",
+  "notes": "Source of truth for case 4. Every explicit line ID starts with C4- (case 3 belongs to another episode). Deduction items are N1a…, so their engine IDs (DED-N1a) are unique. Design notes: script/ideas/treize-desserts.md."
+ },
+ "characters": {
+  "ISI": {
+   "name": "Isidore Ménard",
+   "role": "l'inspecteur",
+   "tap": "Moi ? Je suis l'inspecteur Ménard !",
+   "tapEn": "Me? I'm Inspector Ménard!",
+   "emoji": "🎩",
+   "color": "#6f7a82",
+   "voice": {
+    "pitch": 0.85,
+    "rate": 0.82,
+    "gender": "m"
+   }
+  },
+  "TOT": {
+   "name": "Toto",
+   "role": "l'enfant",
+   "tap": "C'est Toto. Il a sept ans.",
+   "tapEn": "That's Toto. He's seven.",
+   "emoji": "🧢",
+   "color": "#3e7cc2",
+   "voice": {
+    "pitch": 1.9,
+    "rate": 1.05,
+    "gender": "m"
+   }
+  },
+  "PEP": {
+   "name": "Pépé Fortuné",
+   "role": "le grand-père",
+   "tap": "C'est Pépé. Il fait les santons.",
+   "tapEn": "That's Pépé. He makes the santons.",
+   "emoji": "🧓",
+   "color": "#8a2a22",
+   "voice": {
+    "pitch": 0.75,
+    "rate": 0.85,
+    "gender": "m"
+   }
+  },
+  "CLA": {
+   "name": "Tante Clarisse",
+   "role": "la fille de Pépé",
+   "tap": "C'est Clarisse. Elle fait tout, ici.",
+   "tapEn": "That's Clarisse. She does everything here.",
+   "emoji": "🗝️",
+   "color": "#2b2b2b",
+   "voice": {
+    "pitch": 1.0,
+    "rate": 0.92,
+    "gender": "f"
+   }
+  },
+  "GTN": {
+   "name": "Oncle Gaston",
+   "role": "le fils de Pépé",
+   "tap": "C'est Gaston. Il est de Marseille. Il a toujours faim.",
+   "tapEn": "That's Gaston. He's from Marseille. He's always hungry.",
+   "emoji": "🍬",
+   "color": "#7a4a22",
+   "voice": {
+    "pitch": 0.9,
+    "rate": 1.0,
+    "gender": "m"
+   }
+  },
+  "MIR": {
+   "name": "Mireille",
+   "role": "la fille de Gaston",
+   "tap": "C'est Mireille. Elle a dix-sept ans.",
+   "tapEn": "That's Mireille. She's seventeen.",
+   "emoji": "🏺",
+   "color": "#3a6bb0",
+   "voice": {
+    "pitch": 1.25,
+    "rate": 0.95,
+    "gender": "f"
+   }
+  },
+  "TIT": {
+   "name": "Titin",
+   "role": "le berger",
+   "tap": "C'est Titin, le berger. Et son agneau !",
+   "tapEn": "That's Titin, the shepherd. And his lamb!",
+   "emoji": "🐑",
+   "color": "#7a6a4a",
+   "voice": {
+    "pitch": 0.8,
+    "rate": 0.88,
+    "gender": "m"
+   }
+  }
+ },
+ "words": {
+  "sapin": {
+   "fr": "le sapin",
+   "en": "the Christmas tree",
+   "emoji": "🎄"
+  },
+  "boule": {
+   "fr": "la boule",
+   "en": "the bauble",
+   "emoji": "🟡"
+  },
+  "bougie": {
+   "fr": "la bougie",
+   "en": "the candle",
+   "emoji": "🕯️"
+  },
+  "etoile": {
+   "fr": "l'étoile",
+   "en": "the star",
+   "emoji": "⭐"
+  },
+  "creche": {
+   "fr": "la crèche",
+   "en": "the Christmas crib",
+   "emoji": "🛖"
+  },
+  "santon": {
+   "fr": "le santon",
+   "en": "the santon (clay crib figure)",
+   "emoji": "🗿"
+  },
+  "buche": {
+   "fr": "la bûche",
+   "en": "the Yule log",
+   "emoji": "🪵"
+  },
+  "coffre": {
+   "fr": "le coffre",
+   "en": "the strongbox",
+   "emoji": "🧰"
+  },
+  "cle": {
+   "fr": "la clé",
+   "en": "the key",
+   "emoji": "🔑"
+  },
+  "ruban": {
+   "fr": "le ruban",
+   "en": "the ribbon",
+   "emoji": "🎀"
+  },
+  "testament": {
+   "fr": "le testament",
+   "en": "the will",
+   "emoji": "📜"
+  },
+  "cheminee": {
+   "fr": "la cheminée",
+   "en": "the fireplace",
+   "emoji": "🔥"
+  },
+  "agneau": {
+   "fr": "l'agneau",
+   "en": "the lamb",
+   "emoji": "🐑"
+  },
+  "eglise": {
+   "fr": "l'église",
+   "en": "the church",
+   "emoji": "⛪"
+  },
+  "nougat": {
+   "fr": "le nougat",
+   "en": "the nougat",
+   "emoji": "🍬"
+  },
+  "desserts": {
+   "fr": "les desserts",
+   "en": "the desserts",
+   "emoji": "🍯"
+  },
+  "programme": {
+   "fr": "le programme",
+   "en": "the programme",
+   "emoji": "📋"
+  },
+  "bouteille": {
+   "fr": "la bouteille",
+   "en": "the bottle",
+   "emoji": "💧"
+  },
+  "dessin": {
+   "fr": "le dessin",
+   "en": "the drawing",
+   "emoji": "🖍️"
+  },
+  "chale": {
+   "fr": "le châle",
+   "en": "the shawl",
+   "emoji": "🧣"
+  },
+  "banc": {
+   "fr": "le banc",
+   "en": "the bench",
+   "emoji": "🪑"
+  },
+  "horloge": {
+   "fr": "l'horloge",
+   "en": "the clock",
+   "emoji": "🕰️"
+  },
+  "table": {
+   "fr": "la table",
+   "en": "the table",
+   "emoji": "🍽️"
+  },
+  "fenetre": {
+   "fr": "la fenêtre",
+   "en": "the window",
+   "emoji": "🪟"
+  },
+  "mas": {
+   "fr": "le mas",
+   "en": "the farmhouse",
+   "emoji": "🏡"
+  },
+  "gare": {
+   "fr": "la gare",
+   "en": "the station",
+   "emoji": "🚉"
+  },
+  "oliviers": {
+   "fr": "les oliviers",
+   "en": "the olive trees",
+   "emoji": "🫒"
+  },
+  "route": {
+   "fr": "la route",
+   "en": "the road",
+   "emoji": "🛣️"
+  },
+  "cloche": {
+   "fr": "la cloche",
+   "en": "the bell",
+   "emoji": "🔔"
+  },
+  "fauteuil": {
+   "fr": "le fauteuil",
+   "en": "the armchair",
+   "emoji": "🪑"
+  },
+  "drap": {
+   "fr": "le drap",
+   "en": "the cloth",
+   "emoji": "⬜"
+  },
+  "atelier": {
+   "fr": "l'atelier",
+   "en": "the workshop",
+   "emoji": "🛠️"
+  },
+  "pompe": {
+   "fr": "la pompe",
+   "en": "the olive-oil bread",
+   "emoji": "🥖"
+  },
+  "vincuit": {
+   "fr": "le vin cuit",
+   "en": "the cooked wine",
+   "emoji": "🍷"
+  },
+  "chapeau": {
+   "fr": "le chapeau",
+   "en": "the hat",
+   "emoji": "🎩"
+  },
+  "de": {
+   "fr": "le dé",
+   "en": "the thimble",
+   "emoji": "🪡"
+  },
+  "cypres": {
+   "fr": "le cyprès",
+   "en": "the cypress",
+   "emoji": "🌲"
+  },
+  "montagne": {
+   "fr": "la montagne",
+   "en": "the mountain",
+   "emoji": "⛰️"
+  },
+  "porte": {
+   "fr": "la porte",
+   "en": "the door",
+   "emoji": "🚪"
+  },
+  "argile": {
+   "fr": "l'argile",
+   "en": "the clay",
+   "emoji": "🟫"
+  },
+  "four": {
+   "fr": "le four",
+   "en": "the kiln",
+   "emoji": "🧱"
+  },
+  "etagere": {
+   "fr": "l'étagère",
+   "en": "the shelf",
+   "emoji": "📚"
+  },
+  "papier": {
+   "fr": "le papier",
+   "en": "the paper",
+   "emoji": "📄"
+  },
+  "bougies_eglise": {
+   "fr": "les bougies",
+   "en": "the candles",
+   "emoji": "🕯️"
+  },
+  "panneau": {
+   "fr": "le panneau",
+   "en": "the sign",
+   "emoji": "🪧"
+  }
+ },
+ "placeCues": {
+  "gare_aubagne": {
+   "music": "voyage"
+  },
+  "mas": {
+   "music": "villa"
+  },
+  "atelier4": {
+   "music": "villa"
+  },
+  "eglise_village": {
+   "music": "reunion"
+  },
+  "oliviers": {
+   "music": "tension"
+  },
+  "fin4": {
+   "music": "fin2"
+  }
+ },
+ "music": {
+  "title": "titre2",
+  "hub": "enquete",
+  "hubAmb": null,
+  "reunion": "reunion2",
+  "end": "fin2"
+ },
+ "scenes": [
+  {
+   "id": "C4-S01",
+   "title": "La gare d'Aubagne",
+   "time": "15h00",
+   "timeSay": "Il est quinze heures.",
+   "render": {
+    "place": "gare_aubagne",
+    "who": [
+     "ISI"
+    ],
+    "sign": "AUBAGNE",
+    "wind": true
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-01",
+     "who": "ISI",
+     "fr": "Bonjour ! C'est moi, l'inspecteur Ménard.",
+     "en": "Hello! It's me, Inspector Ménard.",
+     "act": "Tips his bowler hat, and immediately has to hold it on: a gust of wind."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-02",
+     "who": "ISI",
+     "fr": "Je suis en Provence. À Aubagne. Et c'est Noël !",
+     "en": "I'm in Provence. In Aubagne. And it's Christmas!",
+     "simple": "La Provence… Aubagne… Noël !",
+     "act": "Arms wide."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-03",
+     "who": "ISI",
+     "fr": "Et regardez : le soleil ! Il ne pleut pas ! Incroyable !",
+     "en": "And look: the sun! It's not raining! Incredible!",
+     "act": "Looks up at the hard blue sky, amazed."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "TOT"
+      ],
+      "pose": {
+       "TOT": "winter"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-01",
+     "who": "TOT",
+     "fr": "Inspecteur ! Votre chapeau !",
+     "en": "Inspector! Your hat!",
+     "act": "A huge gust: the bowler takes off. Toto jumps and catches it."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-04",
+     "who": "ISI",
+     "fr": "Oh là là ! Quel vent ! Merci, Toto.",
+     "en": "Oh my! What a wind! Thank you, Toto.",
+     "act": "Jams the hat back on with both hands."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-02",
+     "who": "TOT",
+     "fr": "C'est le mistral ! Maman dit : en Provence, il y a le mistral.",
+     "en": "It's the mistral! Mum says: in Provence there's the mistral."
+    },
+    {
+     "t": "q",
+     "id": "C4-S01-Q01",
+     "who": "ISI",
+     "fr": "Il pleut ? Ou il y a du vent ?",
+     "en": "Is it raining? Or is it windy?",
+     "opts": [
+      {
+       "fr": "Il pleut.",
+       "icon": "🌧️"
+      },
+      {
+       "fr": "Il y a du vent.",
+       "icon": "🌬️"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C4-S01-ISI-W01",
+      "fr": "Non… Regardez : le soleil. Et le vent !",
+      "en": "No… Look: the sun. And the wind!"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-05",
+     "who": "ISI",
+     "fr": "Toto va chez son grand-père. Pour Noël.",
+     "en": "Toto is going to his grandfather's. For Christmas.",
+     "act": "To the player, confidentially."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-03",
+     "who": "TOT",
+     "fr": "Mon grand-père… Pépé. Je ne connais pas Pépé.",
+     "en": "My grandfather… Pépé. I don't know Pépé.",
+     "act": "Suddenly shy."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-06",
+     "who": "ISI",
+     "fr": "Moi, je suis professeur. Et aujourd'hui… je suis le taxi de Toto !",
+     "en": "Me, I'm a teacher. And today… I'm Toto's taxi!",
+     "act": "Very pleased with his joke."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "TOT",
+       "TIT"
+      ],
+      "pose": {
+       "TOT": "winter",
+       "TIT": "lamb"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TIT-01",
+     "who": "TIT",
+     "fr": "Bonjour ! Je suis Titin. Le berger. Et voilà mon agneau !",
+     "en": "Hello! I'm Titin. The shepherd. And here's my lamb!",
+     "act": "Warm, rough, slow. The lamb bleats."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-04",
+     "who": "TOT",
+     "fr": "Un agneau ! Bonjour, l'agneau !",
+     "en": "A lamb! Hello, lamb!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TIT-02",
+     "who": "TIT",
+     "fr": "Ce soir, l'agneau va à la messe de minuit. Pour le petit Jésus.",
+     "en": "Tonight the lamb is going to midnight mass. For the baby Jesus.",
+     "simple": "Ce soir… l'agneau… la messe… le petit Jésus."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TIT-03",
+     "who": "TIT",
+     "fr": "Et vous, Toto ? Peuchère ! Pépé vous attend !",
+     "en": "And you, Toto? Goodness! Pépé is waiting for you!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-07",
+     "who": "ISI",
+     "fr": "Le mas, c'est loin ?",
+     "en": "Is the farmhouse far?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TIT-04",
+     "who": "TIT",
+     "fr": "Le mas, c'est la maison de Pépé. Par la route : quinze minutes.",
+     "en": "The mas is Pépé's house. By the road: fifteen minutes.",
+     "act": "Points along the white road."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-05",
+     "who": "TOT",
+     "fr": "Et ce petit chemin ?",
+     "en": "And this little path?",
+     "act": "Points to a narrow path between the olive trees."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TIT-05",
+     "who": "TIT",
+     "fr": "Le chemin des oliviers ? Plus court : dix minutes.",
+     "en": "The olive-grove path? Shorter: ten minutes."
+    },
+    {
+     "t": "q",
+     "id": "C4-S01-Q02",
+     "who": "ISI",
+     "fr": "Le chemin des oliviers : dix minutes ou quinze minutes ?",
+     "en": "The olive-grove path: ten minutes or fifteen minutes?",
+     "opts": [
+      {
+       "fr": "dix minutes",
+       "icon": "🫒"
+      },
+      {
+       "fr": "quinze minutes",
+       "icon": "🛣️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C4-S01-ISI-W02",
+      "fr": "Non… Titin dit : plus court. Dix minutes.",
+      "en": "No… Titin says: shorter. Ten minutes."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TIT-06",
+     "who": "TIT",
+     "fr": "Mais avec l'agneau… la route ! En route !",
+     "en": "But with the lamb… the road! Let's go!"
+    }
+   ]
+  },
+  {
+   "id": "C4-S02",
+   "title": "Le mas",
+   "time": "16h00",
+   "timeSay": "Il est seize heures.",
+   "render": {
+    "place": "mas",
+    "light": "jour",
+    "who": [
+     "PEP",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "TOT": "standing"
+    },
+    "baubles": 0
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-01",
+     "who": "PEP",
+     "fr": "Toto ? Mon petit Toto !",
+     "en": "Toto? My little Toto!",
+     "act": "Pépé gets up from his armchair, slowly. A silence. Then he opens his arms."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-TOT-01",
+     "who": "TOT",
+     "fr": "…Pépé ?",
+     "en": "…Pépé?",
+     "act": "Shy, then he runs to him."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-02",
+     "who": "PEP",
+     "fr": "Neuf ans… Neuf ans, je ne parle pas à ta maman. Et maintenant… tu es là.",
+     "en": "Nine years… For nine years I haven't spoken to your mum. And now… you're here.",
+     "simple": "Ta maman et moi… fâchés. Neuf ans. Mais toi, tu es là !",
+     "act": "Gruff, moved, hiding it."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-03",
+     "who": "PEP",
+     "fr": "Regarde ! Pour toi. Un sapin ! Comme dans le Nord !",
+     "en": "Look! For you. A Christmas tree! Like in the North!",
+     "act": "Points at the huge bare tree that reaches the beams."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-TOT-02",
+     "who": "TOT",
+     "fr": "Il est grand ! Très grand !",
+     "en": "It's big! Very big!"
+    },
+    {
+     "t": "q",
+     "id": "C4-S02-Q01",
+     "who": "ISI",
+     "fr": "Le sapin est grand ou petit ?",
+     "en": "Is the tree big or small?",
+     "opts": [
+      {
+       "fr": "grand",
+       "icon": "🌲"
+      },
+      {
+       "fr": "petit",
+       "icon": "🌱"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C4-S02-ISI-W01",
+      "fr": "Petit ? Regardez ! Il touche le plafond !",
+      "en": "Small? Look! It touches the ceiling!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "PEP",
+       "CLA",
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-CLA-01",
+     "who": "CLA",
+     "fr": "Un sapin… En Provence, c'est la crèche. Pas le sapin.",
+     "en": "A Christmas tree… In Provence it's the crib. Not the tree.",
+     "act": "Disapproving, but she smiles at Toto."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-04",
+     "who": "PEP",
+     "fr": "C'est pour Toto ! Zou !",
+     "en": "It's for Toto! Come on!",
+     "act": "Taps his cane on the floor. End of discussion."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-05",
+     "who": "PEP",
+     "fr": "Voilà ma famille. Clarisse, ma fille. Elle fait tout ici.",
+     "en": "Here's my family. Clarisse, my daughter. She does everything here."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-CLA-02",
+     "who": "CLA",
+     "fr": "Bonjour, monsieur l'inspecteur. Bonjour, Toto.",
+     "en": "Hello, inspector. Hello, Toto.",
+     "act": "Precise, polite."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "PEP",
+       "CLA",
+       "GTN",
+       "MIR",
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-GTN-01",
+     "who": "GTN",
+     "fr": "Et moi, c'est Gaston ! Le fils. De Marseille ! Vous aimez le nougat ?",
+     "en": "And I'm Gaston! The son. From Marseille! Do you like nougat?",
+     "act": "Mouth full, offering a piece."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-MIR-01",
+     "who": "MIR",
+     "fr": "Bonjour… Je suis Mireille. La fille de Gaston.",
+     "en": "Hello… I'm Mireille. Gaston's daughter.",
+     "act": "Shy."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-06",
+     "who": "PEP",
+     "fr": "Et ça, c'est mon coffre. Et voilà ma clé.",
+     "en": "And that's my strongbox. And here's my key.",
+     "act": "Taps the small iron key on a red ribbon round his neck, then the strongbox at the foot of the tree."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-07",
+     "who": "PEP",
+     "fr": "Ma clé est toujours sur moi. Toujours !",
+     "en": "My key is always on me. Always!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-ISI-01",
+     "who": "ISI",
+     "fr": "Toujours ? La nuit aussi ?",
+     "en": "Always? At night too?",
+     "act": "One eyebrow up."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-08",
+     "who": "PEP",
+     "fr": "La nuit aussi ! Dans le coffre, il y a mes papiers. Mon testament.",
+     "en": "At night too! In the strongbox there are my papers. My will."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-ISI-02",
+     "who": "ISI",
+     "fr": "Un testament… C'est un papier. Après Pépé, le mas est à… qui ?",
+     "en": "A will… It's a paper. After Pépé, the mas belongs to… whom?",
+     "act": "Teacher's voice, to the player."
+    },
+    {
+     "t": "q",
+     "id": "C4-S02-Q02",
+     "who": "ISI",
+     "fr": "Où est la clé de Pépé ?",
+     "en": "Where is Pépé's key?",
+     "opts": [
+      {
+       "fr": "sur Pépé",
+       "icon": "🧓"
+      },
+      {
+       "fr": "sur la table",
+       "icon": "🍽️"
+      },
+      {
+       "fr": "dans le coffre",
+       "icon": "🧰"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C4-S02-ISI-W02",
+      "fr": "Non… Regardez : le ruban rouge. Sur Pépé !",
+      "en": "No… Look: the red ribbon. On Pépé!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4-S03",
+   "title": "Le sapin",
+   "time": "17h00",
+   "timeSay": "Il est dix-sept heures.",
+   "render": {
+    "place": "mas",
+    "light": "jour",
+    "who": [
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "TOT": "standing"
+    },
+    "baubles": 0
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-01",
+     "who": "ISI",
+     "fr": "Toto, on décore le sapin ! Voilà les boules dorées.",
+     "en": "Toto, let's decorate the tree! Here are the gold baubles.",
+     "act": "Opens a box of gold glass baubles on red ribbons."
+    },
+    {
+     "t": "set",
+     "r": {
+      "baubles": 3
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-02",
+     "who": "ISI",
+     "fr": "Comptons. Une, deux, trois…",
+     "en": "Let's count. One, two, three…"
+    },
+    {
+     "t": "set",
+     "r": {
+      "baubles": 7
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-01",
+     "who": "TOT",
+     "fr": "…quatre, cinq, six, sept…",
+     "en": "…four, five, six, seven…",
+     "act": "Hangs each one as he counts."
+    },
+    {
+     "t": "set",
+     "r": {
+      "baubles": 12
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-02",
+     "who": "TOT",
+     "fr": "…huit, neuf, dix, onze, douze ! Douze boules !",
+     "en": "…eight, nine, ten, eleven, twelve! Twelve baubles!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-03",
+     "who": "ISI",
+     "fr": "Douze boules dorées. Très bien.",
+     "en": "Twelve gold baubles. Very good."
+    },
+    {
+     "t": "q",
+     "id": "C4-S03-Q01",
+     "who": "ISI",
+     "fr": "Combien de boules dorées ?",
+     "en": "How many gold baubles?",
+     "opts": [
+      {
+       "fr": "dix",
+       "icon": "🔟"
+      },
+      {
+       "fr": "douze",
+       "icon": "🎄"
+      },
+      {
+       "fr": "treize",
+       "icon": "✨"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C4-S03-ISI-W01",
+      "fr": "Non… Comptez encore : une, deux, trois…",
+      "en": "No… Count again: one, two, three…"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "candles": 12
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-04",
+     "who": "ISI",
+     "fr": "Et douze bougies.",
+     "en": "And twelve candles.",
+     "act": "Clips small white wax candles onto the branches."
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-05",
+     "who": "ISI",
+     "fr": "Et l'étoile… en haut !",
+     "en": "And the star… on top!",
+     "act": "Everyone would need a ladder. Isidore simply reaches up and sets the star on the very top."
+    },
+    {
+     "t": "set",
+     "r": {
+      "star": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-03",
+     "who": "TOT",
+     "fr": "Inspecteur ! Vous êtes grand comme le sapin !",
+     "en": "Inspector! You're as tall as the tree!",
+     "act": "Delighted."
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-06",
+     "who": "ISI",
+     "fr": "Grand comme le sapin… Merci, Toto.",
+     "en": "As tall as the tree… Thank you, Toto.",
+     "act": "Dry."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "CLA",
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-CLA-01",
+     "who": "CLA",
+     "fr": "Toto. Un jeu. Ferme les yeux.",
+     "en": "Toto. A game. Close your eyes.",
+     "act": "She unhooks the little gold thimble from her belt. Light, playful."
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-04",
+     "who": "TOT",
+     "fr": "Ils sont fermés !",
+     "en": "They're closed!",
+     "act": "Hands over his eyes."
+    },
+    {
+     "t": "set",
+     "r": {
+      "thimble": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-CLA-02",
+     "who": "CLA",
+     "fr": "Où est mon dé ? Cherche !",
+     "en": "Where's my thimble? Look for it!",
+     "act": "She has hung it among the baubles."
+    },
+    {
+     "t": "look",
+     "id": "C4-S03-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-05",
+     "who": "TOT",
+     "fr": "Là ! Dans le sapin ! Comme une boule !",
+     "en": "There! In the tree! Like a bauble!",
+     "act": "Triumphant."
+    },
+    {
+     "t": "set",
+     "r": {
+      "thimble": false
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-CLA-03",
+     "who": "CLA",
+     "fr": "Bravo, Toto !",
+     "en": "Well done, Toto!",
+     "act": "Back to business at once."
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-CLA-04",
+     "who": "CLA",
+     "fr": "Les bougies : on les allume ce soir. Pas avant !",
+     "en": "The candles: we light them tonight. Not before!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-06",
+     "who": "TOT",
+     "fr": "Je dessine le sapin. Pour maman !",
+     "en": "I'm drawing the tree. For mum!",
+     "act": "Crayons out, tongue between his teeth."
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-07",
+     "who": "ISI",
+     "fr": "Un très beau dessin. Avec douze boules.",
+     "en": "A very nice drawing. With twelve baubles."
+    }
+   ]
+  },
+  {
+   "id": "C4-S04",
+   "title": "L'atelier de Pépé",
+   "time": "17h30",
+   "timeSay": "Il est dix-sept heures trente.",
+   "render": {
+    "place": "atelier4",
+    "who": [
+     "PEP",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "TOT": "standing"
+    }
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-01",
+     "who": "PEP",
+     "fr": "Mon atelier. Ici, je fais les santons.",
+     "en": "My workshop. Here I make the santons.",
+     "act": "Proud, gentle."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-ISI-01",
+     "who": "ISI",
+     "fr": "Les santons… Ce sont les petits personnages de la crèche.",
+     "en": "Santons… They're the little figures of the Christmas crib.",
+     "act": "To the player."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-TOT-01",
+     "who": "TOT",
+     "fr": "Un berger ! Un boulanger ! Un mouton !",
+     "en": "A shepherd! A baker! A sheep!",
+     "act": "Running along the shelves."
+    },
+    {
+     "t": "look",
+     "id": "C4-S04-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-TOT-02",
+     "who": "TOT",
+     "fr": "Et là ? Sous le drap ?",
+     "en": "And there? Under the cloth?",
+     "act": "Points at a tall figure hidden under a white cloth on a high shelf."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-02",
+     "who": "PEP",
+     "fr": "Ça ? Secret ! C'est pour demain.",
+     "en": "That? Secret! It's for tomorrow.",
+     "act": "A wink."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-TOT-03",
+     "who": "TOT",
+     "fr": "Oh ! Regardez ce santon ! Il est très beau !",
+     "en": "Oh! Look at this santon! It's very beautiful!",
+     "act": "He has found a small figure hidden behind a lump of clay."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-03",
+     "who": "PEP",
+     "fr": "Ce santon… ce n'est pas moi. Qui fait ce santon ?",
+     "en": "This santon… it isn't mine. Who makes this santon?",
+     "act": "Turns it in his fingers, astonished."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "PEP",
+       "MIR",
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-MIR-01",
+     "who": "MIR",
+     "fr": "…C'est moi, Pépé.",
+     "en": "…It's me, Pépé.",
+     "act": "Blushing."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-04",
+     "who": "PEP",
+     "fr": "Toi, Mireille ? Tu fais des santons ?",
+     "en": "You, Mireille? You make santons?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-MIR-02",
+     "who": "MIR",
+     "fr": "Oui. La nuit. En secret.",
+     "en": "Yes. At night. In secret."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-05",
+     "who": "PEP",
+     "fr": "Il est beau. Très beau. Tu es une santonnière, Mireille !",
+     "en": "It's beautiful. Very beautiful. You're a santon-maker, Mireille!",
+     "act": "Moved, tears in his eyes."
+    },
+    {
+     "t": "q",
+     "id": "C4-S04-Q01",
+     "who": "ISI",
+     "fr": "Qui fait ce santon ?",
+     "en": "Who makes this santon?",
+     "opts": [
+      {
+       "who": "MIR"
+      },
+      {
+       "who": "PEP"
+      },
+      {
+       "who": "TOT"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C4-S04-ISI-W01",
+      "fr": "Non… Écoutez : « C'est moi, Pépé. »",
+      "en": "No… Listen: 'It's me, Pépé.'"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "PEP",
+       "MIR",
+       "CLA",
+       "GTN",
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-CLA-01",
+     "who": "CLA",
+     "fr": "Bravo, Mireille.",
+     "en": "Well done, Mireille.",
+     "act": "She claps, like everyone."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-GTN-01",
+     "who": "GTN",
+     "fr": "Pépé ! Une lettre de Marseille. Un monsieur veut acheter le mas. Dix mille francs !",
+     "en": "Pépé! A letter from Marseille. A gentleman wants to buy the mas. Ten thousand francs!",
+     "act": "Waving a letter."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-06",
+     "who": "PEP",
+     "fr": "Vendre le mas ? Jamais !",
+     "en": "Sell the mas? Never!",
+     "act": "Thundering."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-GTN-02",
+     "who": "GTN",
+     "fr": "Bon, bon… Et ta clé, Pépé… tu dors avec ?",
+     "en": "All right, all right… And your key, Pépé… do you sleep with it?",
+     "act": "Joking. But his eyes stay on the key."
+    },
+    {
+     "t": "line",
+     "id": "C4-S04-PEP-07",
+     "who": "PEP",
+     "fr": "Oui ! Je dors avec !",
+     "en": "Yes! I sleep with it!"
+    }
+   ]
+  },
+  {
+   "id": "C4-S05",
+   "title": "Le gros souper",
+   "time": "19h00",
+   "timeSay": "Il est dix-neuf heures.",
+   "render": {
+    "place": "mas",
+    "light": "soir",
+    "who": [
+     "PEP",
+     "CLA",
+     "GTN",
+     "MIR",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "TOT": "standing"
+    },
+    "baubles": 12,
+    "candles": 12,
+    "star": true,
+    "treeLit": true
+   },
+   "steps": [
+    {
+     "t": "set",
+     "r": {
+      "card": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-01",
+     "who": "CLA",
+     "fr": "Le programme de la veillée.",
+     "en": "The programme for Christmas Eve.",
+     "act": "She reads from her handwritten card, very precise."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-02",
+     "who": "CLA",
+     "fr": "À dix-neuf heures, Pépé et Toto vont porter la bûche.",
+     "en": "At seven p.m., Pépé and Toto are going to carry the Yule log."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-TOT-01",
+     "who": "TOT",
+     "fr": "Moi ?!",
+     "en": "Me?!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-03",
+     "who": "CLA",
+     "fr": "À dix-neuf heures trente, nous allons manger le gros souper.",
+     "en": "At seven thirty, we're going to eat the big supper."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-04",
+     "who": "CLA",
+     "fr": "À vingt-trois heures, nous allons partir à la messe.",
+     "en": "At eleven p.m., we're going to leave for mass."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-05",
+     "who": "CLA",
+     "fr": "Et à minuit… Toto va mettre le petit Jésus dans la crèche.",
+     "en": "And at midnight… Toto is going to put the baby Jesus in the crib.",
+     "act": "Warmly, looking at Toto."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-TOT-02",
+     "who": "TOT",
+     "fr": "Je vais mettre le petit Jésus ! Moi ! Moi !",
+     "en": "I'm going to put the baby Jesus in! Me! Me!",
+     "act": "Jumping."
+    },
+    {
+     "t": "q",
+     "id": "C4-S05-Q01",
+     "who": "ISI",
+     "fr": "Toto va mettre le petit Jésus. C'est maintenant ? Ou c'est à minuit ?",
+     "en": "Toto is going to put the baby Jesus in. Is it now? Or at midnight?",
+     "opts": [
+      {
+       "fr": "maintenant",
+       "icon": "⏱️"
+      },
+      {
+       "fr": "à minuit",
+       "icon": "🕛"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C4-S05-ISI-W01",
+      "fr": "Non… « Il va mettre » : pas maintenant. Plus tard. À minuit !",
+      "en": "No… 'He's going to put': not now. Later. At midnight!"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-ISI-01",
+     "who": "ISI",
+     "fr": "Très bien. « Il va mettre » : pas maintenant. Plus tard.",
+     "en": "Very good. 'He's going to put': not now. Later."
+    },
+    {
+     "t": "set",
+     "r": {
+      "card": false
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-PEP-01",
+     "who": "PEP",
+     "fr": "La bûche ! Toto, avec moi. Trois fois autour de la table !",
+     "en": "The log! Toto, with me. Three times round the table!",
+     "act": "The oldest and the youngest carry the olive log three times round the table."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-TOT-03",
+     "who": "TOT",
+     "fr": "Une… deux… trois !",
+     "en": "One… two… three!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-06",
+     "who": "CLA",
+     "fr": "Le vin cuit. Pour tout le monde.",
+     "en": "The cooked wine. For everyone.",
+     "act": "She pours sweet cooked wine for everyone (a drop for Toto) and hands Pépé his glass like all the others."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-PEP-02",
+     "who": "PEP",
+     "fr": "Et un, et deux, et trois ! Joyeux Noël !",
+     "en": "And one, and two, and three! Merry Christmas!",
+     "act": "He pours a little wine on the log three times, then drinks his glass."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-ISI-02",
+     "who": "ISI",
+     "fr": "Ah ! Du pain ! Un couteau, s'il vous plaît.",
+     "en": "Ah! Bread! A knife, please.",
+     "act": "He takes a knife to cut the round olive-oil bread."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-GTN-01",
+     "who": "GTN",
+     "fr": "Non ! Pas le couteau !",
+     "en": "No! Not the knife!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-MIR-01",
+     "who": "MIR",
+     "fr": "La pompe… avec la main !",
+     "en": "The pompe… by hand!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-07",
+     "who": "CLA",
+     "fr": "Avec un couteau, vous allez être pauvre. Toute l'année.",
+     "en": "With a knife, you're going to be poor. All year.",
+     "simple": "Un couteau… pauvre… toute l'année."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-ISI-03",
+     "who": "ISI",
+     "fr": "Je suis professeur. Je suis déjà pauvre.",
+     "en": "I'm a teacher. I'm already poor.",
+     "act": "Puts the knife down very slowly."
+    },
+    {
+     "t": "set",
+     "r": {
+      "dessertsZoom": 13
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-TOT-04",
+     "who": "TOT",
+     "fr": "Les desserts ! Il y a beaucoup de desserts !",
+     "en": "The desserts! There are lots of desserts!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-08",
+     "who": "CLA",
+     "fr": "Treize desserts. Comme toujours.",
+     "en": "Thirteen desserts. As always."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-ISI-04",
+     "who": "ISI",
+     "fr": "Comptons. Un, deux, trois… treize !",
+     "en": "Let's count. One, two, three… thirteen!"
+    },
+    {
+     "t": "q",
+     "id": "C4-S05-Q02",
+     "who": "ISI",
+     "fr": "Combien de desserts ?",
+     "en": "How many desserts?",
+     "opts": [
+      {
+       "fr": "douze",
+       "icon": "🍽️"
+      },
+      {
+       "fr": "treize",
+       "icon": "🍯"
+      },
+      {
+       "fr": "quatorze",
+       "icon": "🍰"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C4-S05-ISI-W02",
+      "fr": "Non… Comptez : un, deux, trois…",
+      "en": "No… Count: one, two, three…"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "dessertsZoom": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-PEP-03",
+     "who": "PEP",
+     "fr": "Silence !",
+     "en": "Silence!",
+     "act": "Taps his cane on the table."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-PEP-04",
+     "who": "PEP",
+     "fr": "Demain… je vais lire mon nouveau testament.",
+     "en": "Tomorrow… I'm going to read my new will.",
+     "act": "Slowly. Nobody speaks."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-GTN-02",
+     "who": "GTN",
+     "fr": "…Un nouveau testament ?",
+     "en": "…A new will?",
+     "act": "Stops chewing and looks at the strongbox."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-MIR-02",
+     "who": "MIR",
+     "fr": "Oh !",
+     "en": "Oh!",
+     "act": "Drops her spoon."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-09",
+     "who": "CLA",
+     "fr": "Encore un peu de pain, Pépé ?",
+     "en": "A little more bread, Pépé?",
+     "act": "Calm. She goes on serving."
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "22h00"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-10",
+     "who": "CLA",
+     "fr": "Pépé, vos gouttes ? Cinq gouttes, comme tous les soirs.",
+     "en": "Pépé, your drops? Five drops, as every evening.",
+     "act": "Holds out the little bottle of sleeping drops."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-PEP-05",
+     "who": "PEP",
+     "fr": "Non ! Pas ce soir ! C'est Noël ! La messe !",
+     "en": "No! Not tonight! It's Christmas! Mass!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "TOT": "standing",
+       "PEP": "asleep"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-PEP-06",
+     "who": "PEP",
+     "fr": "Allez… allez à la messe. Moi… je dors…",
+     "en": "Go… go to mass. Me… I'm sleeping…",
+     "act": "Ten minutes later he is fast asleep in his armchair. Everyone looks at each other: he never misses midnight mass."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-TOT-05",
+     "who": "TOT",
+     "fr": "Pépé dort ?",
+     "en": "Is Pépé asleep?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-11",
+     "who": "CLA",
+     "fr": "Il est fatigué. Laissez-le.",
+     "en": "He's tired. Leave him."
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "23h00"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-12",
+     "who": "CLA",
+     "fr": "Il fait froid. Mon châle !",
+     "en": "It's cold. My shawl!",
+     "act": "She puts on her thick white wool shawl."
+    },
+    {
+     "t": "set",
+     "r": {
+      "treeLit": false
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-CLA-13",
+     "who": "CLA",
+     "fr": "Les bougies du sapin : on les éteint.",
+     "en": "The tree candles: we put them out.",
+     "act": "She blows out the candles one by one."
+    },
+    {
+     "t": "look",
+     "id": "C4-S05-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-ISI-05",
+     "who": "ISI",
+     "fr": "En route. À la messe !",
+     "en": "Off we go. To mass!"
+    }
+   ],
+   "music": "diner"
+  },
+  {
+   "id": "C4-S06",
+   "title": "La messe de minuit",
+   "time": "23h10",
+   "timeSay": "Il est vingt-trois heures dix.",
+   "render": {
+    "place": "eglise_village",
+    "who": [
+     "CLA",
+     "GTN",
+     "TIT",
+     "MIR",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "TOT": "winter",
+     "MIR": "marie",
+     "TIT": "lamb"
+    },
+    "jesus": "marie"
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S06-ISI-01",
+     "who": "ISI",
+     "fr": "L'église du village. Toutes les bougies… C'est beau.",
+     "en": "The village church. All the candles… It's beautiful.",
+     "act": "Whispering."
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-CLA-01",
+     "who": "CLA",
+     "fr": "Moi, je reste derrière. Près de la porte.",
+     "en": "Me, I'm staying at the back. Near the door."
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-MIR-01",
+     "who": "MIR",
+     "fr": "Moi, je suis Marie. Et j'ai le petit Jésus. À minuit, Toto va le mettre dans la crèche.",
+     "en": "I'm Mary. And I have the baby Jesus. At midnight Toto is going to put him in the crib.",
+     "act": "Proud, in her blue cloak, holding the little clay baby."
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-GTN-01",
+     "who": "GTN",
+     "fr": "Oh là là… La messe est longue. Et j'ai faim !",
+     "en": "Oh my… Mass is long. And I'm hungry!",
+     "act": "He slips out of the door."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "CLA",
+       "TIT",
+       "MIR",
+       "TOT",
+       "ISI"
+      ],
+      "time": "23h15"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-TOT-01",
+     "who": "TOT",
+     "fr": "Tonton Gaston part !",
+     "en": "Uncle Gaston's leaving!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-ISI-02",
+     "who": "ISI",
+     "fr": "Chut, Toto.",
+     "en": "Shh, Toto."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "TIT",
+       "MIR",
+       "TOT",
+       "ISI"
+      ],
+      "time": "23h50",
+      "shawl": true
+     }
+    },
+    {
+     "t": "look",
+     "id": "C4-S06-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "0h00",
+      "bells": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-ISI-03",
+     "who": "ISI",
+     "fr": "Écoutez ! Les cloches. Minuit !",
+     "en": "Listen! The bells. Midnight!",
+     "act": "Twelve strokes ring out."
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-TOT-02",
+     "who": "TOT",
+     "fr": "Un, deux, trois… douze ! Minuit !",
+     "en": "One, two, three… twelve! Midnight!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "bells": false
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-TIT-01",
+     "who": "TIT",
+     "fr": "Voilà mon agneau, pour le petit Jésus…",
+     "en": "Here's my lamb, for the baby Jesus…",
+     "act": "The shepherds come up the aisle with pipe and drum. Titin carries the lamb."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "TOT": "winter",
+       "MIR": "marie",
+       "TIT": "nolamb"
+      },
+      "lamb": "run"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-TIT-02",
+     "who": "TIT",
+     "fr": "Oh ! Peuchère ! L'agneau !",
+     "en": "Oh! Goodness! The lamb!",
+     "act": "The lamb wriggles free."
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-TOT-03",
+     "who": "TOT",
+     "fr": "L'agneau court ! Je cours aussi !",
+     "en": "The lamb is running! I'm running too!",
+     "act": "Toto runs after the lamb, out towards the door."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "GTN",
+       "TIT",
+       "MIR",
+       "ISI"
+      ],
+      "lamb": null,
+      "pose": {
+       "MIR": "marie",
+       "TIT": "nolamb",
+       "GTN": "lamb"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-GTN-03",
+     "who": "GTN",
+     "fr": "Mmf ! Un agneau !",
+     "en": "Mmf! A lamb!",
+     "act": "Gaston comes back in through the door, his mouth full: the lamb runs straight into his arms."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "GTN",
+       "TIT",
+       "MIR",
+       "TOT",
+       "ISI"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-TOT-04",
+     "who": "TOT",
+     "fr": "Tonton Gaston ! Tu manges ?!",
+     "en": "Uncle Gaston! Are you eating?!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-MIR-02",
+     "who": "MIR",
+     "fr": "Alors… c'est moi.",
+     "en": "Then… it's me.",
+     "act": "Mary, alone at the crib, gently lays the little Jesus in the manger."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "MIR": "marie2",
+       "TIT": "nolamb",
+       "GTN": "lamb",
+       "TOT": "winter"
+      },
+      "jesus": "creche"
+     }
+    },
+    {
+     "t": "q",
+     "id": "C4-S06-Q01",
+     "who": "ISI",
+     "fr": "Qui met le petit Jésus dans la crèche ?",
+     "en": "Who puts the baby Jesus in the crib?",
+     "opts": [
+      {
+       "who": "TOT"
+      },
+      {
+       "who": "MIR"
+      },
+      {
+       "who": "TIT"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C4-S06-ISI-W01",
+      "fr": "Non… Regardez la crèche. Et Marie !",
+      "en": "No… Look at the crib. And Mary!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "CLA",
+       "GTN",
+       "TIT",
+       "MIR",
+       "TOT",
+       "ISI"
+      ],
+      "time": "0h30",
+      "shawl": false
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S06-ISI-04",
+     "who": "ISI",
+     "fr": "Le dernier chant… « Il est né le divin enfant ».",
+     "en": "The last carol… 'He is born, the divine child'.",
+     "act": "Everyone sings. At the back, by the door, Clarisse sings too."
+    }
+   ],
+   "music": "reunion"
+  },
+  {
+   "id": "C4-S07",
+   "title": "La route",
+   "time": "0h45",
+   "timeSay": "Il est minuit quarante-cinq.",
+   "render": {
+    "place": "oliviers",
+    "who": [
+     "CLA",
+     "GTN",
+     "MIR",
+     "TIT",
+     "ISI"
+    ],
+    "pose": {
+     "TIT": "nolamb"
+    },
+    "wind": true
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S07-ISI-01",
+     "who": "ISI",
+     "fr": "Le mistral ! Mon chapeau !",
+     "en": "The mistral! My hat!",
+     "act": "He holds his hat on with both hands. Nobody can talk in this wind."
+    },
+    {
+     "t": "line",
+     "id": "C4-S07-MIR-01",
+     "who": "MIR",
+     "fr": "On ne parle pas ! Le vent !",
+     "en": "We can't talk! The wind!",
+     "act": "Shouting, laughing."
+    },
+    {
+     "t": "line",
+     "id": "C4-S07-GTN-01",
+     "who": "GTN",
+     "fr": "Quoi ?",
+     "en": "What?",
+     "act": "He hasn't heard a word."
+    },
+    {
+     "t": "line",
+     "id": "C4-S07-ISI-02",
+     "who": "ISI",
+     "fr": "Et Toto dort. Il court beaucoup, ce soir.",
+     "en": "And Toto's asleep. He ran a lot tonight.",
+     "act": "Toto sleeps on Titin's back, the lamb in his arms."
+    }
+   ],
+   "music": "tension"
+  },
+  {
+   "id": "C4-S08",
+   "title": "Ma clé !",
+   "time": "1h00",
+   "timeSay": "Il est une heure du matin.",
+   "render": {
+    "place": "mas",
+    "light": "nuit",
+    "who": [
+     "PEP",
+     "CLA",
+     "GTN",
+     "MIR",
+     "TIT",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "PEP": "asleep",
+     "TOT": "standing"
+    },
+    "baubles": 12,
+    "candles": 12,
+    "star": true,
+    "key": true
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S08-PEP-01",
+     "who": "PEP",
+     "fr": "Hmm ? Quoi ?… Ma clé ! Ma clé !",
+     "en": "Hmm? What?… My key! My key!",
+     "act": "Pépé wakes up, feels his neck: the red ribbon is cut. The key is gone."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "PEP": "nokey",
+       "TOT": "standing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-CLA-01",
+     "who": "CLA",
+     "fr": "Pépé ! Calmez-vous !",
+     "en": "Pépé! Calm down!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-PEP-02",
+     "who": "PEP",
+     "fr": "Le ruban est coupé ! Et le coffre… fermé. Et ma clé… pas là !",
+     "en": "The ribbon is cut! And the strongbox… locked. And my key… not here!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-GTN-01",
+     "who": "GTN",
+     "fr": "Un voleur ! Ici ? À Noël ?",
+     "en": "A thief! Here? At Christmas?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-ISI-01",
+     "who": "ISI",
+     "fr": "Silence ! Personne ne parle. Un par un.",
+     "en": "Silence! Nobody talks. One at a time.",
+     "act": "He raises one hand. Everyone freezes."
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-ISI-02",
+     "who": "ISI",
+     "fr": "Pépé, le testament est dans le coffre ?",
+     "en": "Pépé, is the will in the strongbox?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-PEP-03",
+     "who": "PEP",
+     "fr": "Oui ! Mon nouveau testament. Et mon vieux testament.",
+     "en": "Yes! My new will. And my old will."
+    },
+    {
+     "t": "line",
+     "id": "C4-S08-ISI-03",
+     "who": "ISI",
+     "fr": "Une heure du matin… Au travail.",
+     "en": "One in the morning… To work.",
+     "act": "Takes out his notebook."
+    }
+   ],
+   "music": "drame"
+  }
+ ],
+ "investigation": {
+  "render": {
+   "place": "mas",
+   "light": "nuit",
+   "time": "1h00",
+   "who": [
+    "PEP",
+    "CLA",
+    "GTN",
+    "MIR",
+    "TIT",
+    "TOT",
+    "ISI"
+   ],
+   "pose": {
+    "PEP": "nokey",
+    "TOT": "standing"
+   },
+   "baubles": 12,
+   "candles": 12,
+   "star": true,
+   "key": true
+  },
+  "intro": {
+   "id": "C4-HUB-ISI-01",
+   "who": "ISI",
+   "fr": "Une heure du matin. La clé, le coffre, le testament… Posez des questions. Regardez bien. Et le carnet… pensez !",
+   "en": "One in the morning. The key, the strongbox, the will… Ask questions. Look carefully. And the notebook… think!"
+  },
+  "asks": {
+   "ou": {
+    "id": "C4-HUB-ISI-OU",
+    "fr": "À minuit, vous êtes où ?",
+    "en": "At midnight, where are you?",
+    "icon": "📍",
+    "label": "Où ?"
+   },
+   "quoi": {
+    "id": "C4-HUB-ISI-QUOI",
+    "fr": "Qu'est-ce que vous faites ?",
+    "en": "What are you doing?",
+    "icon": "✋",
+    "label": "Quoi ?"
+   },
+   "qui": {
+    "id": "C4-HUB-ISI-QUI",
+    "fr": "Vous voyez qui ?",
+    "en": "Who do you see?",
+    "icon": "👀",
+    "label": "Qui ?"
+   }
+  },
+  "people": {
+   "PEP": {
+    "ou": {
+     "id": "C4-HUB-PEP-OU",
+     "fr": "Ici. Dans mon fauteuil.",
+     "en": "Here. In my armchair."
+    },
+    "quoi": {
+     "id": "C4-HUB-PEP-QUOI",
+     "fr": "Je dors… Mais j'entends les cloches. Minuit. Et une main… sur mon cou !",
+     "en": "I'm sleeping… But I hear the bells. Midnight. And a hand… on my neck!",
+     "clue": "PEPE_DORT"
+    },
+    "qui": {
+     "id": "C4-HUB-PEP-QUI",
+     "fr": "Personne. Je dors, je vous dis ! Moi ! Avant la messe ! Jamais !",
+     "en": "Nobody. I'm asleep, I tell you! Me! Before mass! Never!"
+    }
+   },
+   "CLA": {
+    "ou": {
+     "id": "C4-HUB-CLA-OU",
+     "fr": "À l'église. Derrière, près de la porte.",
+     "en": "In church. At the back, near the door."
+    },
+    "quoi": {
+     "id": "C4-HUB-CLA-QUOI",
+     "fr": "Je regarde la crèche. Toto met le petit Jésus. C'est très beau.",
+     "en": "I'm looking at the crib. Toto puts the baby Jesus in. It's very beautiful.",
+     "clue": "CLA_MINUIT"
+    },
+    "qui": {
+     "id": "C4-HUB-CLA-QUI",
+     "fr": "Gaston ! Il part à onze heures et quart. Pour manger, bien sûr.",
+     "en": "Gaston! He leaves at quarter past eleven. To eat, of course.",
+     "clue": "CLA_GASTON"
+    }
+   },
+   "GTN": {
+    "ou": {
+     "id": "C4-HUB-GTN-OU",
+     "fr": "À l'église ! … Bon. À la porte de l'église.",
+     "en": "In church! … All right. At the church door."
+    },
+    "quoi": {
+     "id": "C4-HUB-GTN-QUOI",
+     "fr": "J'ai un agneau dans les bras ! Avec Titin.",
+     "en": "I've got a lamb in my arms! With Titin."
+    },
+    "qui": {
+     "id": "C4-HUB-GTN-QUI",
+     "fr": "Titin. Et l'agneau !",
+     "en": "Titin. And the lamb!"
+    }
+   },
+   "MIR": {
+    "ou": {
+     "id": "C4-HUB-MIR-OU",
+     "fr": "À la crèche. Je suis Marie.",
+     "en": "At the crib. I'm Mary."
+    },
+    "quoi": {
+     "id": "C4-HUB-MIR-QUOI",
+     "fr": "Je mets le petit Jésus dans la crèche. Toto court après l'agneau !",
+     "en": "I put the baby Jesus in the crib. Toto is running after the lamb!",
+     "clue": "MIR_JESUS"
+    },
+    "qui": {
+     "id": "C4-HUB-MIR-QUI",
+     "fr": "Tout le monde… devant. Derrière, je ne regarde pas.",
+     "en": "Everyone… at the front. At the back, I don't look."
+    }
+   },
+   "TIT": {
+    "ou": {
+     "id": "C4-HUB-TIT-OU",
+     "fr": "À la porte, avec Gaston. Après minuit, toujours avec Gaston.",
+     "en": "At the door, with Gaston. After midnight, always with Gaston."
+    },
+    "quoi": {
+     "id": "C4-HUB-TIT-QUOI",
+     "fr": "Mon agneau court ! Peuchère ! Gaston prend l'agneau.",
+     "en": "My lamb runs! Goodness! Gaston catches the lamb."
+    },
+    "qui": {
+     "id": "C4-HUB-TIT-QUI",
+     "fr": "Gaston. Avec du nougat dans la bouche !",
+     "en": "Gaston. With nougat in his mouth!",
+     "clue": "TIT_GASTON"
+    }
+   },
+   "TOT": {
+    "ou": {
+     "id": "C4-HUB-TOT-OU",
+     "fr": "Dans l'église ! Je cours !",
+     "en": "In the church! I'm running!"
+    },
+    "quoi": {
+     "id": "C4-HUB-TOT-QUOI",
+     "fr": "Je cours après l'agneau… Je ne mets pas le petit Jésus.",
+     "en": "I'm running after the lamb… I don't put the baby Jesus in.",
+     "clue": "TOT_AGNEAU"
+    },
+    "qui": {
+     "id": "C4-HUB-TOT-QUI",
+     "fr": "Tonton Gaston, à la porte ! Avec du nougat !",
+     "en": "Uncle Gaston, at the door! With nougat!"
+    }
+   }
+  },
+  "objects": [
+   {
+    "id": "sapin",
+    "word": "sapin",
+    "label": "le sapin",
+    "say": {
+     "id": "C4-HUB-OBJ-SAPIN",
+     "fr": "Le sapin. Comptons les boules : une, deux… onze, douze… treize ? Ce n'est pas une boule. C'est une clé !",
+     "en": "The tree. Let's count the baubles: one, two… eleven, twelve… thirteen? That's not a bauble. It's a key!"
+    },
+    "clue": "CLE_SAPIN"
+   },
+   {
+    "id": "ruban",
+    "word": "ruban",
+    "label": "le ruban",
+    "say": {
+     "id": "C4-HUB-OBJ-RUBAN",
+     "fr": "Le ruban de Pépé. Il est coupé. Avec des ciseaux.",
+     "en": "Pépé's ribbon. It's cut. With scissors."
+    },
+    "clue": "RUBAN"
+   },
+   {
+    "id": "coffre",
+    "word": "coffre",
+    "label": "le coffre",
+    "needs": "CLE_SAPIN",
+    "locked": {
+     "id": "C4-HUB-OBJ-COFFRE-L",
+     "fr": "Le coffre est fermé. Et la clé ? Cherchez la clé !",
+     "en": "The strongbox is locked. And the key? Look for the key!"
+    },
+    "say": {
+     "id": "C4-HUB-OBJ-COFFRE",
+     "fr": "Avec la clé… Le coffre est ouvert. Le vieux testament est là : « Le mas à Clarisse. » Et le nouveau testament ? Il n'est pas là !",
+     "en": "With the key… The strongbox is open. The old will is here: 'The mas to Clarisse.' And the new will? It isn't here!"
+    },
+    "clue": "VIEUX_TEST"
+   },
+   {
+    "id": "cheminee",
+    "word": "cheminee",
+    "label": "la cheminée",
+    "say": {
+     "id": "C4-HUB-OBJ-CHEM",
+     "fr": "Dans la cheminée, un petit papier brûlé : « … le mas à Mirei… »",
+     "en": "In the fireplace, a small burnt paper: '… the mas to Mirei…'"
+    },
+    "clue": "PAPIER_FEU"
+   },
+   {
+    "id": "desserts",
+    "word": "desserts",
+    "label": "les desserts",
+    "say": {
+     "id": "C4-HUB-OBJ-DESS",
+     "fr": "Les desserts. Un, deux… douze. Hier soir, treize ! Il manque le nougat noir.",
+     "en": "The desserts. One, two… twelve. Last night, thirteen! The black nougat is missing."
+    },
+    "clue": "DESSERTS_12"
+   },
+   {
+    "id": "programme",
+    "word": "programme",
+    "label": "le programme",
+    "say": {
+     "id": "C4-HUB-OBJ-PROG",
+     "fr": "Le programme de Clarisse. « À minuit, Toto va mettre le petit Jésus dans la crèche. »",
+     "en": "Clarisse's programme. 'At midnight, Toto is going to put the baby Jesus in the crib.'"
+    },
+    "clue": "PROGRAMME"
+   },
+   {
+    "id": "bouteille",
+    "word": "bouteille",
+    "label": "la bouteille",
+    "say": {
+     "id": "C4-HUB-OBJ-BOUT",
+     "fr": "Les gouttes de Pépé : « Cinq gouttes, le soir. » Hier, la bouteille est pleine. Maintenant, il manque dix gouttes !",
+     "en": "Pépé's drops: 'Five drops, in the evening.' Yesterday the bottle was full. Now ten drops are missing!"
+    },
+    "clue": "GOUTTES"
+   },
+   {
+    "id": "dessin",
+    "word": "dessin",
+    "label": "le dessin de Toto",
+    "say": {
+     "id": "C4-HUB-OBJ-DESSIN",
+     "fr": "Le dessin de Toto. Le sapin, avec douze boules.",
+     "en": "Toto's drawing. The tree, with twelve baubles."
+    },
+    "clue": "DESSIN"
+   },
+   {
+    "id": "santon",
+    "word": "santon",
+    "label": "l'atelier",
+    "say": {
+     "id": "C4-HUB-OBJ-SANTON",
+     "fr": "Dans l'atelier, sous le drap… un santon très grand. Avec un chapeau melon !",
+     "en": "In the workshop, under the cloth… a very tall santon. With a bowler hat!"
+    },
+    "clue": "SANTON_DRAP"
+   }
+  ],
+  "show": {
+   "CLE_SAPIN:TOT": {
+    "id": "C4-HUB-SHOW-CLESAP-TOT",
+    "fr": "Une clé dans le sapin ? Ha ! C'est le jeu de Tante Clarisse !",
+    "en": "A key in the tree? Ha! That's Aunt Clarisse's game!",
+    "clue": "TOT_JEU"
+   },
+   "CLE_SAPIN:CLA": {
+    "id": "C4-HUB-SHOW-CLESAP-CLA",
+    "fr": "Dans le sapin ? Les enfants… Toto, peut-être ?",
+    "en": "In the tree? Children… Toto, perhaps?"
+   },
+   "CLE_SAPIN:GTN": {
+    "id": "C4-HUB-SHOW-CLESAP-GTN",
+    "fr": "Moi, je ne touche pas le sapin. Je touche le nougat !",
+    "en": "I don't touch the tree. I touch the nougat!"
+   },
+   "CLE_SAPIN:PEP": {
+    "id": "C4-HUB-SHOW-CLESAP-PEP",
+    "fr": "Ma clé ! Dans le sapin ? Qui fait ça ?",
+    "en": "My key! In the tree? Who does that?"
+   },
+   "CLE_SAPIN:MIR": {
+    "id": "C4-HUB-SHOW-CLESAP-MIR",
+    "fr": "Dans le sapin ? Comme une boule… Je ne comprends pas.",
+    "en": "In the tree? Like a bauble… I don't understand."
+   },
+   "DESSERTS_12:GTN": {
+    "id": "C4-HUB-SHOW-DESSER-GTN",
+    "fr": "Bon… À onze heures et demie, je rentre. J'ai faim ! Je mange le nougat noir. Pépé dort. La clé ? Sur Pépé, avec le ruban rouge.",
+    "en": "All right… At half past eleven I go home. I'm hungry! I eat the black nougat. Pépé's asleep. The key? On Pépé, with the red ribbon.",
+    "clue": "GAS_NOUGAT"
+   },
+   "DESSERTS_12:TOT": {
+    "id": "C4-HUB-SHOW-DESSER-TOT",
+    "fr": "Treize… douze ! Tonton Gaston ! Il a du nougat à la porte de l'église !",
+    "en": "Thirteen… twelve! Uncle Gaston! He's got nougat at the church door!"
+   },
+   "DESSERTS_12:CLA": {
+    "id": "C4-HUB-SHOW-DESSER-CLA",
+    "fr": "Douze ? Gaston, bien sûr. Toujours Gaston.",
+    "en": "Twelve? Gaston, of course. Always Gaston."
+   },
+   "PROGRAMME:MIR": {
+    "id": "C4-HUB-SHOW-PROGRA-MIR",
+    "fr": "« Toto va mettre le petit Jésus » ? Non ! C'est moi ! L'agneau court !",
+    "en": "'Toto is going to put the baby Jesus in'? No! It's me! The lamb runs!"
+   },
+   "PROGRAMME:TOT": {
+    "id": "C4-HUB-SHOW-PROGRA-TOT",
+    "fr": "Je vais mettre le petit Jésus… et je cours après l'agneau !",
+    "en": "I'm going to put the baby Jesus in… and I run after the lamb!"
+   },
+   "PROGRAMME:CLA": {
+    "id": "C4-HUB-SHOW-PROGRA-CLA",
+    "fr": "Mon programme. Tout est parfait, comme toujours. À minuit, Toto met le petit Jésus. Parfait.",
+    "en": "My programme. Everything is perfect, as always. At midnight Toto puts the baby Jesus in. Perfect."
+   },
+   "PAPIER_FEU:MIR": {
+    "id": "C4-HUB-SHOW-PAPIER-MIR",
+    "fr": "Le mas… à Mireille ? À moi ?",
+    "en": "The mas… to Mireille? To me?",
+    "clue": "MIR_SURPRISE"
+   },
+   "PAPIER_FEU:PEP": {
+    "id": "C4-HUB-SHOW-PAPIER-PEP",
+    "fr": "Mon nouveau testament ! Le mas à Mireille. Elle fait des santons. Comme moi !",
+    "en": "My new will! The mas to Mireille. She makes santons. Like me!"
+   },
+   "PAPIER_FEU:CLA": {
+    "id": "C4-HUB-SHOW-PAPIER-CLA",
+    "fr": "Mireille veut le mas ! C'est elle !",
+    "en": "Mireille wants the mas! It's her!"
+   },
+   "PAPIER_FEU:GTN": {
+    "id": "C4-HUB-SHOW-PAPIER-GTN",
+    "fr": "À Mireille ? Ma fille ? Ha ! … Et moi ?",
+    "en": "To Mireille? My daughter? Ha! … And me?"
+   },
+   "VIEUX_TEST:CLA": {
+    "id": "C4-HUB-SHOW-VIEUXT-CLA",
+    "fr": "Trente ans. Je fais tout, ici. Tout !",
+    "en": "Thirty years. I do everything here. Everything!"
+   },
+   "VIEUX_TEST:PEP": {
+    "id": "C4-HUB-SHOW-VIEUXT-PEP",
+    "fr": "Mon vieux testament. Le mas à Clarisse. Mais le nouveau… où est-il ?",
+    "en": "My old will. The mas to Clarisse. But the new one… where is it?"
+   },
+   "VIEUX_TEST:GTN": {
+    "id": "C4-HUB-SHOW-VIEUXT-GTN",
+    "fr": "Le mas à Clarisse ? Et moi, toujours rien !",
+    "en": "The mas to Clarisse? And me, still nothing!"
+   },
+   "GOUTTES:PEP": {
+    "id": "C4-HUB-SHOW-GOUTTE-PEP",
+    "fr": "Cinq gouttes ! Pas dix ! Et hier soir, je ne prends pas mes gouttes. Clarisse, tu es témoin !",
+    "en": "Five drops! Not ten! And last night I don't take my drops. Clarisse, you're my witness!",
+    "clue": "PEPE_GOUTTES"
+   },
+   "GOUTTES:TOT": {
+    "id": "C4-HUB-SHOW-GOUTTE-TOT",
+    "fr": "La petite bouteille ? Elle est dans la cuisine. Avant la bûche.",
+    "en": "The little bottle? It's in the kitchen. Before the log.",
+    "clue": "TOT_BOUTEILLE"
+   },
+   "GOUTTES:CLA": {
+    "id": "C4-HUB-SHOW-GOUTTE-CLA",
+    "fr": "Ses gouttes ? Oui, tous les soirs. Cinq. Mais hier soir, non. Il dit non !",
+    "en": "His drops? Yes, every evening. Five. But last night, no. He says no!"
+   },
+   "GOUTTES:GTN": {
+    "id": "C4-HUB-SHOW-GOUTTE-GTN",
+    "fr": "Des gouttes ? Moi, je prends du nougat.",
+    "en": "Drops? Me, I take nougat."
+   },
+   "RUBAN:CLA": {
+    "id": "C4-HUB-SHOW-RUBAN-CLA",
+    "fr": "Des ciseaux ? Tout le monde a des ciseaux !",
+    "en": "Scissors? Everybody has scissors!"
+   },
+   "RUBAN:GTN": {
+    "id": "C4-HUB-SHOW-RUBAN-GTN",
+    "fr": "Coupé ? Moi, j'ai un couteau. Pour le nougat. Pas pour les rubans !",
+    "en": "Cut? I've got a knife. For nougat. Not for ribbons!"
+   },
+   "RUBAN:PEP": {
+    "id": "C4-HUB-SHOW-RUBAN-PEP",
+    "fr": "Mon ruban ! Ma clé ! Trouvez ma clé !",
+    "en": "My ribbon! My key! Find my key!"
+   },
+   "default": {
+    "id": "C4-HUB-SHOW-DEFAULT",
+    "fr": "Hmm ? Je ne sais pas.",
+    "en": "Hmm? I don't know."
+   }
+  }
+ },
+ "clues": {
+  "CLE_SAPIN": {
+   "icon": "🔑",
+   "fr": "Dans le sapin : douze boules… et une clé. La clé du coffre !",
+   "en": "In the tree: twelve baubles… and a key. The strongbox key!",
+   "showable": true,
+   "label": "la clé"
+  },
+  "RUBAN": {
+   "icon": "🎀",
+   "fr": "Le ruban rouge de Pépé : coupé. Avec des ciseaux.",
+   "en": "Pépé's red ribbon: cut. With scissors.",
+   "showable": true,
+   "label": "le ruban"
+  },
+  "VIEUX_TEST": {
+   "icon": "📜",
+   "fr": "Le vieux testament : « Le mas à Clarisse. » Le nouveau testament n'est pas dans le coffre.",
+   "en": "The old will: 'The mas to Clarisse.' The new will isn't in the strongbox.",
+   "showable": true,
+   "label": "le vieux testament"
+  },
+  "PAPIER_FEU": {
+   "icon": "🔥",
+   "fr": "Dans la cheminée, un papier brûlé : « … le mas à Mirei… »",
+   "en": "In the fireplace, a burnt paper: '… the mas to Mirei…'",
+   "showable": true,
+   "label": "le papier brûlé"
+  },
+  "DESSERTS_12": {
+   "icon": "🍯",
+   "fr": "Hier soir : treize desserts. Cette nuit : douze. Il manque le nougat noir.",
+   "en": "Last night: thirteen desserts. Tonight: twelve. The black nougat is missing.",
+   "showable": true,
+   "label": "les desserts"
+  },
+  "PROGRAMME": {
+   "icon": "📋",
+   "fr": "Le programme : « À minuit, Toto va mettre le petit Jésus dans la crèche. »",
+   "en": "The programme: 'At midnight, Toto is going to put the baby Jesus in the crib.'",
+   "showable": true,
+   "label": "le programme"
+  },
+  "GOUTTES": {
+   "icon": "💧",
+   "fr": "La bouteille de Pépé : « Cinq gouttes. » Il manque dix gouttes.",
+   "en": "Pépé's bottle: 'Five drops.' Ten drops are missing.",
+   "showable": true,
+   "label": "la bouteille"
+  },
+  "DESSIN": {
+   "icon": "🖍️",
+   "fr": "Le dessin de Toto : le sapin, douze boules.",
+   "en": "Toto's drawing: the tree, twelve baubles."
+  },
+  "SANTON_DRAP": {
+   "icon": "🎩",
+   "fr": "Dans l'atelier, sous le drap : un santon avec un chapeau melon !",
+   "en": "In the workshop, under the cloth: a santon with a bowler hat!"
+  },
+  "PEPE_DORT": {
+   "icon": "🔔",
+   "fr": "Pépé : « J'entends les cloches. Minuit. Et une main sur mon cou ! »",
+   "en": "Pépé: 'I hear the bells. Midnight. And a hand on my neck!'"
+  },
+  "CLA_MINUIT": {
+   "icon": "⛪",
+   "fr": "Clarisse : « À minuit, je regarde la crèche. Toto met le petit Jésus. »",
+   "en": "Clarisse: 'At midnight I'm looking at the crib. Toto puts the baby Jesus in.'"
+  },
+  "CLA_GASTON": {
+   "icon": "🚪",
+   "fr": "Clarisse : « Gaston part à onze heures et quart. »",
+   "en": "Clarisse: 'Gaston leaves at quarter past eleven.'"
+  },
+  "MIR_JESUS": {
+   "icon": "👶",
+   "fr": "Mireille : « Je mets le petit Jésus. Toto court après l'agneau. »",
+   "en": "Mireille: 'I put the baby Jesus in. Toto runs after the lamb.'"
+  },
+  "TOT_AGNEAU": {
+   "icon": "🐑",
+   "fr": "Toto : « Je cours après l'agneau. Je ne mets pas le petit Jésus. »",
+   "en": "Toto: 'I run after the lamb. I don't put the baby Jesus in.'"
+  },
+  "TIT_GASTON": {
+   "icon": "🧀",
+   "fr": "Titin : « Gaston, à la porte, avec du nougat. Après minuit, toujours avec moi. »",
+   "en": "Titin: 'Gaston, at the door, with nougat. After midnight, always with me.'"
+  },
+  "GAS_NOUGAT": {
+   "icon": "🍬",
+   "fr": "Gaston : « À onze heures et demie, je mange le nougat. Pépé dort. La clé est sur Pépé. »",
+   "en": "Gaston: 'At half past eleven I eat the nougat. Pépé's asleep. The key is on Pépé.'"
+  },
+  "TOT_JEU": {
+   "icon": "🎲",
+   "fr": "Toto : « Une clé dans le sapin ? C'est le jeu de Tante Clarisse ! »",
+   "en": "Toto: 'A key in the tree? That's Aunt Clarisse's game!'"
+  },
+  "MIR_SURPRISE": {
+   "icon": "😮",
+   "fr": "Mireille : « Le mas… à moi ? »",
+   "en": "Mireille: 'The mas… to me?'"
+  },
+  "PEPE_GOUTTES": {
+   "icon": "🧓",
+   "fr": "Pépé : « Hier soir, je ne prends pas mes gouttes ! »",
+   "en": "Pépé: 'Last night I don't take my drops!'"
+  },
+  "TOT_BOUTEILLE": {
+   "icon": "🍶",
+   "fr": "Toto : « La petite bouteille est dans la cuisine. Avant la bûche. »",
+   "en": "Toto: 'The little bottle is in the kitchen. Before the log.'"
+  }
+ },
+ "deductions": [
+  {
+   "id": "N1",
+   "title": "Le programme",
+   "requires": [
+    "PROGRAMME",
+    "MIR_JESUS"
+   ],
+   "items": [
+    {
+     "id": "N1a",
+     "text": "Le programme dit : à minuit, Toto ___ le petit Jésus.",
+     "opts": [
+      "va mettre",
+      "met",
+      "mange"
+     ],
+     "ans": "va mettre",
+     "hint": "PROGRAMME"
+    },
+    {
+     "id": "N1b",
+     "text": "« Toto va mettre », c'est ___.",
+     "opts": [
+      "plus tard",
+      "maintenant",
+      "hier"
+     ],
+     "ans": "plus tard",
+     "hint": "SOUVENIR:C4-S05"
+    },
+    {
+     "id": "N1c",
+     "text": "Mais à minuit, Toto ___ après l'agneau.",
+     "opts": [
+      "court",
+      "dort",
+      "mange"
+     ],
+     "ans": "court",
+     "hint": "SOUVENIR:C4-S06"
+    },
+    {
+     "id": "N1d",
+     "text": "À minuit, ___ met le petit Jésus.",
+     "opts": [
+      "Mireille",
+      "Toto",
+      "Clarisse"
+     ],
+     "ans": "Mireille",
+     "hint": "MIR_JESUS"
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "title": "La clé",
+   "requires": [
+    "RUBAN",
+    "CLE_SAPIN",
+    "TOT_JEU"
+   ],
+   "items": [
+    {
+     "id": "N2a",
+     "text": "Hier soir, la clé est sur ___.",
+     "opts": [
+      "Pépé",
+      "le sapin",
+      "la table"
+     ],
+     "ans": "Pépé",
+     "hint": "SOUVENIR:C4-S05"
+    },
+    {
+     "id": "N2b",
+     "text": "Cette nuit, le ruban est ___.",
+     "opts": [
+      "coupé",
+      "rouge",
+      "long"
+     ],
+     "ans": "coupé",
+     "hint": "RUBAN"
+    },
+    {
+     "id": "N2c",
+     "text": "Dans le sapin : douze boules et une ___.",
+     "opts": [
+      "clé",
+      "étoile",
+      "bougie"
+     ],
+     "ans": "clé",
+     "hint": "CLE_SAPIN"
+    },
+    {
+     "id": "N2d",
+     "text": "Cacher dans le sapin, c'est le jeu de ___.",
+     "opts": [
+      "Tante Clarisse",
+      "Gaston",
+      "Mireille"
+     ],
+     "ans": "Tante Clarisse",
+     "hint": "TOT_JEU"
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "title": "Les cloches",
+   "requires": [
+    "PEPE_DORT",
+    "GAS_NOUGAT",
+    "TIT_GASTON"
+   ],
+   "items": [
+    {
+     "id": "N3a",
+     "text": "Pépé entend les cloches. La main sur son cou, c'est à ___.",
+     "opts": [
+      "minuit",
+      "onze heures",
+      "une heure"
+     ],
+     "ans": "minuit",
+     "hint": "PEPE_DORT"
+    },
+    {
+     "id": "N3b",
+     "text": "À onze heures et demie, Gaston mange le ___. La clé est encore sur Pépé.",
+     "opts": [
+      "nougat",
+      "pain",
+      "poisson"
+     ],
+     "ans": "nougat",
+     "hint": "GAS_NOUGAT"
+    },
+    {
+     "id": "N3c",
+     "text": "À minuit, Gaston est à la porte de l'église, avec l'___.",
+     "opts": [
+      "agneau",
+      "âne",
+      "étoile"
+     ],
+     "ans": "agneau",
+     "hint": "TIT_GASTON"
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "title": "Minuit",
+   "requires": [
+    "MIR_JESUS",
+    "TOT_AGNEAU",
+    "CLA_MINUIT"
+   ],
+   "items": [
+    {
+     "id": "N4a",
+     "text": "À minuit, Mireille est à la ___.",
+     "opts": [
+      "crèche",
+      "porte",
+      "maison"
+     ],
+     "ans": "crèche",
+     "hint": "MIR_JESUS"
+    },
+    {
+     "id": "N4b",
+     "text": "À vingt-trois heures cinquante, sur le banc, derrière, il y a le ___ de Clarisse.",
+     "opts": [
+      "châle",
+      "chapeau",
+      "dé"
+     ],
+     "ans": "châle",
+     "hint": "SOUVENIR:C4-S06"
+    },
+    {
+     "id": "N4c",
+     "text": "Clarisse dit : « Toto met le petit Jésus. » C'est le ___.",
+     "opts": [
+      "programme",
+      "souvenir",
+      "testament"
+     ],
+     "ans": "programme",
+     "hint": "CLA_MINUIT"
+    },
+    {
+     "id": "N4d",
+     "text": "À minuit, Clarisse n'est pas à l'___.",
+     "opts": [
+      "église",
+      "atelier",
+      "école"
+     ],
+     "ans": "église",
+     "hint": "CLA_MINUIT"
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "title": "Les testaments",
+   "requires": [
+    "VIEUX_TEST",
+    "PAPIER_FEU"
+   ],
+   "items": [
+    {
+     "id": "N5a",
+     "text": "Le vieux testament : le mas à ___.",
+     "opts": [
+      "Clarisse",
+      "Gaston",
+      "Mireille"
+     ],
+     "ans": "Clarisse",
+     "hint": "VIEUX_TEST"
+    },
+    {
+     "id": "N5b",
+     "text": "Le nouveau testament : le mas à ___.",
+     "opts": [
+      "Mireille",
+      "Clarisse",
+      "Toto"
+     ],
+     "ans": "Mireille",
+     "hint": "PAPIER_FEU"
+    },
+    {
+     "id": "N5c",
+     "text": "Le nouveau testament est dans le ___.",
+     "opts": [
+      "feu",
+      "coffre",
+      "sapin"
+     ],
+     "ans": "feu",
+     "hint": "PAPIER_FEU"
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "title": "Le vin cuit",
+   "bonus": true,
+   "requires": [
+    "GOUTTES",
+    "PEPE_GOUTTES",
+    "TOT_BOUTEILLE"
+   ],
+   "items": [
+    {
+     "id": "N6a",
+     "text": "Pépé prend ___ gouttes, le soir.",
+     "opts": [
+      "cinq",
+      "dix",
+      "treize"
+     ],
+     "ans": "cinq",
+     "hint": "GOUTTES"
+    },
+    {
+     "id": "N6b",
+     "text": "Cette nuit, il manque ___ gouttes.",
+     "opts": [
+      "dix",
+      "cinq",
+      "treize"
+     ],
+     "ans": "dix",
+     "hint": "GOUTTES"
+    },
+    {
+     "id": "N6c",
+     "text": "Les gouttes de Pépé, tous les soirs, c'est ___.",
+     "opts": [
+      "Clarisse",
+      "Gaston",
+      "Toto"
+     ],
+     "ans": "Clarisse",
+     "hint": "SOUVENIR:C4-S05"
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "title": "Le santon secret",
+   "bonus": true,
+   "requires": [
+    "SANTON_DRAP"
+   ],
+   "items": [
+    {
+     "id": "N7a",
+     "text": "Sous le drap, il y a un santon avec un ___.",
+     "opts": [
+      "chapeau melon",
+      "agneau",
+      "sapin"
+     ],
+     "ans": "chapeau melon",
+     "hint": "SANTON_DRAP"
+    },
+    {
+     "id": "N7b",
+     "text": "Ce santon, c'est ___.",
+     "opts": [
+      "l'inspecteur",
+      "Toto",
+      "Pépé"
+     ],
+     "ans": "l'inspecteur",
+     "hint": "SANTON_DRAP"
+    }
+   ]
+  }
+ ],
+ "reunion": {
+  "requires": [
+   "N1",
+   "N2",
+   "N3",
+   "N4",
+   "N5"
+  ],
+  "intro": {
+   "id": "C4-REU-ISI-01",
+   "who": "ISI",
+   "fr": "Mesdames, messieurs… Regardez bien.",
+   "en": "Ladies and gentlemen… Look carefully."
+  },
+  "qWho": {
+   "id": "C4-REU-Q01",
+   "who": "ISI",
+   "fr": "Qui ouvre le coffre ?",
+   "en": "Who opens the strongbox?",
+   "opts": [
+    "GTN",
+    "CLA",
+    "MIR",
+    "TIT",
+    "PEP"
+   ],
+   "ans": "CLA"
+  },
+  "qWhere": {
+   "id": "C4-REU-Q02",
+   "who": "ISI",
+   "fr": "Et cette nuit, la clé du coffre… elle est où ?",
+   "en": "And tonight, the strongbox key… where is it?",
+   "opts": [
+    {
+     "fr": "dans le sapin",
+     "icon": "🎄"
+    },
+    {
+     "fr": "sur Pépé",
+     "icon": "🧓"
+    },
+    {
+     "fr": "dans la cheminée",
+     "icon": "🔥"
+    }
+   ],
+   "ans": 0
+  },
+  "wrong": {
+   "id": "C4-REU-ISI-W",
+   "who": "ISI",
+   "fr": "Hmm… non. Regardez le carnet.",
+   "en": "Hmm… no. Look at the notebook."
+  }
+ },
+ "finale": [
+  {
+   "id": "C4-S10",
+   "title": "La solution",
+   "time": "3h00",
+   "timeSay": "Il est trois heures du matin.",
+   "render": {
+    "place": "mas",
+    "light": "nuit",
+    "who": [
+     "PEP",
+     "CLA",
+     "GTN",
+     "MIR",
+     "TIT",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "PEP": "nokey",
+     "TOT": "standing"
+    },
+    "baubles": 12,
+    "candles": 12,
+    "star": true,
+    "key": false
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-01",
+     "who": "ISI",
+     "fr": "Mesdames, messieurs… Les mots ne mentent pas.",
+     "en": "Ladies and gentlemen… Words don't lie.",
+     "act": "Slow, savouring it."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-02",
+     "who": "ISI",
+     "fr": "Hier soir, Pépé dort. Il ne dort jamais avant la messe. Jamais !",
+     "en": "Last night Pépé sleeps. He never sleeps before mass. Never!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-03",
+     "who": "ISI",
+     "fr": "Dans la bouteille, il manque dix gouttes. Quelqu'un met les gouttes dans le vin cuit de Pépé.",
+     "en": "Ten drops are missing from the bottle. Someone puts the drops in Pépé's cooked wine.",
+     "simple": "Dix gouttes… dans le vin cuit de Pépé."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-PEP-01",
+     "who": "PEP",
+     "fr": "Dix gouttes ?!",
+     "en": "Ten drops?!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-04",
+     "who": "ISI",
+     "fr": "À onze heures et demie, Gaston mange le nougat. Et la clé est sur Pépé.",
+     "en": "At half past eleven, Gaston eats the nougat. And the key is on Pépé."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-GTN-01",
+     "who": "GTN",
+     "fr": "C'est vrai ! Le nougat, c'est moi. Mais la clé… non !",
+     "en": "That's true! The nougat was me. But the key… no!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-05",
+     "who": "ISI",
+     "fr": "À minuit, les cloches. Pépé sent une main sur son cou. Le ruban est coupé. Avec des ciseaux.",
+     "en": "At midnight, the bells. Pépé feels a hand on his neck. The ribbon is cut. With scissors."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-06",
+     "who": "ISI",
+     "fr": "Et à minuit, Gaston est à la porte de l'église. Avec un agneau dans les bras !",
+     "en": "And at midnight Gaston is at the church door. With a lamb in his arms!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-TIT-01",
+     "who": "TIT",
+     "fr": "C'est vrai ! Peuchère !",
+     "en": "That's true! Goodness!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-07",
+     "who": "ISI",
+     "fr": "Et la clé ? Dans le sapin. Comme un dé. Comme une boule dorée.",
+     "en": "And the key? In the tree. Like a thimble. Like a gold bauble."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-TOT-01",
+     "who": "TOT",
+     "fr": "Le jeu de Tante Clarisse…",
+     "en": "Aunt Clarisse's game…",
+     "act": "In a very small voice."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-08",
+     "who": "ISI",
+     "fr": "Madame Clarisse. À minuit, vous êtes où ?",
+     "en": "Madame Clarisse. At midnight, where are you?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-CLA-01",
+     "who": "CLA",
+     "fr": "À l'église. Je regarde la crèche. Toto met le petit Jésus. C'est très beau.",
+     "en": "In church. I'm looking at the crib. Toto puts the baby Jesus in. It's very beautiful.",
+     "act": "Calm."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-09",
+     "who": "ISI",
+     "fr": "Toto. À minuit, tu mets le petit Jésus ?",
+     "en": "Toto. At midnight, do you put the baby Jesus in?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-TOT-02",
+     "who": "TOT",
+     "fr": "…Non. Je cours après l'agneau.",
+     "en": "…No. I'm running after the lamb."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-MIR-01",
+     "who": "MIR",
+     "fr": "C'est moi. Je mets le petit Jésus.",
+     "en": "It's me. I put the baby Jesus in."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-10",
+     "who": "ISI",
+     "fr": "Votre programme dit : « Toto va mettre le petit Jésus. » Mais à minuit… Mireille met le petit Jésus.",
+     "en": "Your programme says: 'Toto is going to put the baby Jesus in.' But at midnight… Mireille puts the baby Jesus in."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-11",
+     "who": "ISI",
+     "fr": "Vous ne voyez pas l'agneau. Vous ne voyez pas Mireille. Vous voyez… votre programme.",
+     "en": "You don't see the lamb. You don't see Mireille. You see… your programme."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-12",
+     "who": "ISI",
+     "fr": "Le vieux testament : le mas à Clarisse. Le nouveau testament : le mas à Mireille. Et le nouveau testament… dans le feu.",
+     "en": "The old will: the mas to Clarisse. The new will: the mas to Mireille. And the new will… in the fire."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "PEP": "nokey",
+       "TOT": "standing",
+       "CLA": "sad"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-CLA-02",
+     "who": "CLA",
+     "fr": "…Trente ans.",
+     "en": "…Thirty years.",
+     "act": "A long silence. She unhooks the scissors from her belt and puts them on the table."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-CLA-03",
+     "who": "CLA",
+     "fr": "Trente ans, je fais tout ici. Le pain, le linge, les poules, Pépé… Et le mas ? À Mireille. Elle a dix-sept ans.",
+     "en": "For thirty years I've done everything here. The bread, the washing, the hens, Pépé… And the mas? To Mireille. She's seventeen.",
+     "simple": "Trente ans… je fais tout. Et le mas ? À Mireille.",
+     "act": "Tired, very dignified."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-MIR-02",
+     "who": "MIR",
+     "fr": "Tante Clarisse… Moi, je ne veux pas le mas. Je veux faire des santons.",
+     "en": "Aunt Clarisse… I don't want the mas. I want to make santons."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-PEP-02",
+     "who": "PEP",
+     "fr": "…Clarisse. Trente ans. Et moi… je ne dis jamais merci.",
+     "en": "…Clarisse. Thirty years. And I… I never say thank you.",
+     "act": "Ashamed, the tyrant gone quiet."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-13",
+     "who": "ISI",
+     "fr": "Ce n'est pas une affaire pour la police. C'est une affaire de famille. Et c'est Noël.",
+     "en": "This isn't a case for the police. It's a family matter. And it's Christmas."
+    }
+   ],
+   "music": "solution"
+  },
+  {
+   "id": "C4-S11",
+   "title": "Noël",
+   "time": "12h00",
+   "timeSay": "Il est midi.",
+   "render": {
+    "place": "mas",
+    "light": "jour",
+    "who": [
+     "PEP",
+     "CLA",
+     "GTN",
+     "MIR",
+     "TIT",
+     "TOT",
+     "ISI"
+    ],
+    "pose": {
+     "PEP": "standing",
+     "TOT": "standing"
+    },
+    "baubles": 12,
+    "candles": 12,
+    "star": true
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-01",
+     "who": "PEP",
+     "fr": "Un nouveau testament. Ici, devant tout le monde.",
+     "en": "A new will. Here, in front of everyone.",
+     "act": "Christmas noon. Under the tree, Pépé writes on a sheet of paper, his key back on a new red ribbon."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-02",
+     "who": "PEP",
+     "fr": "La maison… à Clarisse. L'atelier… à Mireille.",
+     "en": "The house… to Clarisse. The workshop… to Mireille."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-CLA-01",
+     "who": "CLA",
+     "fr": "Pépé… merci.",
+     "en": "Pépé… thank you.",
+     "act": "Her voice breaks a little."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-GTN-01",
+     "who": "GTN",
+     "fr": "Et moi ?",
+     "en": "And me?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-03",
+     "who": "PEP",
+     "fr": "Toi ? Le nougat !",
+     "en": "You? The nougat!",
+     "act": "Everyone laughs, Gaston loudest."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-TOT-01",
+     "who": "TOT",
+     "fr": "Pépé ! Un cadeau ?",
+     "en": "Pépé! A present?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-04",
+     "who": "PEP",
+     "fr": "Pour toi, Toto. Regarde.",
+     "en": "For you, Toto. Look.",
+     "act": "A small santon of a boy in a blue cap."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-TOT-02",
+     "who": "TOT",
+     "fr": "C'est moi ! Un santon de moi !",
+     "en": "It's me! A santon of me!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-05",
+     "who": "PEP",
+     "fr": "Et pour vous, monsieur l'inspecteur… regardez la crèche.",
+     "en": "And for you, inspector… look at the crib."
+    },
+    {
+     "t": "set",
+     "r": {
+      "place": "fin4",
+      "who": []
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-ISI-01",
+     "who": "ISI",
+     "fr": "Moi ? Dans la crèche ? Avec mon chapeau ?",
+     "en": "Me? In the crib? With my hat?",
+     "act": "Bends down to the crib: among the santons, a tall thin clay figure in a bowler hat."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-TOT-03",
+     "who": "TOT",
+     "fr": "Et votre parapluie !",
+     "en": "And your umbrella!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-ISI-02",
+     "who": "ISI",
+     "fr": "Treize desserts… douze. Douze boules… treize. Simple. Très simple.",
+     "en": "Thirteen desserts… twelve. Twelve baubles… thirteen. Simple. Very simple."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-ISI-03",
+     "who": "ISI",
+     "fr": "Joyeux Noël !",
+     "en": "Merry Christmas!",
+     "act": "To the player, raising his glass of cooked wine."
+    }
+   ]
+  }
+ ],
+ "ui": {
+  "bravo": [
+   {
+    "id": "UI-BRAVO-1",
+    "fr": "Bravo !",
+    "en": "Well done!"
+   },
+   {
+    "id": "UI-BRAVO-2",
+    "fr": "Très bien !",
+    "en": "Very good!"
+   },
+   {
+    "id": "UI-BRAVO-3",
+    "fr": "Exact !",
+    "en": "Exactly!"
+   }
+  ],
+  "look": {
+   "id": "UI-LOOK",
+   "fr": "Regardez bien !",
+   "en": "Look carefully!"
+  },
+  "newClue": {
+   "id": "UI-CLUE",
+   "fr": "Un indice !",
+   "en": "A clue!"
+  },
+  "correct": {
+   "id": "UI-CORRECT",
+   "fr": "Correct ! Très bien !",
+   "en": "Correct! Very good!"
+  },
+  "errors1": {
+   "id": "UI-ERR-1",
+   "fr": "Une erreur.",
+   "en": "One mistake."
+  },
+  "errors2": {
+   "id": "UI-ERR-2",
+   "fr": "Deux erreurs.",
+   "en": "Two mistakes."
+  },
+  "errors3": {
+   "id": "UI-ERR-3",
+   "fr": "Trois erreurs.",
+   "en": "Three mistakes."
+  },
+  "hint": {
+   "id": "UI-HINT",
+   "fr": "Regardez bien :",
+   "en": "Look carefully:"
+  },
+  "hintSouvenir": {
+   "id": "UI-HINT-SOUV",
+   "fr": "Regardez les souvenirs.",
+   "en": "Look at the memories."
+  },
+  "reunionReady": {
+   "id": "UI-REU-READY",
+   "fr": "Bravo ! La réunion… c'est maintenant !",
+   "en": "Well done! The gathering… it's now!"
+  },
+  "fin": {
+   "id": "UI-FIN",
+   "fr": "Affaire résolue !",
+   "en": "Case solved!"
+  },
+  "hubAgain": {
+   "id": "UI-HUB",
+   "fr": "Qui ? Où ? Quoi ?",
+   "en": "Who? Where? What?"
+  },
+  "lookObjects": {
+   "id": "UI-LOOK-OBJ",
+   "fr": "Regardez les objets !",
+   "en": "Look at the objects first!"
+  },
+  "searchMore": {
+   "id": "UI-SEARCH",
+   "fr": "Cherchez encore !",
+   "en": "Keep looking!"
+  }
+ },
+ "bonus": {
+  "id": "N6",
+  "done": "★ Bonus : Le vin cuit ✔",
+  "todo": "★ Bonus : Le vin cuit ? (Carnet → Déductions)"
+ },
+ "times": {
+  "15h00": "Il est quinze heures.",
+  "16h00": "Il est seize heures.",
+  "17h00": "Il est dix-sept heures.",
+  "17h30": "Il est dix-sept heures trente.",
+  "19h00": "Il est dix-neuf heures.",
+  "23h10": "Il est vingt-trois heures dix.",
+  "0h45": "Il est minuit quarante-cinq.",
+  "1h00": "Il est une heure du matin.",
+  "3h00": "Il est trois heures du matin.",
+  "12h00": "Il est midi.",
+  "22h00": "Il est vingt-deux heures.",
+  "23h00": "Il est vingt-trois heures.",
+  "23h15": "Il est vingt-trois heures quinze.",
+  "23h50": "Il est vingt-trois heures cinquante.",
+  "0h00": "Il est minuit.",
+  "0h30": "Il est minuit et demi."
+ }
+}

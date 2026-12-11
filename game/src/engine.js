@@ -320,6 +320,7 @@
       Object.assign(G.R, step.r);
       renderScene(); G.st++; save(); return runStep();
     }
+    if (step.t === 'sfx') { sfx(step.name, step.vol); G.st++; save(); return runStep(); }  // one-shot sound (audio/sfx/<name>)
     if (step.t === 'line') { showLine(step); setControls({}); return; }
     if (step.t === 'look') {
       showLine(step, 'ISI');
@@ -452,6 +453,12 @@
   function openCloseup(id) {
     const o = C.investigation.objects.find(x => x.id === id); if (!o) return;
     addWord(o.word);
+    // an object can stay shut until a clue is found ("needs": clue id, "locked": the line Isidore says meanwhile)
+    if (o.needs && !G.clues.includes(o.needs)) {
+      modal(`<h3>${C.words[o.word].emoji} ${o.label}</h3><div class="closeup">${ART.closeup(id, 'locked')}</div>`);
+      showLine(o.locked || C.ui.searchMore, 'ISI');
+      return;
+    }
     let side = 'front';
     const draw = () => {
       modal(`<h3>${C.words[o.word].emoji} ${o.label}</h3><div class="closeup">${ART.closeup(id, side)}</div>${o.back ? `<button class="act" id="flip">↻ Tournez</button>` : ''}`);

@@ -416,6 +416,373 @@
     "PROP-box-empty": {
       "file": "prop/box-empty.webp",
       "kind": "cutout"
+    },
+    "BG-gare4": {
+      "file": "bg/gare4.webp",
+      "kind": "bg"
+    },
+    "BG-mas": {
+      "file": "bg/mas.webp",
+      "kind": "bg"
+    },
+    "BG-mas-soir": {
+      "file": "bg/mas-soir.webp",
+      "kind": "bg"
+    },
+    "BG-mas-nuit": {
+      "file": "bg/mas-nuit.webp",
+      "kind": "bg"
+    },
+    "BG-atelier4": {
+      "file": "bg/atelier4.webp",
+      "kind": "bg"
+    },
+    "BG-eglise4": {
+      "file": "bg/eglise4.webp",
+      "kind": "bg"
+    },
+    "BG-oliviers": {
+      "file": "bg/oliviers.webp",
+      "kind": "bg"
+    },
+    "KEY-FIN-4": {
+      "file": "key/fin4.webp",
+      "kind": "key"
+    },
+    "POSE-TOT-winter": {
+      "file": "char/TOT-winter.webp",
+      "kind": "cutout"
+    },
+    "POSE-PEP-standing": {
+      "file": "char/PEP-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-PEP-asleep": {
+      "file": "char/PEP-asleep.webp",
+      "kind": "cutout"
+    },
+    "POSE-PEP-nokey": {
+      "file": "char/PEP-nokey.webp",
+      "kind": "cutout"
+    },
+    "POSE-CLA-standing": {
+      "file": "char/CLA-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-CLA-sad": {
+      "file": "char/CLA-sad.webp",
+      "kind": "cutout"
+    },
+    "POSE-GTN-standing": {
+      "file": "char/GTN-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-GTN-lamb": {
+      "file": "char/GTN-lamb.webp",
+      "kind": "cutout"
+    },
+    "POSE-MIR-standing": {
+      "file": "char/MIR-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-MIR-marie": {
+      "file": "char/MIR-marie.webp",
+      "kind": "cutout"
+    },
+    "POSE-MIR-marie2": {
+      "file": "char/MIR-marie2.webp",
+      "kind": "cutout"
+    },
+    "POSE-TIT-lamb": {
+      "file": "char/TIT-lamb.webp",
+      "kind": "cutout"
+    },
+    "POSE-TIT-nolamb": {
+      "file": "char/TIT-nolamb.webp",
+      "kind": "cutout"
+    },
+    "POSE-AGN-run": {
+      "file": "char/AGN-run.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-PEP": {
+      "file": "portrait/PEP.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-CLA": {
+      "file": "portrait/CLA.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-GTN": {
+      "file": "portrait/GTN.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MIR": {
+      "file": "portrait/MIR.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-TIT": {
+      "file": "portrait/TIT.webp",
+      "kind": "portrait"
+    },
+    "BG-gare": {
+      "file": "bg/gare.webp",
+      "kind": "bg"
+    },
+    "BG-rue": {
+      "file": "bg/rue.webp",
+      "kind": "bg"
+    },
+    "BG-rue-matin": {
+      "file": "bg/rue-matin.webp",
+      "kind": "bg"
+    },
+    "BG-salon": {
+      "file": "bg/salon.webp",
+      "kind": "bg"
+    },
+    "BG-cuisine": {
+      "file": "bg/cuisine.webp",
+      "kind": "bg"
+    },
+    "BG-cave": {
+      "file": "bg/cave.webp",
+      "kind": "bg"
+    },
+    "BG-galerie": {
+      "file": "bg/galerie.webp",
+      "kind": "bg"
+    },
+    "BG-galerie-grille": {
+      "file": "bg/galerie-grille.webp",
+      "kind": "bg"
+    },
+    "BG-ossuaire": {
+      "file": "bg/ossuaire.webp",
+      "kind": "bg"
+    },
+    "BG-niche-shut": {
+      "file": "bg/niche-shut.webp",
+      "kind": "bg"
+    },
+    "BG-niche-open": {
+      "file": "bg/niche-open.webp",
+      "kind": "bg"
+    },
+    "POSE-KER-lantern": {
+      "file": "char/KER-lantern.webp",
+      "kind": "cutout"
+    },
+    "POSE-TOT-scared": {
+      "file": "char/TOT-scared.webp",
+      "kind": "cutout"
+    },
+    "POSE-LUL-standing": {
+      "file": "char/LUL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-HUB-standing": {
+      "file": "char/HUB-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-HUB-candle": {
+      "file": "char/HUB-candle.webp",
+      "kind": "cutout"
+    },
+    "POSE-LAG-standing": {
+      "file": "char/LAG-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-ROU-standing": {
+      "file": "char/ROU-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAB-standing": {
+      "file": "char/FAB-standing.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-LAG": {
+      "file": "portrait/LAG.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-HUB": {
+      "file": "portrait/HUB.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-ROU": {
+      "file": "portrait/ROU.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-LUL": {
+      "file": "portrait/LUL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-FAB": {
+      "file": "portrait/FAB.webp",
+      "kind": "portrait"
+    },
+    "PROP-chapeau": {
+      "file": "prop/chapeau.webp",
+      "kind": "cutout"
+    },
+    "PROP-charrette": {
+      "file": "prop/charrette.webp",
+      "kind": "cutout"
+    },
+    "PROP-santon-isi": {
+      "file": "prop/santon-isi.webp",
+      "kind": "closeup"
+    },
+    "POSE-KER-paris": {
+      "file": "char/KER-paris.webp",
+      "kind": "cutout"
+    },
+    "BG-table4": {
+      "file": "bg/table4.webp",
+      "kind": "bg"
+    },
+    "BG-table4-nuit": {
+      "file": "bg/table4-nuit.webp",
+      "kind": "bg"
+    },
+    "PROP-desserts-a": {
+      "file": "prop/desserts-a-sheet.webp",
+      "kind": "sheet",
+      "parts": [
+        "PROP-dessert-figues",
+        "PROP-dessert-amandes",
+        "PROP-dessert-noix",
+        "PROP-dessert-raisins",
+        "PROP-dessert-dattes",
+        "PROP-dessert-nougat-blanc",
+        "PROP-dessert-nougat-noir"
+      ]
+    },
+    "PROP-dessert-figues": {
+      "file": "prop/dessert-figues.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-amandes": {
+      "file": "prop/dessert-amandes.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-noix": {
+      "file": "prop/dessert-noix.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-raisins": {
+      "file": "prop/dessert-raisins.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-dattes": {
+      "file": "prop/dessert-dattes.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-nougat-blanc": {
+      "file": "prop/dessert-nougat-blanc.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-nougat-noir": {
+      "file": "prop/dessert-nougat-noir.webp",
+      "kind": "part"
+    },
+    "PROP-desserts-b": {
+      "file": "prop/desserts-b-sheet.webp",
+      "kind": "sheet",
+      "parts": [
+        "PROP-dessert-pompe",
+        "PROP-dessert-oranges",
+        "PROP-dessert-mandarines",
+        "PROP-dessert-melon",
+        "PROP-dessert-calissons",
+        "PROP-dessert-coing",
+        "PROP-dessert-vide"
+      ]
+    },
+    "PROP-dessert-pompe": {
+      "file": "prop/dessert-pompe.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-oranges": {
+      "file": "prop/dessert-oranges.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-mandarines": {
+      "file": "prop/dessert-mandarines.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-melon": {
+      "file": "prop/dessert-melon.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-calissons": {
+      "file": "prop/dessert-calissons.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-coing": {
+      "file": "prop/dessert-coing.webp",
+      "kind": "part"
+    },
+    "PROP-dessert-vide": {
+      "file": "prop/dessert-vide.webp",
+      "kind": "part"
+    },
+    "PROP-bougies": {
+      "file": "prop/bougies-sheet.webp",
+      "kind": "sheet",
+      "parts": [
+        "PROP-bougie-white",
+        "PROP-bougie-blue",
+        "PROP-bougie-green"
+      ]
+    },
+    "PROP-bougie-white": {
+      "file": "prop/bougie-white.webp",
+      "kind": "part"
+    },
+    "PROP-bougie-blue": {
+      "file": "prop/bougie-blue.webp",
+      "kind": "part"
+    },
+    "PROP-bougie-green": {
+      "file": "prop/bougie-green.webp",
+      "kind": "part"
+    },
+    "PROP-bouteille": {
+      "file": "prop/bouteille.webp",
+      "kind": "cutout"
+    },
+    "PROP-planche": {
+      "file": "prop/planche.webp",
+      "kind": "cutout"
+    },
+    "PROP-montant": {
+      "file": "prop/montant.webp",
+      "kind": "cutout"
+    },
+    "PROP-livre": {
+      "file": "prop/livre.webp",
+      "kind": "cutout"
+    },
+    "PROP-livre-ouvert": {
+      "file": "prop/livre-ouvert.webp",
+      "kind": "cutout"
+    },
+    "PROP-carte": {
+      "file": "prop/carte.webp",
+      "kind": "cutout"
+    },
+    "CU-table-dessus": {
+      "file": "closeup/table-dessus.webp",
+      "kind": "closeup"
+    },
+    "CU-table-face": {
+      "file": "closeup/table-face.webp",
+      "kind": "closeup"
+    },
+    "PROP-chapeau-dedans": {
+      "file": "prop/chapeau-dedans.webp",
+      "kind": "cutout"
     }
   },
   "_bgDoc": "Per background: hotspots replace the clickable parts of the SVG placeholder (word = data-w, obj = data-o in the investigation). sign = where the engine writes the station name over the blank enamel sign. clock = where the engine draws clock hands over the hand-less clock. rain = region where the animated rain overlay runs (the window glass). occlude = x ranges [x0, x1] of window frame that pass in front of the sign: the engine clips the station name there.",
@@ -850,6 +1217,421 @@
           ]
         }
       ]
+    },
+    "gare_aubagne": {
+      "sign": [
+        128,
+        196,
+        178,
+        80
+      ],
+      "hotspots": [
+        {
+          "w": "gare",
+          "r": [
+            0,
+            40,
+            330,
+            400
+          ]
+        },
+        {
+          "w": "montagne",
+          "r": [
+            560,
+            140,
+            320,
+            90
+          ]
+        },
+        {
+          "w": "cypres",
+          "r": [
+            740,
+            90,
+            90,
+            240
+          ]
+        }
+      ],
+      "signQuad": [
+        [
+          128,
+          178
+        ],
+        [
+          318,
+          202
+        ],
+        [
+          318,
+          292
+        ],
+        [
+          128,
+          275
+        ]
+      ]
+    },
+    "mas": {
+      "tree": [
+        878,
+        40,
+        410,
+        110
+      ],
+      "baubleR": 9,
+      "box": [
+        880,
+        375,
+        112,
+        72
+      ],
+      "clock": [
+        447,
+        167,
+        27
+      ],
+      "hotspots": [
+        {
+          "w": "cheminee",
+          "r": [
+            0,
+            190,
+            240,
+            260
+          ],
+          "o": "cheminee"
+        },
+        {
+          "w": "fauteuil",
+          "r": [
+            240,
+            260,
+            110,
+            180
+          ]
+        },
+        {
+          "w": "table",
+          "r": [
+            400,
+            250,
+            300,
+            110
+          ],
+          "o": "desserts"
+        },
+        {
+          "w": "fenetre",
+          "r": [
+            505,
+            80,
+            70,
+            110
+          ]
+        },
+        {
+          "w": "creche",
+          "r": [
+            685,
+            150,
+            150,
+            130
+          ]
+        }
+      ]
+    },
+    "atelier4": {
+      "hotspots": [
+        {
+          "w": "santon",
+          "r": [
+            0,
+            40,
+            420,
+            400
+          ]
+        },
+        {
+          "w": "drap",
+          "r": [
+            880,
+            40,
+            120,
+            180
+          ]
+        },
+        {
+          "w": "argile",
+          "r": [
+            740,
+            300,
+            240,
+            140
+          ]
+        },
+        {
+          "w": "four",
+          "r": [
+            600,
+            200,
+            160,
+            120
+          ]
+        }
+      ]
+    },
+    "eglise_village": {
+      "bench": [
+        200,
+        352,
+        120,
+        20
+      ],
+      "manger": [
+        830,
+        320,
+        120,
+        55
+      ],
+      "lamb": [
+        330,
+        545,
+        130
+      ],
+      "hotspots": [
+        {
+          "w": "porte",
+          "r": [
+            0,
+            40,
+            180,
+            440
+          ]
+        },
+        {
+          "w": "bougies_eglise",
+          "r": [
+            200,
+            60,
+            500,
+            140
+          ]
+        },
+        {
+          "w": "creche",
+          "r": [
+            640,
+            150,
+            360,
+            260
+          ]
+        }
+      ]
+    },
+    "oliviers": {
+      "hotspots": [
+        {
+          "w": "mas",
+          "r": [
+            860,
+            160,
+            120,
+            70
+          ]
+        },
+        {
+          "w": "oliviers",
+          "r": [
+            0,
+            40,
+            260,
+            300
+          ]
+        },
+        {
+          "w": "route",
+          "r": [
+            300,
+            400,
+            700,
+            150
+          ]
+        },
+        {
+          "w": "eglise",
+          "r": [
+            640,
+            180,
+            60,
+            70
+          ]
+        }
+      ]
+    },
+    "fin4": {},
+    "gare": {
+      "clock": [
+        800,
+        120,
+        52
+      ],
+      "hotspots": [
+        {
+          "w": "fleur",
+          "r": [
+            0,
+            224,
+            260,
+            213
+          ]
+        }
+      ]
+    },
+    "rue": {
+      "sign": [
+        620,
+        108,
+        322,
+        62
+      ],
+      "cart": [
+        580,
+        528,
+        175
+      ],
+      "hotspots": [
+        {
+          "w": "porte",
+          "r": [
+            170,
+            196,
+            110,
+            190
+          ]
+        }
+      ]
+    },
+    "salon": {
+      "table": [
+        445,
+        356,
+        235
+      ]
+    },
+    "cuisine": {
+      "sill": [
+        645,
+        292
+      ],
+      "table": [
+        500,
+        352
+      ],
+      "hotspots": []
+    },
+    "cave": {
+      "racks": [
+        50,
+        130,
+        420,
+        310
+      ],
+      "hat": [
+        700,
+        512,
+        62
+      ],
+      "pipe": [
+        540,
+        0,
+        540,
+        445
+      ],
+      "hotspots": [
+        {
+          "w": "trou",
+          "r": [
+            600,
+            110,
+            290,
+            370
+          ]
+        }
+      ]
+    },
+    "galerie": {
+      "plaque": [
+        170,
+        165,
+        130,
+        125
+      ],
+      "pipe": [
+        915,
+        0,
+        915,
+        430
+      ],
+      "wax": [
+        [
+          470,
+          500
+        ],
+        [
+          520,
+          520
+        ],
+        [
+          575,
+          505
+        ]
+      ],
+      "flame": [
+        600,
+        262
+      ],
+      "plaqueQuad": [
+        [
+          167,
+          195
+        ],
+        [
+          279,
+          214
+        ],
+        [
+          281,
+          298
+        ],
+        [
+          167,
+          308
+        ]
+      ]
+    },
+    "niche": {
+      "hotspots": [
+        {
+          "w": "porte",
+          "r": [
+            400,
+            200,
+            190,
+            220
+          ]
+        },
+        {
+          "w": "tuyau",
+          "r": [
+            0,
+            118,
+            1000,
+            26
+          ]
+        }
+      ]
     }
   },
   "_charDoc": "Where each character stands/sits per place, and how tall the cut-out is drawn (scene units, top of hat to feet). Seated poses include legs down to the floor. Optional dy: per-character vertical nudge (negative = up), e.g. a short child whose feet should dangle above the floor.",
@@ -1021,6 +1803,292 @@
         "KER": -48,
         "LUC": -48,
         "LOI": -48
+      }
+    },
+    "gare_aubagne": {
+      "y": 548,
+      "x": {
+        "ISI": 560,
+        "TOT": 700,
+        "TIT": 840
+      },
+      "h": {
+        "ISI": 420,
+        "TOT": 235,
+        "TIT": 360
+      }
+    },
+    "mas": {
+      "y": 550,
+      "x": {
+        "ISI": 60,
+        "TOT": 160,
+        "PEP": 290,
+        "CLA": 385,
+        "GTN": 490,
+        "MIR": 590,
+        "TIT": 690
+      },
+      "h": {
+        "ISI": 420,
+        "TOT": 235,
+        "PEP": 300,
+        "CLA": 360,
+        "GTN": 345,
+        "MIR": 320,
+        "TIT": 350
+      },
+      "xPose": {
+        "PEP-asleep": 262
+      },
+      "yPose": {
+        "PEP-asleep": 478
+      },
+      "hPose": {
+        "PEP-asleep": 235
+      }
+    },
+    "atelier4": {
+      "y": 550,
+      "x": {
+        "ISI": 120,
+        "TOT": 250,
+        "PEP": 390,
+        "MIR": 510,
+        "CLA": 630,
+        "GTN": 750
+      },
+      "h": {
+        "ISI": 420,
+        "TOT": 235,
+        "PEP": 300,
+        "CLA": 360,
+        "GTN": 345,
+        "MIR": 320
+      }
+    },
+    "eglise_village": {
+      "y": 552,
+      "x": {
+        "GTN": 110,
+        "CLA": 250,
+        "TOT": 420,
+        "TIT": 540,
+        "ISI": 640,
+        "MIR": 790
+      },
+      "h": {
+        "ISI": 400,
+        "TOT": 225,
+        "CLA": 345,
+        "GTN": 335,
+        "MIR": 315,
+        "TIT": 340
+      }
+    },
+    "oliviers": {
+      "y": 552,
+      "x": {
+        "ISI": 150,
+        "CLA": 300,
+        "GTN": 450,
+        "MIR": 590,
+        "TIT": 740
+      },
+      "h": {
+        "ISI": 410,
+        "CLA": 350,
+        "GTN": 335,
+        "MIR": 312,
+        "TIT": 345
+      }
+    },
+    "gare": {
+      "y": 548,
+      "x": {
+        "ISI": 300,
+        "TOT": 430,
+        "LUL": 550
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "rue": {
+      "y": 548,
+      "x": {
+        "ISI": 110,
+        "TOT": 215,
+        "LUL": 300,
+        "LAG": 400,
+        "ROU": 720
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "salon": {
+      "y": 548,
+      "x": {
+        "KER": 70,
+        "MAI": 150,
+        "HUB": 230,
+        "LAG": 310,
+        "ROU": 770,
+        "TOT": 845,
+        "ISI": 925
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      },
+      "dy": {}
+    },
+    "cuisine": {
+      "y": 548,
+      "x": {
+        "MAI": 150,
+        "TOT": 270,
+        "ISI": 400
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "cave": {
+      "y": 548,
+      "x": {
+        "KER": 520,
+        "ISI": 620,
+        "TOT": 840,
+        "MAI": 950
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "galerie": {
+      "y": 548,
+      "x": {
+        "ISI": 430,
+        "KER": 650,
+        "TOT": 520,
+        "LUL": 580,
+        "FAB": 760,
+        "HUB": 880
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "noir": {
+      "y": 548,
+      "x": {
+        "ISI": 330,
+        "KER": 520,
+        "TOT": 430
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "ossuaire": {
+      "y": 548,
+      "x": {
+        "ISI": 300,
+        "KER": 460,
+        "TOT": 380,
+        "LUL": 580
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      }
+    },
+    "niche": {
+      "y": 548,
+      "x": {
+        "ISI": 130,
+        "KER": 260,
+        "TOT": 370,
+        "LUL": 640,
+        "FAB": 520
+      },
+      "h": {
+        "ISI": 430,
+        "TOT": 250,
+        "KER": 330,
+        "MAI": 300,
+        "HUB": 390,
+        "LAG": 300,
+        "ROU": 360,
+        "LUL": 270,
+        "FAB": 380
+      },
+      "dy": {
+        "FAB": -30
       }
     }
   },

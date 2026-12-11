@@ -42,6 +42,13 @@ PRICES = {
         "text_out_per_m": 6.00,     # text and thinking tokens
         "image_out_per_m": 60.00,   # 1120 tokens per 1K/2K image, 2000 per 4K
     },
+    # Nano Banana 3 (launched Dec 2026; aistudio.google.com/docs/pricing, batch tab, read 2026-12-09)
+    "gemini-nano-banana-3": {
+        "per_image": {"1K": 0.0168, "2K": 0.0252, "4K": 0.0567},
+        "input_per_m": 0.75,
+        "text_out_per_m": 3.75,
+        "image_out_per_m": 15.00,   # 1120 tokens per 1K image, 1680 per 2K, 3780 per 4K
+    },
 }
 REF_TOKENS = 260  # input tokens per reference image as reported by the API (≈258); only used in the estimate
 

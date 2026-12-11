@@ -101,7 +101,7 @@
   - CHAR-KER v1 (v2's three-quarter views grew a long train). CHAR-GAS v1. CHAR-BRU v1 (v2 added a thin moustache). CHAR-MAI v1. CHAR-LOI v2 (v1 drew floor shadows). CHAR-LEB v2 (cleaner, three expressions as asked).
   - BG-plage v1: the lifeguard post's blank board is large and clear. BG-villa v1: v2 wrote the layout percentages into the picture. BG-fort v2: open sand on the left where people stand; v1 had seaweed and water across it.
   - POSE-PER-perch v1: v2's background was off-magenta, so it would key badly. POSE-TOT-standing v1. POSE-TOT-beach v1. PROP-boater v2: v1 drew a black frame. PROP-sandcastle v1: v2 had a frame and a pink, non-magenta ground.
-- Portraits (7 images, $0.494): all v1 approved, but drawn waist-up rather than head-and-shoulders. Rather than regenerating, each ref is a centred square crop around the head (art/refs/PORTRAIT-*.png), so faces read at chip size. PER's ground is slightly off-magenta (228,0,207) but still keys cleanly.
+- Portraits (7 images, $0.504): all v1 approved, but drawn waist-up rather than head-and-shoulders. Rather than regenerating, each ref is a centred square crop around the head (art/refs/PORTRAIT-*.png), so faces read at chip size. PER's ground is slightly off-magenta (228,0,207) but still keys cleanly.
 - Batch 3 (26 images, $1.837):
   - Poses: KER-standing v2, KER-wet v1, GAS-standing v1, GAS-swim v1, BRU-standing v1, BRU-nohat v1 (same face as standing v1), BRU-caught v2, MAI-standing v1, LOI-standing v1, LEB-standing v2. Every rejected variant but one drew a dark floor shadow under the feet, which keys badly; BRU-caught v1 was the exception (rejected only because it reads less angry).
   - BG-plage-soir v1: v2 tinted the blank board pink. BG-plage-matin v2: unmistakable high tide, fort an island, palette consistent with the day version; v1 was washed out.
@@ -137,3 +137,26 @@ Story pitches first: 8 sample images ($0.578, `art/jobs-pitch.jsonl`, raw in art
   - POSE-LOI-soir v2: shirt, belted trousers, sandals, arms down. POSE-LOI-duty v1: whistle on his chest, mouth closed, turned to the viewer's right (towards Le Bihan); v2 grinned.
   - PROP-box-shut v2: clean navy leather box with gold fittings; v1 looked like a travel trunk.
 - Round 6 (2 + 2 images, $0.278): PROP-box-empty, an edit of PROP-box-shut. v1/v2 cut the open lid at the top edge; retried with a margin. v3 kept (whole box in frame, empty satin lining).
+
+## Case 4 — Les Treize Desserts (2026-12-10, Nano Banana Pro, state in art/batch4/)
+- Round 1 (2 images, $0.143): STYLE-04 v2 kept (cleaner flat colours; v1 a little busier). Isidore holds his hat in the mistral, Garlaban behind.
+- Round 2 (24 images, $1.71):
+  - Sheets: CHAR-PEP v2 (hat on in every expression), CHAR-CLA v1 (headdress, thimble; v2 added glasses), CHAR-GTN v1, CHAR-MIR v1 (v2 wrote "for me?"), CHAR-TIT v2 (hat consistent).
+  - Backgrounds: BG-mas v2 (full-bleed, sparse bare tree for the engine's baubles; v1 framed). BG-gare4 v2, BG-eglise4 v1 (v2 already had the baby in the manger), BG-atelier4 v2 (floor free), BG-oliviers v2. Gare/église/atelier/oliviers had a thin drawn frame, cropped off before approval.
+  - POSE-TOT-winter v1, POSE-AGN-run v2 (v1 had a dust cloud).
+- Round 3 (42 images, $2.84):
+  - Poses: PEP standing/asleep/nokey v1 (key on the ribbon / cut ribbon and no key; nokey v2 dark-pink ground), CLA standing/sad v1, GTN standing v1, GTN-lamb v2 (v1 ground not magenta), MIR standing v1, MIR-marie v1, MIR-marie2 v2 (v1 cut at the feet), TIT lamb/nolamb v1.
+  - Portraits: PEP v1, CLA v1, GTN v1, MIR v2, TIT v1.
+  - BG-mas-soir v1 and BG-mas-nuit v1 (tree still bare, table without food, candles lit/out); KEY-FIN-4 v1 (the clay santon of the inspector in the crib). PROP-santon-isi is a crop of KEY-FIN-4 for the workshop close-up.
+- Round 4, the desserts (2026-12-11, 7 images, $0.50): the thirteen desserts were geometric shapes; now real art, still counted by the engine. BG-table4 v2 (straight-on table top; v1 at a slant, no room for two rows of plates). PROP-desserts-a v1 and PROP-desserts-b v1, two magenta sheets cut into one layer per plate by tools/art_process.py (new kind `sheet`); the v2 sheets had black cast shadows and a loaf instead of the flat pompe; b v1 had a drawn frame and a stray caption under it, cropped off. The b-sheet plates are seen more from above: the engine draws every plate at one aspect. BG-table4-nuit: night edit of BG-table4.
+- Case 4 art total: $5.19 (73 images).
+
+## Case 3 — Le Bruit dans la cave (2026-12-10, Nano Banana Pro, state in art/batch/)
+- Pitch (2 images, $0.148): PITCH3-A (the opened cellar wall) kept as STYLE-03, the darker palette reference for the underground backgrounds. PITCH3-B (the ossuary) for mood only.
+- Round 1 (15 images, $1.068): CHAR-LAG, CHAR-HUB, CHAR-ROU, CHAR-LUL (the model wrote "Hep!" in one expression: harmless on a sheet), CHAR-FAB v1 all kept. BG-gare (its clock has hands: the engine paints the face over it), BG-rue, BG-salon, BG-cuisine, BG-cave (left wall left bare for the engine's racks), BG-galerie, BG-ossuaire, BG-niche-shut v1 kept. PROP-chapeau (dull magenta ground: tools/art_process.py now snaps a dull magenta to #FF00FF before keying), PROP-charrette v1 kept.
+- Round 2 (16 images, $1.129): all 8 poses v1 kept (POSE-KER-lantern also had a dull magenta ground). BG-niche-open, BG-galerie-grille, BG-rue-matin edits v1 kept. PORTRAIT-HUB, PORTRAIT-FAB kept; LAG and ROU came out full-figure (useless as portraits).
+- Round 3 (3 images, $0.142): PORTRAIT-LAG, PORTRAIT-ROU re-done as tight close-ups (prompt now says the head fills 75%). PORTRAIT-LUL was refused by the image filter (PROHIBITED_CONTENT, a child): round 2's version kept (rain streaks on the ground key out).
+- Round 4 (1 image, $0.071): POSE-KER-paris (navy hat and coat instead of the summer straw hat) kept.
+- Case 3 art total: $2.56 (37 images).
+- Round 5, owner notes (15 images, $1.05): the catacomb sets made more haunting as edits of the first versions (same framing, so character placement still fits; the first versions kept locally as art/refs/*-v1.png): BG-ossuaire and BG-niche-shut v1 kept (heaped bones, skulls on the arch, cobwebs, a cold mist); BG-niche-open re-made as an edit of the NEW shut picture so the two match, v1 kept. Real art for props the engine used to draw as shapes, all v1 kept: PROP-bougies (one sheet cut into three candles; the engine cuts each to its exact length), PROP-bouteille, PROP-planche, PROP-montant (the rack is built from these, so shelf and bottle counts stay the engine's), PROP-livre, PROP-livre-ouvert, PROP-carte (blank: the engine writes the text), CU-table-dessus and CU-table-face (close-up backdrops; the eye-level table top sits at 66% height, not the 80% asked). PROP-chapeau-dedans v1 was flat and abstract (straight down); re-rolled as a three-quarter view, v3 kept (flat blank label facing the viewer, the engine writes the name on it).
+- Case 3 art total: $3.61 (52 images).

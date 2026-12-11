@@ -11,6 +11,7 @@ audio/_raw/
 tools/shots/
 # batch image tool: requests (big, inline refs), results, job state
 art/batch/
+art/batch4/
 output/
 state/
 # batch voice/music tools: raw results (game files go to audio/voice, audio/music)
