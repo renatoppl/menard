@@ -31,5 +31,8 @@ art/refs/*
 !art/refs/STYLE-*.png
 !art/refs/CHAR-*.png
 !art/refs/KEY-TIROIR.png
+# every other master as a compact WebP twin (cut-outs already keyed to transparency, quality 95):
+# enough to re-process (tools/art_process.py) or attach as a reference (tools/batch_images.py falls back to it)
+!art/refs/*.webp
 # other local-only material
 valise-rouge.zip

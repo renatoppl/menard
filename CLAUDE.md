@@ -42,7 +42,7 @@ tools/amb.py           ← synthesizes the case 2 ambience loops → audio/amb/m
 docs/                  ← design, characters, art bible, voice casting, roadmap, review
 art/NANO-BANANA.md     ← brief for the image model (rules, naming, review loop)
 art/layers.json        ← art integration spec: asset IDs → files, placements, hotspots, sign/clock positions
-art/refs/              ← APPROVED images (references + inputs to art_process). Git keeps only STYLE-*, CHAR-*, KEY-TIROIR (reused as image-model references); one-off masters stay local (full set: local branch archive-before-github)
+art/refs/              ← APPROVED images (references + inputs to art_process). Git keeps STYLE-*, CHAR-*, KEY-TIROIR as PNG and every other master as a WebP twin (cut-outs keyed to transparency, quality 95; the full-size PNGs stay local). art_process and batch_images use the WebP when the PNG is absent
 art/generated/         ← raw generations awaiting review (git-ignored)
 art/final/             ← game-ready layers (.webp)
 audio/cast.json        ← voices + per-line acting for Gemini TTS

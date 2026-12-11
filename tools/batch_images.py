@@ -176,6 +176,9 @@ def resolve_ref(ref, base):
     for cand in (pathlib.Path(ref), base / ref, ROOT / ref):
         if cand.is_file():
             return cand
+        # git keeps most art/refs masters as WebP (the PNGs stay local): use the WebP twin when the PNG is absent
+        if cand.suffix.lower() == ".png" and cand.with_suffix(".webp").is_file():
+            return cand.with_suffix(".webp")
     return None
 
 
