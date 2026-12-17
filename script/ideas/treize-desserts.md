@@ -1,10 +1,101 @@
-# Affaire n° 3 : *Les Treize Desserts* (design draft, 2026-12-10)
+# Affaire n° 4 : *Les Treize Desserts* (design notes)
 
 **Level:** A1+ · **Place:** the Mas des Barbaroux, a farmhouse among olive trees near Aubagne, Provence · **Time:** 24–25 December 1934 · **New grammar:** the *futur proche* (*je vais mettre*): a plan versus what really happens.
 
-> **This file contains the full solution.** The owner asked for it while designing the case. Once the script exists, these details belong in `script/case3.json` and never in docs the owner reads while playtesting.
+> **This file contains the full solution.** The owner designs this case himself. These details belong in `script/` and never in docs the owner reads while playtesting (README, docs/review-*, roadmap).
 
 Motto (`meta.motto`): **« Treize desserts… douze. Douze boules… treize. »**
+
+**Read §0 first: it is the story as it is now (v0.2, 2026-12-16).** §1–§13 below are the first draft (v0.1, 2026-12-10): the motive there was a burnt will, and its IDs say `C3-` (the case became n° 4). They are kept for history; where they disagree with §0 or with `script/case4.json`, those win.
+
+---
+
+## 0 · v0.2: Clarisse's secret money (the owner's rework, 2026-12-16)
+
+### What stayed
+The mistral and the hat, Titin and the lamb, the tree for Toto, the 12 baubles, the thimble game, Toto's drawing, Mireille's secret santons, Gaston's hunger and the Marseille buyer, the programme (futur proche), the 13 desserts, the drops refused at 22 h, Pépé asleep in his armchair, the shawl, midnight mass, the lamb escaping, Mireille laying the baby Jesus, the mistral on the walk home, « Ma clé ! » at 1 h, the key in the tree as the 13th gold thing, Gaston's nougat (13 → 12), Clarisse's tense lie (« Toto met le petit Jésus »), Isidore's santon and the motto. Clarisse is still the one who opens the strongbox at midnight.
+
+### The truth
+- **Background.** Nine years ago Pépé broke with his younger daughter (Toto's mother) when she married a Belgian. She is poor. Clarisse has kept the house for thirty years without a franc of her own.
+- **The box.** Pépé keeps the money from his santons (the Marseille santon fair every December) in the strongbox, and writes each sum and the new total in his **cahier** (account book), which is in the box too. He never counts the money: *« Moi, l'argent, je ne compte pas. J'écris dans le cahier ! »* The cahier is the only record of how much there should be.
+- **The angel.** For about four years Clarisse has taken one 100-franc note a month and posted it to her sister in an envelope with no name, from Aubagne. She gives Pépé his five drops every evening; he sleeps in his bed; she slips the ribbon over his head, takes one note, puts the key back. Toto's mother calls the sender *« l'ange de Provence »*. Total so far: 5 000 F (the cahier says 8 000, the box holds 3 000 in three bundles of ten 100-F notes).
+- **The trigger.** After the desserts Pépé announces: *« Demain… je vais ouvrir mon coffre. Je vais compter mon argent. Et je vais faire un cadeau. À tout le monde ! »* Counted against the cahier, the gap will show tomorrow.
+- **Her logic.** She can't put five thousand francs back, but without the cahier nobody knows how much there should be, not even Pépé. So she must destroy the cahier tonight, and she must leave the money: a missing cahier is "Pépé forgets, he's eighty"; missing money is a theft. Midnight mass is the one time the house is empty and she has an alibi.
+
+### Minute by minute
+| Time | Clarisse | Gaston | Others |
+|---|---|---|---|
+| 16 h | Puts a **new** bottle of drops on the mantelpiece, « comme toujours ». Pépé: « Cinq gouttes le soir, et au lit. » | Arrives with Mireille: « je viens une fois par an » | |
+| 17 h | | | The village bells ring five; heard at the mas (Toto counts) |
+| ~21 h 45 | After the announcement she takes Pépé's glass to the kitchen (the bottle with her): five drops in his vin cuit. Toto sees the bottle in the kitchen by the vin cuit | « Un cadeau ? …Combien ? » | |
+| 22 h | Offers the drops openly, as every evening. He refuses (the mass) | | Pépé falls asleep anyway, **in his armchair**; Mireille: « Pépé ne va pas au lit ? » |
+| 23 h → 23 h 15 | Shawl on; candles out; everyone walks to church by the road (15 min). She sits on the back bench « près de la petite porte » | Leaves at once, by the road | |
+| 23 h 30 – 23 h 40 | | At the mas, eats the black nougat; the key is on Pépé | |
+| 23 h 40 – 23 h 55 | | Road back | |
+| 23 h 45 | Leaves her shawl on the bench, goes out by the little door, takes the **olive path** (10 min) with her lantern | on the road: they never meet | |
+| 23 h 50 | | | Freeze-frame: the shawl on the empty bench |
+| 23 h 55 – 0 h 08 | At the mas. As the bells ring midnight she can't lift the ribbon over the head of a man slumped in an armchair: she cuts it. Opens the box, leaves the money, throws the cahier on the Yule log; a scorched page blows back onto the hearth (« … Total : 8 000 francs »). Relocks; can't re-tie the ribbon, so hides the key among the gold baubles: a child's game, nobody punished on Christmas morning | | Pépé half-wakes: the bells, a hand on his neck |
+| 0 h 00 | | At the church door: the lamb runs into him | Mireille lays the baby Jesus (Toto is chasing the lamb); from now on Gaston and Titin hold the lamb at **la grande porte**, looking outside (that is how Titin sees the light, and why nobody sees her slip back in behind them) |
+| 0 h 08 – 0 h 18 | Olive path back; **Titin sees a little light in the olive trees** | | |
+| ~0 h 20 | Back in by the little door, onto her bench | | |
+| 0 h 30 | Sings the last carol at the back | | Last carol |
+| 0 h 30 – 1 h | The walk home in the mistral (nobody can talk: she never hears about the lamb) | | |
+| 1 h | | | « Ma clé ! » → the hub |
+
+Geography: the church is in Aubagne, next to the station (Titin points at it, `C4-S01-TIT-07`), so the station's walking times hold for church ↔ mas. The church picture (BG-eglise4) shows one big door, which is **la grande porte** (Gaston and Titin, `C4-HUB-TIT-OU2`); « la petite porte » by her bench is out of frame. A small side door drawn by the bench would make this visible (new art, not done: it costs credits).
+
+### The clue chain
+**A · Who opened the box tonight (main sets N1–N4, réunion)**
+1. The tense lie: her programme says *va mettre*; at midnight Mireille laid the baby, but Clarisse says *« Toto met le petit Jésus »* (`CLA_MINUIT`, and again in `PROGRAMME:CLA`).
+2. The window: Pépé hears the midnight bells and feels the hand (`PEPE_DORT`; bells heard at the mas planted at 17 h). Gaston's nougat confession puts the key on Pépé at 23 h 30 (`GAS_NOUGAT`); at midnight Gaston holds the lamb at the church door (`TIT_GASTON`).
+3. The empty bench at 23 h 50 (freeze-frame), against her « Avec mon châle… Toujours ! » (`CLA_BANC`, `CLA_BANC:CLA`).
+4. The olive path is 10 minutes (S01); Titin sees a light in the olive trees after midnight (`LUMIERE`); she comes back by the little door for the last carol.
+5. The tree is her game: « Moi, je cherche. Tante Clarisse cache ! » (`TOT_JEU2`); 12 baubles in Toto's drawing (`DESSIN`), 13 gold things in the tree.
+6. The ribbon was cut with scissors (`RUBAN`); she carries scissors at her belt (art; the confession lays them on the table and says why: « Minuit… les cloches. Pépé bouge ! J'ai peur. Vite, les ciseaux… Et la clé, dans le sapin. Comme mon dé. », `C4-S10-CLA-08`).
+
+The notebook never names her before the player does: in N4 the blanks are the names (« le châle de ___ », « ___ dit : “Toto met le petit Jésus.” », « À minuit, ___ n'est pas à l'église »), and N8 (the why) stays hidden until N1–N5 are solved.
+
+**B · What she wanted (N5) and why (bonus N8, hidden until N1–N5 are solved)**
+1. The box: 3 000 F there, the cahier gone (`COFFRE_ARGENT`). The hearth: « Total : 8 000 francs » (`CAHIER_FEU`). *Le voleur ne prend pas l'argent. Il prend le cahier.* This also turns the player away from Gaston.
+2. The envelopes, planted as happy chatter at Aubagne station (S01) and collected when Toto sees the money (`TOT_ANGE`).
+3. Gaston comes « une fois par an » (S02) and lives in Marseille: monthly envelopes from Aubagne aren't his.
+4. Whoever gives the drops every evening has the key at night (S05).
+
+**C · Support (bonus N6)**: the new bottle (S02) is five drops down (`GOUTTES2`) though Pépé refused his drops (`PEPE_GOUTTES`); the bottle was in the kitchen by the vin cuit after the desserts (`TOT_BOUTEILLE2`).
+
+### Red herrings
+- **Gaston**: debts, the buyer, « ta clé… tu dors avec ? », « Un cadeau ? …Combien ? », leaves church at 23 h 15, alone with the sleeping Pépé at 23 h 30, guilty reactions to the money (« Trois mille ? C'est tout ? …Ce n'est pas moi ! »). Cleared by: the lamb at midnight, his own nougat confession (key still on Pépé at 23 h 30), the thief leaving the money, and « une fois par an ».
+- **Toto** (Clarisse's cover: the key in the tree like a game): cleared by « Moi, je cherche. Tante Clarisse cache ! », by being in church from 23 h 15, and by the key on Pépé at 23 h 30.
+- **Mireille**: up at night making santons (« La nuit. En secret. »), lightly; cleared by being Mary at the crib at midnight and by the envelopes (she lives in Marseille).
+
+### Choices made where the brief said "proposed"
+- The « ange de Provence » plant is at Aubagne station, sparked by the station sign (Toto knows the name from the envelopes); Isidore only jokes about it.
+- « Une fois par an » is Gaston's own jolly line at the introductions (S02).
+- The bottle is new at 16 h (S02) and stands « sur la cheminée, comme toujours », so « dans la cuisine, après les desserts » (Toto) means it was moved.
+- The armchair, not the bed, is shown by Pépé's « Cinq gouttes le soir, et au lit » (S02) and Mireille's « Pépé ne va pas au lit ? » (S05).
+- The light is seen by Titin, at the church door, after midnight (her way back); he answers it under « Quoi ? ».
+- The shawl became a show item through Clarisse's « Où ? » answer (`CLA_BANC`).
+- Toto's letter (B6) moved to the ending: on Christmas Day he gives Clarisse a letter from his mother, « Pour Noël », and she reads « Merci, Clarisse. Merci pour tout. » No plant in S02, so Clarisse is not stacked with clues early.
+- Mireille's optional « je vois une bougie près du coffre » was left out (hub already full).
+- S06 now starts at 23 h 15 (leave at 23 h, road 15 min); `TIME-23h10` is retired.
+- Isidore's last word is eating: « Et maintenant… la pompe. Avec la main ! » (the knife joke from supper, done right).
+- Kept as the brief asked, though the independent audit questioned them: the drugged vin cuit comes right after the announcement and before the 22 h drops (moving it after the refusal would point straight at her), « Près de la petite porte » is said in church (Fix C3), and `CLE_SAPIN:CLA` still deflects onto Toto (that is what the hidden key was meant to look like).
+
+### Audit fixes (2026-12-16, independent blind solve)
+- At 1 h the key was drawn twice (on the sleeping Pépé's ribbon and in the tree): S08 now opens on the awake `nokey` pose.
+- The tree key is drawn in iron grey, like Pépé's key in his art (it was gold).
+- Two notebook blanks had a second true answer (« rouge » ribbon, « étoile » in the tree): new items N2g, N2h.
+- The bottle close-up has a drop scale (one mark = 5 drops), so « il manque cinq gouttes » can be seen.
+- Clarisse's character emoji was a key; now a basket.
+
+### Réunion
+1. « À minuit, qui ouvre le coffre ? » → Clarisse · 2. « Et cette nuit, la clé du coffre… elle est où ? » → dans le sapin · 3. « Et à minuit, à l'église… qui met le petit Jésus dans la crèche ? » → Mireille (`reunion.qMore`, a small generic engine addition).
+
+### Ending (S10–S11)
+Isidore walks through the drops, the nougat, the bells, the lamb, the tree, the programme, the bench and the olive path, then the box: the thief left the money and burnt the cahier, *pourquoi ?* Eight thousand in the cahier, three thousand in the box. Gaston: « Je viens une fois par an ! » Isidore asks Toto about the envelopes; Toto connects: « Un ange de Provence… Tante Clarisse ? » Clarisse lays her scissors on the table and confesses in short present-tense lines (thirty years, not one franc; her sister; « Demain, Pépé va compter. Sans le cahier, personne ne sait. »; « Pardon, Pépé. »). Pépé: « Neuf ans… je ne fais rien pour ma fille. Et toi, Clarisse… tu fais tout. » Isidore: a family matter, and it's Christmas. At noon Pépé opens the box in front of everyone, starts to count, stops (« Non ! Je ne compte pas ! »), and gives: Clarisse her thirty years, Mireille the workshop (« Tu vas faire les santons avec moi »), Gaston the nougat, Toto his santon. The letter; « tu es l'ange de Maman ! »; « Toto… demain, je vais écrire à ta maman. » Then Isidore's santon in the crib, the motto, and the pompe.
+
+### Audio
+Changed lines got new IDs (`meta.retiredAudio` lists the 91 retired ones); `audio/voices4-v0.2.csv` lists the 259 new takes (story lines with their slow takes, plus the short notebook, clue, word and expression clips), ready for the batch tool with `--input`.
 
 ---
 

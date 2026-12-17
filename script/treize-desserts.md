@@ -34,14 +34,22 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *My grandfather… Pépé. I don't know Pépé.*  [Suddenly shy.]
 - `C4-S01-ISI-06` **Isidore Ménard** — **Moi, je suis professeur. Et aujourd'hui… je suis le taxi de Toto !**  
   *Me, I'm a teacher. And today… I'm Toto's taxi!*  [Very pleased with his joke.]
+- `C4-S01-TOT-06` **Toto** — **Aubagne… Inspecteur, regardez ! Aubagne, c'est sur les enveloppes de Maman !**  
+  *Aubagne… Inspector, look! Aubagne is on Mum's envelopes!*  [Points at the station sign, delighted.]
+- `C4-S01-TOT-07` **Toto** — **Chaque mois, Maman a une enveloppe. Sans nom. Avec de l'argent !**  
+  *Every month Mum gets an envelope. No name. With money!*  [Happy chatter, hopping from foot to foot.]
+- `C4-S01-TOT-08` **Toto** — **Maman dit : c'est un ange. Un ange de Provence !**  
+  *Mum says: it's an angel. An angel from Provence!*
+- `C4-S01-ISI-08` **Isidore Ménard** — **Un ange ! En Provence, il y a le mistral… et des anges !**  
+  *An angel! In Provence there's the mistral… and angels!*  [Amused, holding his hat on. A joke, nothing more.]
 - ⚙️ *scene change: {"who": ["ISI", "TOT", "TIT"], "pose": {"TOT": "winter", "TIT": "lamb"}}*
 - `C4-S01-TIT-01` **Titin** — **Bonjour ! Je suis Titin. Le berger. Et voilà mon agneau !**  
   *Hello! I'm Titin. The shepherd. And here's my lamb!*  [Warm, rough, slow. The lamb bleats.]
 - `C4-S01-TOT-04` **Toto** — **Un agneau ! Bonjour, l'agneau !**  
   *A lamb! Hello, lamb!*
-- `C4-S01-TIT-02` **Titin** — **Ce soir, l'agneau va à la messe de minuit. Pour le petit Jésus.**  
-  *Tonight the lamb is going to midnight mass. For the baby Jesus.*  
-  ↳ *Pardon ?* → **Ce soir… l'agneau… la messe… le petit Jésus.**
+- `C4-S01-TIT-07` **Titin** — **Ce soir, l'agneau va à la messe de minuit. Là, à l'église !**  
+  *Tonight the lamb is going to midnight mass. There, at the church!*  [Points at the church tower just behind the station.]  
+  ↳ *Pardon ?* → **Ce soir… l'agneau… la messe… là, à l'église !**
 - `C4-S01-TIT-03` **Titin** — **Et vous, Toto ? Peuchère ! Pépé vous attend !**  
   *And you, Toto? Goodness! Pépé is waiting for you!*
 - `C4-S01-ISI-07` **Isidore Ménard** — **Le mas, c'est loin ?**  
@@ -92,6 +100,8 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 - ⚙️ *scene change: {"who": ["PEP", "CLA", "GTN", "MIR", "TOT", "ISI"]}*
 - `C4-S02-GTN-01` **Oncle Gaston** — **Et moi, c'est Gaston ! Le fils. De Marseille ! Vous aimez le nougat ?**  
   *And I'm Gaston! The son. From Marseille! Do you like nougat?*  [Mouth full, offering a piece.]
+- `C4-S02-GTN-02` **Oncle Gaston** — **Moi, je viens une fois par an. À Noël !**  
+  *Me, I come once a year. At Christmas!*  [Laughing, mouth full.]
 - `C4-S02-MIR-01` **Mireille** — **Bonjour… Je suis Mireille. La fille de Gaston.**  
   *Hello… I'm Mireille. Gaston's daughter.*  [Shy.]
 - `C4-S02-PEP-06` **Pépé Fortuné** — **Et ça, c'est mon coffre. Et voilà ma clé.**  
@@ -100,20 +110,34 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *My key is always on me. Always!*
 - `C4-S02-ISI-01` **Isidore Ménard** — **Toujours ? La nuit aussi ?**  
   *Always? At night too?*  [One eyebrow up.]
-- `C4-S02-PEP-08` **Pépé Fortuné** — **La nuit aussi ! Dans le coffre, il y a mes papiers. Mon testament.**  
-  *At night too! In the strongbox there are my papers. My will.*
-- `C4-S02-ISI-02` **Isidore Ménard** — **Un testament… C'est un papier. Après Pépé, le mas est à… qui ?**  
-  *A will… It's a paper. After Pépé, the mas belongs to… whom?*  [Teacher's voice, to the player.]
+- `C4-S02-PEP-09` **Pépé Fortuné** — **La nuit aussi ! Dans le coffre, il y a mon argent. L'argent des santons.**  
+  *At night too! In the strongbox there's my money. The santon money.*
+- `C4-S02-PEP-10` **Pépé Fortuné** — **Et mon cahier. Moi, l'argent, je ne compte pas. J'écris dans le cahier !**  
+  *And my account book. Me, I don't count the money. I write in the book!*  [Proud of his system.]
+- `C4-S02-ISI-03` **Isidore Ménard** — **Un cahier : on écrit les chiffres. Moi, je compte tout !**  
+  *An account book: you write the figures in it. Me, I count everything!*  [Teacher's voice, to the player; then, proudly.]
 - ❓ `C4-S02-Q02` **Isidore Ménard** — **Où est la clé de Pépé ?**  
   *Where is Pépé's key?*  
   options: ✅ 🧓 sur Pépé · 🍽️ sur la table · 🧰 dans le coffre
   - if wrong: `C4-S02-ISI-W02` **Isidore Ménard** — **Non… Regardez : le ruban rouge. Sur Pépé !**  
   *No… Look: the red ribbon. On Pépé!*
+- `C4-S02-CLA-03` **Tante Clarisse** — **Pépé, vos gouttes. Une bouteille neuve. Sur la cheminée, comme toujours !**  
+  *Pépé, your drops. A new bottle. On the mantelpiece, as always!*  [She sets a brand-new little bottle of sleeping drops on the mantelpiece, where it always stands.]
+- `C4-S02-PEP-11` **Pépé Fortuné** — **Cinq gouttes le soir, et au lit. Je sais, je sais !**  
+  *Five drops in the evening, and off to bed. I know, I know!*  [Grumbling.]
+- `C4-S02-ISI-04` **Isidore Ménard** — **Des gouttes… pour dormir.**  
+  *Drops… for sleeping.*  [To the player.]
 
 ## C4-S03 · Le sapin — 17h00
 
 > Setting: `mas` · present: Toto, Isidore Ménard
 
+- ⚙️ *scene change: {"bells": 5}*
+- `C4-S03-ISI-08` **Isidore Ménard** — **Écoutez ! Les cloches du village.**  
+  *Listen! The village bells.*  [Far off across the hills, the church bells ring the hour.]
+- `C4-S03-TOT-07` **Toto** — **Un, deux, trois, quatre, cinq ! Cinq heures !**  
+  *One, two, three, four, five! Five o'clock!*  [Counting the strokes on his fingers.]
+- ⚙️ *scene change: {"bells": false}*
 - `C4-S03-ISI-01` **Isidore Ménard** — **Toto, on décore le sapin ! Voilà les boules dorées.**  
   *Toto, let's decorate the tree! Here are the gold baubles.*  [Opens a box of gold glass baubles on red ribbons.]
 - ⚙️ *scene change: {"baubles": 3}*
@@ -270,14 +294,16 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 - ⚙️ *scene change: {"dessertsZoom": null}*
 - `C4-S05-PEP-03` **Pépé Fortuné** — **Silence !**  
   *Silence!*  [Taps his cane on the table.]
-- `C4-S05-PEP-04` **Pépé Fortuné** — **Demain… je vais lire mon nouveau testament.**  
-  *Tomorrow… I'm going to read my new will.*  [Slowly. Nobody speaks.]
-- `C4-S05-GTN-02` **Oncle Gaston** — **…Un nouveau testament ?**  
-  *…A new will?*  [Stops chewing and looks at the strongbox.]
+- `C4-S05-PEP-07` **Pépé Fortuné** — **Demain… je vais ouvrir mon coffre. Je vais compter mon argent.**  
+  *Tomorrow… I'm going to open my strongbox. I'm going to count my money.*  [Slowly. Nobody speaks.]
+- `C4-S05-PEP-08` **Pépé Fortuné** — **Et je vais faire un cadeau. À tout le monde !**  
+  *And I'm going to give a present. To everyone!*  [He looks round the table, at Toto, at Mireille, moved.]
+- `C4-S05-GTN-03` **Oncle Gaston** — **Un cadeau ? …Combien ?**  
+  *A present? …How much?*  [Stops chewing and looks at the strongbox.]
 - `C4-S05-MIR-02` **Mireille** — **Oh !**  
-  *Oh!*  [Drops her spoon.]
-- `C4-S05-CLA-09` **Tante Clarisse** — **Encore un peu de pain, Pépé ?**  
-  *A little more bread, Pépé?*  [Calm. She goes on serving.]
+  *Oh!*  [Claps her hands to her mouth. Clarisse says nothing.]
+- `C4-S05-CLA-14` **Tante Clarisse** — **Encore un peu de vin cuit, Pépé ?**  
+  *A little more cooked wine, Pépé?*  [Calm. She takes his glass to the kitchen and brings it back full.]
 - ⚙️ *scene change: {"time": "22h00"}*
 - `C4-S05-CLA-10` **Tante Clarisse** — **Pépé, vos gouttes ? Cinq gouttes, comme tous les soirs.**  
   *Pépé, your drops? Five drops, as every evening.*  [Holds out the little bottle of sleeping drops.]
@@ -285,9 +311,11 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *No! Not tonight! It's Christmas! Mass!*
 - ⚙️ *scene change: {"pose": {"TOT": "standing", "PEP": "asleep"}}*
 - `C4-S05-PEP-06` **Pépé Fortuné** — **Allez… allez à la messe. Moi… je dors…**  
-  *Go… go to mass. Me… I'm sleeping…*  [Ten minutes later he is fast asleep in his armchair. Everyone looks at each other: he never misses midnight mass.]
+  *Go… go to mass. Me… I'm sleeping…*  [Ten minutes later he is fast asleep in his armchair, not in his bed. Everyone looks at each other: he never misses midnight mass.]
 - `C4-S05-TOT-05` **Toto** — **Pépé dort ?**  
   *Is Pépé asleep?*
+- `C4-S05-MIR-03` **Mireille** — **Pépé ne va pas au lit ?**  
+  *Isn't Pépé going to bed?*  [Softly.]
 - `C4-S05-CLA-11` **Tante Clarisse** — **Il est fatigué. Laissez-le.**  
   *He's tired. Leave him.*
 - ⚙️ *scene change: {"time": "23h00"}*
@@ -298,16 +326,16 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *The tree candles: we put them out.*  [She blows out the candles one by one.]
 - 👁 `C4-S05-LOOK` **Isidore — Regardez bien !** *(freeze-frame: the player explores the panel)*
 - `C4-S05-ISI-05` **Isidore Ménard** — **En route. À la messe !**  
-  *Off we go. To mass!*
+  *Off we go. To mass!*  [Everyone takes a lantern.]
 
-## C4-S06 · La messe de minuit — 23h10
+## C4-S06 · La messe de minuit — 23h15
 
 > Setting: `eglise_village` · present: Tante Clarisse, Oncle Gaston, Titin, Mireille, Toto, Isidore Ménard
 
 - `C4-S06-ISI-01` **Isidore Ménard** — **L'église du village. Toutes les bougies… C'est beau.**  
   *The village church. All the candles… It's beautiful.*  [Whispering.]
-- `C4-S06-CLA-01` **Tante Clarisse** — **Moi, je reste derrière. Près de la porte.**  
-  *Me, I'm staying at the back. Near the door.*
+- `C4-S06-CLA-02` **Tante Clarisse** — **Moi, je reste derrière. Près de la petite porte.**  
+  *Me, I'm staying at the back. Near the little door.*  [She sits on the back bench, by the small side door.]
 - `C4-S06-MIR-01` **Mireille** — **Moi, je suis Marie. Et j'ai le petit Jésus. À minuit, Toto va le mettre dans la crèche.**  
   *I'm Mary. And I have the baby Jesus. At midnight Toto is going to put him in the crib.*  [Proud, in her blue cloak, holding the little clay baby.]
 - `C4-S06-GTN-01` **Oncle Gaston** — **Oh là là… La messe est longue. Et j'ai faim !**  
@@ -348,7 +376,7 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *No… Look at the crib. And Mary!*
 - ⚙️ *scene change: {"who": ["CLA", "GTN", "TIT", "MIR", "TOT", "ISI"], "time": "0h30", "shawl": false}*
 - `C4-S06-ISI-04` **Isidore Ménard** — **Le dernier chant… « Il est né le divin enfant ».**  
-  *The last carol… 'He is born, the divine child'.*  [Everyone sings. At the back, by the door, Clarisse sings too.]
+  *The last carol… 'He is born, the divine child'.*  [Everyone sings. At the back, on her bench by the little door, Clarisse sings too.]
 
 ## C4-S07 · La route — 0h45
 
@@ -378,10 +406,10 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *A thief! Here? At Christmas?*
 - `C4-S08-ISI-01` **Isidore Ménard** — **Silence ! Personne ne parle. Un par un.**  
   *Silence! Nobody talks. One at a time.*  [He raises one hand. Everyone freezes.]
-- `C4-S08-ISI-02` **Isidore Ménard** — **Pépé, le testament est dans le coffre ?**  
-  *Pépé, is the will in the strongbox?*
-- `C4-S08-PEP-03` **Pépé Fortuné** — **Oui ! Mon nouveau testament. Et mon vieux testament.**  
-  *Yes! My new will. And my old will.*
+- `C4-S08-ISI-04` **Isidore Ménard** — **Pépé, votre argent est dans le coffre ?**  
+  *Pépé, is your money in the strongbox?*
+- `C4-S08-PEP-04` **Pépé Fortuné** — **Oui ! Mon argent. Et mon cahier !**  
+  *Yes! My money. And my account book!*
 - `C4-S08-ISI-03` **Isidore Ménard** — **Une heure du matin… Au travail.**  
   *One in the morning… To work.*  [Takes out his notebook.]
 
@@ -389,18 +417,18 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 ## L'enquête (investigation hub)
 
-`C4-HUB-ISI-01` **Isidore Ménard** — **Une heure du matin. La clé, le coffre, le testament… Posez des questions. Regardez bien. Et le carnet… pensez !**  
-  *One in the morning. The key, the strongbox, the will… Ask questions. Look carefully. And the notebook… think!*
+`C4-HUB-ISI-02` **Isidore Ménard** — **Une heure du matin. La clé, le coffre, l'argent… Posez des questions. Regardez bien. Et le carnet… pensez !**  
+  *One in the morning. The key, the strongbox, the money… Ask questions. Look carefully. And the notebook… think!*
 
 ### Questions (Isidore asks, the witness answers)
 
 | | 📍 À minuit, vous êtes où ? | ✋ Qu'est-ce que vous faites ? | 👀 Vous voyez qui ? |
 |---|---|---|---|
 | **Pépé Fortuné** | **Ici. Dans mon fauteuil.**<br>*Here. In my armchair.* | **Je dors… Mais j'entends les cloches. Minuit. Et une main… sur mon cou !**<br>*I'm sleeping… But I hear the bells. Midnight. And a hand… on my neck!* 📌`PEPE_DORT` | **Personne. Je dors, je vous dis ! Moi ! Avant la messe ! Jamais !**<br>*Nobody. I'm asleep, I tell you! Me! Before mass! Never!* |
-| **Tante Clarisse** | **À l'église. Derrière, près de la porte.**<br>*In church. At the back, near the door.* | **Je regarde la crèche. Toto met le petit Jésus. C'est très beau.**<br>*I'm looking at the crib. Toto puts the baby Jesus in. It's very beautiful.* 📌`CLA_MINUIT` | **Gaston ! Il part à onze heures et quart. Pour manger, bien sûr.**<br>*Gaston! He leaves at quarter past eleven. To eat, of course.* 📌`CLA_GASTON` |
+| **Tante Clarisse** | **À l'église. Derrière, sur le banc, près de la petite porte. Avec mon châle.**<br>*In church. At the back, on the bench, near the little door. With my shawl.* 📌`CLA_BANC` | **Je regarde la crèche. Toto met le petit Jésus. C'est très beau.**<br>*I'm looking at the crib. Toto puts the baby Jesus in. It's very beautiful.* 📌`CLA_MINUIT` | **Gaston ! Il part à onze heures et quart. Pour manger, bien sûr.**<br>*Gaston! He leaves at quarter past eleven. To eat, of course.* 📌`CLA_GASTON` |
 | **Oncle Gaston** | **À l'église ! … Bon. À la porte de l'église.**<br>*In church! … All right. At the church door.* | **J'ai un agneau dans les bras ! Avec Titin.**<br>*I've got a lamb in my arms! With Titin.* | **Titin. Et l'agneau !**<br>*Titin. And the lamb!* |
 | **Mireille** | **À la crèche. Je suis Marie.**<br>*At the crib. I'm Mary.* | **Je mets le petit Jésus dans la crèche. Toto court après l'agneau !**<br>*I put the baby Jesus in the crib. Toto is running after the lamb!* 📌`MIR_JESUS` | **Tout le monde… devant. Derrière, je ne regarde pas.**<br>*Everyone… at the front. At the back, I don't look.* |
-| **Titin** | **À la porte, avec Gaston. Après minuit, toujours avec Gaston.**<br>*At the door, with Gaston. After midnight, always with Gaston.* | **Mon agneau court ! Peuchère ! Gaston prend l'agneau.**<br>*My lamb runs! Goodness! Gaston catches the lamb.* | **Gaston. Avec du nougat dans la bouche !**<br>*Gaston. With nougat in his mouth!* 📌`TIT_GASTON` |
+| **Titin** | **À la grande porte, avec Gaston. Après minuit, toujours avec Gaston.**<br>*At the main door, with Gaston. After midnight, always with Gaston.* | **À la porte, je regarde dehors. Après minuit… une petite lumière, dans les oliviers !**<br>*At the door, I'm looking outside. After midnight… a little light, in the olive trees!* 📌`LUMIERE` | **Gaston. Avec du nougat dans la bouche !**<br>*Gaston. With nougat in his mouth!* 📌`TIT_GASTON` |
 | **Toto** | **Dans l'église ! Je cours !**<br>*In the church! I'm running!* | **Je cours après l'agneau… Je ne mets pas le petit Jésus.**<br>*I'm running after the lamb… I don't put the baby Jesus in.* 📌`TOT_AGNEAU` | **Tonton Gaston, à la porte ! Avec du nougat !**<br>*Uncle Gaston, at the door! With nougat!* |
 
 ### Objects (close-ups)
@@ -409,16 +437,16 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *The tree. Let's count the baubles: one, two… eleven, twelve… thirteen? That's not a bauble. It's a key!* 📌`CLE_SAPIN`
 - **le ruban** — `C4-HUB-OBJ-RUBAN` **Isidore Ménard** — **Le ruban de Pépé. Il est coupé. Avec des ciseaux.**  
   *Pépé's ribbon. It's cut. With scissors.* 📌`RUBAN`
-- **le coffre** — `C4-HUB-OBJ-COFFRE` **Isidore Ménard** — **Avec la clé… Le coffre est ouvert. Le vieux testament est là : « Le mas à Clarisse. » Et le nouveau testament ? Il n'est pas là !**  
-  *With the key… The strongbox is open. The old will is here: 'The mas to Clarisse.' And the new will? It isn't here!* 📌`VIEUX_TEST`
-- **la cheminée** — `C4-HUB-OBJ-CHEM` **Isidore Ménard** — **Dans la cheminée, un petit papier brûlé : « … le mas à Mirei… »**  
-  *In the fireplace, a small burnt paper: '… the mas to Mirei…'* 📌`PAPIER_FEU`
+- **le coffre** — `C4-HUB-OBJ-COFFRE2` **Isidore Ménard** — **Avec la clé… Le coffre est ouvert. L'argent est là : mille, deux mille, trois mille francs. Mais le cahier… il n'est pas là !**  
+  *With the key… The strongbox is open. The money is here: one thousand, two thousand, three thousand francs. But the account book… it isn't here!* 📌`COFFRE_ARGENT`
+- **la cheminée** — `C4-HUB-OBJ-CHEM2` **Isidore Ménard** — **Dans la cheminée, un petit papier brûlé. Une page de cahier : « … Total : huit mille francs… »**  
+  *In the fireplace, a small burnt paper. A page from an account book: '… Total: eight thousand francs…'* 📌`CAHIER_FEU`
 - **les desserts** — `C4-HUB-OBJ-DESS` **Isidore Ménard** — **Les desserts. Un, deux… douze. Hier soir, treize ! Il manque le nougat noir.**  
   *The desserts. One, two… twelve. Last night, thirteen! The black nougat is missing.* 📌`DESSERTS_12`
 - **le programme** — `C4-HUB-OBJ-PROG` **Isidore Ménard** — **Le programme de Clarisse. « À minuit, Toto va mettre le petit Jésus dans la crèche. »**  
   *Clarisse's programme. 'At midnight, Toto is going to put the baby Jesus in the crib.'* 📌`PROGRAMME`
-- **la bouteille** — `C4-HUB-OBJ-BOUT` **Isidore Ménard** — **Les gouttes de Pépé : « Cinq gouttes, le soir. » Hier, la bouteille est pleine. Maintenant, il manque dix gouttes !**  
-  *Pépé's drops: 'Five drops, in the evening.' Yesterday the bottle was full. Now ten drops are missing!* 📌`GOUTTES`
+- **la bouteille** — `C4-HUB-OBJ-BOUT2` **Isidore Ménard** — **Les gouttes de Pépé : « Cinq gouttes, le soir. » Hier, à seize heures : une bouteille neuve. Maintenant, il manque cinq gouttes !**  
+  *Pépé's drops: 'Five drops, in the evening.' Yesterday at four p.m.: a new bottle. Now five drops are missing!* 📌`GOUTTES2`
 - **le dessin de Toto** — `C4-HUB-OBJ-DESSIN` **Isidore Ménard** — **Le dessin de Toto. Le sapin, avec douze boules.**  
   *Toto's drawing. The tree, with twelve baubles.* 📌`DESSIN`
 - **l'atelier** — `C4-HUB-OBJ-SANTON` **Isidore Ménard** — **Dans l'atelier, sous le drap… un santon très grand. Avec un chapeau melon !**  
@@ -426,28 +454,29 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 ### Montrer (show an object to someone)
 
-- `CLE_SAPIN:TOT` → **Une clé dans le sapin ? Ha ! C'est le jeu de Tante Clarisse !** — *A key in the tree? Ha! That's Aunt Clarisse's game!* 📌`TOT_JEU`
+- `CLE_SAPIN:TOT` → **Une clé dans le sapin ? Non ! Moi, je cherche. Tante Clarisse cache !** — *A key in the tree? No! I'm the one who looks. Aunt Clarisse hides!* 📌`TOT_JEU2`
 - `CLE_SAPIN:CLA` → **Dans le sapin ? Les enfants… Toto, peut-être ?** — *In the tree? Children… Toto, perhaps?*
 - `CLE_SAPIN:GTN` → **Moi, je ne touche pas le sapin. Je touche le nougat !** — *I don't touch the tree. I touch the nougat!*
 - `CLE_SAPIN:PEP` → **Ma clé ! Dans le sapin ? Qui fait ça ?** — *My key! In the tree? Who does that?*
 - `CLE_SAPIN:MIR` → **Dans le sapin ? Comme une boule… Je ne comprends pas.** — *In the tree? Like a bauble… I don't understand.*
+- `COFFRE_ARGENT:GTN` → **Trois mille ? C'est tout ? …Ce n'est pas moi ! Moi, je mange le nougat !** — *Three thousand? That's all? …It wasn't me! Me, I eat nougat!*
+- `COFFRE_ARGENT:PEP` → **Mon argent… Et mon cahier ? Où est mon cahier ?!** — *My money… And my account book? Where's my book?!*
+- `COFFRE_ARGENT:CLA` → **L'argent est là. Le cahier ? Pépé oublie. Il a quatre-vingts ans.** — *The money's here. The book? Pépé forgets. He's eighty.*
+- `COFFRE_ARGENT:TOT` → **De l'argent ! Comme dans les enveloppes de Maman ! Chaque mois, d'Aubagne… L'ange de Provence !** — *Money! Like in Mum's envelopes! Every month, from Aubagne… The angel from Provence!* 📌`TOT_ANGE`
+- `CAHIER_FEU:PEP` → **Mon cahier ! Huit mille ! Moi, je ne compte pas… le cahier compte !** — *My book! Eight thousand! I don't count… the book counts!*
+- `CAHIER_FEU:GTN` → **Huit mille francs ? Pépé est riche ! Et moi… rien !** — *Eight thousand francs? Pépé is rich! And me… nothing!*
 - `DESSERTS_12:GTN` → **Bon… À onze heures et demie, je rentre. J'ai faim ! Je mange le nougat noir. Pépé dort. La clé ? Sur Pépé, avec le ruban rouge.** — *All right… At half past eleven I go home. I'm hungry! I eat the black nougat. Pépé's asleep. The key? On Pépé, with the red ribbon.* 📌`GAS_NOUGAT`
 - `DESSERTS_12:TOT` → **Treize… douze ! Tonton Gaston ! Il a du nougat à la porte de l'église !** — *Thirteen… twelve! Uncle Gaston! He's got nougat at the church door!*
 - `DESSERTS_12:CLA` → **Douze ? Gaston, bien sûr. Toujours Gaston.** — *Twelve? Gaston, of course. Always Gaston.*
 - `PROGRAMME:MIR` → **« Toto va mettre le petit Jésus » ? Non ! C'est moi ! L'agneau court !** — *'Toto is going to put the baby Jesus in'? No! It's me! The lamb runs!*
 - `PROGRAMME:TOT` → **Je vais mettre le petit Jésus… et je cours après l'agneau !** — *I'm going to put the baby Jesus in… and I run after the lamb!*
 - `PROGRAMME:CLA` → **Mon programme. Tout est parfait, comme toujours. À minuit, Toto met le petit Jésus. Parfait.** — *My programme. Everything is perfect, as always. At midnight Toto puts the baby Jesus in. Perfect.*
-- `PAPIER_FEU:MIR` → **Le mas… à Mireille ? À moi ?** — *The mas… to Mireille? To me?* 📌`MIR_SURPRISE`
-- `PAPIER_FEU:PEP` → **Mon nouveau testament ! Le mas à Mireille. Elle fait des santons. Comme moi !** — *My new will! The mas to Mireille. She makes santons. Like me!*
-- `PAPIER_FEU:CLA` → **Mireille veut le mas ! C'est elle !** — *Mireille wants the mas! It's her!*
-- `PAPIER_FEU:GTN` → **À Mireille ? Ma fille ? Ha ! … Et moi ?** — *To Mireille? My daughter? Ha! … And me?*
-- `VIEUX_TEST:CLA` → **Trente ans. Je fais tout, ici. Tout !** — *Thirty years. I do everything here. Everything!*
-- `VIEUX_TEST:PEP` → **Mon vieux testament. Le mas à Clarisse. Mais le nouveau… où est-il ?** — *My old will. The mas to Clarisse. But the new one… where is it?*
-- `VIEUX_TEST:GTN` → **Le mas à Clarisse ? Et moi, toujours rien !** — *The mas to Clarisse? And me, still nothing!*
-- `GOUTTES:PEP` → **Cinq gouttes ! Pas dix ! Et hier soir, je ne prends pas mes gouttes. Clarisse, tu es témoin !** — *Five drops! Not ten! And last night I don't take my drops. Clarisse, you're my witness!* 📌`PEPE_GOUTTES`
-- `GOUTTES:TOT` → **La petite bouteille ? Elle est dans la cuisine. Avant la bûche.** — *The little bottle? It's in the kitchen. Before the log.* 📌`TOT_BOUTEILLE`
-- `GOUTTES:CLA` → **Ses gouttes ? Oui, tous les soirs. Cinq. Mais hier soir, non. Il dit non !** — *His drops? Yes, every evening. Five. But last night, no. He says no!*
-- `GOUTTES:GTN` → **Des gouttes ? Moi, je prends du nougat.** — *Drops? Me, I take nougat.*
+- `GOUTTES2:PEP` → **Il manque cinq gouttes ? Mais hier soir, pas de gouttes ! Clarisse, tu es témoin !** — *Five drops are missing? But last night, no drops! Clarisse, you're my witness!* 📌`PEPE_GOUTTES`
+- `GOUTTES2:TOT` → **La petite bouteille ? Après les desserts, elle est dans la cuisine. Près du vin cuit !** — *The little bottle? After the desserts it's in the kitchen. Next to the cooked wine!* 📌`TOT_BOUTEILLE2`
+- `GOUTTES2:CLA` → **Ses gouttes ? Oui, tous les soirs. Cinq. Mais hier soir, non. Il dit non !** — *His drops? Yes, every evening. Five. But last night, no. He says no!*
+- `GOUTTES2:GTN` → **Des gouttes ? Moi, je prends du nougat.** — *Drops? Me, I take nougat.*
+- `CLA_BANC:CLA` → **Mon châle ? Je suis sur le banc. Derrière. Toujours !** — *My shawl? I'm on the bench. At the back. The whole time!*
+- `CLA_BANC:TOT` → **Le châle blanc de Tante Clarisse ! Pour le froid !** — *Aunt Clarisse's white shawl! For the cold!*
 - `RUBAN:CLA` → **Des ciseaux ? Tout le monde a des ciseaux !** — *Scissors? Everybody has scissors!*
 - `RUBAN:GTN` → **Coupé ? Moi, j'ai un couteau. Pour le nougat. Pas pour les rubans !** — *Cut? I've got a knife. For nougat. Not for ribbons!*
 - `RUBAN:PEP` → **Mon ruban ! Ma clé ! Trouvez ma clé !** — *My ribbon! My key! Find my key!*
@@ -457,24 +486,26 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 - `CLE_SAPIN` 🔑 **Dans le sapin : douze boules… et une clé. La clé du coffre !** — *In the tree: twelve baubles… and a key. The strongbox key!*
 - `RUBAN` 🎀 **Le ruban rouge de Pépé : coupé. Avec des ciseaux.** — *Pépé's red ribbon: cut. With scissors.*
-- `VIEUX_TEST` 📜 **Le vieux testament : « Le mas à Clarisse. » Le nouveau testament n'est pas dans le coffre.** — *The old will: 'The mas to Clarisse.' The new will isn't in the strongbox.*
-- `PAPIER_FEU` 🔥 **Dans la cheminée, un papier brûlé : « … le mas à Mirei… »** — *In the fireplace, a burnt paper: '… the mas to Mirei…'*
+- `COFFRE_ARGENT` 💰 **Dans le coffre : trois mille francs. Le cahier de Pépé n'est pas là.** — *In the strongbox: three thousand francs. Pépé's account book isn't there.*
+- `CAHIER_FEU` 🔥 **Dans la cheminée, une page du cahier, brûlée : « … Total : huit mille francs… »** — *In the fireplace, a burnt page of the account book: '… Total: eight thousand francs…'*
 - `DESSERTS_12` 🍯 **Hier soir : treize desserts. Cette nuit : douze. Il manque le nougat noir.** — *Last night: thirteen desserts. Tonight: twelve. The black nougat is missing.*
 - `PROGRAMME` 📋 **Le programme : « À minuit, Toto va mettre le petit Jésus dans la crèche. »** — *The programme: 'At midnight, Toto is going to put the baby Jesus in the crib.'*
-- `GOUTTES` 💧 **La bouteille de Pépé : « Cinq gouttes. » Il manque dix gouttes.** — *Pépé's bottle: 'Five drops.' Ten drops are missing.*
+- `GOUTTES2` 💧 **La bouteille de Pépé : neuve à seize heures. Cette nuit, il manque cinq gouttes.** — *Pépé's bottle: new at four p.m. Tonight five drops are missing.*
 - `DESSIN` 🖍️ **Le dessin de Toto : le sapin, douze boules.** — *Toto's drawing: the tree, twelve baubles.*
 - `SANTON_DRAP` 🎩 **Dans l'atelier, sous le drap : un santon avec un chapeau melon !** — *In the workshop, under the cloth: a santon with a bowler hat!*
 - `PEPE_DORT` 🔔 **Pépé : « J'entends les cloches. Minuit. Et une main sur mon cou ! »** — *Pépé: 'I hear the bells. Midnight. And a hand on my neck!'*
 - `CLA_MINUIT` ⛪ **Clarisse : « À minuit, je regarde la crèche. Toto met le petit Jésus. »** — *Clarisse: 'At midnight I'm looking at the crib. Toto puts the baby Jesus in.'*
+- `CLA_BANC` 🧣 **Clarisse : « À l'église, je suis sur le banc, derrière. Avec mon châle. »** — *Clarisse: 'In church I'm on the bench at the back. With my shawl.'*
 - `CLA_GASTON` 🚪 **Clarisse : « Gaston part à onze heures et quart. »** — *Clarisse: 'Gaston leaves at quarter past eleven.'*
 - `MIR_JESUS` 👶 **Mireille : « Je mets le petit Jésus. Toto court après l'agneau. »** — *Mireille: 'I put the baby Jesus in. Toto runs after the lamb.'*
 - `TOT_AGNEAU` 🐑 **Toto : « Je cours après l'agneau. Je ne mets pas le petit Jésus. »** — *Toto: 'I run after the lamb. I don't put the baby Jesus in.'*
-- `TIT_GASTON` 🧀 **Titin : « Gaston, à la porte, avec du nougat. Après minuit, toujours avec moi. »** — *Titin: 'Gaston, at the door, with nougat. After midnight, always with me.'*
+- `TIT_GASTON` 🧑‍🌾 **Titin : « Gaston, à la porte, avec du nougat. Après minuit, toujours avec moi. »** — *Titin: 'Gaston, at the door, with nougat. After midnight, always with me.'*
+- `LUMIERE` 🏮 **Titin : « Après minuit, une petite lumière dans les oliviers. »** — *Titin: 'After midnight, a little light in the olive trees.'*
 - `GAS_NOUGAT` 🍬 **Gaston : « À onze heures et demie, je mange le nougat. Pépé dort. La clé est sur Pépé. »** — *Gaston: 'At half past eleven I eat the nougat. Pépé's asleep. The key is on Pépé.'*
-- `TOT_JEU` 🎲 **Toto : « Une clé dans le sapin ? C'est le jeu de Tante Clarisse ! »** — *Toto: 'A key in the tree? That's Aunt Clarisse's game!'*
-- `MIR_SURPRISE` 😮 **Mireille : « Le mas… à moi ? »** — *Mireille: 'The mas… to me?'*
+- `TOT_JEU2` 🎲 **Toto : « Dans le jeu, moi, je cherche. Tante Clarisse cache ! »** — *Toto: 'In the game, I'm the one who looks. Aunt Clarisse hides!'*
 - `PEPE_GOUTTES` 🧓 **Pépé : « Hier soir, je ne prends pas mes gouttes ! »** — *Pépé: 'Last night I don't take my drops!'*
-- `TOT_BOUTEILLE` 🍶 **Toto : « La petite bouteille est dans la cuisine. Avant la bûche. »** — *Toto: 'The little bottle is in the kitchen. Before the log.'*
+- `TOT_BOUTEILLE2` 🍶 **Toto : « Après les desserts, la petite bouteille est dans la cuisine. Près du vin cuit. »** — *Toto: 'After the desserts, the little bottle is in the kitchen. Next to the cooked wine.'*
+- `TOT_ANGE` 👼 **Toto : « Chaque mois, Maman a une enveloppe d'Aubagne. Avec de l'argent. L'ange de Provence ! »** — *Toto: 'Every month Mum gets an envelope from Aubagne. With money. The angel from Provence!'*
 
 ### Deductions (notebook)
 
@@ -484,47 +515,61 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 - Mais à minuit, Toto **[court]** après l'agneau.  — options: court / dort / mange
 - À minuit, **[Mireille]** met le petit Jésus.  — options: Mireille / Toto / Clarisse
 
-**N2 · La clé** — unlocks with: RUBAN, CLE_SAPIN, TOT_JEU
+**N2 · La clé** — unlocks with: RUBAN, CLE_SAPIN, DESSIN, TOT_JEU2
 - Hier soir, la clé est sur **[Pépé]**.  — options: Pépé / le sapin / la table
-- Cette nuit, le ruban est **[coupé]**.  — options: coupé / rouge / long
-- Dans le sapin : douze boules et une **[clé]**.  — options: clé / étoile / bougie
-- Cacher dans le sapin, c'est le jeu de **[Tante Clarisse]**.  — options: Tante Clarisse / Gaston / Mireille
+- Cette nuit, le ruban est **[coupé]**.  — options: coupé / blanc / long
+- À dix-sept heures, dans le dessin de Toto, il y a **[douze]** boules.  — options: douze / treize / dix
+- Dans le sapin, comme une boule, il y a la **[clé]** de Pépé.  — options: clé / bougie / étoile
+- Dans le jeu du dé, Toto cherche. Et **[Tante Clarisse]** cache.  — options: Tante Clarisse / Gaston / Mireille
 
 **N3 · Les cloches** — unlocks with: PEPE_DORT, GAS_NOUGAT, TIT_GASTON
 - Pépé entend les cloches. La main sur son cou, c'est à **[minuit]**.  — options: minuit / onze heures / une heure
 - À onze heures et demie, Gaston mange le **[nougat]**. La clé est encore sur Pépé.  — options: nougat / pain / poisson
 - À minuit, Gaston est à la porte de l'église, avec l'**[agneau]**.  — options: agneau / âne / étoile
 
-**N4 · Minuit** — unlocks with: MIR_JESUS, TOT_AGNEAU, CLA_MINUIT
-- À minuit, Mireille est à la **[crèche]**.  — options: crèche / porte / maison
-- À vingt-trois heures cinquante, sur le banc, derrière, il y a le **[châle]** de Clarisse.  — options: châle / chapeau / dé
-- Clarisse dit : « Toto met le petit Jésus. » C'est le **[programme]**.  — options: programme / souvenir / testament
-- À minuit, Clarisse n'est pas à l'**[église]**.  — options: église / atelier / école
+**N4 · Minuit** — unlocks with: CLA_MINUIT, LUMIERE, MIR_JESUS
+- À vingt-trois heures cinquante, sur le banc, derrière, il y a le châle de **[Clarisse]**.  — options: Clarisse / Mireille / Toto
+- Le chemin des oliviers, c'est **[dix]** minutes.  — options: dix / quinze / treize
+- Après minuit, Titin voit une **[lumière]** dans les oliviers.  — options: lumière / étoile / cloche
+- **[Clarisse]** dit : « Toto met le petit Jésus. » C'est le programme !  — options: Clarisse / Mireille / Toto
+- À minuit, **[Clarisse]** n'est pas à l'église.  — options: Clarisse / Mireille / Toto
 
-**N5 · Les testaments** — unlocks with: VIEUX_TEST, PAPIER_FEU
-- Le vieux testament : le mas à **[Clarisse]**.  — options: Clarisse / Gaston / Mireille
-- Le nouveau testament : le mas à **[Mireille]**.  — options: Mireille / Clarisse / Toto
-- Le nouveau testament est dans le **[feu]**.  — options: feu / coffre / sapin
+**N5 · Le cahier** — unlocks with: COFFRE_ARGENT, CAHIER_FEU
+- Dans le coffre, il y a l'**[argent]**. Le cahier n'est pas là.  — options: argent / agneau / étoile
+- Le cahier dit : huit mille francs. Dans le coffre : **[trois]** mille.  — options: trois / huit / dix
+- Le voleur ne prend pas l'argent. Il prend le **[cahier]**.  — options: cahier / pain / dé
+- Le cahier est dans le **[feu]**.  — options: feu / coffre / sapin
 
-**N6 · Le vin cuit** (bonus) — unlocks with: GOUTTES, PEPE_GOUTTES, TOT_BOUTEILLE
+**N6 · Le vin cuit** (bonus) — unlocks with: GOUTTES2, PEPE_GOUTTES, TOT_BOUTEILLE2
 - Pépé prend **[cinq]** gouttes, le soir.  — options: cinq / dix / treize
-- Cette nuit, il manque **[dix]** gouttes.  — options: dix / cinq / treize
+- Hier soir, Pépé dit **[non]** aux gouttes.  — options: non / oui / merci
+- Mais cette nuit, il manque **[cinq]** gouttes.  — options: cinq / dix / treize
+- Après les desserts, la bouteille est dans la **[cuisine]**.  — options: cuisine / cheminée / crèche
 - Les gouttes de Pépé, tous les soirs, c'est **[Clarisse]**.  — options: Clarisse / Gaston / Toto
 
 **N7 · Le santon secret** (bonus) — unlocks with: SANTON_DRAP
 - Sous le drap, il y a un santon avec un **[chapeau melon]**.  — options: chapeau melon / agneau / sapin
 - Ce santon, c'est **[l'inspecteur]**.  — options: l'inspecteur / Toto / Pépé
 
+**N8 · L'ange de Provence** (bonus) — unlocks with: TOT_ANGE
+- Chaque mois, la maman de Toto a une enveloppe d'**[Aubagne]**.  — options: Aubagne / Arles / Avignon
+- Gaston vient **[une fois]** par an. À Noël.  — options: une fois / douze fois / treize fois
+- Chaque soir, **[Clarisse]** donne les gouttes. Pépé dort… La clé ? Facile !  — options: Clarisse / Gaston / Mireille
+- L'ange de Provence, c'est **[Tante Clarisse]**.  — options: Tante Clarisse / Gaston / Pépé
+
 ### La réunion
 
 `C4-REU-ISI-01` **Isidore Ménard** — **Mesdames, messieurs… Regardez bien.**  
   *Ladies and gentlemen… Look carefully.*
 
-`C4-REU-Q01` **Isidore Ménard** — **Qui ouvre le coffre ?**  
-  *Who opens the strongbox?*  → answer: **Tante Clarisse**
+`C4-REU-Q04` **Isidore Ménard** — **À minuit, qui ouvre le coffre ?**  
+  *At midnight, who opens the strongbox?*  → answer: **Tante Clarisse**
 
 `C4-REU-Q02` **Isidore Ménard** — **Et cette nuit, la clé du coffre… elle est où ?**  
   *And tonight, the strongbox key… where is it?*  → answer: **dans le sapin**
+
+`C4-REU-Q03` **Isidore Ménard** — **Et à minuit, à l'église… qui met le petit Jésus dans la crèche ?**  
+  *And at midnight, in church… who puts the baby Jesus in the crib?*  → answer: **Mireille**
 
 `C4-REU-ISI-W` **Isidore Ménard** — **Hmm… non. Regardez le carnet.**  
   *Hmm… no. Look at the notebook.*
@@ -540,11 +585,11 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Ladies and gentlemen… Words don't lie.*  [Slow, savouring it.]
 - `C4-S10-ISI-02` **Isidore Ménard** — **Hier soir, Pépé dort. Il ne dort jamais avant la messe. Jamais !**  
   *Last night Pépé sleeps. He never sleeps before mass. Never!*
-- `C4-S10-ISI-03` **Isidore Ménard** — **Dans la bouteille, il manque dix gouttes. Quelqu'un met les gouttes dans le vin cuit de Pépé.**  
-  *Ten drops are missing from the bottle. Someone puts the drops in Pépé's cooked wine.*  
-  ↳ *Pardon ?* → **Dix gouttes… dans le vin cuit de Pépé.**
-- `C4-S10-PEP-01` **Pépé Fortuné** — **Dix gouttes ?!**  
-  *Ten drops?!*
+- `C4-S10-ISI-14` **Isidore Ménard** — **Une bouteille neuve… et il manque cinq gouttes. Quelqu'un met les gouttes dans le vin cuit de Pépé.**  
+  *A new bottle… and five drops are missing. Someone puts the drops in Pépé's cooked wine.*  
+  ↳ *Pardon ?* → **Cinq gouttes… dans le vin cuit de Pépé.**
+- `C4-S10-PEP-03` **Pépé Fortuné** — **Dans mon vin cuit ?!**  
+  *In my cooked wine?!*
 - `C4-S10-ISI-04` **Isidore Ménard** — **À onze heures et demie, Gaston mange le nougat. Et la clé est sur Pépé.**  
   *At half past eleven, Gaston eats the nougat. And the key is on Pépé.*
 - `C4-S10-GTN-01` **Oncle Gaston** — **C'est vrai ! Le nougat, c'est moi. Mais la clé… non !**  
@@ -573,16 +618,37 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Your programme says: 'Toto is going to put the baby Jesus in.' But at midnight… Mireille puts the baby Jesus in.*
 - `C4-S10-ISI-11` **Isidore Ménard** — **Vous ne voyez pas l'agneau. Vous ne voyez pas Mireille. Vous voyez… votre programme.**  
   *You don't see the lamb. You don't see Mireille. You see… your programme.*
-- `C4-S10-ISI-12` **Isidore Ménard** — **Le vieux testament : le mas à Clarisse. Le nouveau testament : le mas à Mireille. Et le nouveau testament… dans le feu.**  
-  *The old will: the mas to Clarisse. The new will: the mas to Mireille. And the new will… in the fire.*
+- `C4-S10-ISI-15` **Isidore Ménard** — **Votre châle est sur le banc. Mais vous… vous êtes sur le chemin des oliviers. Dix minutes !**  
+  *Your shawl is on the bench. But you… you're on the olive-grove path. Ten minutes!*
+- `C4-S10-ISI-16` **Isidore Ménard** — **Après minuit, Titin voit une lumière dans les oliviers. Et vous rentrez par la petite porte. Pour le dernier chant.**  
+  *After midnight Titin sees a light in the olive trees. And you come back in by the little door. For the last carol.*
+- `C4-S10-ISI-17` **Isidore Ménard** — **Et le coffre ? L'argent est là. Le voleur ne prend pas l'argent… il prend le cahier. Pourquoi ?**  
+  *And the strongbox? The money is there. The thief doesn't take the money… he takes the account book. Why?*  [One eyebrow up.]
+- `C4-S10-ISI-19` **Isidore Ménard** — **Le cahier dit : huit mille francs. Dans le coffre : trois mille. Il manque cinq mille francs !**  
+  *The book says: eight thousand francs. In the strongbox: three thousand. Five thousand francs are missing!*
+- `C4-S10-GTN-02` **Oncle Gaston** — **Ce n'est pas moi ! Moi, je viens une fois par an !**  
+  *It wasn't me! I only come once a year!*
+- `C4-S10-ISI-20` **Isidore Ménard** — **Une fois par an… Toto. Chaque mois, ta maman a une enveloppe ?**  
+  *Once a year… Toto. Every month, your mum gets an envelope?*  [Gently.]
+- `C4-S10-TOT-03` **Toto** — **Oui… d'Aubagne. Avec de l'argent. Un ange de Provence… Tante Clarisse ?**  
+  *Yes… from Aubagne. With money. An angel from Provence… Aunt Clarisse?*  [Slowly, then wide-eyed, turning to her.]
 - ⚙️ *scene change: {"pose": {"PEP": "nokey", "TOT": "standing", "CLA": "sad"}}*
 - `C4-S10-CLA-02` **Tante Clarisse** — **…Trente ans.**  
   *…Thirty years.*  [A long silence. She unhooks the scissors from her belt and puts them on the table.]
-- `C4-S10-CLA-03` **Tante Clarisse** — **Trente ans, je fais tout ici. Le pain, le linge, les poules, Pépé… Et le mas ? À Mireille. Elle a dix-sept ans.**  
-  *For thirty years I've done everything here. The bread, the washing, the hens, Pépé… And the mas? To Mireille. She's seventeen.*  [Tired, very dignified.]  
-  ↳ *Pardon ?* → **Trente ans… je fais tout. Et le mas ? À Mireille.**
-- `C4-S10-MIR-02` **Mireille** — **Tante Clarisse… Moi, je ne veux pas le mas. Je veux faire des santons.**  
-  *Aunt Clarisse… I don't want the mas. I want to make santons.*
+- `C4-S10-CLA-04` **Tante Clarisse** — **Trente ans, je travaille ici. Le pain, le linge, les poules, Pépé… Et pas un franc pour moi.**  
+  *Thirty years I've worked here. The bread, the washing, the hens, Pépé… And not one franc for me.*  [Tired, very dignified.]  
+  ↳ *Pardon ?* → **Trente ans… je travaille. Pas un franc pour moi.**
+- `C4-S10-CLA-05` **Tante Clarisse** — **Ma sœur n'a pas d'argent. Alors, chaque mois… un petit billet. Pour Toto.**  
+  *My sister has no money. So every month… a small banknote. For Toto.*  [Looking at Toto.]
+- `C4-S10-CLA-06` **Tante Clarisse** — **Demain, Pépé va compter. Sans le cahier, personne ne sait. Alors… le cahier, dans le feu.**  
+  *Tomorrow Pépé is going to count. Without the book, nobody knows. So… the book, into the fire.*
+- `C4-S10-CLA-08` **Tante Clarisse** — **Minuit… les cloches. Pépé bouge ! J'ai peur. Vite, les ciseaux… Et la clé, dans le sapin. Comme mon dé.**  
+  *Midnight… the bells. Pépé moves! I'm frightened. Quick, the scissors… And the key, in the tree. Like my thimble.*  [Quietly, reliving it.]  
+  ↳ *Pardon ?* → **Minuit… Pépé bouge. Vite, les ciseaux. La clé… dans le sapin.**
+- `C4-S10-CLA-07` **Tante Clarisse** — **Et le vin cuit… Pardon, Pépé.**  
+  *And the cooked wine… I'm sorry, Pépé.*
+- `C4-S10-PEP-04` **Pépé Fortuné** — **Neuf ans… Moi, je ne fais rien pour ma fille. Et toi, Clarisse… tu fais tout.**  
+  *Nine years… I do nothing for my daughter. And you, Clarisse… you do everything.*  [Ashamed and quiet, the tyrant gone soft.]
 - `C4-S10-PEP-02` **Pépé Fortuné** — **…Clarisse. Trente ans. Et moi… je ne dis jamais merci.**  
   *…Clarisse. Thirty years. And I… I never say thank you.*  [Ashamed, the tyrant gone quiet.]
 - `C4-S10-ISI-13` **Isidore Ménard** — **Ce n'est pas une affaire pour la police. C'est une affaire de famille. Et c'est Noël.**  
@@ -592,12 +658,16 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 > Setting: `mas` · present: Pépé Fortuné, Tante Clarisse, Oncle Gaston, Mireille, Titin, Toto, Isidore Ménard
 
-- `C4-S11-PEP-01` **Pépé Fortuné** — **Un nouveau testament. Ici, devant tout le monde.**  
-  *A new will. Here, in front of everyone.*  [Christmas noon. Under the tree, Pépé writes on a sheet of paper, his key back on a new red ribbon.]
-- `C4-S11-PEP-02` **Pépé Fortuné** — **La maison… à Clarisse. L'atelier… à Mireille.**  
-  *The house… to Clarisse. The workshop… to Mireille.*
+- `C4-S11-PEP-06` **Pépé Fortuné** — **Mon coffre. Ici, devant tout le monde.**  
+  *My strongbox. Here, in front of everyone.*  [Christmas noon. Under the tree, his key back on a new red ribbon, Pépé opens the strongbox.]
+- `C4-S11-PEP-07` **Pépé Fortuné** — **Je vais compter… mille, deux mille… Non ! Je ne compte pas !**  
+  *I'm going to count… one thousand, two thousand… No! I don't count!*  [He starts counting the bundles, stops, and laughs.]
+- `C4-S11-PEP-08` **Pépé Fortuné** — **Pour toi, Clarisse. Trente ans… Merci.**  
+  *For you, Clarisse. Thirty years… Thank you.*  [He puts a bundle of notes in her hands.]
 - `C4-S11-CLA-01` **Tante Clarisse** — **Pépé… merci.**  
   *Pépé… thank you.*  [Her voice breaks a little.]
+- `C4-S11-PEP-09` **Pépé Fortuné** — **Et toi, Mireille… l'atelier ! Tu vas faire les santons avec moi.**  
+  *And you, Mireille… the workshop! You're going to make santons with me.*  [Mireille throws her arms round him.]
 - `C4-S11-GTN-01` **Oncle Gaston** — **Et moi ?**  
   *And me?*
 - `C4-S11-PEP-03` **Pépé Fortuné** — **Toi ? Le nougat !**  
@@ -608,6 +678,14 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *For you, Toto. Look.*  [A small santon of a boy in a blue cap.]
 - `C4-S11-TOT-02` **Toto** — **C'est moi ! Un santon de moi !**  
   *It's me! A santon of me!*
+- `C4-S11-TOT-04` **Toto** — **Oh ! Tante Clarisse ! Une lettre de Maman. Pour toi. Pour Noël !**  
+  *Oh! Aunt Clarisse! A letter from Mum. For you. For Christmas!*  [Digs a crumpled letter out of his pocket.]
+- `C4-S11-CLA-02` **Tante Clarisse** — **« Merci, Clarisse. Merci pour tout. »**  
+  *'Thank you, Clarisse. Thank you for everything.'*  [She reads it aloud, and has to stop.]
+- `C4-S11-TOT-05` **Toto** — **Tante Clarisse… tu es l'ange de Maman !**  
+  *Aunt Clarisse… you're Mum's angel!*
+- `C4-S11-PEP-10` **Pépé Fortuné** — **Toto… demain, je vais écrire à ta maman.**  
+  *Toto… tomorrow, I'm going to write to your mum.*  [Gruff, wiping his eye.]
 - `C4-S11-PEP-05` **Pépé Fortuné** — **Et pour vous, monsieur l'inspecteur… regardez la crèche.**  
   *And for you, inspector… look at the crib.*
 - ⚙️ *scene change: {"place": "fin4", "who": []}*
@@ -617,5 +695,7 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *And your umbrella!*
 - `C4-S11-ISI-02` **Isidore Ménard** — **Treize desserts… douze. Douze boules… treize. Simple. Très simple.**  
   *Thirteen desserts… twelve. Twelve baubles… thirteen. Simple. Very simple.*
+- `C4-S11-ISI-04` **Isidore Ménard** — **Et maintenant… la pompe. Avec la main !**  
+  *And now… the pompe. By hand!*  [He breaks the round olive-oil bread with his hands, no knife this time, and takes a big happy bite.]
 - `C4-S11-ISI-03` **Isidore Ménard** — **Joyeux Noël !**  
-  *Merry Christmas!*  [To the player, raising his glass of cooked wine.]
+  *Merry Christmas!*  [Mouth full, to the player, raising his glass of cooked wine.]

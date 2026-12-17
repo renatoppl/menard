@@ -5,10 +5,103 @@
   "title": "Les Treize Desserts",
   "level": "A1+",
   "setting": "Aubagne, Noël 1934. Il fait froid. Le mistral souffle.",
-  "version": "0.1",
-  "saveKey": "treize-desserts-save-v1",
+  "version": "0.2",
+  "saveKey": "treize-desserts-save-v2",
   "motto": "Treize desserts… douze. Douze boules… treize.",
-  "notes": "Source of truth for case 4. Every explicit line ID starts with C4- (case 3 belongs to another episode). Deduction items are N1a…, so their engine IDs (DED-N1a) are unique. Design notes: script/ideas/treize-desserts.md."
+  "notes": "Source of truth for case 4 (edit this file directly). Every explicit line ID starts with C4- (case 3 belongs to another episode). Deduction items are N1a…, so their engine IDs (DED-N1a) are unique. v0.2 (2026-12-16): the owner's rework, the will becomes Clarisse's secret money (the strongbox holds Pépé's money and his account book); changed lines got new IDs, the old ones are in meta.retiredAudio (their files stay in audio/voice/, unused). Design notes: script/ideas/treize-desserts.md (v0.2 section first).",
+  "retiredAudio": [
+   "C4-HUB-CLA-OU",
+   "C4-HUB-ISI-01",
+   "C4-HUB-OBJ-BOUT",
+   "C4-HUB-OBJ-CHEM",
+   "C4-HUB-OBJ-COFFRE",
+   "C4-HUB-SHOW-CLESAP-TOT",
+   "C4-HUB-SHOW-GOUTTE-PEP",
+   "C4-HUB-SHOW-GOUTTE-TOT",
+   "C4-HUB-SHOW-PAPIER-CLA",
+   "C4-HUB-SHOW-PAPIER-GTN",
+   "C4-HUB-SHOW-PAPIER-MIR",
+   "C4-HUB-SHOW-PAPIER-PEP",
+   "C4-HUB-SHOW-VIEUXT-CLA",
+   "C4-HUB-SHOW-VIEUXT-GTN",
+   "C4-HUB-SHOW-VIEUXT-PEP",
+   "C4-HUB-TIT-OU",
+   "C4-HUB-TIT-QUOI",
+   "C4-REU-Q01",
+   "C4-S01-TIT-02",
+   "C4-S01-TIT-02.simple",
+   "C4-S02-ISI-02",
+   "C4-S02-PEP-08",
+   "C4-S05-CLA-09",
+   "C4-S05-GTN-02",
+   "C4-S05-PEP-04",
+   "C4-S06-CLA-01",
+   "C4-S08-ISI-02",
+   "C4-S08-PEP-03",
+   "C4-S10-CLA-03",
+   "C4-S10-CLA-03.simple",
+   "C4-S10-ISI-03",
+   "C4-S10-ISI-03.simple",
+   "C4-S10-ISI-12",
+   "C4-S10-MIR-02",
+   "C4-S10-PEP-01",
+   "C4-S11-PEP-01",
+   "C4-S11-PEP-02",
+   "CLUE-GOUTTES",
+   "CLUE-MIR_SURPRISE",
+   "CLUE-PAPIER_FEU",
+   "CLUE-TOT_BOUTEILLE",
+   "CLUE-TOT_JEU",
+   "CLUE-VIEUX_TEST",
+   "DED-N2b",
+   "DED-N2b-O0",
+   "DED-N2b-O1",
+   "DED-N2b-O2",
+   "DED-N2c",
+   "DED-N2c-O0",
+   "DED-N2c-O1",
+   "DED-N2c-O2",
+   "DED-N2d",
+   "DED-N2d-O0",
+   "DED-N2d-O1",
+   "DED-N2d-O2",
+   "DED-N4a",
+   "DED-N4a-O0",
+   "DED-N4a-O1",
+   "DED-N4a-O2",
+   "DED-N4b",
+   "DED-N4b-O0",
+   "DED-N4b-O1",
+   "DED-N4b-O2",
+   "DED-N4c",
+   "DED-N4c-O0",
+   "DED-N4c-O1",
+   "DED-N4c-O2",
+   "DED-N4d",
+   "DED-N4d-O0",
+   "DED-N4d-O1",
+   "DED-N4d-O2",
+   "DED-N5a",
+   "DED-N5a-O0",
+   "DED-N5a-O1",
+   "DED-N5a-O2",
+   "DED-N5b",
+   "DED-N5b-O0",
+   "DED-N5b-O1",
+   "DED-N5b-O2",
+   "DED-N5c",
+   "DED-N5c-O0",
+   "DED-N5c-O1",
+   "DED-N5c-O2",
+   "DED-N6b",
+   "DED-N6b-O0",
+   "DED-N6b-O1",
+   "DED-N6b-O2",
+   "E-je-ne-veux-pas",
+   "E-vais-lire",
+   "TIME-23h10",
+   "W-testament"
+  ]
  },
  "characters": {
   "ISI": {
@@ -55,7 +148,7 @@
    "role": "la fille de Pépé",
    "tap": "C'est Clarisse. Elle fait tout, ici.",
    "tapEn": "That's Clarisse. She does everything here.",
-   "emoji": "🗝️",
+   "emoji": "🧺",
    "color": "#2b2b2b",
    "voice": {
     "pitch": 1.0,
@@ -144,6 +237,16 @@
    "en": "the strongbox",
    "emoji": "🧰"
   },
+  "argent": {
+   "fr": "l'argent",
+   "en": "the money",
+   "emoji": "💰"
+  },
+  "cahier": {
+   "fr": "le cahier",
+   "en": "the account book",
+   "emoji": "📒"
+  },
   "cle": {
    "fr": "la clé",
    "en": "the key",
@@ -153,11 +256,6 @@
    "fr": "le ruban",
    "en": "the ribbon",
    "emoji": "🎀"
-  },
-  "testament": {
-   "fr": "le testament",
-   "en": "the will",
-   "emoji": "📜"
   },
   "cheminee": {
    "fr": "la cheminée",
@@ -318,6 +416,11 @@
    "fr": "le papier",
    "en": "the paper",
    "emoji": "📄"
+  },
+  "enveloppe": {
+   "fr": "l'enveloppe",
+   "en": "the envelope",
+   "emoji": "✉️"
   },
   "bougies_eglise": {
    "fr": "les bougies",
@@ -480,6 +583,37 @@
      "act": "Very pleased with his joke."
     },
     {
+     "t": "line",
+     "id": "C4-S01-TOT-06",
+     "who": "TOT",
+     "fr": "Aubagne… Inspecteur, regardez ! Aubagne, c'est sur les enveloppes de Maman !",
+     "en": "Aubagne… Inspector, look! Aubagne is on Mum's envelopes!",
+     "act": "Points at the station sign, delighted."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-07",
+     "who": "TOT",
+     "fr": "Chaque mois, Maman a une enveloppe. Sans nom. Avec de l'argent !",
+     "en": "Every month Mum gets an envelope. No name. With money!",
+     "act": "Happy chatter, hopping from foot to foot."
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-TOT-08",
+     "who": "TOT",
+     "fr": "Maman dit : c'est un ange. Un ange de Provence !",
+     "en": "Mum says: it's an angel. An angel from Provence!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S01-ISI-08",
+     "who": "ISI",
+     "fr": "Un ange ! En Provence, il y a le mistral… et des anges !",
+     "en": "An angel! In Provence there's the mistral… and angels!",
+     "act": "Amused, holding his hat on. A joke, nothing more."
+    },
+    {
      "t": "set",
      "r": {
       "who": [
@@ -510,11 +644,12 @@
     },
     {
      "t": "line",
-     "id": "C4-S01-TIT-02",
+     "id": "C4-S01-TIT-07",
      "who": "TIT",
-     "fr": "Ce soir, l'agneau va à la messe de minuit. Pour le petit Jésus.",
-     "en": "Tonight the lamb is going to midnight mass. For the baby Jesus.",
-     "simple": "Ce soir… l'agneau… la messe… le petit Jésus."
+     "fr": "Ce soir, l'agneau va à la messe de minuit. Là, à l'église !",
+     "en": "Tonight the lamb is going to midnight mass. There, at the church!",
+     "simple": "Ce soir… l'agneau… la messe… là, à l'église !",
+     "act": "Points at the church tower just behind the station."
     },
     {
      "t": "line",
@@ -732,6 +867,14 @@
     },
     {
      "t": "line",
+     "id": "C4-S02-GTN-02",
+     "who": "GTN",
+     "fr": "Moi, je viens une fois par an. À Noël !",
+     "en": "Me, I come once a year. At Christmas!",
+     "act": "Laughing, mouth full."
+    },
+    {
+     "t": "line",
      "id": "C4-S02-MIR-01",
      "who": "MIR",
      "fr": "Bonjour… Je suis Mireille. La fille de Gaston.",
@@ -763,18 +906,26 @@
     },
     {
      "t": "line",
-     "id": "C4-S02-PEP-08",
+     "id": "C4-S02-PEP-09",
      "who": "PEP",
-     "fr": "La nuit aussi ! Dans le coffre, il y a mes papiers. Mon testament.",
-     "en": "At night too! In the strongbox there are my papers. My will."
+     "fr": "La nuit aussi ! Dans le coffre, il y a mon argent. L'argent des santons.",
+     "en": "At night too! In the strongbox there's my money. The santon money."
     },
     {
      "t": "line",
-     "id": "C4-S02-ISI-02",
+     "id": "C4-S02-PEP-10",
+     "who": "PEP",
+     "fr": "Et mon cahier. Moi, l'argent, je ne compte pas. J'écris dans le cahier !",
+     "en": "And my account book. Me, I don't count the money. I write in the book!",
+     "act": "Proud of his system."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-ISI-03",
      "who": "ISI",
-     "fr": "Un testament… C'est un papier. Après Pépé, le mas est à… qui ?",
-     "en": "A will… It's a paper. After Pépé, the mas belongs to… whom?",
-     "act": "Teacher's voice, to the player."
+     "fr": "Un cahier : on écrit les chiffres. Moi, je compte tout !",
+     "en": "An account book: you write the figures in it. Me, I count everything!",
+     "act": "Teacher's voice, to the player; then, proudly."
     },
     {
      "t": "q",
@@ -802,6 +953,30 @@
       "fr": "Non… Regardez : le ruban rouge. Sur Pépé !",
       "en": "No… Look: the red ribbon. On Pépé!"
      }
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-CLA-03",
+     "who": "CLA",
+     "fr": "Pépé, vos gouttes. Une bouteille neuve. Sur la cheminée, comme toujours !",
+     "en": "Pépé, your drops. A new bottle. On the mantelpiece, as always!",
+     "act": "She sets a brand-new little bottle of sleeping drops on the mantelpiece, where it always stands."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-PEP-11",
+     "who": "PEP",
+     "fr": "Cinq gouttes le soir, et au lit. Je sais, je sais !",
+     "en": "Five drops in the evening, and off to bed. I know, I know!",
+     "act": "Grumbling."
+    },
+    {
+     "t": "line",
+     "id": "C4-S02-ISI-04",
+     "who": "ISI",
+     "fr": "Des gouttes… pour dormir.",
+     "en": "Drops… for sleeping.",
+     "act": "To the player."
     }
    ]
   },
@@ -823,6 +998,34 @@
     "baubles": 0
    },
    "steps": [
+    {
+     "t": "set",
+     "r": {
+      "bells": 5
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-ISI-08",
+     "who": "ISI",
+     "fr": "Écoutez ! Les cloches du village.",
+     "en": "Listen! The village bells.",
+     "act": "Far off across the hills, the church bells ring the hour."
+    },
+    {
+     "t": "line",
+     "id": "C4-S03-TOT-07",
+     "who": "TOT",
+     "fr": "Un, deux, trois, quatre, cinq ! Cinq heures !",
+     "en": "One, two, three, four, five! Five o'clock!",
+     "act": "Counting the strokes on his fingers."
+    },
+    {
+     "t": "set",
+     "r": {
+      "bells": false
+     }
+    },
     {
      "t": "line",
      "id": "C4-S03-ISI-01",
@@ -1506,18 +1709,26 @@
     },
     {
      "t": "line",
-     "id": "C4-S05-PEP-04",
+     "id": "C4-S05-PEP-07",
      "who": "PEP",
-     "fr": "Demain… je vais lire mon nouveau testament.",
-     "en": "Tomorrow… I'm going to read my new will.",
+     "fr": "Demain… je vais ouvrir mon coffre. Je vais compter mon argent.",
+     "en": "Tomorrow… I'm going to open my strongbox. I'm going to count my money.",
      "act": "Slowly. Nobody speaks."
     },
     {
      "t": "line",
-     "id": "C4-S05-GTN-02",
+     "id": "C4-S05-PEP-08",
+     "who": "PEP",
+     "fr": "Et je vais faire un cadeau. À tout le monde !",
+     "en": "And I'm going to give a present. To everyone!",
+     "act": "He looks round the table, at Toto, at Mireille, moved."
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-GTN-03",
      "who": "GTN",
-     "fr": "…Un nouveau testament ?",
-     "en": "…A new will?",
+     "fr": "Un cadeau ? …Combien ?",
+     "en": "A present? …How much?",
      "act": "Stops chewing and looks at the strongbox."
     },
     {
@@ -1526,15 +1737,15 @@
      "who": "MIR",
      "fr": "Oh !",
      "en": "Oh!",
-     "act": "Drops her spoon."
+     "act": "Claps her hands to her mouth. Clarisse says nothing."
     },
     {
      "t": "line",
-     "id": "C4-S05-CLA-09",
+     "id": "C4-S05-CLA-14",
      "who": "CLA",
-     "fr": "Encore un peu de pain, Pépé ?",
-     "en": "A little more bread, Pépé?",
-     "act": "Calm. She goes on serving."
+     "fr": "Encore un peu de vin cuit, Pépé ?",
+     "en": "A little more cooked wine, Pépé?",
+     "act": "Calm. She takes his glass to the kitchen and brings it back full."
     },
     {
      "t": "set",
@@ -1572,7 +1783,7 @@
      "who": "PEP",
      "fr": "Allez… allez à la messe. Moi… je dors…",
      "en": "Go… go to mass. Me… I'm sleeping…",
-     "act": "Ten minutes later he is fast asleep in his armchair. Everyone looks at each other: he never misses midnight mass."
+     "act": "Ten minutes later he is fast asleep in his armchair, not in his bed. Everyone looks at each other: he never misses midnight mass."
     },
     {
      "t": "line",
@@ -1580,6 +1791,14 @@
      "who": "TOT",
      "fr": "Pépé dort ?",
      "en": "Is Pépé asleep?"
+    },
+    {
+     "t": "line",
+     "id": "C4-S05-MIR-03",
+     "who": "MIR",
+     "fr": "Pépé ne va pas au lit ?",
+     "en": "Isn't Pépé going to bed?",
+     "act": "Softly."
     },
     {
      "t": "line",
@@ -1627,7 +1846,8 @@
      "id": "C4-S05-ISI-05",
      "who": "ISI",
      "fr": "En route. À la messe !",
-     "en": "Off we go. To mass!"
+     "en": "Off we go. To mass!",
+     "act": "Everyone takes a lantern."
     }
    ],
    "music": "diner"
@@ -1635,8 +1855,8 @@
   {
    "id": "C4-S06",
    "title": "La messe de minuit",
-   "time": "23h10",
-   "timeSay": "Il est vingt-trois heures dix.",
+   "time": "23h15",
+   "timeSay": "Il est vingt-trois heures quinze.",
    "render": {
     "place": "eglise_village",
     "who": [
@@ -1665,10 +1885,11 @@
     },
     {
      "t": "line",
-     "id": "C4-S06-CLA-01",
+     "id": "C4-S06-CLA-02",
      "who": "CLA",
-     "fr": "Moi, je reste derrière. Près de la porte.",
-     "en": "Me, I'm staying at the back. Near the door."
+     "fr": "Moi, je reste derrière. Près de la petite porte.",
+     "en": "Me, I'm staying at the back. Near the little door.",
+     "act": "She sits on the back bench, by the small side door."
     },
     {
      "t": "line",
@@ -1904,7 +2125,7 @@
      "who": "ISI",
      "fr": "Le dernier chant… « Il est né le divin enfant ».",
      "en": "The last carol… 'He is born, the divine child'.",
-     "act": "Everyone sings. At the back, by the door, Clarisse sings too."
+     "act": "Everyone sings. At the back, on her bench by the little door, Clarisse sings too."
     }
    ],
    "music": "reunion"
@@ -1982,7 +2203,7 @@
      "ISI"
     ],
     "pose": {
-     "PEP": "asleep",
+     "PEP": "nokey",
      "TOT": "standing"
     },
     "baubles": 12,
@@ -2039,17 +2260,17 @@
     },
     {
      "t": "line",
-     "id": "C4-S08-ISI-02",
+     "id": "C4-S08-ISI-04",
      "who": "ISI",
-     "fr": "Pépé, le testament est dans le coffre ?",
-     "en": "Pépé, is the will in the strongbox?"
+     "fr": "Pépé, votre argent est dans le coffre ?",
+     "en": "Pépé, is your money in the strongbox?"
     },
     {
      "t": "line",
-     "id": "C4-S08-PEP-03",
+     "id": "C4-S08-PEP-04",
      "who": "PEP",
-     "fr": "Oui ! Mon nouveau testament. Et mon vieux testament.",
-     "en": "Yes! My new will. And my old will."
+     "fr": "Oui ! Mon argent. Et mon cahier !",
+     "en": "Yes! My money. And my account book!"
     },
     {
      "t": "line",
@@ -2087,10 +2308,10 @@
    "key": true
   },
   "intro": {
-   "id": "C4-HUB-ISI-01",
+   "id": "C4-HUB-ISI-02",
    "who": "ISI",
-   "fr": "Une heure du matin. La clé, le coffre, le testament… Posez des questions. Regardez bien. Et le carnet… pensez !",
-   "en": "One in the morning. The key, the strongbox, the will… Ask questions. Look carefully. And the notebook… think!"
+   "fr": "Une heure du matin. La clé, le coffre, l'argent… Posez des questions. Regardez bien. Et le carnet… pensez !",
+   "en": "One in the morning. The key, the strongbox, the money… Ask questions. Look carefully. And the notebook… think!"
   },
   "asks": {
    "ou": {
@@ -2136,9 +2357,10 @@
    },
    "CLA": {
     "ou": {
-     "id": "C4-HUB-CLA-OU",
-     "fr": "À l'église. Derrière, près de la porte.",
-     "en": "In church. At the back, near the door."
+     "id": "C4-HUB-CLA-OU2",
+     "fr": "À l'église. Derrière, sur le banc, près de la petite porte. Avec mon châle.",
+     "en": "In church. At the back, on the bench, near the little door. With my shawl.",
+     "clue": "CLA_BANC"
     },
     "quoi": {
      "id": "C4-HUB-CLA-QUOI",
@@ -2190,14 +2412,15 @@
    },
    "TIT": {
     "ou": {
-     "id": "C4-HUB-TIT-OU",
-     "fr": "À la porte, avec Gaston. Après minuit, toujours avec Gaston.",
-     "en": "At the door, with Gaston. After midnight, always with Gaston."
+     "id": "C4-HUB-TIT-OU2",
+     "fr": "À la grande porte, avec Gaston. Après minuit, toujours avec Gaston.",
+     "en": "At the main door, with Gaston. After midnight, always with Gaston."
     },
     "quoi": {
-     "id": "C4-HUB-TIT-QUOI",
-     "fr": "Mon agneau court ! Peuchère ! Gaston prend l'agneau.",
-     "en": "My lamb runs! Goodness! Gaston catches the lamb."
+     "id": "C4-HUB-TIT-QUOI2",
+     "fr": "À la porte, je regarde dehors. Après minuit… une petite lumière, dans les oliviers !",
+     "en": "At the door, I'm looking outside. After midnight… a little light, in the olive trees!",
+     "clue": "LUMIERE"
     },
     "qui": {
      "id": "C4-HUB-TIT-QUI",
@@ -2259,22 +2482,22 @@
      "en": "The strongbox is locked. And the key? Look for the key!"
     },
     "say": {
-     "id": "C4-HUB-OBJ-COFFRE",
-     "fr": "Avec la clé… Le coffre est ouvert. Le vieux testament est là : « Le mas à Clarisse. » Et le nouveau testament ? Il n'est pas là !",
-     "en": "With the key… The strongbox is open. The old will is here: 'The mas to Clarisse.' And the new will? It isn't here!"
+     "id": "C4-HUB-OBJ-COFFRE2",
+     "fr": "Avec la clé… Le coffre est ouvert. L'argent est là : mille, deux mille, trois mille francs. Mais le cahier… il n'est pas là !",
+     "en": "With the key… The strongbox is open. The money is here: one thousand, two thousand, three thousand francs. But the account book… it isn't here!"
     },
-    "clue": "VIEUX_TEST"
+    "clue": "COFFRE_ARGENT"
    },
    {
     "id": "cheminee",
     "word": "cheminee",
     "label": "la cheminée",
     "say": {
-     "id": "C4-HUB-OBJ-CHEM",
-     "fr": "Dans la cheminée, un petit papier brûlé : « … le mas à Mirei… »",
-     "en": "In the fireplace, a small burnt paper: '… the mas to Mirei…'"
+     "id": "C4-HUB-OBJ-CHEM2",
+     "fr": "Dans la cheminée, un petit papier brûlé. Une page de cahier : « … Total : huit mille francs… »",
+     "en": "In the fireplace, a small burnt paper. A page from an account book: '… Total: eight thousand francs…'"
     },
-    "clue": "PAPIER_FEU"
+    "clue": "CAHIER_FEU"
    },
    {
     "id": "desserts",
@@ -2303,11 +2526,11 @@
     "word": "bouteille",
     "label": "la bouteille",
     "say": {
-     "id": "C4-HUB-OBJ-BOUT",
-     "fr": "Les gouttes de Pépé : « Cinq gouttes, le soir. » Hier, la bouteille est pleine. Maintenant, il manque dix gouttes !",
-     "en": "Pépé's drops: 'Five drops, in the evening.' Yesterday the bottle was full. Now ten drops are missing!"
+     "id": "C4-HUB-OBJ-BOUT2",
+     "fr": "Les gouttes de Pépé : « Cinq gouttes, le soir. » Hier, à seize heures : une bouteille neuve. Maintenant, il manque cinq gouttes !",
+     "en": "Pépé's drops: 'Five drops, in the evening.' Yesterday at four p.m.: a new bottle. Now five drops are missing!"
     },
-    "clue": "GOUTTES"
+    "clue": "GOUTTES2"
    },
    {
     "id": "dessin",
@@ -2334,10 +2557,10 @@
   ],
   "show": {
    "CLE_SAPIN:TOT": {
-    "id": "C4-HUB-SHOW-CLESAP-TOT",
-    "fr": "Une clé dans le sapin ? Ha ! C'est le jeu de Tante Clarisse !",
-    "en": "A key in the tree? Ha! That's Aunt Clarisse's game!",
-    "clue": "TOT_JEU"
+    "id": "C4-HUB-SHOW-CLESAP-TOT2",
+    "fr": "Une clé dans le sapin ? Non ! Moi, je cherche. Tante Clarisse cache !",
+    "en": "A key in the tree? No! I'm the one who looks. Aunt Clarisse hides!",
+    "clue": "TOT_JEU2"
    },
    "CLE_SAPIN:CLA": {
     "id": "C4-HUB-SHOW-CLESAP-CLA",
@@ -2358,6 +2581,37 @@
     "id": "C4-HUB-SHOW-CLESAP-MIR",
     "fr": "Dans le sapin ? Comme une boule… Je ne comprends pas.",
     "en": "In the tree? Like a bauble… I don't understand."
+   },
+   "COFFRE_ARGENT:GTN": {
+    "id": "C4-HUB-SHOW-ARGENT-GTN",
+    "fr": "Trois mille ? C'est tout ? …Ce n'est pas moi ! Moi, je mange le nougat !",
+    "en": "Three thousand? That's all? …It wasn't me! Me, I eat nougat!"
+   },
+   "COFFRE_ARGENT:PEP": {
+    "id": "C4-HUB-SHOW-ARGENT-PEP",
+    "fr": "Mon argent… Et mon cahier ? Où est mon cahier ?!",
+    "en": "My money… And my account book? Where's my book?!"
+   },
+   "COFFRE_ARGENT:CLA": {
+    "id": "C4-HUB-SHOW-ARGENT-CLA",
+    "fr": "L'argent est là. Le cahier ? Pépé oublie. Il a quatre-vingts ans.",
+    "en": "The money's here. The book? Pépé forgets. He's eighty."
+   },
+   "COFFRE_ARGENT:TOT": {
+    "id": "C4-HUB-SHOW-ARGENT-TOT",
+    "fr": "De l'argent ! Comme dans les enveloppes de Maman ! Chaque mois, d'Aubagne… L'ange de Provence !",
+    "en": "Money! Like in Mum's envelopes! Every month, from Aubagne… The angel from Provence!",
+    "clue": "TOT_ANGE"
+   },
+   "CAHIER_FEU:PEP": {
+    "id": "C4-HUB-SHOW-CAHIER-PEP",
+    "fr": "Mon cahier ! Huit mille ! Moi, je ne compte pas… le cahier compte !",
+    "en": "My book! Eight thousand! I don't count… the book counts!"
+   },
+   "CAHIER_FEU:GTN": {
+    "id": "C4-HUB-SHOW-CAHIER-GTN",
+    "fr": "Huit mille francs ? Pépé est riche ! Et moi… rien !",
+    "en": "Eight thousand francs? Pépé is rich! And me… nothing!"
    },
    "DESSERTS_12:GTN": {
     "id": "C4-HUB-SHOW-DESSER-GTN",
@@ -2390,63 +2644,37 @@
     "fr": "Mon programme. Tout est parfait, comme toujours. À minuit, Toto met le petit Jésus. Parfait.",
     "en": "My programme. Everything is perfect, as always. At midnight Toto puts the baby Jesus in. Perfect."
    },
-   "PAPIER_FEU:MIR": {
-    "id": "C4-HUB-SHOW-PAPIER-MIR",
-    "fr": "Le mas… à Mireille ? À moi ?",
-    "en": "The mas… to Mireille? To me?",
-    "clue": "MIR_SURPRISE"
-   },
-   "PAPIER_FEU:PEP": {
-    "id": "C4-HUB-SHOW-PAPIER-PEP",
-    "fr": "Mon nouveau testament ! Le mas à Mireille. Elle fait des santons. Comme moi !",
-    "en": "My new will! The mas to Mireille. She makes santons. Like me!"
-   },
-   "PAPIER_FEU:CLA": {
-    "id": "C4-HUB-SHOW-PAPIER-CLA",
-    "fr": "Mireille veut le mas ! C'est elle !",
-    "en": "Mireille wants the mas! It's her!"
-   },
-   "PAPIER_FEU:GTN": {
-    "id": "C4-HUB-SHOW-PAPIER-GTN",
-    "fr": "À Mireille ? Ma fille ? Ha ! … Et moi ?",
-    "en": "To Mireille? My daughter? Ha! … And me?"
-   },
-   "VIEUX_TEST:CLA": {
-    "id": "C4-HUB-SHOW-VIEUXT-CLA",
-    "fr": "Trente ans. Je fais tout, ici. Tout !",
-    "en": "Thirty years. I do everything here. Everything!"
-   },
-   "VIEUX_TEST:PEP": {
-    "id": "C4-HUB-SHOW-VIEUXT-PEP",
-    "fr": "Mon vieux testament. Le mas à Clarisse. Mais le nouveau… où est-il ?",
-    "en": "My old will. The mas to Clarisse. But the new one… where is it?"
-   },
-   "VIEUX_TEST:GTN": {
-    "id": "C4-HUB-SHOW-VIEUXT-GTN",
-    "fr": "Le mas à Clarisse ? Et moi, toujours rien !",
-    "en": "The mas to Clarisse? And me, still nothing!"
-   },
-   "GOUTTES:PEP": {
-    "id": "C4-HUB-SHOW-GOUTTE-PEP",
-    "fr": "Cinq gouttes ! Pas dix ! Et hier soir, je ne prends pas mes gouttes. Clarisse, tu es témoin !",
-    "en": "Five drops! Not ten! And last night I don't take my drops. Clarisse, you're my witness!",
+   "GOUTTES2:PEP": {
+    "id": "C4-HUB-SHOW-GOUTTE-PEP2",
+    "fr": "Il manque cinq gouttes ? Mais hier soir, pas de gouttes ! Clarisse, tu es témoin !",
+    "en": "Five drops are missing? But last night, no drops! Clarisse, you're my witness!",
     "clue": "PEPE_GOUTTES"
    },
-   "GOUTTES:TOT": {
-    "id": "C4-HUB-SHOW-GOUTTE-TOT",
-    "fr": "La petite bouteille ? Elle est dans la cuisine. Avant la bûche.",
-    "en": "The little bottle? It's in the kitchen. Before the log.",
-    "clue": "TOT_BOUTEILLE"
+   "GOUTTES2:TOT": {
+    "id": "C4-HUB-SHOW-GOUTTE-TOT2",
+    "fr": "La petite bouteille ? Après les desserts, elle est dans la cuisine. Près du vin cuit !",
+    "en": "The little bottle? After the desserts it's in the kitchen. Next to the cooked wine!",
+    "clue": "TOT_BOUTEILLE2"
    },
-   "GOUTTES:CLA": {
+   "GOUTTES2:CLA": {
     "id": "C4-HUB-SHOW-GOUTTE-CLA",
     "fr": "Ses gouttes ? Oui, tous les soirs. Cinq. Mais hier soir, non. Il dit non !",
     "en": "His drops? Yes, every evening. Five. But last night, no. He says no!"
    },
-   "GOUTTES:GTN": {
+   "GOUTTES2:GTN": {
     "id": "C4-HUB-SHOW-GOUTTE-GTN",
     "fr": "Des gouttes ? Moi, je prends du nougat.",
     "en": "Drops? Me, I take nougat."
+   },
+   "CLA_BANC:CLA": {
+    "id": "C4-HUB-SHOW-CHALE-CLA",
+    "fr": "Mon châle ? Je suis sur le banc. Derrière. Toujours !",
+    "en": "My shawl? I'm on the bench. At the back. The whole time!"
+   },
+   "CLA_BANC:TOT": {
+    "id": "C4-HUB-SHOW-CHALE-TOT",
+    "fr": "Le châle blanc de Tante Clarisse ! Pour le froid !",
+    "en": "Aunt Clarisse's white shawl! For the cold!"
    },
    "RUBAN:CLA": {
     "id": "C4-HUB-SHOW-RUBAN-CLA",
@@ -2485,17 +2713,17 @@
    "showable": true,
    "label": "le ruban"
   },
-  "VIEUX_TEST": {
-   "icon": "📜",
-   "fr": "Le vieux testament : « Le mas à Clarisse. » Le nouveau testament n'est pas dans le coffre.",
-   "en": "The old will: 'The mas to Clarisse.' The new will isn't in the strongbox.",
+  "COFFRE_ARGENT": {
+   "icon": "💰",
+   "fr": "Dans le coffre : trois mille francs. Le cahier de Pépé n'est pas là.",
+   "en": "In the strongbox: three thousand francs. Pépé's account book isn't there.",
    "showable": true,
-   "label": "le vieux testament"
+   "label": "l'argent"
   },
-  "PAPIER_FEU": {
+  "CAHIER_FEU": {
    "icon": "🔥",
-   "fr": "Dans la cheminée, un papier brûlé : « … le mas à Mirei… »",
-   "en": "In the fireplace, a burnt paper: '… the mas to Mirei…'",
+   "fr": "Dans la cheminée, une page du cahier, brûlée : « … Total : huit mille francs… »",
+   "en": "In the fireplace, a burnt page of the account book: '… Total: eight thousand francs…'",
    "showable": true,
    "label": "le papier brûlé"
   },
@@ -2513,10 +2741,10 @@
    "showable": true,
    "label": "le programme"
   },
-  "GOUTTES": {
+  "GOUTTES2": {
    "icon": "💧",
-   "fr": "La bouteille de Pépé : « Cinq gouttes. » Il manque dix gouttes.",
-   "en": "Pépé's bottle: 'Five drops.' Ten drops are missing.",
+   "fr": "La bouteille de Pépé : neuve à seize heures. Cette nuit, il manque cinq gouttes.",
+   "en": "Pépé's bottle: new at four p.m. Tonight five drops are missing.",
    "showable": true,
    "label": "la bouteille"
   },
@@ -2540,6 +2768,13 @@
    "fr": "Clarisse : « À minuit, je regarde la crèche. Toto met le petit Jésus. »",
    "en": "Clarisse: 'At midnight I'm looking at the crib. Toto puts the baby Jesus in.'"
   },
+  "CLA_BANC": {
+   "icon": "🧣",
+   "fr": "Clarisse : « À l'église, je suis sur le banc, derrière. Avec mon châle. »",
+   "en": "Clarisse: 'In church I'm on the bench at the back. With my shawl.'",
+   "showable": true,
+   "label": "le châle"
+  },
   "CLA_GASTON": {
    "icon": "🚪",
    "fr": "Clarisse : « Gaston part à onze heures et quart. »",
@@ -2556,34 +2791,39 @@
    "en": "Toto: 'I run after the lamb. I don't put the baby Jesus in.'"
   },
   "TIT_GASTON": {
-   "icon": "🧀",
+   "icon": "🧑‍🌾",
    "fr": "Titin : « Gaston, à la porte, avec du nougat. Après minuit, toujours avec moi. »",
    "en": "Titin: 'Gaston, at the door, with nougat. After midnight, always with me.'"
+  },
+  "LUMIERE": {
+   "icon": "🏮",
+   "fr": "Titin : « Après minuit, une petite lumière dans les oliviers. »",
+   "en": "Titin: 'After midnight, a little light in the olive trees.'"
   },
   "GAS_NOUGAT": {
    "icon": "🍬",
    "fr": "Gaston : « À onze heures et demie, je mange le nougat. Pépé dort. La clé est sur Pépé. »",
    "en": "Gaston: 'At half past eleven I eat the nougat. Pépé's asleep. The key is on Pépé.'"
   },
-  "TOT_JEU": {
+  "TOT_JEU2": {
    "icon": "🎲",
-   "fr": "Toto : « Une clé dans le sapin ? C'est le jeu de Tante Clarisse ! »",
-   "en": "Toto: 'A key in the tree? That's Aunt Clarisse's game!'"
-  },
-  "MIR_SURPRISE": {
-   "icon": "😮",
-   "fr": "Mireille : « Le mas… à moi ? »",
-   "en": "Mireille: 'The mas… to me?'"
+   "fr": "Toto : « Dans le jeu, moi, je cherche. Tante Clarisse cache ! »",
+   "en": "Toto: 'In the game, I'm the one who looks. Aunt Clarisse hides!'"
   },
   "PEPE_GOUTTES": {
    "icon": "🧓",
    "fr": "Pépé : « Hier soir, je ne prends pas mes gouttes ! »",
    "en": "Pépé: 'Last night I don't take my drops!'"
   },
-  "TOT_BOUTEILLE": {
+  "TOT_BOUTEILLE2": {
    "icon": "🍶",
-   "fr": "Toto : « La petite bouteille est dans la cuisine. Avant la bûche. »",
-   "en": "Toto: 'The little bottle is in the kitchen. Before the log.'"
+   "fr": "Toto : « Après les desserts, la petite bouteille est dans la cuisine. Près du vin cuit. »",
+   "en": "Toto: 'After the desserts, the little bottle is in the kitchen. Next to the cooked wine.'"
+  },
+  "TOT_ANGE": {
+   "icon": "👼",
+   "fr": "Toto : « Chaque mois, Maman a une enveloppe d'Aubagne. Avec de l'argent. L'ange de Provence ! »",
+   "en": "Toto: 'Every month Mum gets an envelope from Aubagne. With money. The angel from Provence!'"
   }
  },
  "deductions": [
@@ -2647,7 +2887,8 @@
    "requires": [
     "RUBAN",
     "CLE_SAPIN",
-    "TOT_JEU"
+    "DESSIN",
+    "TOT_JEU2"
    ],
    "items": [
     {
@@ -2662,37 +2903,48 @@
      "hint": "SOUVENIR:C4-S05"
     },
     {
-     "id": "N2b",
+     "id": "N2g",
      "text": "Cette nuit, le ruban est ___.",
      "opts": [
       "coupé",
-      "rouge",
+      "blanc",
       "long"
      ],
      "ans": "coupé",
      "hint": "RUBAN"
     },
     {
-     "id": "N2c",
-     "text": "Dans le sapin : douze boules et une ___.",
+     "id": "N2e",
+     "text": "À dix-sept heures, dans le dessin de Toto, il y a ___ boules.",
+     "opts": [
+      "douze",
+      "treize",
+      "dix"
+     ],
+     "ans": "douze",
+     "hint": "DESSIN"
+    },
+    {
+     "id": "N2h",
+     "text": "Dans le sapin, comme une boule, il y a la ___ de Pépé.",
      "opts": [
       "clé",
-      "étoile",
-      "bougie"
+      "bougie",
+      "étoile"
      ],
      "ans": "clé",
      "hint": "CLE_SAPIN"
     },
     {
-     "id": "N2d",
-     "text": "Cacher dans le sapin, c'est le jeu de ___.",
+     "id": "N2f",
+     "text": "Dans le jeu du dé, Toto cherche. Et ___ cache.",
      "opts": [
       "Tante Clarisse",
       "Gaston",
       "Mireille"
      ],
      "ans": "Tante Clarisse",
-     "hint": "TOT_JEU"
+     "hint": "TOT_JEU2"
     }
    ]
   },
@@ -2744,97 +2996,119 @@
    "id": "N4",
    "title": "Minuit",
    "requires": [
-    "MIR_JESUS",
-    "TOT_AGNEAU",
-    "CLA_MINUIT"
+    "CLA_MINUIT",
+    "LUMIERE",
+    "MIR_JESUS"
    ],
    "items": [
     {
-     "id": "N4a",
-     "text": "À minuit, Mireille est à la ___.",
+     "id": "N4h",
+     "text": "À vingt-trois heures cinquante, sur le banc, derrière, il y a le châle de ___.",
      "opts": [
-      "crèche",
-      "porte",
-      "maison"
+      "Clarisse",
+      "Mireille",
+      "Toto"
      ],
-     "ans": "crèche",
-     "hint": "MIR_JESUS"
-    },
-    {
-     "id": "N4b",
-     "text": "À vingt-trois heures cinquante, sur le banc, derrière, il y a le ___ de Clarisse.",
-     "opts": [
-      "châle",
-      "chapeau",
-      "dé"
-     ],
-     "ans": "châle",
+     "ans": "Clarisse",
      "hint": "SOUVENIR:C4-S06"
     },
     {
-     "id": "N4c",
-     "text": "Clarisse dit : « Toto met le petit Jésus. » C'est le ___.",
+     "id": "N4f",
+     "text": "Le chemin des oliviers, c'est ___ minutes.",
      "opts": [
-      "programme",
-      "souvenir",
-      "testament"
+      "dix",
+      "quinze",
+      "treize"
      ],
-     "ans": "programme",
+     "ans": "dix",
+     "hint": "SOUVENIR:C4-S01"
+    },
+    {
+     "id": "N4g",
+     "text": "Après minuit, Titin voit une ___ dans les oliviers.",
+     "opts": [
+      "lumière",
+      "étoile",
+      "cloche"
+     ],
+     "ans": "lumière",
+     "hint": "LUMIERE"
+    },
+    {
+     "id": "N4i",
+     "text": "___ dit : « Toto met le petit Jésus. » C'est le programme !",
+     "opts": [
+      "Clarisse",
+      "Mireille",
+      "Toto"
+     ],
+     "ans": "Clarisse",
      "hint": "CLA_MINUIT"
     },
     {
-     "id": "N4d",
-     "text": "À minuit, Clarisse n'est pas à l'___.",
+     "id": "N4j",
+     "text": "À minuit, ___ n'est pas à l'église.",
      "opts": [
-      "église",
-      "atelier",
-      "école"
+      "Clarisse",
+      "Mireille",
+      "Toto"
      ],
-     "ans": "église",
+     "ans": "Clarisse",
      "hint": "CLA_MINUIT"
     }
    ]
   },
   {
    "id": "N5",
-   "title": "Les testaments",
+   "title": "Le cahier",
    "requires": [
-    "VIEUX_TEST",
-    "PAPIER_FEU"
+    "COFFRE_ARGENT",
+    "CAHIER_FEU"
    ],
    "items": [
     {
-     "id": "N5a",
-     "text": "Le vieux testament : le mas à ___.",
+     "id": "N5d",
+     "text": "Dans le coffre, il y a l'___. Le cahier n'est pas là.",
      "opts": [
-      "Clarisse",
-      "Gaston",
-      "Mireille"
+      "argent",
+      "agneau",
+      "étoile"
      ],
-     "ans": "Clarisse",
-     "hint": "VIEUX_TEST"
+     "ans": "argent",
+     "hint": "COFFRE_ARGENT"
     },
     {
-     "id": "N5b",
-     "text": "Le nouveau testament : le mas à ___.",
+     "id": "N5e",
+     "text": "Le cahier dit : huit mille francs. Dans le coffre : ___ mille.",
      "opts": [
-      "Mireille",
-      "Clarisse",
-      "Toto"
+      "trois",
+      "huit",
+      "dix"
      ],
-     "ans": "Mireille",
-     "hint": "PAPIER_FEU"
+     "ans": "trois",
+     "hint": "COFFRE_ARGENT"
     },
     {
-     "id": "N5c",
-     "text": "Le nouveau testament est dans le ___.",
+     "id": "N5f",
+     "text": "Le voleur ne prend pas l'argent. Il prend le ___.",
+     "opts": [
+      "cahier",
+      "pain",
+      "dé"
+     ],
+     "ans": "cahier",
+     "hint": "COFFRE_ARGENT"
+    },
+    {
+     "id": "N5g",
+     "text": "Le cahier est dans le ___.",
      "opts": [
       "feu",
       "coffre",
       "sapin"
      ],
      "ans": "feu",
-     "hint": "PAPIER_FEU"
+     "hint": "CAHIER_FEU"
     }
    ]
   },
@@ -2843,9 +3117,9 @@
    "title": "Le vin cuit",
    "bonus": true,
    "requires": [
-    "GOUTTES",
+    "GOUTTES2",
     "PEPE_GOUTTES",
-    "TOT_BOUTEILLE"
+    "TOT_BOUTEILLE2"
    ],
    "items": [
     {
@@ -2857,18 +3131,40 @@
       "treize"
      ],
      "ans": "cinq",
-     "hint": "GOUTTES"
+     "hint": "GOUTTES2"
     },
     {
-     "id": "N6b",
-     "text": "Cette nuit, il manque ___ gouttes.",
+     "id": "N6d",
+     "text": "Hier soir, Pépé dit ___ aux gouttes.",
      "opts": [
-      "dix",
+      "non",
+      "oui",
+      "merci"
+     ],
+     "ans": "non",
+     "hint": "PEPE_GOUTTES"
+    },
+    {
+     "id": "N6e",
+     "text": "Mais cette nuit, il manque ___ gouttes.",
+     "opts": [
       "cinq",
+      "dix",
       "treize"
      ],
-     "ans": "dix",
-     "hint": "GOUTTES"
+     "ans": "cinq",
+     "hint": "GOUTTES2"
+    },
+    {
+     "id": "N6f",
+     "text": "Après les desserts, la bouteille est dans la ___.",
+     "opts": [
+      "cuisine",
+      "cheminée",
+      "crèche"
+     ],
+     "ans": "cuisine",
+     "hint": "TOT_BOUTEILLE2"
     },
     {
      "id": "N6c",
@@ -2914,6 +3210,61 @@
      "hint": "SANTON_DRAP"
     }
    ]
+  },
+  {
+   "id": "N8",
+   "title": "L'ange de Provence",
+   "bonus": true,
+   "hideUntilReady": true,
+   "requires": [
+    "TOT_ANGE"
+   ],
+   "items": [
+    {
+     "id": "N8a",
+     "text": "Chaque mois, la maman de Toto a une enveloppe d'___.",
+     "opts": [
+      "Aubagne",
+      "Arles",
+      "Avignon"
+     ],
+     "ans": "Aubagne",
+     "hint": "TOT_ANGE"
+    },
+    {
+     "id": "N8b",
+     "text": "Gaston vient ___ par an. À Noël.",
+     "opts": [
+      "une fois",
+      "douze fois",
+      "treize fois"
+     ],
+     "ans": "une fois",
+     "hint": "SOUVENIR:C4-S02"
+    },
+    {
+     "id": "N8c",
+     "text": "Chaque soir, ___ donne les gouttes. Pépé dort… La clé ? Facile !",
+     "opts": [
+      "Clarisse",
+      "Gaston",
+      "Mireille"
+     ],
+     "ans": "Clarisse",
+     "hint": "SOUVENIR:C4-S05"
+    },
+    {
+     "id": "N8d",
+     "text": "L'ange de Provence, c'est ___.",
+     "opts": [
+      "Tante Clarisse",
+      "Gaston",
+      "Pépé"
+     ],
+     "ans": "Tante Clarisse",
+     "hint": "TOT_ANGE"
+    }
+   ]
   }
  ],
  "reunion": {
@@ -2931,10 +3282,10 @@
    "en": "Ladies and gentlemen… Look carefully."
   },
   "qWho": {
-   "id": "C4-REU-Q01",
+   "id": "C4-REU-Q04",
    "who": "ISI",
-   "fr": "Qui ouvre le coffre ?",
-   "en": "Who opens the strongbox?",
+   "fr": "À minuit, qui ouvre le coffre ?",
+   "en": "At midnight, who opens the strongbox?",
    "opts": [
     "GTN",
     "CLA",
@@ -2965,6 +3316,21 @@
    ],
    "ans": 0
   },
+  "qMore": [
+   {
+    "id": "C4-REU-Q03",
+    "who": "ISI",
+    "fr": "Et à minuit, à l'église… qui met le petit Jésus dans la crèche ?",
+    "en": "And at midnight, in church… who puts the baby Jesus in the crib?",
+    "opts": [
+     "TOT",
+     "MIR",
+     "CLA",
+     "TIT"
+    ],
+    "ans": "MIR"
+   }
+  ],
   "wrong": {
    "id": "C4-REU-ISI-W",
    "who": "ISI",
@@ -3017,18 +3383,18 @@
     },
     {
      "t": "line",
-     "id": "C4-S10-ISI-03",
+     "id": "C4-S10-ISI-14",
      "who": "ISI",
-     "fr": "Dans la bouteille, il manque dix gouttes. Quelqu'un met les gouttes dans le vin cuit de Pépé.",
-     "en": "Ten drops are missing from the bottle. Someone puts the drops in Pépé's cooked wine.",
-     "simple": "Dix gouttes… dans le vin cuit de Pépé."
+     "fr": "Une bouteille neuve… et il manque cinq gouttes. Quelqu'un met les gouttes dans le vin cuit de Pépé.",
+     "en": "A new bottle… and five drops are missing. Someone puts the drops in Pépé's cooked wine.",
+     "simple": "Cinq gouttes… dans le vin cuit de Pépé."
     },
     {
      "t": "line",
-     "id": "C4-S10-PEP-01",
+     "id": "C4-S10-PEP-03",
      "who": "PEP",
-     "fr": "Dix gouttes ?!",
-     "en": "Ten drops?!"
+     "fr": "Dans mon vin cuit ?!",
+     "en": "In my cooked wine?!"
     },
     {
      "t": "line",
@@ -3132,10 +3498,55 @@
     },
     {
      "t": "line",
-     "id": "C4-S10-ISI-12",
+     "id": "C4-S10-ISI-15",
      "who": "ISI",
-     "fr": "Le vieux testament : le mas à Clarisse. Le nouveau testament : le mas à Mireille. Et le nouveau testament… dans le feu.",
-     "en": "The old will: the mas to Clarisse. The new will: the mas to Mireille. And the new will… in the fire."
+     "fr": "Votre châle est sur le banc. Mais vous… vous êtes sur le chemin des oliviers. Dix minutes !",
+     "en": "Your shawl is on the bench. But you… you're on the olive-grove path. Ten minutes!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-16",
+     "who": "ISI",
+     "fr": "Après minuit, Titin voit une lumière dans les oliviers. Et vous rentrez par la petite porte. Pour le dernier chant.",
+     "en": "After midnight Titin sees a light in the olive trees. And you come back in by the little door. For the last carol."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-17",
+     "who": "ISI",
+     "fr": "Et le coffre ? L'argent est là. Le voleur ne prend pas l'argent… il prend le cahier. Pourquoi ?",
+     "en": "And the strongbox? The money is there. The thief doesn't take the money… he takes the account book. Why?",
+     "act": "One eyebrow up."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-19",
+     "who": "ISI",
+     "fr": "Le cahier dit : huit mille francs. Dans le coffre : trois mille. Il manque cinq mille francs !",
+     "en": "The book says: eight thousand francs. In the strongbox: three thousand. Five thousand francs are missing!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-GTN-02",
+     "who": "GTN",
+     "fr": "Ce n'est pas moi ! Moi, je viens une fois par an !",
+     "en": "It wasn't me! I only come once a year!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-ISI-20",
+     "who": "ISI",
+     "fr": "Une fois par an… Toto. Chaque mois, ta maman a une enveloppe ?",
+     "en": "Once a year… Toto. Every month, your mum gets an envelope?",
+     "act": "Gently."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-TOT-03",
+     "who": "TOT",
+     "fr": "Oui… d'Aubagne. Avec de l'argent. Un ange de Provence… Tante Clarisse ?",
+     "en": "Yes… from Aubagne. With money. An angel from Provence… Aunt Clarisse?",
+     "act": "Slowly, then wide-eyed, turning to her."
     },
     {
      "t": "set",
@@ -3157,19 +3568,51 @@
     },
     {
      "t": "line",
-     "id": "C4-S10-CLA-03",
+     "id": "C4-S10-CLA-04",
      "who": "CLA",
-     "fr": "Trente ans, je fais tout ici. Le pain, le linge, les poules, Pépé… Et le mas ? À Mireille. Elle a dix-sept ans.",
-     "en": "For thirty years I've done everything here. The bread, the washing, the hens, Pépé… And the mas? To Mireille. She's seventeen.",
-     "simple": "Trente ans… je fais tout. Et le mas ? À Mireille.",
+     "fr": "Trente ans, je travaille ici. Le pain, le linge, les poules, Pépé… Et pas un franc pour moi.",
+     "en": "Thirty years I've worked here. The bread, the washing, the hens, Pépé… And not one franc for me.",
+     "simple": "Trente ans… je travaille. Pas un franc pour moi.",
      "act": "Tired, very dignified."
     },
     {
      "t": "line",
-     "id": "C4-S10-MIR-02",
-     "who": "MIR",
-     "fr": "Tante Clarisse… Moi, je ne veux pas le mas. Je veux faire des santons.",
-     "en": "Aunt Clarisse… I don't want the mas. I want to make santons."
+     "id": "C4-S10-CLA-05",
+     "who": "CLA",
+     "fr": "Ma sœur n'a pas d'argent. Alors, chaque mois… un petit billet. Pour Toto.",
+     "en": "My sister has no money. So every month… a small banknote. For Toto.",
+     "act": "Looking at Toto."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-CLA-06",
+     "who": "CLA",
+     "fr": "Demain, Pépé va compter. Sans le cahier, personne ne sait. Alors… le cahier, dans le feu.",
+     "en": "Tomorrow Pépé is going to count. Without the book, nobody knows. So… the book, into the fire."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-CLA-08",
+     "who": "CLA",
+     "fr": "Minuit… les cloches. Pépé bouge ! J'ai peur. Vite, les ciseaux… Et la clé, dans le sapin. Comme mon dé.",
+     "en": "Midnight… the bells. Pépé moves! I'm frightened. Quick, the scissors… And the key, in the tree. Like my thimble.",
+     "simple": "Minuit… Pépé bouge. Vite, les ciseaux. La clé… dans le sapin.",
+     "act": "Quietly, reliving it."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-CLA-07",
+     "who": "CLA",
+     "fr": "Et le vin cuit… Pardon, Pépé.",
+     "en": "And the cooked wine… I'm sorry, Pépé."
+    },
+    {
+     "t": "line",
+     "id": "C4-S10-PEP-04",
+     "who": "PEP",
+     "fr": "Neuf ans… Moi, je ne fais rien pour ma fille. Et toi, Clarisse… tu fais tout.",
+     "en": "Nine years… I do nothing for my daughter. And you, Clarisse… you do everything.",
+     "act": "Ashamed and quiet, the tyrant gone soft."
     },
     {
      "t": "line",
@@ -3217,18 +3660,27 @@
    "steps": [
     {
      "t": "line",
-     "id": "C4-S11-PEP-01",
+     "id": "C4-S11-PEP-06",
      "who": "PEP",
-     "fr": "Un nouveau testament. Ici, devant tout le monde.",
-     "en": "A new will. Here, in front of everyone.",
-     "act": "Christmas noon. Under the tree, Pépé writes on a sheet of paper, his key back on a new red ribbon."
+     "fr": "Mon coffre. Ici, devant tout le monde.",
+     "en": "My strongbox. Here, in front of everyone.",
+     "act": "Christmas noon. Under the tree, his key back on a new red ribbon, Pépé opens the strongbox."
     },
     {
      "t": "line",
-     "id": "C4-S11-PEP-02",
+     "id": "C4-S11-PEP-07",
      "who": "PEP",
-     "fr": "La maison… à Clarisse. L'atelier… à Mireille.",
-     "en": "The house… to Clarisse. The workshop… to Mireille."
+     "fr": "Je vais compter… mille, deux mille… Non ! Je ne compte pas !",
+     "en": "I'm going to count… one thousand, two thousand… No! I don't count!",
+     "act": "He starts counting the bundles, stops, and laughs."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-08",
+     "who": "PEP",
+     "fr": "Pour toi, Clarisse. Trente ans… Merci.",
+     "en": "For you, Clarisse. Thirty years… Thank you.",
+     "act": "He puts a bundle of notes in her hands."
     },
     {
      "t": "line",
@@ -3237,6 +3689,14 @@
      "fr": "Pépé… merci.",
      "en": "Pépé… thank you.",
      "act": "Her voice breaks a little."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-09",
+     "who": "PEP",
+     "fr": "Et toi, Mireille… l'atelier ! Tu vas faire les santons avec moi.",
+     "en": "And you, Mireille… the workshop! You're going to make santons with me.",
+     "act": "Mireille throws her arms round him."
     },
     {
      "t": "line",
@@ -3277,6 +3737,37 @@
     },
     {
      "t": "line",
+     "id": "C4-S11-TOT-04",
+     "who": "TOT",
+     "fr": "Oh ! Tante Clarisse ! Une lettre de Maman. Pour toi. Pour Noël !",
+     "en": "Oh! Aunt Clarisse! A letter from Mum. For you. For Christmas!",
+     "act": "Digs a crumpled letter out of his pocket."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-CLA-02",
+     "who": "CLA",
+     "fr": "« Merci, Clarisse. Merci pour tout. »",
+     "en": "'Thank you, Clarisse. Thank you for everything.'",
+     "act": "She reads it aloud, and has to stop."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-TOT-05",
+     "who": "TOT",
+     "fr": "Tante Clarisse… tu es l'ange de Maman !",
+     "en": "Aunt Clarisse… you're Mum's angel!"
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-PEP-10",
+     "who": "PEP",
+     "fr": "Toto… demain, je vais écrire à ta maman.",
+     "en": "Toto… tomorrow, I'm going to write to your mum.",
+     "act": "Gruff, wiping his eye."
+    },
+    {
+     "t": "line",
      "id": "C4-S11-PEP-05",
      "who": "PEP",
      "fr": "Et pour vous, monsieur l'inspecteur… regardez la crèche.",
@@ -3313,11 +3804,19 @@
     },
     {
      "t": "line",
+     "id": "C4-S11-ISI-04",
+     "who": "ISI",
+     "fr": "Et maintenant… la pompe. Avec la main !",
+     "en": "And now… the pompe. By hand!",
+     "act": "He breaks the round olive-oil bread with his hands, no knife this time, and takes a big happy bite."
+    },
+    {
+     "t": "line",
      "id": "C4-S11-ISI-03",
      "who": "ISI",
      "fr": "Joyeux Noël !",
      "en": "Merry Christmas!",
-     "act": "To the player, raising his glass of cooked wine."
+     "act": "Mouth full, to the player, raising his glass of cooked wine."
     }
    ]
   }
@@ -3417,7 +3916,6 @@
   "17h00": "Il est dix-sept heures.",
   "17h30": "Il est dix-sept heures trente.",
   "19h00": "Il est dix-neuf heures.",
-  "23h10": "Il est vingt-trois heures dix.",
   "0h45": "Il est minuit quarante-cinq.",
   "1h00": "Il est une heure du matin.",
   "3h00": "Il est trois heures du matin.",

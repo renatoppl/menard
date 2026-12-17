@@ -187,6 +187,14 @@ def main():
         opts()[whos.index(R["qWho"]["ans"])].click()
         pg.wait_for_timeout(200)
         opts()[R["qWhere"]["ans"]].click()
+        for q in R.get("qMore", []):  # extra questions (case 4): one wrong answer first, then the right one
+            snip = json.dumps("".join(q["fr"].split())[:12])  # the question is on screen (spaces may differ in the word spans)
+            pg.wait_for_function(f"(document.querySelector('#fr') || {{}}).textContent && document.querySelector('#fr').textContent.replace(/\\s+/g, '').includes({snip})", timeout=8000)
+            pg.wait_for_selector("#opts .opt", timeout=6000)
+            right = q["opts"].index(q["ans"]) if isinstance(q["ans"], str) else q["ans"]
+            opts()[(right + 1) % len(q["opts"])].click(); pg.wait_for_timeout(300)
+            assert G()["phase"] == "reunion"
+            opts()[right].click(); pg.wait_for_timeout(300)
         pg.wait_for_function("window.__G().phase === 'finale'", timeout=6000)
         # ---- finale ----
         for _ in range(240):

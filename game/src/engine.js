@@ -573,9 +573,24 @@
     const askWhere = () => {
       showLine(R.qWhere, 'ISI');
       const opts = R.qWhere.opts.map((o, i) => optButton(o, () => {
-        if (i === R.qWhere.ans) { flash('ok'); G.phase = 'finale'; startScene(0, 'finale'); }
+        if (i === R.qWhere.ans) { flash('ok'); askMore(0); }
         else { flash('no'); showLine(R.wrong, 'ISI'); setControls({ next: false, options: opts }); }
       }, `${R.qWhere.id}-O${i}`));
+      setControls({ next: false, options: opts });
+    };
+    // optional extra questions after qWhere ("qMore": [{id, fr, opts, ans}]): an option is a character ID (ans = that ID)
+    // or {fr, icon} (ans = its index); with none, the finale starts at once (cases 1–3)
+    const askMore = k => {
+      const q = (R.qMore || [])[k];
+      if (!q) { G.phase = 'finale'; startScene(0, 'finale'); return; }
+      showLine(q, 'ISI');
+      const opts = q.opts.map((o, i) => {
+        const who = typeof o === 'string';
+        return optButton(who ? { who: o } : o, () => {
+          if (who ? o === q.ans : i === q.ans) { flash('ok'); askMore(k + 1); }
+          else { flash('no'); showLine(R.wrong, 'ISI'); setControls({ next: false, options: opts }); }
+        }, who ? undefined : `${q.id}-O${i}`);
+      });
       setControls({ next: false, options: opts });
     };
     if (quiet) return askWho();

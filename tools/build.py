@@ -125,6 +125,11 @@ def lines_in_order():
         add(sec, R[k], "ISI")
     for i, o in enumerate(R["qWhere"]["opts"]):
         add(sec, {"id": f'{R["qWhere"]["id"]}-O{i}', "fr": o["fr"], "en": "(answer option)"}, "ISI")
+    for q in R.get("qMore", []):  # extra questions after qWhere (case 4); character options are not spoken
+        add(sec, q, "ISI")
+        for i, o in enumerate(q["opts"]):
+            if isinstance(o, dict) and o.get("fr"):
+                add(sec, {"id": f'{q["id"]}-O{i}', "fr": o["fr"], "en": "(answer option)"}, "ISI")
     for sc in CASE["finale"]:
         sec = f'{sc["id"]} · {sc["title"]} · {sc["time"]}'
         for st in sc["steps"]:
@@ -303,7 +308,11 @@ def build_md():
                 m.append("")
             R = CASE["reunion"]
             m += ["### La réunion", "", L(R["intro"], "ISI"), "", L(R["qWho"], "ISI") + f'  → answer: **{name(R["qWho"]["ans"])}**', "",
-                  L(R["qWhere"], "ISI") + f'  → answer: **{R["qWhere"]["opts"][R["qWhere"]["ans"]]["fr"]}**', "", L(R["wrong"], "ISI"), "", "---", ""]
+                  L(R["qWhere"], "ISI") + f'  → answer: **{R["qWhere"]["opts"][R["qWhere"]["ans"]]["fr"]}**', ""]
+            for q in R.get("qMore", []):
+                a = name(q["ans"]) if isinstance(q["ans"], str) else q["opts"][q["ans"]]["fr"]
+                m += [L(q, "ISI") + f'  → answer: **{a}**', ""]
+            m += [L(R["wrong"], "ISI"), "", "---", ""]
             continue
         m += ["", f'## {sc["id"]} · {sc["title"]} — {sc["time"]}', ""]
         r = sc["render"]

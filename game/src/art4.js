@@ -8,8 +8,9 @@
    Clue-critical things are drawn here from state, never baked into the art:
      the Christmas tree's gold baubles, candles, star, thimble and KEY (R.baubles, R.candles, R.treeLit, R.star, R.thimble, R.key),
      the desserts on the table (R.dessertsZoom), the programme card (R.card), the shawl on the church bench (R.shawl),
-     the baby Jesus in the manger (R.jesus), the twelve bell strokes (R.bells), the station name (R.sign), clock hands (R.time),
-     and every close-up text (the two wills, the burnt scrap, the drops label, Toto's drawing).
+     the baby Jesus in the manger (R.jesus), the bell strokes (R.bells: true = twelve, or a number; at the church and,
+     heard across the hills, at the mas), the station name (R.sign), clock hands (R.time),
+     and every close-up (the money in the strongbox, the burnt page of the account book, the drops bottle, Toto's drawing).
    Positions come from art/layers.json (backgrounds.mas.tree etc.) so they can be re-fitted to the real art.
    ========================================================================== */
 (function () {
@@ -139,11 +140,12 @@
     return `<line x1="${x}" y1="${y - r - 7}" x2="${x}" y2="${y - r}" stroke="${RIB}" stroke-width="2.5"/>` + path(`M${x - 4} ${y - r - 9} q4 4 8 0`, 'none', `stroke="${RIB}" stroke-width="2.5"`) +
       `<circle cx="${x}" cy="${y}" r="${r}" fill="${GOLD}" stroke="${INK}" stroke-width="2"/><circle cx="${x - r * .35}" cy="${y - r * .35}" r="${r * .28}" fill="#fff6c8"/>`;
   }
-  function keyShape(x, y, s) {  // a small gold strongbox key hanging on a cut red ribbon, bit down
+  function keyShape(x, y, s) {  // Pépé's small iron strongbox key (grey, as in his art) hanging on a cut red ribbon, bit down
+    const IRON = '#9aa0a6';
     return `<g class="key">` + `<line x1="${x}" y1="${y - 14 * s}" x2="${x}" y2="${y - 6 * s}" stroke="${RIB}" stroke-width="${2.5 * s}"/>` +
-      `<circle cx="${x}" cy="${y}" r="${6 * s}" fill="none" stroke="${INK}" stroke-width="${4.5 * s}"/><circle cx="${x}" cy="${y}" r="${6 * s}" fill="none" stroke="${GOLD}" stroke-width="${2.6 * s}"/>` +
-      `<rect x="${x - 2 * s}" y="${y + 5 * s}" width="${4 * s}" height="${18 * s}" fill="${GOLD}" stroke="${INK}" stroke-width="${1.4 * s}"/>` +
-      `<rect x="${x + 2 * s}" y="${y + 15 * s}" width="${6 * s}" height="${3 * s}" fill="${GOLD}" stroke="${INK}" stroke-width="${1.2 * s}"/><rect x="${x + 2 * s}" y="${y + 20 * s}" width="${5 * s}" height="${3 * s}" fill="${GOLD}" stroke="${INK}" stroke-width="${1.2 * s}"/></g>`;
+      `<circle cx="${x}" cy="${y}" r="${6 * s}" fill="none" stroke="${INK}" stroke-width="${4.5 * s}"/><circle cx="${x}" cy="${y}" r="${6 * s}" fill="none" stroke="${IRON}" stroke-width="${2.6 * s}"/>` +
+      `<rect x="${x - 2 * s}" y="${y + 5 * s}" width="${4 * s}" height="${18 * s}" fill="${IRON}" stroke="${INK}" stroke-width="${1.4 * s}"/>` +
+      `<rect x="${x + 2 * s}" y="${y + 15 * s}" width="${6 * s}" height="${3 * s}" fill="${IRON}" stroke="${INK}" stroke-width="${1.2 * s}"/><rect x="${x + 2 * s}" y="${y + 20 * s}" width="${5 * s}" height="${3 * s}" fill="${IRON}" stroke="${INK}" stroke-width="${1.2 * s}"/></g>`;
   }
   function treeOverlay(R, k = 1) {
     let s = '';
@@ -255,6 +257,13 @@
     return s + wind(R.wind);
   }
 
+  function bellsOverlay(n) {  // the strokes of the bell, counted by the engine (true = midnight, twelve)
+    n = n === true ? 12 : n;
+    let r = `<g pointer-events="none"><rect x="400" y="20" width="200" height="70" rx="12" fill="rgba(251,247,234,.92)" stroke="${INK}" stroke-width="3"/>` + path('M430 70 Q430 34 450 30 Q470 34 470 70 Z', GOLD) + circ(450, 74, 5, GOLD);
+    for (let i = 0; i < n; i++) r += `<circle cx="${492 + (i % 6) * 17}" cy="${42 + Math.floor(i / 6) * 22}" r="6" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`;
+    return r + '</g>';
+  }
+
   function mas(R) {
     const bg = artBg(R), BM = B('mas');
     let s = bg || '';
@@ -282,6 +291,7 @@
     s += people(R, { TOT: 120, PEP: 230, CLA: 330, GTN: 430, MIR: 525, TIT: 615, ISI: 40 }, 548);
     if (R.card) s += cardOverlay();
     if (R.dessertsZoom) s += dessertsOverlay(R.dessertsZoom, R.light === 'nuit');
+    if (R.bells) s += bellsOverlay(R.bells);
     return s;
   }
 
@@ -326,11 +336,7 @@
       const x = MG[0] + MG[2] / 2, y = MG[1] + MG[3] * 0.45;
       s += g(ell(x, y, 22, 11, '#f6f2e6') + circ(x + 16, y - 4, 8, SKIN) + path(`M${x - 18} ${y - 2} q18 -8 34 0`, 'none', 'stroke-width="1.5"'), 'class="hot" data-w="creche"');
     }
-    if (R.bells) {
-      let r = `<g pointer-events="none"><rect x="400" y="20" width="200" height="70" rx="12" fill="rgba(251,247,234,.92)" stroke="${INK}" stroke-width="3"/>` + path('M430 70 Q430 34 450 30 Q470 34 470 70 Z', GOLD) + circ(450, 74, 5, GOLD);
-      for (let i = 0; i < 12; i++) r += `<circle cx="${492 + (i % 6) * 17}" cy="${42 + Math.floor(i / 6) * 22}" r="6" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`;
-      s += r + '</g>';
-    }
+    if (R.bells) s += bellsOverlay(R.bells);
     s += people(R, { CLA: 230, GTN: 90, TIT: 430, ISI: 560, TOT: 340, MIR: 700 }, 548);
     if (R.lamb === 'run') {
       const ax = (B('eglise_village').lamb || [300, 540, 110]);
@@ -392,19 +398,37 @@
       const w = SB[2] * 2.2, h = w * 380 / 600;
       return crop(R, [SB[0] + SB[2] / 2 - w / 2, SB[1] + SB[3] / 2 - h / 2 - 10, w, h], '');
     }
-    if (id === 'coffre') return paperHTML('Testament', ['Moi, Fortuné Barbaroux,', 'je donne le mas', 'à ma fille <b>Clarisse</b>.'], 'Aubagne, le 2 mars 1904<br>F. Barbaroux') +
-      `<p style="text-align:center; font-size:18px; margin-top:10px">📭 Le nouveau testament ? <b>Pas dans le coffre.</b></p>`;
+    if (id === 'coffre') {  // the open strongbox: three bundles of notes (counted here, never in art) and the empty place of the account book
+      let s = `<svg ${W}><rect width="600" height="380" fill="#3a2a1a"/>` +
+        `<rect x="40" y="40" width="520" height="300" rx="8" fill="#5a4632" stroke="${INK}" stroke-width="5"/>` +
+        `<rect x="62" y="62" width="476" height="256" fill="#2a1e14" stroke="${INK}" stroke-width="3"/>`;
+      for (let i = 0; i < 3; i++) {
+        const x = 84 + i * 104, y = 150;
+        for (let k = 3; k >= 0; k--) s += `<rect x="${x + k * 2}" y="${y - k * 4}" width="88" height="130" rx="3" fill="#cfd8b8" stroke="#55603a" stroke-width="1.5"/>`;
+        s += `<rect x="${x}" y="${y}" width="88" height="130" rx="3" fill="#dfe6c6" stroke="${INK}" stroke-width="2"/><text x="${x + 44}" y="${y + 40}" font-size="26" text-anchor="middle" fill="#55603a" font-weight="bold">100</text>` +
+          `<rect x="${x - 4}" y="${y + 66}" width="96" height="26" fill="#fbf7ea" stroke="${INK}" stroke-width="2"/><text x="${x + 44}" y="${y + 85}" font-size="17" text-anchor="middle" fill="#8a2a22" font-weight="bold">1 000 F</text>`;
+      }
+      s += `<rect x="408" y="96" width="112" height="170" rx="4" fill="#3a2c1e" stroke="#c9a46a" stroke-width="3" stroke-dasharray="10 7"/>` +
+        `<text x="464" y="196" font-size="64" text-anchor="middle" fill="#c9a46a" ${HAND}>?</text></svg>`;
+      return s;
+    }
     if (id === 'cheminee') return `<svg ${W}><rect width="600" height="380" fill="#2a1a12"/><ellipse cx="300" cy="330" rx="260" ry="40" fill="#5a2a12"/>` +
       `<path d="M150 120 L230 92 L310 110 L380 86 L450 118 L470 200 L430 262 L360 250 L300 282 L220 258 L160 270 L130 200 Z" fill="#efe4c8" stroke="${INK}" stroke-width="3"/>` +
       `<path d="M150 120 L230 92 L310 110 L380 86 L450 118 L470 200 L430 262 L360 250 L300 282 L220 258 L160 270 L130 200 Z" fill="none" stroke="#3a1a0a" stroke-width="16" opacity=".55"/>` +
-      `<text x="300" y="196" font-size="34" fill="#1d3d6b" text-anchor="middle" ${HAND}>… le mas à Mirei…</text></svg>`;
+      [130, 168, 206, 244].map(y => `<line x1="150" y1="${y}" x2="455" y2="${y}" stroke="#9db4c8" stroke-width="1.5"/>`).join('') +
+      `<line x1="196" y1="104" x2="196" y2="266" stroke="#d07070" stroke-width="2"/>` +
+      `<text x="210" y="160" font-size="22" fill="#1d3d6b" ${HAND}>… décembre 1934</text>` +
+      `<text x="304" y="214" font-size="27" fill="#1d3d6b" text-anchor="middle" ${HAND} font-weight="bold">Total : 8 000 francs</text></svg>`;
     if (id === 'desserts') { const art = dessertsArt(12, R.light === 'nuit'); if (art) return `<svg viewBox="${TABLE_VIEW}" xmlns="http://www.w3.org/2000/svg">${art}</svg>`; }
     if (id === 'desserts') return `<svg viewBox="200 150 600 260" xmlns="http://www.w3.org/2000/svg"><rect x="200" y="150" width="600" height="260" fill="#c9a46a"/>${dessertsTable(12, 230, 190, 540)}</svg>`;
     if (id === 'programme') return `<svg ${W}><rect width="600" height="380" fill="#c9a46a"/>${cardSVG(30, 25, 540, 330)}</svg>`;
     if (id === 'bouteille') return `<svg ${W}><rect width="600" height="380" fill="#efe4c8"/>` +
       `<rect x="255" y="40" width="90" height="40" rx="6" fill="#5a3a22" stroke="${INK}" stroke-width="3"/><path d="M240 90 Q240 80 260 80 L340 80 Q360 80 360 90 L370 330 Q370 345 355 345 L245 345 Q230 345 230 330 Z" fill="#cfe2e8" stroke="${INK}" stroke-width="3" opacity=".9"/>` +
-      `<rect x="236" y="250" width="128" height="92" fill="#7aa0b0" opacity=".7"/>` +
-      `<line x1="352" y1="100" x2="392" y2="100" stroke="${INK}" stroke-width="3" stroke-dasharray="6 4"/><text x="398" y="106" font-size="18" fill="${INK}" ${HAND}>hier</text>` +
+      `<path d="M236 112 L364 112 L369 330 Q369 342 355 342 L245 342 Q231 342 231 330 Z" fill="#7aa0b0" opacity=".7"/>` +
+      `<line x1="352" y1="100" x2="392" y2="100" stroke="${INK}" stroke-width="3" stroke-dasharray="6 4"/><text x="398" y="106" font-size="18" fill="${INK}" ${HAND}>neuve</text>` +
+      [100, 112, 124, 136].map(y => `<line x1="216" y1="${y}" x2="232" y2="${y}" stroke="${INK}" stroke-width="2"/>`).join('') +
+      `<text x="210" y="96" font-size="15" fill="${INK}" text-anchor="end" ${HAND}>1 trait = 5 gouttes</text>` +
+      `<line x1="364" y1="112" x2="392" y2="124" stroke="#1d3d6b" stroke-width="2"/><text x="398" y="132" font-size="18" fill="#1d3d6b" ${HAND}>− 5 gouttes</text>` +
       `<rect x="200" y="150" width="200" height="84" fill="#fbf7ea" stroke="${INK}" stroke-width="2.5" rx="4"/><text x="300" y="182" font-size="22" text-anchor="middle" fill="${INK}" ${HAND}>Gouttes</text><text x="300" y="215" font-size="19" text-anchor="middle" fill="#8a2a22" ${HAND} font-weight="bold">5 gouttes, le soir</text></svg>`;
     if (id === 'dessin') {  // Toto's crayon drawing: the tree with twelve baubles
       let s = `<svg ${W}><rect width="600" height="380" fill="#fbf7ea"/><rect x="20" y="20" width="560" height="340" fill="#fffdf6" stroke="#c8c0aa" stroke-width="2"/>`;
