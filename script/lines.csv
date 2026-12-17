@@ -183,6 +183,12 @@ SHOW-BIL-BAS,HUB · L'enquête,BAS,Henri Bastin,"C'est mon billet. Jules, mon as
 SHOW-ETI-GER,HUB · L'enquête,GER,Madame Germaine,Grosjean… c'est mon nom. Et alors ?,Grosjean… that's my name. So what?,,,audio/voice/SHOW-ETI-GER.mp3,audio/voice/SHOW-ETI-GER.slow.mp3,done
 SHOW-LIV-BAS,HUB · L'enquête,BAS,Henri Bastin,Le diamant est dans le livre. Toujours !,The diamond is in the book. Always!,,,audio/voice/SHOW-LIV-BAS.mp3,audio/voice/SHOW-LIV-BAS.slow.mp3,done
 SHOW-DEFAULT,HUB · L'enquête,ISI,Isidore Ménard,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT.mp3,audio/voice/SHOW-DEFAULT.slow.mp3,done
+SHOW-DEFAULT-BAS,HUB · L'enquête,BAS,Henri Bastin,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT-BAS.mp3,audio/voice/SHOW-DEFAULT-BAS.slow.mp3,done
+SHOW-DEFAULT-ODE,HUB · L'enquête,ODE,Odette Lavigne,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT-ODE.mp3,audio/voice/SHOW-DEFAULT-ODE.slow.mp3,done
+SHOW-DEFAULT-MOR,HUB · L'enquête,MOR,Docteur Moreau,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT-MOR.mp3,audio/voice/SHOW-DEFAULT-MOR.slow.mp3,done
+SHOW-DEFAULT-GER,HUB · L'enquête,GER,Madame Germaine,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT-GER.mp3,audio/voice/SHOW-DEFAULT-GER.slow.mp3,done
+SHOW-DEFAULT-TOT,HUB · L'enquête,TOT,Toto,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT-TOT.mp3,audio/voice/SHOW-DEFAULT-TOT.slow.mp3,done
+SHOW-DEFAULT-CON,HUB · L'enquête,CON,Le contrôleur,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/SHOW-DEFAULT-CON.mp3,audio/voice/SHOW-DEFAULT-CON.slow.mp3,done
 REU-ISI-01,REU · La réunion,ISI,Isidore Ménard,"Mesdames, messieurs… Regardez bien.",Ladies and gentlemen… Look carefully.,,,audio/voice/REU-ISI-01.mp3,audio/voice/REU-ISI-01.slow.mp3,done
 REU-Q01,REU · La réunion,ISI,Isidore Ménard,Qui prend le diamant ?,Who takes the diamond?,,,audio/voice/REU-Q01.mp3,audio/voice/REU-Q01.slow.mp3,done
 REU-Q02,REU · La réunion,ISI,Isidore Ménard,Et le diamant… il est où ?,And the diamond… where is it?,,,audio/voice/REU-Q02.mp3,audio/voice/REU-Q02.slow.mp3,done

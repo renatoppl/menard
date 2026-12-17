@@ -1,0 +1,51 @@
+id,voice,style,text
+SHOW-DEFAULT-BAS,Algenib,"loud, blustery and self-important",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-BAS.slow,Algenib,"loud, blustery and self-important; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-ODE,Zephyr,"bright, bubbly and theatrical, a music-hall singer",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-ODE.slow,Zephyr,"bright, bubbly and theatrical, a music-hall singer; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-MOR,Schedar,"calm, low, clipped and a little dry",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-MOR.slow,Schedar,"calm, low, clipped and a little dry; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-GER,Gacrux,"soft, slow, slightly trembly and sweet, a frail-sounding grandmother",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-GER.slow,Gacrux,"soft, slow, slightly trembly and sweet, a frail-sounding grandmother; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-TOT,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-TOT.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-CON,Alnilam,"nasal, official and projecting, a 1930s railway conductor",Hmm ? Je ne sais pas.
+SHOW-DEFAULT-CON.slow,Alnilam,"nasal, official and projecting, a 1930s railway conductor; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-BRU,Algieba,"smooth, bright and oily, a charming salesman",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-BRU.slow,Algieba,"smooth, bright and oily, a charming salesman; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-LEB,Orus,"pompous, booming and self-important",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-LEB.slow,Orus,"pompous, booming and self-important; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-MAI,Sulafat,"warm, kind and plain-spoken",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-MAI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-TOT,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-TOT.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-LOI,Umbriel,"friendly, sporty and clear, an outdoor voice",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-LOI.slow,Umbriel,"friendly, sporty and clear, an outdoor voice; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-LUC,Enceladus,"dreamy, theatrical and a little breathy, an enraptured Parisian artist",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-LUC.slow,Enceladus,"dreamy, theatrical and a little breathy, an enraptured Parisian artist; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-PER,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped",Hmm ? Je ne sais pas.
+C2-HUB-SHOW-DEF-PER.slow,Puck,"a squawking parrot imitating human speech: high, nasal, choppy, cheeky, each word clipped; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C3-HUB-SHOW-DEF-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-MAI,Sulafat,"warm, kind and plain-spoken",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-MAI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-HUB,Achird,"smooth, quick and a little breathless, nervous underneath",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-LAG,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-LAG.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-ROU,Charon,"deep, booming and jovial",Hmm… Je ne sais pas.
+C3-HUB-SHOW-DEF-ROU.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-PEP,Algenib,"a gravelly, loud old Provençal grandfather with a southern accent, gruff but warm underneath; he says every word of the line, including « ne » (Je NE sais pas), and the « Hmm ? » is a short questioning hum",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-PEP.slow,Algenib,"a gravelly, loud old Provençal grandfather with a southern accent, gruff but warm underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-CLA,Erinome,"precise, calm and clipped, a severe housekeeper; a little warmer when she speaks to the child",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-CLA.slow,Erinome,"precise, calm and clipped, a severe housekeeper; a little warmer when she speaks to the child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-GTN,Sadachbia,"jovial, loud and cheerful, a sunny Marseille accent, always a little greedy",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-GTN.slow,Sadachbia,"jovial, loud and cheerful, a sunny Marseille accent, always a little greedy; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-MIR,Achernar,"a shy, gentle girl of seventeen, soft and clear",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-MIR.slow,Achernar,"a shy, gentle girl of seventeen, soft and clear; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TIT,Zubenelgenubi,"a warm, rough, slow old shepherd with a thick Provençal accent",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TIT.slow,Zubenelgenubi,"a warm, rough, slow old shepherd with a thick Provençal accent; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TOT,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TOT.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.

@@ -117,6 +117,9 @@ def lines_in_order():
     for key, r in inv["show"].items():
         who = key.split(":")[1] if ":" in key else "ISI"
         add(sec, r, who)
+        if key == "default":  # the same reply in each witness's own voice: <id>-<who> (engine.js openShow falls back to <id>)
+            for p in inv["people"]:
+                add(sec, {**r, "id": f'{r["id"]}-{p}'}, p)
     R = CASE["reunion"]
     sec = "REU · La réunion"
     for k in ("intro", "qWho", "qWhere", "wrong"):

@@ -221,6 +221,17 @@ FIN3_JOB = ("KEY-FIN-3", ["art/refs/STYLE-02.png", "art/refs/BG-salon.png", "art
                          "art/refs/CHAR-MAI.png", "art/refs/CHAR-ROU.png", "art/refs/CHAR-HUB.png", "art/refs/CHAR-LUL.png"])
 
 
+# Round 5 (owner note, 2026-12-17): the iron pipe in the cellar and the gallery was a flat grey bar drawn by the engine.
+# One upright pipe, cut by the top edge, standing in a floor plate: the engine draws it at the length the place needs.
+ROUND5_PROPS = [
+    ("PROP-tuyau", "9:16", "one old cast-iron water pipe standing perfectly VERTICAL and straight, seen exactly from the front, running the WHOLE height of the picture: "
+     "it starts at the very top edge (cut straight there by the edge of the picture) and goes down to the bottom, where it stands in a small square iron floor plate "
+     "held by four round bolt heads. The pipe is about as thick as a wrist, so it is very thin and tall (about twenty times as tall as it is wide). "
+     "Dark grey-black iron with a soft lighter highlight down its left side, rust-brown streaks and a few rust drips, little patches of old flaking paint; "
+     "two bolted joints along it (at one third and at two thirds of its height): a slightly wider iron collar ring with two round bolt heads; "
+     "near the top, one old iron wall bracket: a flat iron strap round the pipe with a short stub that would go into the wall. Nothing else."),
+]
+
 def main():
     A.JOBS.clear()
     out = ["# Nano Banana Pro — case 3 image jobs (generated)", "",
@@ -289,6 +300,10 @@ def main():
     jid, att = FIN3_JOB
     out.append(A.job(jid, purpose="The dinner after the case: the husband's wine opened, Isidore in bliss. Full scene.", aspect="16:9", attach=att,
                      prompt=A.block(FIN3, FIN3_SCENE, FIN3_PEOPLE, "No text anywhere, no letters or numbers on the bottle, the glasses or the paintings. Full-bleed, no frame or border.", STYLE, NEG)))
+    out += ["## 10 · Round 5: the iron pipe (cellar and gallery)", ""]
+    for jid, aspect, obj in ROUND5_PROPS:
+        out.append(A.job(jid, purpose=obj[0].upper() + obj[1:80] + "…", aspect=aspect, attach=["art/refs/STYLE-03.png (colour and finish only)"],
+                         prompt=A.block(f"Draw a single object: {obj} Only the object on flat magenta: no wall, no floor, no room, no blur.", STYLE, NEG, A.MAGENTA)))
     (ROOT / "art/NANO-BANANA-JOBS-3.md").write_text("\n".join(out), encoding="utf-8")
     (ROOT / "art/jobs3.jsonl").write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in A.JOBS), encoding="utf-8")
     print(f"wrote art/NANO-BANANA-JOBS-3.md and art/jobs3.jsonl ({len(A.JOBS)} jobs)")

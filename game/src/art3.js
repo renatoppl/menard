@@ -175,10 +175,17 @@
     }
     return g(s, 'class="hot" data-w="etagere"');
   }
+  // the old iron pipe: layers <place>.pipe = [top x, top y, foot x, foot y]; the art stands in its floor plate at the foot,
+  // cut by the top edge (props.tuyau.axis = where the pipe's axis lies across the picture: its wall bracket sticks out on one side)
   function pipe(R) {
     const p = BGL(R.place).pipe;
     if (!p) return '';
-    return `<g pointer-events="none"><line x1="${p[0]}" y1="${p[1]}" x2="${p[2]}" y2="${p[3]}" stroke="${INK}" stroke-width="20" stroke-linecap="round"/><line x1="${p[0]}" y1="${p[1]}" x2="${p[2]}" y2="${p[3]}" stroke="#7a7e86" stroke-width="13" stroke-linecap="round"/></g>` +
+    const a = has('PROP-tuyau'), len = Math.hypot(p[2] - p[0], p[3] - p[1]);
+    const body = a ? (() => {
+      const w = len * a.w / a.h, ax = ((LAY.props || {}).tuyau || {}).axis || 0.44, rot = Math.atan2(p[0] - p[2], p[3] - p[1]) * 180 / Math.PI;
+      return `<image href="${a.src}" x="${(p[2] - w * ax).toFixed(1)}" y="${(p[3] - len).toFixed(1)}" width="${w.toFixed(1)}" height="${len.toFixed(1)}"` + (rot ? ` transform="rotate(${rot.toFixed(2)} ${p[2]} ${p[3]})"` : '') + '/>';
+    })() : `<line x1="${p[0]}" y1="${p[1]}" x2="${p[2]}" y2="${p[3]}" stroke="${INK}" stroke-width="20" stroke-linecap="round"/><line x1="${p[0]}" y1="${p[1]}" x2="${p[2]}" y2="${p[3]}" stroke="#7a7e86" stroke-width="13" stroke-linecap="round"/>`;
+    return `<g pointer-events="none">${body}</g>` +
       hotRect([Math.min(p[0], p[2]) - 12, Math.min(p[1], p[3]) - 12, Math.abs(p[2] - p[0]) + 24, Math.abs(p[3] - p[1]) + 24], 'data-w="tuyau"');
   }
   function wax(R) {
@@ -233,23 +240,25 @@
     return `<g pointer-events="none"><radialGradient id="dk"><stop offset="0" stop-color="#1a2230" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>` +
       `<circle cx="500" cy="300" r="380" fill="url(#dk)"><animate attributeName="r" values="360;400;360" dur="5s" repeatCount="indefinite"/></circle></g>`;
   }
-  // the salon table in the hub: five clickable things (livre, bougies, carte, cartes, crayon)
+  // the salon table in the hub: five clickable things (livre, bougies, carte, cartes, crayon) standing ON the cloth.
+  // The table top is a flat ellipse seen nearly edge-on; spots[k] = [x, y] is where each thing touches it (layers salon.tableSpots),
+  // staggered in depth and drawn back to front, each with a soft contact shadow so it sits on the cloth.
   function salonTable(R) {
-    const T = BGL('salon').table || [370, 358, 260], x0 = T[0], y = T[1], w = T[2], on = k => (R.table || []).includes(k);
-    const b = y + 10;  // the objects stand on the cloth just behind its front edge
+    const SP = Object.assign({ livre: [497, 340], bougies: [552, 333], carte: [530, 347], cartes: [606, 345], crayon: [640, 337] }, BGL('salon').tableSpots || {});
+    const on = k => (R.table || []).includes(k);
+    const shade = (x, y, rx) => `<ellipse cx="${x}" cy="${(y + 0.5).toFixed(1)}" rx="${rx}" ry="${(rx * 0.2).toFixed(1)}" fill="#0b2012" opacity=".42"/>`;
     const hot = (k, o, body, box) => g(body + hotRect(box, ''), `class="hot" data-w="${k}" data-o="${o}"`);  // a padded tap zone round small things
-    let s = '';
-    if (on('livre')) { const cx = x0 + 0.1 * w;
-      s += hot('livre', 'livre', has('PROP-livre') ? img('PROP-livre', cx, b + 1, 26) : rect(cx - 30, b - 18, 60, 20, '#6b3a2a', 'rx="3"') + rect(cx - 24, b - 16, 48, 4, '#e8dcb4', 'stroke-width="1"'), [cx - 34, b - 34, 68, 40]); }
-    if (on('bougies')) { const cx = x0 + 0.3 * w;  // last night's stubs, at their exact lengths (STUBS, cm)
-      s += hot('bougie', 'bougies', candle(cx - 13, b, STUBS.white, 'white', 3.2) + candle(cx, b, STUBS.blue, 'blue', 3.2) + candle(cx + 13, b, STUBS.green, 'green', 3.2), [cx - 26, b - 46, 52, 52]); }
-    if (on('carte')) { const cx = x0 + 0.5 * w, a = has('PROP-carte');  // lying flat on the cloth: the card picture is foreshortened
-      s += hot('carte', 'carte', a ? `<image href="${a.src}" x="${cx - 17}" y="${b - 9}" width="34" height="9" preserveAspectRatio="none"/>` : rect(cx - 20, b - 12, 40, 12, '#f1ead2', 'stroke-width="2"'), [cx - 24, b - 34, 48, 40]); }
-    if (on('cartes')) { const cx = x0 + 0.7 * w, a = has('PROP-cartes');  // the little pile of playing cards
-      s += hot('cartes', 'cartes', a ? img('PROP-cartes', cx, b + 1, 16) : rect(cx - 15, b - 10, 30, 10, '#f3ecd4', 'stroke-width="2"'), [cx - 24, b - 34, 48, 40]); }
-    if (on('crayon')) { const cx = x0 + 0.9 * w;  // the yellow pencil from the cellar, lying on the cloth
-      s += hot('crayon', 'crayon', pencilAt(cx, b - 3, 34, -8), [cx - 24, b - 34, 48, 40]); }
-    return s;
+    const draw = {
+      livre: ([x, y]) => hot('livre', 'livre', shade(x, y, 19) + (has('PROP-livre') ? img('PROP-livre', x, y + 1, 26) : rect(x - 18, y - 12, 36, 12, '#6b3a2a', 'rx="2"') + rect(x - 14, y - 10, 28, 3, '#e8dcb4', 'stroke-width="1"')), [x - 26, y - 34, 52, 42]),
+      bougies: ([x, y]) => hot('bougie', 'bougies',  // last night's stubs, at their exact lengths (STUBS, cm)
+        [[-12, 'white'], [0, 'blue'], [12, 'green']].map(([dx]) => shade(x + dx, y, 5)).join('') +
+        candle(x - 12, y, STUBS.white, 'white', 3.2) + candle(x, y, STUBS.blue, 'blue', 3.2) + candle(x + 12, y, STUBS.green, 'green', 3.2), [x - 24, y - 44, 48, 52]),
+      carte: ([x, y]) => { const a = has('PROP-carte');  // lying flat on the cloth: the card picture is foreshortened
+        return hot('carte', 'carte', shade(x, y - 3, 18) + (a ? `<image href="${a.src}" x="${x - 17}" y="${y - 8}" width="34" height="8" preserveAspectRatio="none"/>` : rect(x - 17, y - 8, 34, 8, '#f1ead2', 'stroke-width="1.5"')), [x - 24, y - 30, 48, 38]); },
+      cartes: ([x, y]) => hot('cartes', 'cartes', shade(x, y - 2, 13) + (has('PROP-cartes') ? img('PROP-cartes', x, y + 1, 16) : rect(x - 12, y - 8, 24, 8, '#f3ecd4', 'stroke-width="1.5"')), [x - 22, y - 30, 44, 38]),
+      crayon: ([x, y]) => hot('crayon', 'crayon', shade(x, y, 16) + pencilAt(x, y - 2, 32, -4), [x - 22, y - 28, 44, 36]),  // the yellow pencil from the cellar, lying on the cloth
+    };
+    return Object.keys(draw).filter(on).sort((a, b) => SP[a][1] - SP[b][1]).map(k => draw[k](SP[k])).join('');
   }
 
   // ---------- places ----------

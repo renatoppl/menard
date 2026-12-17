@@ -63,7 +63,7 @@ audio/voice|music|amb|sfx/ ← game audio (any file present is used; missing →
 ## Data model (script/case1.json)
 - `scenes[]` → `steps[]` with `t` = `line` | `q` (question: `opts`, `ans` or `any`+`replies`, `wrong`) | `look` (freeze-frame) | `set` (change scene render state).
 - Render state keys: `place` (`quai_ostende`, `compartiment`, `restaurant`, `quai_bruxelles`, `fin` = the last picture, KEY-FIN), `who[]`, `asleep[]`, `curtain`, `pelotes`, `paper` (`none|floor|toto`), `cases` (`rack|open1|open2`), `chocolates`, `station`, `umbrella`, `porterLift`, `diamond`, `time`.
-- `investigation`: `people[ID].{ou,quoi,qui}` answers (optional `clue`), `objects[]` close-ups, `show["CLUE:PERSON"]` reactions.
+- `investigation`: `people[ID].{ou,quoi,qui}` answers (optional `clue`), `objects[]` close-ups, `show["CLUE:PERSON"]` reactions (`show.default` = the reply when none is written; each witness has their own take `<id>-<WHO>`, listed by build.py, and the engine falls back to `<id>`).
 - `clues{}`, `deductions[]` (fill-the-blank sets, all visible in the notebook from the start; an item whose `hint` clue isn't found yet shows 🔎; `requires` = the clues that make a set complete; `hint` = clue ID or `SOUVENIR:<sceneId>`), `reunion`, `finale[]`, `ui{}`.
 - Line IDs (`S02-GER-03`) are permanent: audio files are named after them. Never renumber; append new IDs.
 - `{prêt}` / `{anglais}` are gendered by the player's choice on the title screen.

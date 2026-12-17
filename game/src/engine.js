@@ -445,7 +445,9 @@
     modal(`<h3>🔍 Montrer à ${C.characters[p].name}</h3><div class="show-grid">${items.map(c => `<button class="chip" data-c="${c}">${C.clues[c].icon}<span>${C.clues[c].label}</span></button>`).join('')}</div>`);
     $$('#modalBody [data-c]').forEach(b => b.onclick = () => {
       closeModal();
-      const r = C.investigation.show[`${b.dataset.c}:${p}`] || C.investigation.show.default;
+      // no reaction written for this pair: the shared "I don't know", in this witness's own voice when it is recorded (<id>-<who>)
+      const def = C.investigation.show.default, own = { ...def, id: `${def.id}-${p}` };
+      const r = C.investigation.show[`${b.dataset.c}:${p}`] || (AUD.voice[own.id] ? own : def);
       showLine(r, p);
       if (r.clue) addClue(r.clue);
     });

@@ -1032,3 +1032,23 @@ Style: classic European clear-line comic album illustration ("ligne claire"), Pa
 
 Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
 ```
+
+## 10 · Round 5: the iron pipe (cellar and gallery)
+
+### PROP-tuyau
+One old cast-iron water pipe standing perfectly VERTICAL and straight, seen exac…
+
+- **New image** · aspect **9:16**
+- Attach:
+  1. `art/refs/STYLE-03.png` (colour and finish only)
+- Save raw results as `art/generated/PROP-tuyau_v1.png`, `_v2`… · approved → `art/refs/PROP-tuyau.png` · game file → — (reference only)
+
+```text
+Draw a single object: one old cast-iron water pipe standing perfectly VERTICAL and straight, seen exactly from the front, running the WHOLE height of the picture: it starts at the very top edge (cut straight there by the edge of the picture) and goes down to the bottom, where it stands in a small square iron floor plate held by four round bolt heads. The pipe is about as thick as a wrist, so it is very thin and tall (about twenty times as tall as it is wide). Dark grey-black iron with a soft lighter highlight down its left side, rust-brown streaks and a few rust drips, little patches of old flaking paint; two bolted joints along it (at one third and at two thirds of its height): a slightly wider iron collar ring with two round bolt heads; near the top, one old iron wall bracket: a flat iron strap round the pipe with a short stub that would go into the wall. Nothing else. Only the object on flat magenta: no wall, no floor, no room, no blur.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), Paris 1934, a rainy early November. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```

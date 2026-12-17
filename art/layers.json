@@ -641,6 +641,10 @@
       "file": "prop/cartes.webp",
       "kind": "cutout"
     },
+    "PROP-tuyau": {
+      "file": "prop/tuyau.webp",
+      "kind": "cutout"
+    },
     "BG-niche-vin": {
       "file": "bg/niche-vin.webp",
       "kind": "bg"
@@ -1542,11 +1546,28 @@
       ]
     },
     "salon": {
-      "table": [
-        445,
-        356,
-        235
-      ],
+      "tableSpots": {
+        "livre": [
+          497,
+          340
+        ],
+        "bougies": [
+          552,
+          333
+        ],
+        "carte": [
+          530,
+          347
+        ],
+        "cartes": [
+          606,
+          345
+        ],
+        "crayon": [
+          640,
+          337
+        ]
+      },
       "cards": [
         300,
         530,
@@ -1575,7 +1596,7 @@
         540,
         0,
         540,
-        445
+        430
       ],
       "hotspots": [
         {
@@ -1603,10 +1624,10 @@
         125
       ],
       "pipe": [
-        915,
+        872,
         0,
-        915,
-        430
+        872,
+        514
       ],
       "wax": [
         [
@@ -2308,6 +2329,9 @@
     "boxH": {
       "shut": 40,
       "empty": 54
+    },
+    "tuyau": {
+      "axis": 0.44
     }
   }
 }

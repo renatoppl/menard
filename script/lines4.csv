@@ -240,6 +240,12 @@ C4-HUB-SHOW-RUBAN-CLA,HUB · L'enquête,CLA,Tante Clarisse,Des ciseaux ? Tout le
 C4-HUB-SHOW-RUBAN-GTN,HUB · L'enquête,GTN,Oncle Gaston,"Coupé ? Moi, j'ai un couteau. Pour le nougat. Pas pour les rubans !",Cut? I've got a knife. For nougat. Not for ribbons!,,,audio/voice/C4-HUB-SHOW-RUBAN-GTN.mp3,audio/voice/C4-HUB-SHOW-RUBAN-GTN.slow.mp3,done
 C4-HUB-SHOW-RUBAN-PEP,HUB · L'enquête,PEP,Pépé Fortuné,Mon ruban ! Ma clé ! Trouvez ma clé !,My ribbon! My key! Find my key!,,,audio/voice/C4-HUB-SHOW-RUBAN-PEP.mp3,audio/voice/C4-HUB-SHOW-RUBAN-PEP.slow.mp3,done
 C4-HUB-SHOW-DEFAULT,HUB · L'enquête,ISI,Isidore Ménard,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT.mp3,audio/voice/C4-HUB-SHOW-DEFAULT.slow.mp3,done
+C4-HUB-SHOW-DEFAULT-PEP,HUB · L'enquête,PEP,Pépé Fortuné,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT-PEP.mp3,audio/voice/C4-HUB-SHOW-DEFAULT-PEP.slow.mp3,done
+C4-HUB-SHOW-DEFAULT-CLA,HUB · L'enquête,CLA,Tante Clarisse,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT-CLA.mp3,audio/voice/C4-HUB-SHOW-DEFAULT-CLA.slow.mp3,done
+C4-HUB-SHOW-DEFAULT-GTN,HUB · L'enquête,GTN,Oncle Gaston,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT-GTN.mp3,audio/voice/C4-HUB-SHOW-DEFAULT-GTN.slow.mp3,done
+C4-HUB-SHOW-DEFAULT-MIR,HUB · L'enquête,MIR,Mireille,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT-MIR.mp3,audio/voice/C4-HUB-SHOW-DEFAULT-MIR.slow.mp3,done
+C4-HUB-SHOW-DEFAULT-TIT,HUB · L'enquête,TIT,Titin,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT-TIT.mp3,audio/voice/C4-HUB-SHOW-DEFAULT-TIT.slow.mp3,done
+C4-HUB-SHOW-DEFAULT-TOT,HUB · L'enquête,TOT,Toto,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C4-HUB-SHOW-DEFAULT-TOT.mp3,audio/voice/C4-HUB-SHOW-DEFAULT-TOT.slow.mp3,done
 C4-REU-ISI-01,REU · La réunion,ISI,Isidore Ménard,"Mesdames, messieurs… Regardez bien.",Ladies and gentlemen… Look carefully.,,,audio/voice/C4-REU-ISI-01.mp3,audio/voice/C4-REU-ISI-01.slow.mp3,done
 C4-REU-Q04,REU · La réunion,ISI,Isidore Ménard,"À minuit, qui ouvre le coffre ?","At midnight, who opens the strongbox?",,,audio/voice/C4-REU-Q04.mp3,audio/voice/C4-REU-Q04.slow.mp3,done
 C4-REU-Q02,REU · La réunion,ISI,Isidore Ménard,"Et cette nuit, la clé du coffre… elle est où ?","And tonight, the strongbox key… where is it?",,,audio/voice/C4-REU-Q02.mp3,audio/voice/C4-REU-Q02.slow.mp3,done

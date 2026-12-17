@@ -219,6 +219,14 @@ C2-HUB-SHOW-BOIT-LEB,HUB · L'enquête,LEB,Le brigadier,"Le voleur, c'est Loïc.
 C2-HUB-SHOW-LUC_-TOT,HUB · L'enquête,TOT,Toto,"Sur la plage ? Mais à vingt et une heures, il n'y a pas de plage !",On the beach? But at nine p.m. there's no beach!,,,audio/voice/C2-HUB-SHOW-LUC_-TOT.mp3,audio/voice/C2-HUB-SHOW-LUC_-TOT.slow.mp3,done
 C2-HUB-SHOW-LUC_-LOI,HUB · L'enquête,LOI,Loïc,"Sur la plage ? À vingt et une heures ? Dans la mer, alors !","On the beach? At nine p.m.? In the sea, then!",,,audio/voice/C2-HUB-SHOW-LUC_-LOI.mp3,audio/voice/C2-HUB-SHOW-LUC_-LOI.slow.mp3,done
 C2-HUB-SHOW-DEF,HUB · L'enquête,ISI,Isidore Ménard,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF.mp3,audio/voice/C2-HUB-SHOW-DEF.slow.mp3,done
+C2-HUB-SHOW-DEF-KER,HUB · L'enquête,KER,Madame de Kerbriand,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-KER.mp3,audio/voice/C2-HUB-SHOW-DEF-KER.slow.mp3,done
+C2-HUB-SHOW-DEF-BRU,HUB · L'enquête,BRU,Monsieur Brunel,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-BRU.mp3,audio/voice/C2-HUB-SHOW-DEF-BRU.slow.mp3,done
+C2-HUB-SHOW-DEF-LEB,HUB · L'enquête,LEB,Le brigadier,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-LEB.mp3,audio/voice/C2-HUB-SHOW-DEF-LEB.slow.mp3,done
+C2-HUB-SHOW-DEF-MAI,HUB · L'enquête,MAI,Maïwenn,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-MAI.mp3,audio/voice/C2-HUB-SHOW-DEF-MAI.slow.mp3,done
+C2-HUB-SHOW-DEF-TOT,HUB · L'enquête,TOT,Toto,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-TOT.mp3,audio/voice/C2-HUB-SHOW-DEF-TOT.slow.mp3,done
+C2-HUB-SHOW-DEF-LOI,HUB · L'enquête,LOI,Loïc,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-LOI.mp3,audio/voice/C2-HUB-SHOW-DEF-LOI.slow.mp3,done
+C2-HUB-SHOW-DEF-LUC,HUB · L'enquête,LUC,Lucien,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-LUC.mp3,audio/voice/C2-HUB-SHOW-DEF-LUC.slow.mp3,done
+C2-HUB-SHOW-DEF-PER,HUB · L'enquête,PER,Surcouf,Hmm ? Je ne sais pas.,Hmm? I don't know.,,,audio/voice/C2-HUB-SHOW-DEF-PER.mp3,audio/voice/C2-HUB-SHOW-DEF-PER.slow.mp3,done
 C2-REU-ISI-01,REU · La réunion,ISI,Isidore Ménard,"Mesdames, messieurs… Regardez bien.",Ladies and gentlemen… Look carefully.,,,audio/voice/C2-REU-ISI-01.mp3,audio/voice/C2-REU-ISI-01.slow.mp3,done
 C2-REU-Q01,REU · La réunion,ISI,Isidore Ménard,Qui prend les perles ?,Who takes the pearls?,,,audio/voice/C2-REU-Q01.mp3,audio/voice/C2-REU-Q01.slow.mp3,done
 C2-REU-Q02,REU · La réunion,ISI,Isidore Ménard,Et le tableau de Lucien… il le peint à quelle heure ?,And Lucien's painting… what time does he paint it?,,,audio/voice/C2-REU-Q02.mp3,audio/voice/C2-REU-Q02.slow.mp3,done
