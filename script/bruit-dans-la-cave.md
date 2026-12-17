@@ -72,8 +72,8 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Me, I go through the lane, behind. There's an old well, with steps.*  [Points to the dark gap between the houses.]
 - `C3-S02-TOT-02` **Toto** — **Des marches ? Pour quoi faire ?**  
   *Steps? What for?*  [Eyes wide.]
-- `C3-S02-LUL-03` **Lulu** — **Pour descendre ! Mais chut !**  
-  *To go down! But shh!*  [Finger on her lips, grinning.]
+- `C3-S02-LUL-04` **Lulu** — **Pour descendre sous la rue ! Mais chut !**  
+  *To go down under the street! But shh!*  [Finger on her lips, grinning.]
 - ⚙️ *scene change: {"who": ["ISI", "TOT", "LUL", "ROU"], "cart": true}*
 - `C3-S02-ROU-01` **Monsieur Roussel** — **Pardon ! Pardon ! Ma charrette !**  
   *Sorry! Sorry! My cart!*  [Pulling a squeaking handcart piled with paper.]
@@ -83,6 +83,8 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Ha! She always sings. Squeak, squeak, squeak! I'm Roussel, the printer.*  [Jovial, ink on his fingers.]
 - `C3-S02-ROU-03` **Monsieur Roussel** — **Mon atelier ouvre à sept heures. Il ferme à vingt-deux heures. Après : silence !**  
   *My workshop opens at seven. It closes at ten p.m. After that: silence!*  [Raises a finger.]
+- `C3-S02-ROU-05` **Monsieur Roussel** — **Le soir, je joue aux cartes au Café du Lion, au coin de la rue. Avec les amis !**  
+  *In the evening I play cards at the Café du Lion, at the corner of the street. With my friends!*  [Mimes dealing cards, winks.]
 - `C3-S02-ROU-04` **Monsieur Roussel** — **Ma charrette ? Je la prête à tout le monde. Aux voisins, aux amis…**  
   *My cart? I lend it to everyone. To neighbours, to friends…*  [Pats the handle fondly.]
 - `C3-S02-ISI-03` **Isidore Ménard** — **À tout le monde. Hmm.**  
@@ -92,8 +94,14 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Hello, hello! You're the inspector? I'm Madame Lagarde, the concierge.*  [Leans out of her lodge window, beaming.]
 - `C3-S02-LAG-02` **Madame Lagarde** — **Je vois tout. J'entends tout. Cette porte : personne n'entre, personne ne sort. Je vois !**  
   *I see everything. I hear everything. This door: nobody comes in, nobody goes out. I see!*  [Taps her ear, then her eye.]
-- `C3-S02-LAG-03` **Madame Lagarde** — **J'ai les clés de la maison : la porte, le grenier… mais pas la cave !**  
-  *I have the keys to the house: the door, the attic… but not the cellar!*  [Jingles her big ring of keys.]
+- `C3-S02-LAG-05` **Madame Lagarde** — **Et j'écris tout, dans mon carnet ! Avec mon crayon jaune… Mon crayon ? Où est mon crayon ?**  
+  *And I write everything down, in my notebook! With my yellow pencil… My pencil? Where's my pencil?*  [Pulls out a little notebook, pats her grey bun for the pencil that always sits there: nothing.]
+- `C3-S02-TOT-04` **Toto** — **Il n'est pas dans vos cheveux !**  
+  *It isn't in your hair!*  [On tiptoe, peering at her bun.]
+- `C3-S02-LAG-06` **Madame Lagarde** — **Mon crayon est toujours dans mes cheveux. Toujours ! Et aujourd'hui… rien. Bizarre !**  
+  *My pencil is always in my hair. Always! And today… nothing. Strange!*  [Puzzled, then waves it away with a laugh.]
+- `C3-S02-LAG-07` **Madame Lagarde** — **J'ai les clés de la maison, des grandes et des petites : la porte, le grenier, les chambres… mais pas la cave !**  
+  *I have the keys to the house, big ones and little ones: the door, the attic, the bedrooms… but not the cellar!*  [Jingles her big ring of keys.]
 - `C3-S02-ISI-04` **Isidore Ménard** — **Très bien, madame. Et Madame de Kerbriand ?**  
   *Very good, madame. And Madame de Kerbriand?*
 - `C3-S02-LAG-04` **Madame Lagarde** — **Au premier étage. L'escalier est à droite. Le salon est tout droit.**  
@@ -120,8 +128,10 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *I've been in Paris since Tuesday. Every evening at eleven p.m.: knock, knock, knock… and knock, knock.*  [Raps her cane on the floor: three, a pause, two.]
 - `C3-S03-KER-04` **Madame de Kerbriand** — **Le bruit vient d'en bas, de la cave.**  
   *The noise comes from below, from the cellar.*  [Points her cane at the floor.]
-- `C3-S03-KER-10` **Madame de Kerbriand** — **Mardi soir, je veux descendre. Mais Hubert dit : « Non, ma tante ! Les rats ! » Je déteste les rats.**  
-  *Tuesday evening I want to go down. But Hubert says: 'No, auntie! The rats!' I hate rats.*  [A shudder, then annoyed with herself.]
+- `C3-S03-KER-11` **Madame de Kerbriand** — **Sous Paris, il y a les catacombes. Ma cave touche les catacombes. Mais le vieux passage est fermé : il y a un mur. C'est le mur de mon mari.**  
+  *Under Paris there are the catacombs. My cellar touches the catacombs. But the old passage is closed: there's a wall. It's my husband's wall.*  [Draws a wall in the air with her cane.]
+- `C3-S03-KER-12` **Madame de Kerbriand** — **Moi, je ne descends pas. Il y a des rats. Je déteste les rats !**  
+  *Me, I don't go down. There are rats. I hate rats!*  [A shudder, then annoyed with herself.]
 - `C3-S03-ISI-02` **Isidore Ménard** — **Trois coups… et deux coups. Hmm.**  
   *Three knocks… and two knocks. Hmm.*  [Counts on his fingers.]
 - ❓ `C3-S03-Q01` **Isidore Ménard** — **Trois et deux : ça fait ?**  
@@ -132,6 +142,8 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 - `C3-S03-ISI-03` **Isidore Ménard** — **Cinq coups. Toujours cinq.**  
   *Five knocks. Always five.*  [Eyebrows up.]
 - ⚙️ *scene change: {"who": ["KER", "ISI", "TOT", "MAI"]}*
+- `C3-S03-MAI-05` **Maïwenn** — **Les catacombes ? Les morts… sous la maison ?!**  
+  *The catacombs? The dead… under the house?!*  [Crosses herself, as white as her lace coiffe.]
 - `C3-S03-MAI-01` **Maïwenn** — **Madame, c'est l'Ankou ! Chez nous, en Bretagne, l'Ankou, c'est la mort.**  
   *Madame, it's the Ankou! At home in Brittany, the Ankou is Death.*  [Whispers, wide-eyed, hands clasped in her apron.]
 - `C3-S03-MAI-02` **Maïwenn** — **Il a une charrette. Cri, cri, cri… la nuit, dans la ruelle !**  
@@ -151,28 +163,32 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Auntie! It's Roussel's press! Or a ghost! This house is mad! Sell the house!*  [Bursts in, waving his hands, nervous.]
 - `C3-S03-TOT-02` **Toto** — **C'est faux ! La presse fait toc, toc, toc, toc… Pas trois, et deux !**  
   *That's wrong! The press goes knock, knock, knock, knock… Not three, and two!*  [Very sure of himself.]
-- `C3-S03-KER-06` **Madame de Kerbriand** — **Voici Hubert, mon neveu. Il ne travaille pas. Il n'a pas d'argent. Il habite chez moi.**  
-  *This is Hubert, my nephew. He doesn't work. He has no money. He lives with me.*  [Dry as dust.]
+- `C3-S03-KER-13` **Madame de Kerbriand** — **Voici Hubert, mon neveu. Il habite ici. Il dort toute la journée !**  
+  *This is Hubert, my nephew. He lives here. He sleeps all day long!*  [Dry as dust.]
 - `C3-S03-HUB-02` **Monsieur Hubert** — **Moi, je pars demain matin. Bordeaux. Mon train est à huit heures.**  
   *Me, I'm leaving tomorrow morning. Bordeaux. My train is at eight.*  [Quickly, looking at the door.]
 - `C3-S03-TOT-03` **Toto** — **Monsieur Hubert a deux clés ! Une grande… et une petite !**  
   *Mr Hubert has two keys! A big one… and a little one!*  [Points at the ring of keys jingling on Hubert's belt.]
 - `C3-S03-HUB-04` **Monsieur Hubert** — **La grande, c'est la cave. La petite… ce n'est rien. Rien !**  
   *The big one is the cellar. The little one… it's nothing. Nothing!*  [Stuffs the keys into his pocket.]
+- ⚙️ *scene change: {"cards": true}*
+- `C3-S03-TOT-04` **Toto** — **Oh ! Des cartes ! Par terre !**  
+  *Oh! Cards! On the floor!*  [Points at the playing cards fallen on the rug.]
+- `C3-S03-HUB-05` **Monsieur Hubert** — **Ce n'est rien ! Des cartes… pour jouer. C'est tout !**  
+  *It's nothing! Cards… for playing. That's all!*  [Red in the face, one eye on his aunt.]
+- `C3-S03-ISI-08` **Isidore Ménard** — **Pour jouer. Hmm.**  
+  *For playing. Hmm.*  [Picks up the cards and a little paper, slips them into his notebook.]
+- ⚙️ *scene change: {"cards": false}*
 - `C3-S03-KER-07` **Madame de Kerbriand** — **Hubert est toujours pressé.**  
   *Hubert is always in a hurry.*
-- `C3-S03-KER-08` **Madame de Kerbriand** — **Et il y a un autre problème. Monsieur Fabre, le clerc du notaire. Lundi, il vient compter le vin dans la cave. Pour mon testament.**  
-  *And there's another problem. Mr Fabre, the notary's clerk. On Monday he comes to count the wine in the cellar. For my will.*
-- `C3-S03-KER-09` **Madame de Kerbriand** — **Après lundi : plus de Monsieur Fabre ! Le notaire téléphone chaque jour : « Où est mon clerc ? »**  
-  *After Monday: no Mr Fabre! The notary phones every day: 'Where is my clerk?'*  [Rapping her cane.]
-- `C3-S03-ISI-06` **Isidore Ménard** — **Lundi… mardi… mercredi… jeudi. Quatre jours sans Monsieur Fabre !**  
-  *Monday… Tuesday… Wednesday… Thursday. Four days without Mr Fabre!*  [Counts the days on his fingers.]
-- `C3-S03-HUB-03` **Monsieur Hubert** — **Ma tante, Monsieur Fabre part à seize heures. Il part, c'est tout.**  
-  *Auntie, Mr Fabre leaves at four. He just leaves.*  [Too smooth.]
-- `C3-S03-MAI-04` **Maïwenn** — **Et son chapeau est dans la cave ! Ce matin, je descends chercher du vin. Je vois un trou dans le mur… et un chapeau !**  
-  *And his hat is in the cellar! This morning I go down to fetch some wine. I see a hole in the wall… and a hat!*  [Shivering.]
-- `C3-S03-ISI-07` **Isidore Ménard** — **Un chapeau… sans monsieur. Madame, la cave, s'il vous plaît.**  
-  *A hat… without a gentleman. Madame, the cellar, please.*  [Tips his own bowler.]
+- `C3-S03-KER-14` **Madame de Kerbriand** — **Et samedi, Monsieur Fabre, le clerc du notaire, vient compter le vin. Pour mon testament.**  
+  *And on Saturday Mr Fabre, the notary's clerk, comes to count the wine. For my will.*  [Rapping her cane.]
+- `C3-S03-ISI-09` **Isidore Ménard** — **Jeudi… vendredi… samedi. Hmm.**  
+  *Thursday… Friday… Saturday. Hmm.*  [Counts the days on his fingers.]
+- `C3-S03-MAI-06` **Maïwenn** — **Et ce matin, je descends chercher du vin. Je vois un trou dans le mur… et des briques par terre ! J'ai peur. Je remonte vite !**  
+  *And this morning I go down to fetch some wine. I see a hole in the wall… and bricks on the floor! I'm scared. I come back up fast!*  [Shivering.]
+- `C3-S03-ISI-10` **Isidore Ménard** — **Un trou dans le mur. Madame, la cave, s'il vous plaît.**  
+  *A hole in the wall. Madame, the cellar, please.*  [Tips his own bowler.]
 
 ## C3-S04 · La cuisine de Maïwenn — 19h00
 
@@ -210,8 +226,8 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Every morning at four I get up for the bread. I light my blue candle.*  [Kneading dough.]
 - `C3-S04-TOT-04` **Toto** — **Moi, je mange le pain !**  
   *Me, I eat the bread!*  [Grabs a roll.]
-- `C3-S04-TOT-05` **Toto** — **Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison !**  
-  *Oh, an iron pipe! Knock, knock, knock! It echoes through the whole house!*  [Taps the pipe with a spoon.]
+- `C3-S04-TOT-06` **Toto** — **Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison ! C'est mon signal secret !**  
+  *Oh, an iron pipe! Knock, knock, knock! It echoes through the whole house! It's my secret signal!*  [Taps the pipe with a spoon.]
 - `C3-S04-MAI-06` **Maïwenn** — **Chut, Toto ! Pas ça ! Le tuyau descend à la cave !**  
   *Shh, Toto! Not that! The pipe goes down to the cellar!*  [Snatches the spoon away.]
 - `C3-S04-KER-01` **Madame de Kerbriand** — **Inspecteur ! La cave ! Venez !**  
@@ -235,18 +251,26 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Four in the book… Two here. Hmm.*  [Both eyebrows climb.]
 - `C3-S05-KER-03` **Madame de Kerbriand** — **Deux étagères vides ?! Mon vin ! Où est mon vin ?**  
   *Two empty shelves?! My wine! Where is my wine?*  [Outraged.]
-- `C3-S05-KER-04` **Madame de Kerbriand** — **La cave a deux clés : j'ai une clé, et Hubert a l'autre clé. Lundi, je suis à Saint-Malo !**  
-  *The cellar has two keys: I have one, and Hubert has the other. On Monday I'm in Saint-Malo!*  [Holds up the heavy key ring, then lets it fall.]
-- `C3-S05-TOT-01` **Toto** — **Inspecteur ! Un chapeau !**  
-  *Inspector! A hat!*  [Squeezed in behind Isidore.]
-- `C3-S05-ISI-02` **Isidore Ménard** — **Un chapeau noir. Dedans : « J. Fabre ».**  
-  *A black hat. Inside: 'J. Fabre'.*  [Turns it over carefully.]
-- `C3-S05-KER-05` **Madame de Kerbriand** — **Le chapeau de Monsieur Fabre ! Ici, dans ma cave !**  
-  *Mr Fabre's hat! Here, in my cellar!*
+- `C3-S05-KER-07` **Madame de Kerbriand** — **La cave a deux clés : j'ai une clé, et Hubert a l'autre clé.**  
+  *The cellar has two keys: I have one, and Hubert has the other.*  [Holds up the heavy key ring.]
 - `C3-S05-ISI-03` **Isidore Ménard** — **Et là, le mur : un trou. Derrière le trou… un escalier.**  
   *And there, the wall: a hole. Behind the hole… a staircase.*  [Holds the lantern to the black opening.]
-- `C3-S05-KER-06` **Madame de Kerbriand** — **Un escalier ?! Sous ma maison ?!**  
-  *A staircase?! Under my house?!*  [Raps her cane.]
+- `C3-S05-KER-08` **Madame de Kerbriand** — **Le vieux passage ! Le mur de mon mari !**  
+  *The old passage! My husband's wall!*  [Raps her cane, outraged.]
+- `C3-S05-ISI-07` **Isidore Ménard** — **Regardez les briques du mur. Elles sont ici, dans la cave.**  
+  *Look at the bricks of the wall. They are here, in the cellar.*  [Turns a fallen brick over with the tip of his umbrella.]
+- ❓ `C3-S05-Q02` **Isidore Ménard** — **Quelqu'un casse le mur. Il vient d'en haut… ou d'en bas ?**  
+  *Someone breaks the wall. Do they come from above… or from below?*  
+  options: ⬆️ d'en haut · ✅ ⬇️ d'en bas
+  - if wrong: `C3-S05-ISI-W02` **Isidore Ménard** — **Non… Regardez bien : les briques tombent ici, dans la cave.**  
+  *No… Look carefully: the bricks fall here, into the cellar.*
+- `C3-S05-ISI-08` **Isidore Ménard** — **D'en bas. Hmm.**  
+  *From below. Hmm.*  [Peers down into the dark hole, one eyebrow up.]
+- `C3-S05-TOT-03` **Toto** — **Inspecteur ! Un crayon ! Là, dans les briques !**  
+  *Inspector! A pencil! There, in the bricks!*  [Squeezed in behind Isidore, pointing.]
+- `C3-S05-ISI-09` **Isidore Ménard** — **Un petit crayon. Hmm.**  
+  *A little pencil. Hmm.*  [Picks it up delicately, slips it into his notebook.]
+- ⚙️ *scene change: {"pencil": false}*
 - `C3-S05-ISI-04` **Isidore Ménard** — **Regardez : un vieux tuyau de fer. Il descend avec l'escalier.**  
   *Look: an old iron pipe. It goes down with the staircase.*  [Runs his hand along it.]
 - `C3-S05-MAI-01` **Maïwenn** — **Moi, je ne descends pas ! Non et non !**  
@@ -286,16 +310,14 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *A gate! Locked! With a padlock!*  [Shakes it. Clank.]
 - `C3-S06-ISI-13` **Isidore Ménard** — **Une grille de fer, très solide. Et un petit cadenas : il faut une petite clé.**  
   *An iron gate, very solid. And a little padlock: it needs a little key.*  [Weighs the padlock in his hand.]
-- `C3-S06-ISI-08` **Isidore Ménard** — **Monsieur Fabre ? Monsieur Fabre !**  
-  *Mr Fabre? Mr Fabre!*  [Calling into the dark.]
-- `C3-S06-ISI-09` **Isidore Ménard** — **Silence. Seulement l'eau : plic… plic… plic…**  
-  *Silence. Only the water: drip… drip… drip…*  [Listening hard.]
 - `C3-S06-ISI-14` **Isidore Ménard** — **Je frappe sur le tuyau : toc, toc, toc… et toc, toc.**  
   *I knock on the pipe: knock, knock, knock… and knock, knock.*  [Taps the pipe with his umbrella handle.]
-- `C3-S06-ISI-15` **Isidore Ménard** — **… Toc. Très loin. Un écho ? Ou quelqu'un ?**  
-  *… Knock. Very far away. An echo? Or somebody?*  [Holds his breath, one eyebrow very high.]
-- `C3-S06-ISI-10` **Isidore Ménard** — **Regardez : la galerie continue derrière la grille… vers la ruelle ? Peut-être vers le puits de Lulu ?**  
-  *Look: the gallery goes on behind the gate… towards the lane? Maybe towards Lulu's well?*  [Holds the lantern to the bars.]
+- `C3-S06-ISI-09` **Isidore Ménard** — **Silence. Seulement l'eau : plic… plic… plic…**  
+  *Silence. Only the water: drip… drip… drip…*  [Listening hard.]
+- `C3-S06-ISI-16` **Isidore Ménard** — **Personne ne répond. Hmm.**  
+  *Nobody answers. Hmm.*  [One eyebrow very high.]
+- `C3-S06-ISI-17` **Isidore Ménard** — **Regardez : la galerie continue derrière la grille, sous la rue… Vers où ?**  
+  *Look: the gallery goes on behind the gate, under the street… Towards where?*  [Holds the lantern to the bars.]
 - `C3-S06-KER-04` **Madame de Kerbriand** — **Pas de clé ! Une grille dans ma maison ! Qui a la clé du cadenas ?**  
   *No key! A gate in my house! Who has the padlock key?*  [Furious.]
 - `C3-S06-KER-05` **Madame de Kerbriand** — **Hubert a la clé de la cave… mais le cadenas ?**  
@@ -311,58 +333,71 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 ## L'enquête (investigation hub)
 
-`C3-HUB-ISI-01` **Isidore Ménard** — **Le commissariat dit : « C'est la Toussaint. Demain, à six heures. » Demain ? Non ! Ce soir, je cherche la clé du cadenas. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !**  
-  *The police station says: 'It's All Saints' Day. Tomorrow, at six.' Tomorrow? No! Tonight I'm looking for the padlock key. Ask questions. Show the clues. Look at the objects. And the notebook… think!*
+`C3-HUB-ISI-02` **Isidore Ménard** — **Le commissariat dit : « C'est la Toussaint. Demain, à six heures. » Demain ? Non ! Ce soir, je cherche le voleur. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !**  
+  *The police station says: 'It's All Saints' Day. Tomorrow, at six.' Tomorrow? No! Tonight I'm looking for the thief. Ask questions. Show the clues. Look at the objects. And the notebook… think!*
 
 ### Questions (Isidore asks, the witness answers)
 
-| | 📍 Hier soir, à vingt-trois heures, vous êtes où ? | ✋ Qu'est-ce que vous faites ? | 📅 Cette semaine, vous voyez quoi ? Vous voyez qui ? |
+| | 📍 Hier soir, à vingt-trois heures, vous êtes où ? | ✋ Qu'est-ce que vous faites ? | 🌙 Et la nuit, vous voyez qui ? |
 |---|---|---|---|
-| **Madame de Kerbriand** | **Dans ma chambre, au premier étage.**<br>*In my room, on the first floor.* | **Je lis. À vingt-trois heures, j'éteins ma bougie. Toujours !**<br>*I'm reading. At eleven I blow out my candle. Always!* | **Moi ? Rien. J'arrive à Paris mardi. Mais Hubert est pressé… très pressé !**<br>*Me? Nothing. I arrive in Paris on Tuesday. But Hubert is in a hurry… a big hurry!* |
-| **Maïwenn** | **Dans ma chambre. J'ai peur.**<br>*In my room. I'm scared.* | **J'entends : toc, toc, toc… et toc, toc. Et à quatre heures, je me lève pour le pain.**<br>*I hear: knock, knock, knock… and knock, knock. And at four I get up for the bread.* 📌`MAI_PAIN` | **Lundi, à quinze heures, je suis dans la cuisine. Monsieur Fabre descend à la cave avec Monsieur Hubert.**<br>*On Monday at three I'm in the kitchen. Mr Fabre goes down to the cellar with Mr Hubert.* 📌`MAI_LUNDI` |
-| **Monsieur Hubert** | **Dans mon lit, bien sûr !**<br>*In my bed, of course!* | **Je dors. Moi, je n'entends rien.**<br>*I'm sleeping. Me, I hear nothing.* 📌`HUB_DORT` | **Monsieur Fabre ? Lundi, à seize heures, il part. C'est tout.**<br>*Mr Fabre? On Monday at four he leaves. That's all.* 📌`HUB_SEIZE` |
-| **Madame Lagarde** | **Dans ma loge, en bas. Je ne dors pas, moi !**<br>*In my lodge, downstairs. I don't sleep, me!* | **J'écoute. À vingt-trois heures : toc, toc, toc… et toc, toc.**<br>*I'm listening. At eleven: knock, knock, knock… and knock, knock.* 📌`LAG_COUPS` | **Lundi, à quinze heures, Monsieur Fabre entre. Il ne sort pas ! Je vois tout. À dix-sept heures, Monsieur Hubert sort. Seul.**<br>*On Monday at three Mr Fabre goes in. He doesn't come out! I see everything. At five, Mr Hubert goes out. Alone.* 📌`LAG_FABRE` |
-| **Monsieur Roussel** | **Chez moi, à côté. Au lit.**<br>*At home, next door. In bed.* | **Ma presse ? Elle s'arrête à vingt-deux heures. Après, je dors.**<br>*My press? It stops at ten p.m. After that, I sleep.* 📌`ROU_PRESSE` | **Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette. Le matin, il la rend.**<br>*Every evening at six, Mr Hubert takes my cart. In the morning he brings it back.* 📌`ROU_CHARRETTE` |
+| **Madame de Kerbriand** | **Dans ma chambre, au premier étage.**<br>*In my room, on the first floor.* | **Je lis. À vingt-trois heures, j'éteins ma bougie. Toujours !**<br>*I'm reading. At eleven I blow out my candle. Always!* | **La nuit ? Je dors, moi. Mais samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde : à Hubert, à Maïwenn, à Madame Lagarde.**<br>*At night? I sleep. But on Saturday Mr Fabre counts the wine. On Tuesday I tell everyone: Hubert, Maïwenn, Madame Lagarde.* 📌`KER_SAMEDI` |
+| **Maïwenn** | **Dans ma chambre. J'ai peur.**<br>*In my room. I'm scared.* | **J'entends : toc, toc, toc… et toc, toc. Et à quatre heures, je me lève pour le pain.**<br>*I hear: knock, knock, knock… and knock, knock. And at four I get up for the bread.* 📌`MAI_PAIN` | **À quatre heures, je me lève pour le pain. Et je vois Monsieur Hubert : il rentre ! Chaque nuit ! Chut…**<br>*At four I get up for the bread. And I see Mr Hubert: he comes home! Every night! Shh…* 📌`MAI_HUBERT` |
+| **Monsieur Hubert** | **Dans mon lit, bien sûr !**<br>*In my bed, of course!* | **Je dors. Moi, je n'entends rien.**<br>*I'm sleeping. Me, I hear nothing.* 📌`HUB_DORT` | **Personne ! Je dors, je vous dis ! Et demain, à huit heures, je pars !**<br>*Nobody! I'm asleep, I tell you! And tomorrow at eight, I'm leaving!* |
+| **Madame Lagarde** | **Dans ma loge, en bas. Je ne dors pas, moi !**<br>*In my lodge, downstairs. I don't sleep, me!* | **J'écoute. À vingt-trois heures : toc, toc, toc… et toc, toc.**<br>*I'm listening. At eleven: knock, knock, knock… and knock, knock.* 📌`LAG_COUPS` | **Monsieur Hubert ? Il ne sort jamais la nuit. Jamais ! Je vois tout !**<br>*Mr Hubert? He never goes out at night. Never! I see everything!* 📌`LAG_HUBERT` |
+| **Monsieur Roussel** | **Au Café du Lion, au coin de la rue. Avec les amis.**<br>*At the Café du Lion, at the corner of the street. With my friends.* | **Ma presse s'arrête à vingt-deux heures. Après, je joue aux cartes !**<br>*My press stops at ten p.m. After that, I play cards!* 📌`ROU_PRESSE` | **Les amis ? Chut ! Un ami, c'est un ami. Mais ma charrette… Le matin, elle n'est pas à sa place !**<br>*My friends? Shh! A friend is a friend. But my cart… In the morning, it isn't where it belongs!* 📌`ROU_PLACE` |
 
 ### Objects (close-ups)
 
-- **le chapeau** — `C3-HUB-OBJ-CHAPEAU` **Isidore Ménard** — **Le chapeau de Monsieur Fabre. Dedans : « J. Fabre ».**  
-  *Mr Fabre's hat. Inside: 'J. Fabre'.* 📌`CHAPEAU`
 - **le livre** — `C3-HUB-OBJ-LIVRE` **Isidore Ménard** — **Le livre de la cave : quatre étagères, vingt-quatre grands vins.**  
   *The cellar book: four shelves, twenty-four great wines.* 📌`LIVRE_CAVE`
-- **les bougies** — `C3-HUB-OBJ-BOUGIES` **Isidore Ménard** — **Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : deux.**  
-  *Last night's candles. The white: nine centimetres. The blue: seven. The green: two.* 📌`BOUGIES`
+- **les bougies** — `C3-HUB-OBJ-BOUGIES2` **Isidore Ménard** — **Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : six.**  
+  *Last night's candles. The white: nine centimetres. The blue: seven. The green: six.* 📌`BOUGIES2`
 - **la carte** — `C3-HUB-OBJ-CARTE` **Isidore Ménard** — **La carte de Monsieur Roussel : « Ouvert de sept heures à vingt-deux heures. »**  
   *Mr Roussel's card: 'Open from seven to ten p.m.'* 📌`CARTE`
+- **les cartes à jouer** — `C3-HUB-OBJ-CARTES` **Isidore Ménard** — **Les cartes de Monsieur Hubert. Et un papier du Café du Lion : « Monsieur Hubert : moins trois cents francs. »**  
+  *Mr Hubert's cards. And a paper from the Café du Lion: 'Mr Hubert: minus three hundred francs.'* 📌`CARTES`
+- **le crayon** — `C3-HUB-OBJ-CRAYON` **Isidore Ménard** — **Un petit crayon jaune. Il est dans la cave, dans les briques.**  
+  *A little yellow pencil. It was in the cellar, in the bricks.* 📌`CRAYON`
 
 ### Montrer (show an object to someone)
 
 - `default` → **Hmm… Je ne sais pas.** — *Hmm… I don't know.*
-- `ROU_CHARRETTE:HUB` → **Une charrette ? Non, non, non ! Je ne prends jamais de charrette !** — *A cart? No, no, no! I never take a cart!* 📌`HUB_NON`
-- `BOUGIES:HUB` → **Ma bougie ? Euh… C'est une bougie. Voilà.** — *My candle? Er… It's a candle. There.*
-- `BOUGIES:KER` → **Ma bougie blanche : neuf centimètres. Je l'éteins à vingt-trois heures. Toujours !** — *My white candle: nine centimetres. I put it out at eleven. Always!*
-- `BOUGIES:MAI` → **Ma bougie bleue ? À quatre heures, je fais le pain. C'est normal !** — *My blue candle? At four I make the bread. That's normal!*
+- `CARTES:HUB` → **Chut ! Pas devant ma tante ! Oui… je joue aux cartes. Et je perds beaucoup d'argent.** — *Shh! Not in front of my aunt! Yes… I play cards. And I lose a lot of money.*
+- `CARTES:KER` → **Des cartes ? Hubert joue aux cartes ?! Je ne sais rien, moi !** — *Cards? Hubert plays cards?! I know nothing about it!*
+- `CARTES:ROU` → **Le papier du Café du Lion ! Bon… oui. Monsieur Hubert joue avec nous. Chaque nuit, de vingt-deux heures à quatre heures. Et il perd toujours !** — *The Café du Lion paper! Well… yes. Mr Hubert plays with us. Every night, from ten p.m. to four a.m. And he always loses!* 📌`ROU_CAFE`
+- `ROU_CAFE:HUB` → **Chut ! Oui, c'est vrai. Je joue chaque nuit. Mais ma tante ne sait pas !** — *Shh! Yes, it's true. I play every night. But my aunt doesn't know!*
+- `ROU_CAFE:LAG` → **Au café ? Monsieur Hubert ? Non, non, non ! Il ne sort jamais. Je vois tout, moi !** — *At the café? Mr Hubert? No, no, no! He never goes out. I see everything, me!*
+- `LAG_HUBERT:HUB` → **Voilà ! Madame Lagarde a raison. Je ne sors jamais. Je dors !** — *There you are! Madame Lagarde is right. I never go out. I sleep!*
+- `LAG_HUBERT:ROU` → **Madame Lagarde dit ça ? Hmm… Un ami, c'est un ami. Je ne dis rien.** — *Madame Lagarde says that? Hmm… A friend is a friend. I'm not saying anything.*
+- `HUB_DORT:ROU` → **Il dort ? Ha, ha, ha ! … Pardon. Je ne dis rien.** — *He's sleeping? Ha, ha, ha! … Sorry. I'm not saying anything.*
+- `BOUGIES2:HUB` → **Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre. Toujours !** — *My green candle? I don't light it. It stays in my room. Always!* 📌`HUB_BOUGIE`
+- `BOUGIES2:KER` → **Ma bougie blanche : neuf centimètres. Je l'éteins à vingt-trois heures. Toujours !** — *My white candle: nine centimetres. I put it out at eleven. Always!*
+- `BOUGIES2:MAI` → **Ma bougie bleue ? À quatre heures, je fais le pain. C'est normal !** — *My blue candle? At four I make the bread. That's normal!*
+- `BOUGIES2:LAG` → **Les bougies ? Moi, j'ai ma lampe. Les bougies, c'est pour Madame !** — *The candles? Me, I have my lamp. The candles are for Madame's people!*
 - `CARTE:ROU` → **Oui ! Vingt-deux heures. Ensuite, ma presse dort.** — *Yes! Ten p.m. After that, my press sleeps.*
-- `CHAPEAU:LAG` → **Le chapeau de Monsieur Fabre ! Il entre avec ce chapeau, lundi, à quinze heures ! Et il ne sort pas ! Mais personne ne demande à la concierge !** — *Mr Fabre's hat! He comes in with that hat on Monday at three! And he doesn't come out! But nobody asks the concierge!*
-- `CHAPEAU:MAI` → **Le chapeau ! Je ne touche pas ça. Non et non !** — *The hat! I'm not touching that. No and no!*
+- `CRAYON:LAG` → **Mon crayon ! … Euh… non. Ce n'est pas mon crayon. Non, non !** — *My pencil! … Er… no. That's not my pencil. No, no!* 📌`LAG_CRAYON`
+- `CRAYON:HUB` → **Un crayon ? Moi, je n'écris pas. Je joue… euh… je dors !** — *A pencil? Me, I don't write. I play… er… I sleep!*
 - `LIVRE_CAVE:KER` → **Le livre de mon mari ! Quatre étagères… et deux vides !** — *My husband's book! Four shelves… and two empty!*
 - `LIVRE_CAVE:HUB` → **Un livre ? Je ne lis pas ça. Je ne sais rien.** — *A book? I don't read that. I know nothing.*
 
 ### Clues
 
-- `CHAPEAU` 🎩 **Le chapeau de Monsieur Fabre. Il est dans la cave.** — *Mr Fabre's hat. It's in the cellar.*
 - `LIVRE_CAVE` 📒 **Le livre de la cave : quatre étagères, vingt-quatre grands vins.** — *The cellar book: four shelves, twenty-four great wines.*
-- `BOUGIES` 🕯️ **Les bougies d'hier soir : la blanche, neuf centimètres. La bleue, sept. La verte, deux.** — *Last night's candles: the white, nine centimetres. The blue, seven. The green, two.*
+- `BOUGIES2` 🕯️ **Les bougies d'hier soir : la blanche, neuf centimètres. La bleue, sept. La verte, six.** — *Last night's candles: the white, nine centimetres. The blue, seven. The green, six.*
 - `CARTE` 🗒️ **La carte de Monsieur Roussel : ouvert jusqu'à vingt-deux heures.** — *Mr Roussel's card: open until ten p.m.*
+- `CARTES` 🃏 **Les cartes de Monsieur Hubert. Café du Lion : « moins trois cents francs ».** — *Mr Hubert's cards. Café du Lion: 'minus three hundred francs'.*
+- `CRAYON` ✏️ **Un petit crayon jaune, dans la cave, dans les briques.** — *A little yellow pencil, in the cellar, in the bricks.*
 - `MAI_PAIN` 🍞 **Maïwenn : « À quatre heures, je me lève pour le pain. »** — *Maïwenn: 'At four I get up for the bread.'*
-- `MAI_LUNDI` 🥞 **Maïwenn : « Lundi, Monsieur Fabre descend à la cave avec Monsieur Hubert. »** — *Maïwenn: 'On Monday Mr Fabre goes down to the cellar with Mr Hubert.'*
+- `MAI_HUBERT` 🍞 **Maïwenn : « À quatre heures, je vois Monsieur Hubert : il rentre. »** — *Maïwenn: 'At four I see Mr Hubert: he comes home.'*
 - `HUB_DORT` 🧳 **Monsieur Hubert : « Je dors. Je n'entends rien. »** — *Mr Hubert: 'I'm sleeping. I hear nothing.'*
-- `HUB_SEIZE` 🧳 **Monsieur Hubert : « Monsieur Fabre part à seize heures. »** — *Mr Hubert: 'Mr Fabre leaves at four.'*
-- `HUB_NON` 🧳 **Monsieur Hubert : « Je ne prends jamais de charrette ! »** — *Mr Hubert: 'I never take a cart!'*
+- `HUB_BOUGIE` 🧳 **Monsieur Hubert : « Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre. »** — *Mr Hubert: 'My green candle? I don't light it. It stays in my room.'*
 - `LAG_COUPS` 👂 **Madame Lagarde : « À vingt-trois heures : toc, toc, toc… et toc, toc. »** — *Madame Lagarde: 'At eleven: knock, knock, knock… and knock, knock.'*
-- `LAG_FABRE` 🚪 **Madame Lagarde : « Monsieur Fabre entre à quinze heures. Il ne sort pas. À dix-sept heures, Monsieur Hubert sort, seul. »** — *Madame Lagarde: 'Mr Fabre goes in at three. He doesn't come out. At five, Mr Hubert goes out, alone.'*
+- `LAG_HUBERT` 👁️ **Madame Lagarde : « Monsieur Hubert ne sort jamais la nuit. »** — *Madame Lagarde: 'Mr Hubert never goes out at night.'*
+- `LAG_CRAYON` ✏️ **Madame Lagarde : « Ce n'est pas mon crayon ! »** — *Madame Lagarde: 'That's not my pencil!'*
 - `ROU_PRESSE` 🖨️ **Monsieur Roussel : « Ma presse s'arrête à vingt-deux heures. »** — *Mr Roussel: 'My press stops at ten p.m.'*
-- `ROU_CHARRETTE` 🛒 **Monsieur Roussel : « Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette. »** — *Mr Roussel: 'Every evening at six, Mr Hubert takes my cart.'*
+- `ROU_PLACE` 🛒 **Monsieur Roussel : « Le matin, ma charrette n'est pas à sa place. »** — *Mr Roussel: 'In the morning my cart isn't where it belongs.'*
+- `ROU_CAFE` ☕ **Monsieur Roussel : « Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert joue aux cartes au café. »** — *Mr Roussel: 'Every night from ten p.m. to four a.m., Mr Hubert plays cards at the café.'*
+- `KER_SAMEDI` 📜 **Madame : « Samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde. »** — *Madame: 'On Saturday Mr Fabre counts the wine. On Tuesday I tell everyone.'*
 
 ### Deductions (notebook)
 
@@ -371,48 +406,58 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 - L'imprimerie ferme à **[vingt-deux]** heures.  — options: vingt-deux / vingt-trois / sept
 - À vingt-trois heures, la presse est **[fermée]**.  — options: fermée / ouverte
 - Le bruit passe par le **[tuyau]** de fer, de la cave à la cuisine.  — options: tuyau / mur / toit
+- Toujours trois coups… et deux coups. C'est un **[signal]**.  — options: signal / fantôme / rat
 
-**B2 · La cave** — unlocks with: LIVRE_CAVE, CHAPEAU
+**B2 · La cave** — unlocks with: LIVRE_CAVE
 - Dans le livre, il y a **[quatre]** étagères.  — options: quatre / deux / six
 - Dans la cave, il y a **[deux]** étagères pleines.  — options: deux / quatre / six
 - Madame a une clé de la cave. L'autre clé : c'est la clé de **[Monsieur Hubert]**.  — options: Monsieur Hubert / Monsieur Roussel / Madame Lagarde
-- Le cadenas de la grille : il faut une **[petite]** clé.  — options: petite / grande / verte
-- Monsieur Hubert a une grande clé et une **[petite]** clé.  — options: petite / grande / verte
+- Les briques du mur tombent dans la cave. Le voleur vient d'en **[bas]**.  — options: bas / haut
+- Le voleur ne passe pas par la porte de la cave. Il passe par le **[trou]**.  — options: trou / toit / grenier
 
-**B3 · La charrette** — unlocks with: ROU_CHARRETTE, HUB_NON
+**B3 · Le puits** — unlocks with: ROU_PLACE
 - La nuit, dans la ruelle : cri, cri, cri. C'est une **[charrette]**.  — options: charrette / voiture / porte
 - La charrette qui fait cri, cri, cri : c'est la charrette de Monsieur **[Roussel]**.  — options: Roussel / Fabre / Hubert
-- Chaque soir, à dix-huit heures, Monsieur **[Hubert]** prend la charrette.  — options: Hubert / Roussel / Fabre
-- Monsieur Roussel dit : « Il prend ma charrette. » Monsieur Hubert dit : « Je ne prends jamais de charrette. » Monsieur Hubert **[ment]**.  — options: ment / dort / chante
+- La nuit, Monsieur Roussel est au café. Mais le matin, sa charrette n'est pas à sa place. Alors, la nuit, **[quelqu'un]** prend la charrette.  — options: quelqu'un / personne / Monsieur Roussel
+- Dans la ruelle, il y a un vieux puits, avec des **[marches]** pour descendre.  — options: marches / fleurs / bouteilles
+- Le puits de Lulu descend sous la rue. Et la galerie, sous la rue, va vers le **[puits]**.  — options: puits / café / train
 
-**B4 · Monsieur Fabre** — unlocks with: LAG_FABRE, MAI_LUNDI, HUB_SEIZE, CHAPEAU
-- Lundi, Monsieur Fabre entre à **[quinze]** heures.  — options: quinze / seize / dix-sept
-- Monsieur Hubert dit : « Il part à seize heures. » Madame Lagarde dit : « Il ne sort pas. » Monsieur Fabre est encore **[ici]**.  — options: ici / à Bordeaux / chez le notaire
-- Lundi, Monsieur Fabre descend à la cave avec **[Monsieur Hubert]**.  — options: Monsieur Hubert / Madame / Lulu
-- Le chapeau de Monsieur Fabre est dans la **[cave]**.  — options: cave / cuisine / rue
-- À dix-sept heures, Monsieur Hubert sort **[seul]**.  — options: seul / avec Monsieur Fabre
+**B4 · Les cartes** — unlocks with: CARTES, ROU_CAFE, MAI_HUBERT, HUB_DORT
+- Monsieur Hubert joue aux **[cartes]**.  — options: cartes / bougies / bouteilles
+- Au café, Monsieur Hubert perd son **[argent]**.  — options: argent / pain / train
+- Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au **[café]**.  — options: café / lit / puits
+- À quatre heures, Maïwenn voit Monsieur Hubert. Il **[rentre]**.  — options: rentre / sort / dort
+- Monsieur Hubert dit : « Je dors. » C'est **[faux]**.  — options: faux / vrai
 
-**B5 · Les bougies** — unlocks with: BOUGIES, HUB_DORT, MAI_PAIN
+**B5 · Les bougies** — unlocks with: BOUGIES2, HUB_BOUGIE
 - La bougie verte, c'est la bougie de **[Hubert]**.  — options: Hubert / Maïwenn / Madame
-- Une bougie neuve : dix centimètres. La bougie verte : **[deux]** centimètres.  — options: deux / neuf / sept
-- Une heure, un centimètre. La bougie verte brûle **[huit]** heures.  — options: huit / une / deux
+- Une bougie neuve : dix centimètres. La bougie verte : **[six]** centimètres.  — options: six / neuf / sept
+- Une heure, un centimètre. La bougie verte brûle **[quatre]** heures.  — options: quatre / une / huit
 - Dans la galerie, il y a de la cire **[verte]**.  — options: verte / blanche / bleue
-- À vingt-trois heures, on éteint. Monsieur Hubert dit : « Je dors. » C'est **[faux]**.  — options: faux / vrai
+- La nuit, Monsieur Hubert est au café. Il n'allume pas sa bougie. Mais elle brûle quatre heures ! Alors, **[quelqu'un]** prend la bougie verte.  — options: quelqu'un / Monsieur Hubert / Madame
 
-**B6 · Pourquoi ?** (bonus) — unlocks with: LIVRE_CAVE
-- Monsieur Hubert ne travaille pas. Il n'a pas d'argent. Il vend le **[vin]** de Madame.  — options: vin / pain / livre
-- Lundi, Monsieur Fabre compte le vin. Monsieur Hubert a **[peur]**.  — options: peur / faim / chaud
+**B6 · Le crayon** — unlocks with: CRAYON, LAG_HUBERT
+- Dans la cave, dans les briques, Toto trouve un crayon **[jaune]**.  — options: jaune / vert / bleu
+- Le crayon jaune, c'est le crayon de **[Madame Lagarde]**.  — options: Madame Lagarde / Monsieur Hubert / Maïwenn
+- Madame Lagarde a les clés de la porte, du grenier et des **[chambres]**… mais pas la clé de la cave.  — options: chambres / caves / cafés
+- Madame Lagarde dit : « Monsieur Hubert ne sort jamais. » Monsieur Roussel et Maïwenn disent : « Il sort. » Alors, « il ne sort jamais », c'est **[faux]**.  — options: faux / vrai
+
+**B7 · Pourquoi ?** (bonus) — unlocks with: KER_SAMEDI
+- Samedi, Monsieur Fabre vient compter le **[vin]**.  — options: vin / pain / argent
+- Samedi, Monsieur Fabre compte le vin. Deux étagères sont vides ! Alors, Madame Lagarde a **[peur]**.  — options: peur / faim / chaud
+- Madame Lagarde prend la bougie de Monsieur Hubert : la bougie **[verte]**.  — options: verte / blanche / bleue
+- Samedi, tout le monde dit : « Le voleur, c'est Monsieur **[Hubert]** ! »  — options: Hubert / Roussel / Fabre
 
 ### La réunion
 
 `C3-REU-ISI-01` **Isidore Ménard** — **Mesdames, messieurs… Regardez bien. Et écoutez.**  
   *Ladies and gentlemen… Look carefully. And listen.*
 
-`C3-REU-Q01` **Isidore Ménard** — **Qui ferme la grille ?**  
-  *Who locks the gate?*  → answer: **Monsieur Hubert**
+`C3-REU-Q03` **Isidore Ménard** — **Qui prend le vin ?**  
+  *Who is taking the wine?*  → answer: **Madame Lagarde**
 
-`C3-REU-Q02` **Isidore Ménard** — **Et Monsieur Fabre : il est où ?**  
-  *And Mr Fabre: where is he?*  → answer: **sous la cave**
+`C3-REU-Q04` **Isidore Ménard** — **Et le vin : il part par où ?**  
+  *And the wine: which way does it leave?*  → answer: **par le puits**
 
 `C3-REU-ISI-W` **Isidore Ménard** — **Hmm… non. Regardez le carnet.**  
   *Hmm… no. Look at the notebook.*
@@ -428,44 +473,66 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *The knocks are at eleven. It isn't the press: the printing shop closes at ten.*
 - `C3-S10-ROU-01` **Monsieur Roussel** — **Exact ! Après vingt-deux heures, ma presse dort.**  
   *Exactly! After ten, my press sleeps.*  [Relieved.]
-- `C3-S10-ISI-02` **Isidore Ménard** — **Cri, cri, cri : c'est la charrette de Monsieur Roussel. Chaque soir, Monsieur Hubert la prend.**  
-  *Squeak, squeak, squeak: it's Mr Roussel's cart. Every evening Mr Hubert takes it.*
-- `C3-S10-HUB-01` **Monsieur Hubert** — **Non ! Je ne prends jamais de charrette !**  
-  *No! I never take a cart!*  [Sweating.]
-- `C3-S10-ISI-03` **Isidore Ménard** — **Dans le livre : quatre étagères. Dans la cave : deux étagères vides. Et la clé, c'est vous, Hubert.**  
-  *In the book: four shelves. In the cellar: two empty shelves. And the key is you, Hubert.*
-- `C3-S10-ISI-04` **Isidore Ménard** — **Monsieur Fabre entre à quinze heures. Il ne sort pas. Vous dites : « Il part à seize heures. »**  
-  *Mr Fabre goes in at three. He doesn't come out. You say: 'He leaves at four.'*
-- `C3-S10-LAG-01` **Madame Lagarde** — **Je vois tout, moi !**  
-  *I see everything, me!*  [Triumphant.]
-- `C3-S10-ISI-05` **Isidore Ménard** — **Et votre bougie verte, Hubert : deux centimètres. Huit heures. Hier soir, vous ne dormez pas.**  
-  *And your green candle, Hubert: two centimetres. Eight hours. Last night you aren't sleeping.*  [Quietly, eyebrow high.]
-- `C3-S10-HUB-02` **Monsieur Hubert** — **Je… je… Ce n'est pas moi !**  
-  *I… I… It wasn't me!*  [Backs away.]
-- `C3-S10-MAI-01` **Maïwenn** — **Monsieur Hubert ! Et l'Ankou ?**  
-  *Mr Hubert! And the Ankou?*  [Hands on hips.]
-- `C3-S10-ISI-06` **Isidore Ménard** — **Il n'y a pas d'Ankou, Maïwenn. Il y a une charrette… et un neveu.**  
-  *There's no Ankou, Maïwenn. There's a cart… and a nephew.*
-- `C3-S10-KER-01` **Madame de Kerbriand** — **Hubert ! Où est Monsieur Fabre ?**  
-  *Hubert! Where is Mr Fabre?*  [Cane raised.]
-- ⚙️ *scene change: {"who": ["KER", "MAI", "LAG", "ROU", "TOT", "ISI"]}*
-- `C3-S10-HUB-03` **Monsieur Hubert** — **Je ne sais pas ! Je pars !**  
-  *I don't know! I'm leaving!*  [Grabs his green candle and bolts for the stairs.]
-- `C3-S10-ISI-07` **Isidore Ménard** — **Madame Lagarde, téléphonez au commissariat : un homme part ! Monsieur Roussel, le puits, dans la ruelle : fermez-le !**  
-  *Madame Lagarde, phone the police station: a man is running away! Mr Roussel, the well, in the lane: shut it!*  [Snatches his bowler, shouting orders.]
-- `C3-S10-ISI-08` **Isidore Ménard** — **La cave, madame ! Vite !**  
-  *The cellar, madame! Quick!*
+- `C3-S10-ISI-10` **Isidore Ménard** — **Toc, toc, toc… et toc, toc. Ce n'est pas un fantôme. C'est un signal. Quelqu'un frappe sur le tuyau, en bas, dans la galerie.**  
+  *Knock, knock, knock… and knock, knock. It isn't a ghost. It's a signal. Somebody knocks on the pipe, down below, in the gallery.*
+- `C3-S10-ISI-11` **Isidore Ménard** — **Monsieur Hubert. Vous avez la clé de la cave. Vous jouez aux cartes, et vous perdez. Et demain, vous partez à Bordeaux.**  
+  *Mr Hubert. You have the cellar key. You play cards, and you lose. And tomorrow you leave for Bordeaux.*  [Slowly, one finger up for each point.]
+- `C3-S10-KER-03` **Madame de Kerbriand** — **Hubert ! Tu vends mon vin ?!**  
+  *Hubert! You're selling my wine?!*  [Cane raised.]
+- `C3-S10-HUB-04` **Monsieur Hubert** — **Non ! Je joue aux cartes, oui… Mais le vin, non ! Ce n'est pas moi !**  
+  *No! I play cards, yes… But the wine, no! It isn't me!*  [Sweating.]
+- `C3-S10-ISI-12` **Isidore Ménard** — **Et votre bougie verte : six centimètres. Quatre heures. Et de la cire verte dans la galerie.**  
+  *And your green candle: six centimetres. Four hours. And green wax in the gallery.*
+- `C3-S10-TOT-01` **Toto** — **Alors, c'est Monsieur Hubert !**  
+  *So it's Mr Hubert!*  [Triumphant, pointing.]
+- `C3-S10-ISI-13` **Isidore Ménard** — **Non, Toto. Regardez bien.**  
+  *No, Toto. Look carefully.*  [Raises one eyebrow, then the other.]
+- `C3-S10-ISI-14` **Isidore Ménard** — **Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au Café du Lion. Avec Monsieur Roussel.**  
+  *Every night from ten p.m. to four a.m., Mr Hubert is at the Café du Lion. With Mr Roussel.*
+- `C3-S10-ROU-03` **Monsieur Roussel** — **C'est vrai. Il joue aux cartes avec nous. Et il perd toujours !**  
+  *It's true. He plays cards with us. And he always loses!*  [An apologetic shrug at Hubert.]
+- `C3-S10-MAI-02` **Maïwenn** — **Et à quatre heures, je le vois. Il rentre.**  
+  *And at four I see him. He comes home.*  [Quietly.]
+- `C3-S10-ISI-15` **Isidore Ménard** — **Alors, la nuit, la bougie verte brûle… mais Monsieur Hubert est au café. Quelqu'un prend sa bougie, dans sa chambre.**  
+  *So at night the green candle burns… but Mr Hubert is at the café. Somebody takes his candle, from his room.*
+- `C3-S10-ISI-16` **Isidore Ménard** — **Et les briques du mur sont dans la cave. Le voleur vient d'en bas, par le puits. Il n'a pas besoin de la clé de la cave.**  
+  *And the bricks of the wall are in the cellar. The thief comes from below, through the well. He doesn't need the cellar key.*
+- `C3-S10-ISI-17` **Isidore Ménard** — **Madame Lagarde. Vous avez les clés des chambres. Et vous dites : « Monsieur Hubert ne sort jamais. » Vous voyez tout… et vous mentez.**  
+  *Madame Lagarde. You have the keys to the bedrooms. And you say: 'Mr Hubert never goes out.' You see everything… and you lie.*  [Turns slowly to the concierge.]
+- `C3-S10-LAG-04` **Madame Lagarde** — **Moi ?! Non, non, non ! Je vois tout, moi !**  
+  *Me?! No, no, no! I see everything, me!*  [Laughs too loudly.]
+- `C3-S10-ISI-18` **Isidore Ménard** — **Et votre crayon jaune, madame ? Il est dans la cave. Dans les briques.**  
+  *And your yellow pencil, madame? It's in the cellar. In the bricks.*  [Lays the little yellow pencil on the table.]
+- `C3-S10-LAG-05` **Madame Lagarde** — **Mon crayon…**  
+  *My pencil…*  [Her hand flies to her empty bun. Silence.]
+- `C3-S10-HUB-05` **Monsieur Hubert** — **Et ma petite clé, ma tante… c'est la clé de ma boîte. Ma boîte de cartes. Pardon.**  
+  *And my little key, auntie… it's the key to my box. My box of cards. Sorry.*  [Miserable, holds out the little key.]
+- `C3-S10-KER-04` **Madame de Kerbriand** — **Hubert ! Des cartes ! Chez moi !**  
+  *Hubert! Cards! In my house!*  [Scandalised.]
+- `C3-S10-KER-05` **Madame de Kerbriand** — **Madame Lagarde ! La police, tout de suite !**  
+  *Madame Lagarde! The police, right now!*  [Cane pointed at the concierge.]
+- `C3-S10-LAG-06` **Madame Lagarde** — **La police ? Ah non ! Bonsoir !**  
+  *The police? Oh no! Good evening!*  [Snatches the lit green candle out of Hubert's hand and runs for the stairs.]
+- ⚙️ *scene change: {"who": ["KER", "MAI", "HUB", "ROU", "TOT", "ISI"], "pose": {}}*
+- `C3-S10-HUB-06` **Monsieur Hubert** — **Ma bougie verte ! Elle prend ma bougie !**  
+  *My green candle! She's taking my candle!*  [Points at the door.]
+- `C3-S10-ISI-19` **Isidore Ménard** — **Elle va au puits ! Monsieur Roussel, le puits, dans la ruelle : fermez-le ! Maïwenn, téléphonez au commissariat !**  
+  *She's going to the well! Mr Roussel, the well, in the lane: shut it! Maïwenn, phone the police station!*  [Snatches his bowler, shouting orders.]
+- `C3-S10-MAI-03` **Maïwenn** — **Compris ! Le commissariat !**  
+  *Understood! The police station!*  [Runs for the telephone in the hall.]
+- `C3-S10-ROU-02` **Monsieur Roussel** — **J'arrive !**  
+  *I'm coming!*  [Runs off, apron flapping.]
+- `C3-S10-ISI-20` **Isidore Ménard** — **Le puits fermé… elle est en bas, sous la rue ! La cave, madame ! Vite !**  
+  *With the well shut… she's down below, under the street! The cellar, madame! Quick!*
 - `C3-S10-ISI-09` **Isidore Ménard** — **Madame, restez ici !**  
   *Madame, stay here!*
 - `C3-S10-KER-02` **Madame de Kerbriand** — **Non ! C'est ma cave ! J'arrive !**  
   *No! It's my cellar! I'm coming!*  [Snatches her lamp and her cane.]
-- ⚙️ *scene change: {"who": ["KER", "MAI", "LAG", "ROU", "ISI"]}*
-- `C3-S10-LAG-02` **Madame Lagarde** — **Où est Toto ? Ah ! Il est parti avec eux ! Il est rapide, ce petit !**  
-  *Where's Toto? Ah! He's gone with them! He's quick, that little one!*  [Hands on cheeks.]
-- `C3-S10-LAG-03` **Madame Lagarde** — **Compris ! Monsieur Roussel, vite !**  
-  *Understood! Mr Roussel, quick!*  [Waving her arms.]
-- `C3-S10-ROU-02` **Monsieur Roussel** — **J'arrive !**  
-  *I'm coming!*  [Runs off, apron flapping.]
+- ⚙️ *scene change: {"who": ["MAI", "HUB"]}*
+- `C3-S10-MAI-04` **Maïwenn** — **Où est Toto ? Oh non ! Il part avec eux ! Il est rapide, ce petit !**  
+  *Where's Toto? Oh no! He's going with them! He's quick, that little one!*  [Back from the telephone, hands on her cheeks.]
+- `C3-S10-HUB-07` **Monsieur Hubert** — **Il est courageux, Toto. Pas moi.**  
+  *He's brave, Toto. Not me.*  [Sinks into an armchair.]
 
 ## C3-S11 · En bas — 22h50
 
@@ -473,12 +540,10 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 - `C3-S11-ISI-01` **Isidore Ménard** — **Cinquante-trois marches. Vite, vite !**  
   *Fifty-three steps. Quick, quick!*  [Out of breath.]
-- `C3-S11-KER-01` **Madame de Kerbriand** — **La grille ! Fermée ! Hubert est de l'autre côté !**  
-  *The gate! Locked! Hubert is on the other side!*  [Shakes the padlock.]
-- `C3-S11-ISI-02` **Isidore Ménard** — **Hubert a la clé. Et nous… nous n'avons pas de clé.**  
-  *Hubert has the key. And us… we have no key.*  [Eyebrows down, thinking.]
-- `C3-S11-ISI-03` **Isidore Ménard** — **Si Monsieur Fabre est là, il est seul dans le noir. Vite !**  
-  *If Mr Fabre is here, he's alone in the dark. Quick!*  [Urgent.]
+- `C3-S11-KER-03` **Madame de Kerbriand** — **La grille ! Fermée ! Le cadenas !**  
+  *The gate! Locked! The padlock!*  [Shakes the padlock.]
+- `C3-S11-ISI-06` **Isidore Ménard** — **Le cadenas de Madame Lagarde. Elle a la petite clé… et nous, nous n'avons pas de clé.**  
+  *Madame Lagarde's padlock. She has the little key… and we have no key.*  [Eyebrows down, thinking.]
 - `C3-S11-ISI-04` **Isidore Ménard** — **Madame… votre lampe. La flamme est toute petite.**  
   *Madame… your lamp. The flame is tiny.*  [Looks at the flame shrinking.]
 - `C3-S11-KER-02` **Madame de Kerbriand** — **Plus d'huile ! Oh !**  
@@ -510,10 +575,16 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Four?! We are three… Who's there?*  [Both eyebrows up, even if nobody can see them.]
 - `C3-S12-LUL-02` **Lulu** — **Hep ! C'est moi, Lulu ! J'entends des voix dans le puits. Je descends vite… et Monsieur Roussel ferme le puits derrière moi !**  
   *Hey! It's me, Lulu! I hear voices in the well. I come down quickly… and Mr Roussel shuts the well behind me!*
+- `C3-S12-LUL-09` **Lulu** — **Après, je passe par un petit passage secret. Et voilà : je suis ici !**  
+  *Then I go through a little secret passage. And here I am!*
 - `C3-S12-TOT-03` **Toto** — **Lulu ! Hep ! Hep !**  
   *Lulu! Hey! Hey!*  [Relieved, almost crying with joy.]
-- `C3-S12-LUL-03` **Lulu** — **Je connais ces galeries. Il y a une porte de fer, avec un verrou. Personne ne l'ouvre. Jamais. Suivez-moi !**  
-  *I know these galleries. There's an iron door, with a bolt. Nobody opens it. Never. Follow me!*
+- `C3-S12-ISI-08` **Isidore Ménard** — **Lulu, Madame Lagarde est de l'autre côté de la grille. Tu connais un chemin ?**  
+  *Lulu, Madame Lagarde is on the other side of the gate. Do you know a way?*
+- `C3-S12-LUL-08` **Lulu** — **Oui ! Je connais ces galeries. Il y a une vieille porte de fer, avec un verrou. Depuis un mois, elle est fermée. Bizarre ! Suivez-moi !**  
+  *Yes! I know these galleries. There's an old iron door, with a bolt. For a month now, it's been shut. Strange! Follow me!*
+- `C3-S12-LUL-10` **Lulu** — **Moi, je n'ouvre pas les portes des autres !**  
+  *Me, I don't open other people's doors!*  [Proud, chin up.]
 - `C3-S12-ISI-05` **Isidore Ménard** — **Nous écoutons, Lulu.**  
   *We're listening, Lulu.*
 - `C3-S12-LUL-04` **Lulu** — **Pas par la grille ! Il y a un petit passage secret. Baissez la tête ! D'abord, dix pas derrière vous. Puis, à gauche.**  
@@ -571,74 +642,80 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
 
 > Setting: `niche` · present: Isidore Ménard, Madame de Kerbriand, Toto, Lulu
 
-- `C3-S14-ISI-01` **Isidore Ménard** — **Écoutez… Trois coups… et deux coups. Là, derrière la porte !**  
-  *Listen… Three knocks… and two knocks. There, behind the door!*  [Whispers.]
-- `C3-S14-TOT-01` **Toto** — **Le fantôme ! Je veux rentrer chez moi !**  
-  *The ghost! I want to go home!*
-- `C3-S14-ISI-02` **Isidore Ménard** — **Un fantôme ? Non, Toto. Un fantôme ne frappe pas à vingt-trois heures. Un verrou… voilà.**  
-  *A ghost? No, Toto. A ghost doesn't knock at eleven. A bolt… there.*  [Slides the bolt.]
-- ⚙️ *scene change: {"door": "open", "who": ["ISI", "KER", "TOT", "LUL", "FAB"]}*
-- `C3-S14-FAB-01` **Monsieur Fabre** — **Merci ! Merci ! Je suis Fabre ! Monsieur Fabre, le clerc !**  
-  *Thank you! Thank you! I'm Fabre! Mr Fabre, the clerk!*  [Thin, pale, four days of beard, hugging an empty wine bottle.]
-- `C3-S14-KER-01` **Madame de Kerbriand** — **Monsieur Fabre ! Vivant !**  
-  *Mr Fabre! Alive!*  [Her cane drops.]
-- `C3-S14-FAB-02` **Monsieur Fabre** — **Quatre jours ici. J'appelle : personne n'entend. Alors, chaque soir, j'entends l'horloge de l'église : onze coups. Et je frappe sur le tuyau, avec une bouteille : trois… et deux.**  
-  *Four days here. I call out: nobody hears. So every evening I hear the church clock: eleven strikes. And I knock on the pipe, with a bottle: three… and two.*  [Shows his knocking bottle.]
-- `C3-S14-TOT-02` **Toto** — **C'est vous, le fantôme !**  
-  *You're the ghost!*
-- `C3-S14-FAB-03` **Monsieur Fabre** — **Pardon ? Du pain, s'il vous plaît…**  
-  *Pardon? Bread, please…*  [Faint, very polite.]
-- `C3-S14-ISI-03` **Isidore Ménard** — **Monsieur Fabre, qui ferme la porte ?**  
-  *Mr Fabre, who shuts the door?*
-- `C3-S14-FAB-04` **Monsieur Fabre** — **Monsieur Hubert ! Lundi, il me montre la galerie… et clac ! La porte. Chaque soir, il apporte du pain, de l'eau… et sa bougie verte.**  
-  *Mr Hubert! On Monday he shows me the gallery… and clack! The door. Every evening he brings bread, water… and his green candle.*  [Still shocked.]
-- `C3-S14-ISI-04` **Isidore Ménard** — **Verte. Hmm.**  
-  *Green. Hmm.*  [Closes his notebook with a little snap.]
+- `C3-S14-ISI-05` **Isidore Ménard** — **Vingt-trois heures. Écoutez…**  
+  *Eleven o'clock. Listen…*  [Whispers, one finger up.]
+- `C3-S14-ISI-06` **Isidore Ménard** — **Rien. Ce soir, pas de toc, toc, toc.**  
+  *Nothing. Tonight, no knock, knock, knock.*  [Listens for a long moment.]
+- `C3-S14-TOT-03` **Toto** — **Le fantôme dort ?**  
+  *Is the ghost asleep?*  [Tiny voice.]
+- `C3-S14-ISI-07` **Isidore Ménard** — **Il n'y a pas de fantôme, Toto. Ce soir, le puits est fermé. Personne ne descend. Personne ne frappe.**  
+  *There's no ghost, Toto. Tonight the well is shut. Nobody comes down. Nobody knocks.*
+- `C3-S14-LUL-01` **Lulu** — **La porte de fer, c'est ici. Avec le verrou !**  
+  *The iron door is here. With the bolt!*  [Points at the iron-banded door.]
+- `C3-S14-ISI-08` **Isidore Ménard** — **Un verrou… voilà.**  
+  *A bolt… there.*  [Slides the bolt.]
+- ⚙️ *scene change: {"door": "open"}*
+- `C3-S14-TOT-04` **Toto** — **Oh ! Des bouteilles !**  
+  *Oh! Bottles!*
+- `C3-S14-KER-02` **Madame de Kerbriand** — **Mon vin ! Le vin de mon mari !**  
+  *My wine! My husband's wine!*  [Her cane drops.]
+- `C3-S14-ISI-09` **Isidore Ménard** — **Le vin de votre cave, madame. Il attend ici. Mais il attend qui ?**  
+  *The wine from your cellar, madame. It waits here. But who is it waiting for?*  [Closes his notebook with a little snap.]
+- `C3-S14-ISI-10` **Isidore Ménard** — **Et là, une lampe ! Madame, prenez la lampe.**  
+  *And there, a lamp! Madame, take the lamp.*  [Points at the lamp burning on a crate. Someone was here a moment ago.]
 
 ## C3-S15 · Une petite flamme verte — 23h20
 
-> Setting: `galerie` · present: Isidore Ménard, Madame de Kerbriand, Toto, Lulu, Monsieur Fabre
+> Setting: `galerie` · present: Isidore Ménard, Madame de Kerbriand, Toto, Lulu
 
 - `C3-S15-LUL-01` **Lulu** — **Hep ! Là-bas ! Une petite flamme !**  
   *Hey! Over there! A little flame!*  [Points down the gallery.]
 - `C3-S15-ISI-01` **Isidore Ménard** — **Verte.**  
   *Green.*  [Eyebrow up.]
-- ⚙️ *scene change: {"who": ["ISI", "KER", "TOT", "LUL", "FAB", "HUB"]}*
-- `C3-S15-HUB-01` **Monsieur Hubert** — **Le puits est fermé ! Il y a la police dans la ruelle ! Madame Lagarde… elle voit tout ! Je retourne à la grille !**  
-  *The well is shut! The police are in the lane! Madame Lagarde… she sees everything! I'm going back to the gate!*  [Stumbles into the light, green candle in hand, out of breath.]
-- `C3-S15-KER-01` **Madame de Kerbriand** — **Hubert.**  
-  *Hubert.*  [Cold. Her cane thumps the floor.]
-- `C3-S15-HUB-02` **Monsieur Hubert** — **Ma tante…**  
-  *Auntie…*  [Small voice.]
-- `C3-S15-KER-02` **Madame de Kerbriand** — **Hubert. Là. Assis.**  
-  *Hubert. There. Sit.*
-- `C3-S15-HUB-03` **Monsieur Hubert** — **Je n'ai pas d'argent. Alors, je vends le vin de mon oncle. Lundi, Monsieur Fabre compte le vin… et il voit le trou. J'ai peur.**  
-  *I have no money. So I sell my uncle's wine. On Monday Mr Fabre counts the wine… and he sees the hole. I'm scared.*  [Sits on a crate, head in hands.]
-- `C3-S15-HUB-04` **Monsieur Hubert** — **Un jour, deux jours… Demain, je pars à Bordeaux. Et je dis à Madame Lagarde : « Il y a un homme dans la cave. »**  
-  *One day, two days… Tomorrow I leave for Bordeaux. And I tell Madame Lagarde: 'There's a man in the cellar.'*  [Miserable.]
-- `C3-S15-ISI-02` **Isidore Ménard** — **Quatre jours, Monsieur Hubert. Quatre.**  
-  *Four days, Mr Hubert. Four.*  [Holds up four fingers.]
-- `C3-S15-KER-03` **Madame de Kerbriand** — **Tu es très bête, Hubert. Mon vin, mon clerc… ma cave est vide !**  
-  *You are very stupid, Hubert. My wine, my clerk… my cellar is empty!*  [Dry as a bone.]
-- `C3-S15-FAB-01` **Monsieur Fabre** — **Merci, madame. Mais du pain, s'il vous plaît !**  
-  *Thank you, madame. But bread, please!*  [Hugging his bottle.]
-- `C3-S15-ISI-03` **Isidore Ménard** — **La police attend au puits, Hubert. Montons.**  
-  *The police are waiting at the well, Hubert. Let's go up.*  [Opens his notebook, closes it with a snap.]
+- `C3-S15-TOT-02` **Toto** — **Verte ? C'est Monsieur Hubert !**  
+  *Green? It's Mr Hubert!*  [Hides behind Madame.]
+- `C3-S15-ISI-04` **Isidore Ménard** — **Non, Toto. Monsieur Hubert est en haut, avec Maïwenn.**  
+  *No, Toto. Mr Hubert is upstairs, with Maïwenn.*  [Calm, one eyebrow up.]
+- ⚙️ *scene change: {"who": ["ISI", "KER", "TOT", "LUL", "LAG"]}*
+- `C3-S15-LAG-01` **Madame Lagarde** — **Le puits est fermé ! La police est dans la ruelle ! Et les galeries… je ne trouve pas la sortie ! Vite, la grille… Oh !**  
+  *The well is shut! The police are in the lane! And the galleries… I can't find the way out! Quick, the gate… Oh!*  [Stumbles into the light with Hubert's green candle, out of breath; stops dead.]
+- `C3-S15-KER-04` **Madame de Kerbriand** — **Madame Lagarde.**  
+  *Madame Lagarde.*  [Cold. Her cane thumps the floor.]
+- `C3-S15-LAG-02` **Madame Lagarde** — **Madame…**  
+  *Madame…*  [A small voice.]
+- `C3-S15-KER-05` **Madame de Kerbriand** — **Madame Lagarde. Là. Assise.**  
+  *Madame Lagarde. There. Sit.*
+- `C3-S15-LAG-03` **Madame Lagarde** — **Oui… c'est moi. Je descends par le puits. Je casse le vieux mur. Je prends le vin, et je vends le vin.**  
+  *Yes… it's me. I go down through the well. I break the old wall. I take the wine, and I sell the wine.*  [Sits on a crate, the green candle shaking in her hand.]
+- `C3-S15-LAG-04` **Madame Lagarde** — **À vingt-trois heures, le marchand de vin frappe sur le tuyau : toc, toc, toc… et toc, toc. C'est notre signal.**  
+  *At eleven the wine merchant knocks on the pipe: knock, knock, knock… and knock, knock. It's our signal.*
+- `C3-S15-LAG-05` **Madame Lagarde** — **Et je prends la charrette de Monsieur Roussel. Cri, cri, cri… et le vin part.**  
+  *And I take Mr Roussel's cart. Squeak, squeak, squeak… and the wine goes away.*
+- `C3-S15-LAG-06` **Madame Lagarde** — **Mais mardi, Madame dit : « Samedi, Monsieur Fabre compte le vin. » Deux étagères vides ! J'ai peur !**  
+  *But on Tuesday Madame says: 'On Saturday Mr Fabre counts the wine.' Two empty shelves! I'm scared!*
+- `C3-S15-LAG-07` **Madame Lagarde** — **Monsieur Hubert sort chaque nuit. Alors, je prends sa bougie verte. Samedi, tout le monde dit : « C'est Hubert ! »**  
+  *Mr Hubert goes out every night. So I take his green candle. On Saturday everyone says: 'It's Hubert!'*  [Miserable.]
+- `C3-S15-ISI-05` **Isidore Ménard** — **Un menteur, ça ment. Mais une bougie, ça ne ment pas.**  
+  *A liar lies. But a candle doesn't lie.*  [Eyebrow up.]
+- `C3-S15-KER-06` **Madame de Kerbriand** — **Madame Lagarde ! Mon vin… et mon neveu ! Vous êtes une menteuse !**  
+  *Madame Lagarde! My wine… and my nephew! You are a liar!*  [Dry as a bone.]
+- `C3-S15-ISI-06` **Isidore Ménard** — **Votre petite clé, madame. Pour le cadenas. Montons : la police attend.**  
+  *Your little key, madame. For the padlock. Let's go up: the police are waiting.*  [Holds out his hand; she drops the little padlock key into it.]
 - `C3-S15-TOT-01` **Toto** — **Hep ! Hep ! Allons voir la tour Eiffel !**  
   *Hey! Hey! Let's go and see the Eiffel Tower!*
 
 ## C3-S16 · Le matin à Paris — 7h30
 
-> Setting: `rue` · present: Isidore Ménard, Toto, Lulu, Madame de Kerbriand, Maïwenn, Madame Lagarde, Monsieur Roussel
+> Setting: `rue` · present: Isidore Ménard, Toto, Lulu, Madame de Kerbriand, Maïwenn, Monsieur Hubert, Monsieur Roussel
 
-- `C3-S16-MAI-01` **Maïwenn** — **Pas d'Ankou ! Pas de mort ! Une charrette… et un neveu. Merci, inspecteur !**  
-  *No Ankou! No Death! A cart… and a nephew. Thank you, inspector!*  [Laughing and crying.]
-- `C3-S16-LAG-01` **Madame Lagarde** — **Je vois tout, moi. Les agents, les caves, les neveux !**  
-  *I see everything, me. The policemen, the cellars, the nephews!*  [Proud.]
-- `C3-S16-LAG-02` **Madame Lagarde** — **La police prend Monsieur Hubert. Son train de huit heures part sans lui !**  
-  *The police are taking Mr Hubert. His eight o'clock train leaves without him!*  [Delighted.]
-- `C3-S16-KER-02` **Madame de Kerbriand** — **Hubert, en prison. Et après, il travaille ! Chez Monsieur Roussel !**  
-  *Hubert, to prison. And afterwards, he works! At Mr Roussel's!*  [Stern, then a glint of mischief.]
+- `C3-S16-MAI-02` **Maïwenn** — **Pas d'Ankou ! Pas de mort ! Une charrette… et une concierge. Merci, inspecteur !**  
+  *No Ankou! No Death! A cart… and a concierge. Thank you, inspector!*  [Laughing and crying.]
+- `C3-S16-ISI-03` **Isidore Ménard** — **Madame Lagarde voit tout… et elle prend tout.**  
+  *Madame Lagarde sees everything… and takes everything.*  [Dry, one eyebrow up.]
+- `C3-S16-HUB-01` **Monsieur Hubert** — **La police prend Madame Lagarde. Et moi… je ne pars pas à Bordeaux.**  
+  *The police are taking Madame Lagarde. And me… I'm not going to Bordeaux.*  [Sheepish.]
+- `C3-S16-KER-03` **Madame de Kerbriand** — **Non, Hubert. Plus de cartes ! Tu travailles. Chez Monsieur Roussel !**  
+  *No, Hubert. No more cards! You're going to work. At Mr Roussel's!*  [Stern, then a glint of mischief.]
 - `C3-S16-ROU-02` **Monsieur Roussel** — **Avec plaisir ! Ma presse a besoin d'un homme !**  
   *With pleasure! My press needs a man!*  [Booming laugh.]
 - `C3-S16-ROU-01` **Monsieur Roussel** — **Et ma charrette ? Elle chante toujours : cri, cri, cri !**  
@@ -653,3 +730,48 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *Yes, Toto. The Eiffel Tower. But first…*  [Looks down at the old drain grating in the street.]
 - `C3-S16-ISI-02` **Isidore Ménard** — **Un bruit, c'est toujours quelqu'un.**  
   *A noise is always somebody.*  [Opens his umbrella. It is raining. Of course.]
+- `C3-S16-KER-04` **Madame de Kerbriand** — **Et ce soir, à vingt heures, grand dîner chez moi ! Vous êtes tous invités !**  
+  *And tonight at eight, a grand dinner at my house! You are all invited!*  [Raps her cane on the cobbles, delighted.]
+- `C3-S16-TOT-02` **Toto** — **Et la tour Eiffel ?!**  
+  *And the Eiffel Tower?!*  [Outraged.]
+- `C3-S16-ISI-04` **Isidore Ménard** — **Demain, Toto. Ce soir… on mange !**  
+  *Tomorrow, Toto. Tonight… we eat!*  [Rubs his hands, eyebrows dancing.]
+
+## C3-S17 · Le grand dîner — 20h00
+
+> Setting: `fin3` · present: 
+
+- `C3-S17-MAI-01` **Maïwenn** — **À table ! Ce soir, un vrai dîner de Paris !**  
+  *Dinner's ready! Tonight, a real Paris dinner!*  [Carries in a steaming tureen.]
+- `C3-S17-MAI-02` **Maïwenn** — **Une soupe à l'oignon, un coq au vin, du fromage… et une tarte aux pommes !**  
+  *An onion soup, a coq au vin, some cheese… and an apple tart!*  [Proud, ticking the dishes off on her fingers.]
+- `C3-S17-TOT-01` **Toto** — **Pas de crêpes ?**  
+  *No crêpes?*  [Disappointed.]
+- `C3-S17-MAI-03` **Maïwenn** — **Ce soir, non. Ce soir, c'est Paris !**  
+  *Not tonight. Tonight, it's Paris!*  [Laughing.]
+- `C3-S17-ROU-01` **Monsieur Roussel** — **Et voilà le pain ! Une baguette, toute chaude !**  
+  *And here's the bread! A baguette, nice and hot!*  [Booming, waving a long loaf.]
+- `C3-S17-ISI-01` **Isidore Ménard** — **Une soupe, un coq au vin, une baguette… Madame, c'est magnifique !**  
+  *A soup, a coq au vin, a baguette… Madame, it's magnificent!*  [Tucks his napkin into his collar.]
+- `C3-S17-KER-01` **Madame de Kerbriand** — **Et maintenant… le vin de mon mari.**  
+  *And now… my husband's wine.*  [Holds up an old, dusty bottle.]
+- `C3-S17-KER-02` **Madame de Kerbriand** — **On ouvre une bouteille… avant le prochain voleur !**  
+  *Let's open a bottle… before the next thief comes!*  [A wicked little smile, corkscrew already in hand.]
+- `C3-S17-TOT-02` **Toto** — **Aaah ! Un bruit !**  
+  *Aaah! A noise!*  [Jumps on his chair.]
+- `C3-S17-ISI-02` **Isidore Ménard** — **Un bruit, c'est toujours quelqu'un, Toto. Ce soir… c'est un bouchon !**  
+  *A noise is always somebody, Toto. Tonight… it's a cork!*  [Eyebrow up, very pleased with himself.]
+- `C3-S17-HUB-01` **Monsieur Hubert** — **Pour moi, de l'eau, ma tante. Et plus de cartes !**  
+  *Water for me, auntie. And no more cards!*  [Sheepish, hand on heart.]
+- `C3-S17-LUL-01` **Lulu** — **Pour moi aussi, de l'eau… et beaucoup de tarte !**  
+  *Water for me too… and lots of tart!*  [Already eyeing the apple tart.]
+- `C3-S17-ROU-02` **Monsieur Roussel** — **Santé, madame ! Santé, inspecteur !**  
+  *Cheers, madame! Cheers, inspector!*  [Raises his glass high.]
+- `C3-S17-KER-03` **Madame de Kerbriand** — **Santé ! Et merci, inspecteur.**  
+  *Cheers! And thank you, inspector.*  [Warm, for once.]
+- `C3-S17-ISI-03` **Isidore Ménard** — **Hmm… Un grand vin. Un très, très grand vin.**  
+  *Mmm… A great wine. A very, very great wine.*  [Tastes, eyes closed in bliss.]
+- `C3-S17-TOT-03` **Toto** — **Inspecteur ! Il pleut !**  
+  *Inspector! It's raining!*  [Nose against the window.]
+- `C3-S17-ISI-04` **Isidore Ménard** — **Il pleut ? Très bien. Encore un peu de vin, madame, s'il vous plaît !**  
+  *It's raining? Very good. A little more wine, madame, please!*  [Holds out his glass, perfectly happy.]

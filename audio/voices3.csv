@@ -59,8 +59,8 @@ C3-S02-LUL-02,Kore,"quick, cheeky and fearless, a Parisian street child","Moi, j
 C3-S02-LUL-02.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi, je passe par la ruelle, derrière. Il y a un vieux puits, avec des marches."
 C3-S02-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Des marches ? Pour quoi faire ?
 C3-S02-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Des marches ? Pour quoi faire ?
-C3-S02-LUL-03,Kore,"quick, cheeky and fearless, a Parisian street child",Pour descendre ! Mais chut !
-C3-S02-LUL-03.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pour descendre ! Mais chut !
+C3-S02-LUL-04,Kore,"quick, cheeky and fearless, a Parisian street child",Pour descendre sous la rue ! Mais chut !
+C3-S02-LUL-04.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pour descendre sous la rue ! Mais chut !
 C3-S02-ROU-01,Charon,"deep, booming and jovial",Pardon ! Pardon ! Ma charrette !
 C3-S02-ROU-01.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pardon ! Pardon ! Ma charrette !
 C3-S02-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Cri, cri, cri ! Elle chante !"
@@ -69,6 +69,8 @@ C3-S02-ROU-02,Charon,"deep, booming and jovial","Ha ! Elle chante toujours. Cri,
 C3-S02-ROU-02.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ha ! Elle chante toujours. Cri, cri, cri ! Je suis Roussel, l'imprimeur."
 C3-S02-ROU-03,Charon,"deep, booming and jovial",Mon atelier ouvre à sept heures. Il ferme à vingt-deux heures. Après : silence !
 C3-S02-ROU-03.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mon atelier ouvre à sept heures. Il ferme à vingt-deux heures. Après : silence !
+C3-S02-ROU-05,Charon,"deep, booming and jovial","Le soir, je joue aux cartes au Café du Lion, au coin de la rue. Avec les amis !"
+C3-S02-ROU-05.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le soir, je joue aux cartes au Café du Lion, au coin de la rue. Avec les amis !"
 C3-S02-ROU-04,Charon,"deep, booming and jovial","Ma charrette ? Je la prête à tout le monde. Aux voisins, aux amis…"
 C3-S02-ROU-04.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ma charrette ? Je la prête à tout le monde. Aux voisins, aux amis…"
 C3-S02-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",À tout le monde. Hmm.
@@ -77,8 +79,14 @@ C3-S02-LAG-01,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","B
 C3-S02-LAG-01.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Bonjour, bonjour ! Vous êtes l'inspecteur ? Je suis Madame Lagarde, la concierge."
 C3-S02-LAG-02,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Je vois tout. J'entends tout. Cette porte : personne n'entre, personne ne sort. Je vois !"
 C3-S02-LAG-02.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je vois tout. J'entends tout. Cette porte : personne n'entre, personne ne sort. Je vois !"
-C3-S02-LAG-03,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","J'ai les clés de la maison : la porte, le grenier… mais pas la cave !"
-C3-S02-LAG-03.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","J'ai les clés de la maison : la porte, le grenier… mais pas la cave !"
+C3-S02-LAG-05,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Et j'écris tout, dans mon carnet ! Avec mon crayon jaune… Mon crayon ? Où est mon crayon ?"
+C3-S02-LAG-05.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et j'écris tout, dans mon carnet ! Avec mon crayon jaune… Mon crayon ? Où est mon crayon ?"
+C3-S02-TOT-04,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Il n'est pas dans vos cheveux !
+C3-S02-TOT-04.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Il n'est pas dans vos cheveux !
+C3-S02-LAG-06,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",Mon crayon est toujours dans mes cheveux. Toujours ! Et aujourd'hui… rien. Bizarre !
+C3-S02-LAG-06.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mon crayon est toujours dans mes cheveux. Toujours ! Et aujourd'hui… rien. Bizarre !
+C3-S02-LAG-07,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","J'ai les clés de la maison, des grandes et des petites : la porte, le grenier, les chambres… mais pas la cave !"
+C3-S02-LAG-07.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","J'ai les clés de la maison, des grandes et des petites : la porte, le grenier, les chambres… mais pas la cave !"
 C3-S02-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Très bien, madame. Et Madame de Kerbriand ?"
 C3-S02-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Très bien, madame. Et Madame de Kerbriand ?"
 C3-S02-LAG-04,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",Au premier étage. L'escalier est à droite. Le salon est tout droit.
@@ -101,8 +109,10 @@ C3-S03-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who i
 C3-S03-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je suis à Paris depuis mardi. Chaque soir, à vingt-trois heures : toc, toc, toc… et toc, toc."
 C3-S03-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Le bruit vient d'en bas, de la cave."
 C3-S03-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le bruit vient d'en bas, de la cave."
-C3-S03-KER-10,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Mardi soir, je veux descendre. Mais Hubert dit :  Non, ma tante ! Les rats !  Je déteste les rats."
-C3-S03-KER-10.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mardi soir, je veux descendre. Mais Hubert dit :  Non, ma tante ! Les rats !  Je déteste les rats."
+C3-S03-KER-11,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Sous Paris, il y a les catacombes. Ma cave touche les catacombes. Mais le vieux passage est fermé : il y a un mur. C'est le mur de mon mari."
+C3-S03-KER-11.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Sous Paris, il y a les catacombes. Ma cave touche les catacombes. Mais le vieux passage est fermé : il y a un mur. C'est le mur de mon mari."
+C3-S03-KER-12,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Moi, je ne descends pas. Il y a des rats. Je déteste les rats !"
+C3-S03-KER-12.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi, je ne descends pas. Il y a des rats. Je déteste les rats !"
 C3-S03-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Trois coups… et deux coups. Hmm.
 C3-S03-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Trois coups… et deux coups. Hmm.
 C3-S03-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Trois et deux : ça fait ?
@@ -113,6 +123,8 @@ C3-S03-ISI-W01,Sadaltager,"warm, theatrical and gently amused, like a kind schoo
 C3-S03-ISI-W01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non, c'est faux. Trois, et deux : un, deux, trois, quatre, cinq."
 C3-S03-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Cinq coups. Toujours cinq.
 C3-S03-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Cinq coups. Toujours cinq.
+C3-S03-MAI-05,Sulafat,"warm, kind and plain-spoken",Les catacombes ? Les morts… sous la maison ?!
+C3-S03-MAI-05.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Les catacombes ? Les morts… sous la maison ?!
 C3-S03-MAI-01,Sulafat,"warm, kind and plain-spoken","Madame, c'est l'Ankou ! Chez nous, en Bretagne, l'Ankou, c'est la mort."
 C3-S03-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Madame, c'est l'Ankou ! Chez nous, en Bretagne, l'Ankou, c'est la mort."
 C3-S03-MAI-02,Sulafat,"warm, kind and plain-spoken","Il a une charrette. Cri, cri, cri… la nuit, dans la ruelle !"
@@ -131,28 +143,30 @@ C3-S03-HUB-01,Achird,"smooth, quick and a little breathless, nervous underneath"
 C3-S03-HUB-01.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ma tante ! C'est la presse de Roussel ! Ou un fantôme ! Cette maison est folle ! Vendez la maison !
 C3-S03-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright","C'est faux ! La presse fait toc, toc, toc, toc… Pas trois, et deux !"
 C3-S03-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","C'est faux ! La presse fait toc, toc, toc, toc… Pas trois, et deux !"
-C3-S03-KER-06,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Voici Hubert, mon neveu. Il ne travaille pas. Il n'a pas d'argent. Il habite chez moi."
-C3-S03-KER-06.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Voici Hubert, mon neveu. Il ne travaille pas. Il n'a pas d'argent. Il habite chez moi."
+C3-S03-KER-13,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Voici Hubert, mon neveu. Il habite ici. Il dort toute la journée !"
+C3-S03-KER-13.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Voici Hubert, mon neveu. Il habite ici. Il dort toute la journée !"
 C3-S03-HUB-02,Achird,"smooth, quick and a little breathless, nervous underneath","Moi, je pars demain matin. Bordeaux. Mon train est à huit heures."
 C3-S03-HUB-02.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi, je pars demain matin. Bordeaux. Mon train est à huit heures."
 C3-S03-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Monsieur Hubert a deux clés ! Une grande… et une petite !
 C3-S03-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Hubert a deux clés ! Une grande… et une petite !
 C3-S03-HUB-04,Achird,"smooth, quick and a little breathless, nervous underneath","La grande, c'est la cave. La petite… ce n'est rien. Rien !"
 C3-S03-HUB-04.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La grande, c'est la cave. La petite… ce n'est rien. Rien !"
+C3-S03-TOT-04,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Oh ! Des cartes ! Par terre !
+C3-S03-TOT-04.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh ! Des cartes ! Par terre !
+C3-S03-HUB-05,Achird,"smooth, quick and a little breathless, nervous underneath",Ce n'est rien ! Des cartes… pour jouer. C'est tout !
+C3-S03-HUB-05.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ce n'est rien ! Des cartes… pour jouer. C'est tout !
+C3-S03-ISI-08,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Pour jouer. Hmm.
+C3-S03-ISI-08.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pour jouer. Hmm.
 C3-S03-KER-07,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert est toujours pressé.
 C3-S03-KER-07.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert est toujours pressé.
-C3-S03-KER-08,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Et il y a un autre problème. Monsieur Fabre, le clerc du notaire. Lundi, il vient compter le vin dans la cave. Pour mon testament."
-C3-S03-KER-08.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et il y a un autre problème. Monsieur Fabre, le clerc du notaire. Lundi, il vient compter le vin dans la cave. Pour mon testament."
-C3-S03-KER-09,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Après lundi : plus de Monsieur Fabre ! Le notaire téléphone chaque jour :  Où est mon clerc ?
-C3-S03-KER-09.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Après lundi : plus de Monsieur Fabre ! Le notaire téléphone chaque jour :  Où est mon clerc ?
-C3-S03-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Lundi… mardi… mercredi… jeudi. Quatre jours sans Monsieur Fabre !
-C3-S03-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Lundi… mardi… mercredi… jeudi. Quatre jours sans Monsieur Fabre !
-C3-S03-HUB-03,Achird,"smooth, quick and a little breathless, nervous underneath","Ma tante, Monsieur Fabre part à seize heures. Il part, c'est tout."
-C3-S03-HUB-03.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ma tante, Monsieur Fabre part à seize heures. Il part, c'est tout."
-C3-S03-MAI-04,Sulafat,"warm, kind and plain-spoken","Et son chapeau est dans la cave ! Ce matin, je descends chercher du vin. Je vois un trou dans le mur… et un chapeau !"
-C3-S03-MAI-04.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et son chapeau est dans la cave ! Ce matin, je descends chercher du vin. Je vois un trou dans le mur… et un chapeau !"
-C3-S03-ISI-07,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un chapeau… sans monsieur. Madame, la cave, s'il vous plaît."
-C3-S03-ISI-07.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un chapeau… sans monsieur. Madame, la cave, s'il vous plaît."
+C3-S03-KER-14,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Et samedi, Monsieur Fabre, le clerc du notaire, vient compter le vin. Pour mon testament."
+C3-S03-KER-14.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et samedi, Monsieur Fabre, le clerc du notaire, vient compter le vin. Pour mon testament."
+C3-S03-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Jeudi… vendredi… samedi. Hmm.
+C3-S03-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Jeudi… vendredi… samedi. Hmm.
+C3-S03-MAI-06,Sulafat,"warm, kind and plain-spoken","Et ce matin, je descends chercher du vin. Je vois un trou dans le mur… et des briques par terre ! J'ai peur. Je remonte vite !"
+C3-S03-MAI-06.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et ce matin, je descends chercher du vin. Je vois un trou dans le mur… et des briques par terre ! J'ai peur. Je remonte vite !"
+C3-S03-ISI-10,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un trou dans le mur. Madame, la cave, s'il vous plaît."
+C3-S03-ISI-10.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un trou dans le mur. Madame, la cave, s'il vous plaît."
 C3-S04-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Maïwenn, pourquoi tu as des bougies ? Trois bougies neuves !"
 C3-S04-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Maïwenn, pourquoi tu as des bougies ? Trois bougies neuves !"
 C3-S04-MAI-01,Sulafat,"warm, kind and plain-spoken","Madame donne une bougie à chacun, chaque soir. Chacun a sa couleur."
@@ -188,8 +202,8 @@ C3-S04-MAI-05,Sulafat,"warm, kind and plain-spoken","Chaque matin, à quatre heu
 C3-S04-MAI-05.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Chaque matin, à quatre heures, je me lève pour le pain. J'allume ma bougie bleue."
 C3-S04-TOT-04,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Moi, je mange le pain !"
 C3-S04-TOT-04.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi, je mange le pain !"
-C3-S04-TOT-05,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison !"
-C3-S04-TOT-05.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison !"
+C3-S04-TOT-06,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison ! C'est mon signal secret !"
+C3-S04-TOT-06.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison ! C'est mon signal secret !"
 C3-S04-MAI-06,Sulafat,"warm, kind and plain-spoken","Chut, Toto ! Pas ça ! Le tuyau descend à la cave !"
 C3-S04-MAI-06.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Chut, Toto ! Pas ça ! Le tuyau descend à la cave !"
 C3-S04-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Inspecteur ! La cave ! Venez !
@@ -210,18 +224,26 @@ C3-S05-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind school
 C3-S05-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Quatre dans le livre… Deux ici. Hmm.
 C3-S05-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Deux étagères vides ?! Mon vin ! Où est mon vin ?
 C3-S05-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Deux étagères vides ?! Mon vin ! Où est mon vin ?
-C3-S05-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","La cave a deux clés : j'ai une clé, et Hubert a l'autre clé. Lundi, je suis à Saint-Malo !"
-C3-S05-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La cave a deux clés : j'ai une clé, et Hubert a l'autre clé. Lundi, je suis à Saint-Malo !"
-C3-S05-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Inspecteur ! Un chapeau !
-C3-S05-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Un chapeau !
-C3-S05-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Un chapeau noir. Dedans :  J. Fabre .
-C3-S05-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un chapeau noir. Dedans :  J. Fabre .
-C3-S05-KER-05,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Le chapeau de Monsieur Fabre ! Ici, dans ma cave !"
-C3-S05-KER-05.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le chapeau de Monsieur Fabre ! Ici, dans ma cave !"
+C3-S05-KER-07,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","La cave a deux clés : j'ai une clé, et Hubert a l'autre clé."
+C3-S05-KER-07.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La cave a deux clés : j'ai une clé, et Hubert a l'autre clé."
 C3-S05-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et là, le mur : un trou. Derrière le trou… un escalier."
 C3-S05-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et là, le mur : un trou. Derrière le trou… un escalier."
-C3-S05-KER-06,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Un escalier ?! Sous ma maison ?!
-C3-S05-KER-06.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un escalier ?! Sous ma maison ?!
+C3-S05-KER-08,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Le vieux passage ! Le mur de mon mari !
+C3-S05-KER-08.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le vieux passage ! Le mur de mon mari !
+C3-S05-ISI-07,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Regardez les briques du mur. Elles sont ici, dans la cave."
+C3-S05-ISI-07.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Regardez les briques du mur. Elles sont ici, dans la cave."
+C3-S05-Q02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Quelqu'un casse le mur. Il vient d'en haut… ou d'en bas ?
+C3-S05-Q02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Quelqu'un casse le mur. Il vient d'en haut… ou d'en bas ?
+C3-S05-Q02-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",d'en haut
+C3-S05-Q02-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",d'en bas
+C3-S05-ISI-W02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Non… Regardez bien : les briques tombent ici, dans la cave."
+C3-S05-ISI-W02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non… Regardez bien : les briques tombent ici, dans la cave."
+C3-S05-ISI-08,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",D'en bas. Hmm.
+C3-S05-ISI-08.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",D'en bas. Hmm.
+C3-S05-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Inspecteur ! Un crayon ! Là, dans les briques !"
+C3-S05-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Inspecteur ! Un crayon ! Là, dans les briques !"
+C3-S05-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Un petit crayon. Hmm.
+C3-S05-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un petit crayon. Hmm.
 C3-S05-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez : un vieux tuyau de fer. Il descend avec l'escalier.
 C3-S05-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez : un vieux tuyau de fer. Il descend avec l'escalier.
 C3-S05-MAI-01,Sulafat,"warm, kind and plain-spoken","Moi, je ne descends pas ! Non et non !"
@@ -256,16 +278,14 @@ C3-S06-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who i
 C3-S06-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Une grille ! Fermée ! Avec un cadenas !
 C3-S06-ISI-13,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Une grille de fer, très solide. Et un petit cadenas : il faut une petite clé."
 C3-S06-ISI-13.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une grille de fer, très solide. Et un petit cadenas : il faut une petite clé."
-C3-S06-ISI-08,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Monsieur Fabre ? Monsieur Fabre !
-C3-S06-ISI-08.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Fabre ? Monsieur Fabre !
-C3-S06-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Silence. Seulement l'eau : plic… plic… plic…
-C3-S06-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Silence. Seulement l'eau : plic… plic… plic…
 C3-S06-ISI-14,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Je frappe sur le tuyau : toc, toc, toc… et toc, toc."
 C3-S06-ISI-14.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je frappe sur le tuyau : toc, toc, toc… et toc, toc."
-C3-S06-ISI-15,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",… Toc. Très loin. Un écho ? Ou quelqu'un ?
-C3-S06-ISI-15.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",… Toc. Très loin. Un écho ? Ou quelqu'un ?
-C3-S06-ISI-10,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Regardez : la galerie continue derrière la grille… vers la ruelle ? Peut-être vers le puits de Lulu ?
-C3-S06-ISI-10.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Regardez : la galerie continue derrière la grille… vers la ruelle ? Peut-être vers le puits de Lulu ?
+C3-S06-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Silence. Seulement l'eau : plic… plic… plic…
+C3-S06-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Silence. Seulement l'eau : plic… plic… plic…
+C3-S06-ISI-16,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Personne ne répond. Hmm.
+C3-S06-ISI-16.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Personne ne répond. Hmm.
+C3-S06-ISI-17,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Regardez : la galerie continue derrière la grille, sous la rue… Vers où ?"
+C3-S06-ISI-17.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Regardez : la galerie continue derrière la grille, sous la rue… Vers où ?"
 C3-S06-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Pas de clé ! Une grille dans ma maison ! Qui a la clé du cadenas ?
 C3-S06-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pas de clé ! Une grille dans ma maison ! Qui a la clé du cadenas ?
 C3-S06-KER-05,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert a la clé de la cave… mais le cadenas ?
@@ -276,131 +296,169 @@ C3-S06-KER-06,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who i
 C3-S06-KER-06.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oui ! La police ! Tout de suite !
 C3-S06-ISI-12,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Montons. Je téléphone au commissariat.
 C3-S06-ISI-12.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Montons. Je téléphone au commissariat.
-C3-HUB-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le commissariat dit :  C'est la Toussaint. Demain, à six heures.  Demain ? Non ! Ce soir, je cherche la clé du cadenas. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !"
-C3-HUB-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le commissariat dit :  C'est la Toussaint. Demain, à six heures.  Demain ? Non ! Ce soir, je cherche la clé du cadenas. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !"
+C3-HUB-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le commissariat dit :  C'est la Toussaint. Demain, à six heures.  Demain ? Non ! Ce soir, je cherche le voleur. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !"
+C3-HUB-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le commissariat dit :  C'est la Toussaint. Demain, à six heures.  Demain ? Non ! Ce soir, je cherche le voleur. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !"
 C3-HUB-ISI-OU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Hier soir, à vingt-trois heures, vous êtes où ?"
 C3-HUB-ISI-OU.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Hier soir, à vingt-trois heures, vous êtes où ?"
 C3-HUB-ISI-QUOI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Qu'est-ce que vous faites ?
 C3-HUB-ISI-QUOI.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Qu'est-ce que vous faites ?
-C3-HUB-ISI-QUI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Cette semaine, vous voyez quoi ? Vous voyez qui ?"
-C3-HUB-ISI-QUI.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Cette semaine, vous voyez quoi ? Vous voyez qui ?"
+C3-HUB-ISI-QUI2,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et la nuit, vous voyez qui ?"
+C3-HUB-ISI-QUI2.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et la nuit, vous voyez qui ?"
 C3-HUB-KER-OU,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Dans ma chambre, au premier étage."
 C3-HUB-KER-OU.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Dans ma chambre, au premier étage."
 C3-HUB-KER-QUOI,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Je lis. À vingt-trois heures, j'éteins ma bougie. Toujours !"
 C3-HUB-KER-QUOI.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je lis. À vingt-trois heures, j'éteins ma bougie. Toujours !"
-C3-HUB-KER-QUI,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Moi ? Rien. J'arrive à Paris mardi. Mais Hubert est pressé… très pressé !
-C3-HUB-KER-QUI.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Moi ? Rien. J'arrive à Paris mardi. Mais Hubert est pressé… très pressé !
+C3-HUB-KER-QUI2,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","La nuit ? Je dors, moi. Mais samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde : à Hubert, à Maïwenn, à Madame Lagarde."
+C3-HUB-KER-QUI2.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La nuit ? Je dors, moi. Mais samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde : à Hubert, à Maïwenn, à Madame Lagarde."
 C3-HUB-MAI-OU,Sulafat,"warm, kind and plain-spoken",Dans ma chambre. J'ai peur.
 C3-HUB-MAI-OU.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Dans ma chambre. J'ai peur.
 C3-HUB-MAI-QUOI,Sulafat,"warm, kind and plain-spoken","J'entends : toc, toc, toc… et toc, toc. Et à quatre heures, je me lève pour le pain."
 C3-HUB-MAI-QUOI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","J'entends : toc, toc, toc… et toc, toc. Et à quatre heures, je me lève pour le pain."
-C3-HUB-MAI-QUI,Sulafat,"warm, kind and plain-spoken","Lundi, à quinze heures, je suis dans la cuisine. Monsieur Fabre descend à la cave avec Monsieur Hubert."
-C3-HUB-MAI-QUI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Lundi, à quinze heures, je suis dans la cuisine. Monsieur Fabre descend à la cave avec Monsieur Hubert."
+C3-HUB-MAI-QUI2,Sulafat,"warm, kind and plain-spoken","À quatre heures, je me lève pour le pain. Et je vois Monsieur Hubert : il rentre ! Chaque nuit ! Chut…"
+C3-HUB-MAI-QUI2.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À quatre heures, je me lève pour le pain. Et je vois Monsieur Hubert : il rentre ! Chaque nuit ! Chut…"
 C3-HUB-HUB-OU,Achird,"smooth, quick and a little breathless, nervous underneath","Dans mon lit, bien sûr !"
 C3-HUB-HUB-OU.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Dans mon lit, bien sûr !"
 C3-HUB-HUB-QUOI,Achird,"smooth, quick and a little breathless, nervous underneath","Je dors. Moi, je n'entends rien."
 C3-HUB-HUB-QUOI.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je dors. Moi, je n'entends rien."
-C3-HUB-HUB-QUI,Achird,"smooth, quick and a little breathless, nervous underneath","Monsieur Fabre ? Lundi, à seize heures, il part. C'est tout."
-C3-HUB-HUB-QUI.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Monsieur Fabre ? Lundi, à seize heures, il part. C'est tout."
+C3-HUB-HUB-QUI2,Achird,"smooth, quick and a little breathless, nervous underneath","Personne ! Je dors, je vous dis ! Et demain, à huit heures, je pars !"
+C3-HUB-HUB-QUI2.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Personne ! Je dors, je vous dis ! Et demain, à huit heures, je pars !"
 C3-HUB-LAG-OU,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Dans ma loge, en bas. Je ne dors pas, moi !"
 C3-HUB-LAG-OU.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Dans ma loge, en bas. Je ne dors pas, moi !"
 C3-HUB-LAG-QUOI,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","J'écoute. À vingt-trois heures : toc, toc, toc… et toc, toc."
 C3-HUB-LAG-QUOI.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","J'écoute. À vingt-trois heures : toc, toc, toc… et toc, toc."
-C3-HUB-LAG-QUI,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Lundi, à quinze heures, Monsieur Fabre entre. Il ne sort pas ! Je vois tout. À dix-sept heures, Monsieur Hubert sort. Seul."
-C3-HUB-LAG-QUI.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Lundi, à quinze heures, Monsieur Fabre entre. Il ne sort pas ! Je vois tout. À dix-sept heures, Monsieur Hubert sort. Seul."
-C3-HUB-ROU-OU,Charon,"deep, booming and jovial","Chez moi, à côté. Au lit."
-C3-HUB-ROU-OU.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Chez moi, à côté. Au lit."
-C3-HUB-ROU-QUOI,Charon,"deep, booming and jovial","Ma presse ? Elle s'arrête à vingt-deux heures. Après, je dors."
-C3-HUB-ROU-QUOI.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ma presse ? Elle s'arrête à vingt-deux heures. Après, je dors."
-C3-HUB-ROU-QUI,Charon,"deep, booming and jovial","Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette. Le matin, il la rend."
-C3-HUB-ROU-QUI.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette. Le matin, il la rend."
-C3-HUB-OBJ-CHAPEAU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Le chapeau de Monsieur Fabre. Dedans :  J. Fabre .
-C3-HUB-OBJ-CHAPEAU.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le chapeau de Monsieur Fabre. Dedans :  J. Fabre .
+C3-HUB-LAG-QUI2,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",Monsieur Hubert ? Il ne sort jamais la nuit. Jamais ! Je vois tout !
+C3-HUB-LAG-QUI2.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Hubert ? Il ne sort jamais la nuit. Jamais ! Je vois tout !
+C3-HUB-ROU-OU2,Charon,"deep, booming and jovial","Au Café du Lion, au coin de la rue. Avec les amis."
+C3-HUB-ROU-OU2.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Au Café du Lion, au coin de la rue. Avec les amis."
+C3-HUB-ROU-QUOI2,Charon,"deep, booming and jovial","Ma presse s'arrête à vingt-deux heures. Après, je joue aux cartes !"
+C3-HUB-ROU-QUOI2.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ma presse s'arrête à vingt-deux heures. Après, je joue aux cartes !"
+C3-HUB-ROU-QUI2,Charon,"deep, booming and jovial","Les amis ? Chut ! Un ami, c'est un ami. Mais ma charrette… Le matin, elle n'est pas à sa place !"
+C3-HUB-ROU-QUI2.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Les amis ? Chut ! Un ami, c'est un ami. Mais ma charrette… Le matin, elle n'est pas à sa place !"
 C3-HUB-OBJ-LIVRE,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le livre de la cave : quatre étagères, vingt-quatre grands vins."
 C3-HUB-OBJ-LIVRE.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le livre de la cave : quatre étagères, vingt-quatre grands vins."
-C3-HUB-OBJ-BOUGIES,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : deux.
-C3-HUB-OBJ-BOUGIES.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : deux.
+C3-HUB-OBJ-BOUGIES2,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : six.
+C3-HUB-OBJ-BOUGIES2.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : six.
 C3-HUB-OBJ-CARTE,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",La carte de Monsieur Roussel :  Ouvert de sept heures à vingt-deux heures.
 C3-HUB-OBJ-CARTE.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La carte de Monsieur Roussel :  Ouvert de sept heures à vingt-deux heures.
+C3-HUB-OBJ-CARTES,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Les cartes de Monsieur Hubert. Et un papier du Café du Lion :  Monsieur Hubert : moins trois cents francs.
+C3-HUB-OBJ-CARTES.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Les cartes de Monsieur Hubert. Et un papier du Café du Lion :  Monsieur Hubert : moins trois cents francs.
+C3-HUB-OBJ-CRAYON,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un petit crayon jaune. Il est dans la cave, dans les briques."
+C3-HUB-OBJ-CRAYON.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un petit crayon jaune. Il est dans la cave, dans les briques."
 C3-HUB-SHOW-DEF,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hmm… Je ne sais pas.
 C3-HUB-SHOW-DEF.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… Je ne sais pas.
-C3-HUB-SHOW-CHAR-HUB,Achird,"smooth, quick and a little breathless, nervous underneath","Une charrette ? Non, non, non ! Je ne prends jamais de charrette !"
-C3-HUB-SHOW-CHAR-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une charrette ? Non, non, non ! Je ne prends jamais de charrette !"
-C3-HUB-SHOW-BOUG-HUB,Achird,"smooth, quick and a little breathless, nervous underneath",Ma bougie ? Euh… C'est une bougie. Voilà.
-C3-HUB-SHOW-BOUG-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ma bougie ? Euh… C'est une bougie. Voilà.
+C3-HUB-SHOW-CARTS-HUB,Achird,"smooth, quick and a little breathless, nervous underneath",Chut ! Pas devant ma tante ! Oui… je joue aux cartes. Et je perds beaucoup d'argent.
+C3-HUB-SHOW-CARTS-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Chut ! Pas devant ma tante ! Oui… je joue aux cartes. Et je perds beaucoup d'argent.
+C3-HUB-SHOW-CARTS-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Des cartes ? Hubert joue aux cartes ?! Je ne sais rien, moi !"
+C3-HUB-SHOW-CARTS-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Des cartes ? Hubert joue aux cartes ?! Je ne sais rien, moi !"
+C3-HUB-SHOW-CARTS-ROU,Charon,"deep, booming and jovial","Le papier du Café du Lion ! Bon… oui. Monsieur Hubert joue avec nous. Chaque nuit, de vingt-deux heures à quatre heures. Et il perd toujours !"
+C3-HUB-SHOW-CARTS-ROU.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le papier du Café du Lion ! Bon… oui. Monsieur Hubert joue avec nous. Chaque nuit, de vingt-deux heures à quatre heures. Et il perd toujours !"
+C3-HUB-SHOW-CAFE-HUB,Achird,"smooth, quick and a little breathless, nervous underneath","Chut ! Oui, c'est vrai. Je joue chaque nuit. Mais ma tante ne sait pas !"
+C3-HUB-SHOW-CAFE-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Chut ! Oui, c'est vrai. Je joue chaque nuit. Mais ma tante ne sait pas !"
+C3-HUB-SHOW-CAFE-LAG,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Au café ? Monsieur Hubert ? Non, non, non ! Il ne sort jamais. Je vois tout, moi !"
+C3-HUB-SHOW-CAFE-LAG.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Au café ? Monsieur Hubert ? Non, non, non ! Il ne sort jamais. Je vois tout, moi !"
+C3-HUB-SHOW-LAGH-HUB,Achird,"smooth, quick and a little breathless, nervous underneath",Voilà ! Madame Lagarde a raison. Je ne sors jamais. Je dors !
+C3-HUB-SHOW-LAGH-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Voilà ! Madame Lagarde a raison. Je ne sors jamais. Je dors !
+C3-HUB-SHOW-LAGH-ROU,Charon,"deep, booming and jovial","Madame Lagarde dit ça ? Hmm… Un ami, c'est un ami. Je ne dis rien."
+C3-HUB-SHOW-LAGH-ROU.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Madame Lagarde dit ça ? Hmm… Un ami, c'est un ami. Je ne dis rien."
+C3-HUB-SHOW-DORT-ROU,Charon,"deep, booming and jovial","Il dort ? Ha, ha, ha ! … Pardon. Je ne dis rien."
+C3-HUB-SHOW-DORT-ROU.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il dort ? Ha, ha, ha ! … Pardon. Je ne dis rien."
+C3-HUB-SHOW-BOUG2-HUB,Achird,"smooth, quick and a little breathless, nervous underneath",Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre. Toujours !
+C3-HUB-SHOW-BOUG2-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre. Toujours !
 C3-HUB-SHOW-BOUG-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Ma bougie blanche : neuf centimètres. Je l'éteins à vingt-trois heures. Toujours !
 C3-HUB-SHOW-BOUG-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ma bougie blanche : neuf centimètres. Je l'éteins à vingt-trois heures. Toujours !
 C3-HUB-SHOW-BOUG-MAI,Sulafat,"warm, kind and plain-spoken","Ma bougie bleue ? À quatre heures, je fais le pain. C'est normal !"
 C3-HUB-SHOW-BOUG-MAI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ma bougie bleue ? À quatre heures, je fais le pain. C'est normal !"
+C3-HUB-SHOW-BOUG2-LAG,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Les bougies ? Moi, j'ai ma lampe. Les bougies, c'est pour Madame !"
+C3-HUB-SHOW-BOUG2-LAG.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Les bougies ? Moi, j'ai ma lampe. Les bougies, c'est pour Madame !"
 C3-HUB-SHOW-CART-ROU,Charon,"deep, booming and jovial","Oui ! Vingt-deux heures. Ensuite, ma presse dort."
 C3-HUB-SHOW-CART-ROU.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oui ! Vingt-deux heures. Ensuite, ma presse dort."
-C3-HUB-SHOW-CHAP-LAG,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Le chapeau de Monsieur Fabre ! Il entre avec ce chapeau, lundi, à quinze heures ! Et il ne sort pas ! Mais personne ne demande à la concierge !"
-C3-HUB-SHOW-CHAP-LAG.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le chapeau de Monsieur Fabre ! Il entre avec ce chapeau, lundi, à quinze heures ! Et il ne sort pas ! Mais personne ne demande à la concierge !"
-C3-HUB-SHOW-CHAP-MAI,Sulafat,"warm, kind and plain-spoken",Le chapeau ! Je ne touche pas ça. Non et non !
-C3-HUB-SHOW-CHAP-MAI.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le chapeau ! Je ne touche pas ça. Non et non !
+C3-HUB-SHOW-CRAY-LAG,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Mon crayon ! … Euh… non. Ce n'est pas mon crayon. Non, non !"
+C3-HUB-SHOW-CRAY-LAG.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mon crayon ! … Euh… non. Ce n'est pas mon crayon. Non, non !"
+C3-HUB-SHOW-CRAY-HUB,Achird,"smooth, quick and a little breathless, nervous underneath","Un crayon ? Moi, je n'écris pas. Je joue… euh… je dors !"
+C3-HUB-SHOW-CRAY-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un crayon ? Moi, je n'écris pas. Je joue… euh… je dors !"
 C3-HUB-SHOW-LIVR-KER,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Le livre de mon mari ! Quatre étagères… et deux vides !
 C3-HUB-SHOW-LIVR-KER.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le livre de mon mari ! Quatre étagères… et deux vides !
 C3-HUB-SHOW-LIVR-HUB,Achird,"smooth, quick and a little breathless, nervous underneath",Un livre ? Je ne lis pas ça. Je ne sais rien.
 C3-HUB-SHOW-LIVR-HUB.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un livre ? Je ne lis pas ça. Je ne sais rien.
 C3-REU-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Mesdames, messieurs… Regardez bien. Et écoutez."
 C3-REU-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mesdames, messieurs… Regardez bien. Et écoutez."
-C3-REU-Q01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Qui ferme la grille ?
-C3-REU-Q01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Qui ferme la grille ?
-C3-REU-Q02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Et Monsieur Fabre : il est où ?
-C3-REU-Q02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et Monsieur Fabre : il est où ?
+C3-REU-Q03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Qui prend le vin ?
+C3-REU-Q03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Qui prend le vin ?
+C3-REU-Q04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Et le vin : il part par où ?
+C3-REU-Q04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et le vin : il part par où ?
 C3-REU-ISI-W,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hmm… non. Regardez le carnet.
 C3-REU-ISI-W.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm… non. Regardez le carnet.
-C3-REU-Q02-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",chez le notaire
-C3-REU-Q02-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",à Bordeaux
-C3-REU-Q02-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",sous la cave
+C3-REU-Q04-O0,Sadaltager,"repeating the learner's answer back, clearly, neutral",par la porte
+C3-REU-Q04-O1,Sadaltager,"repeating the learner's answer back, clearly, neutral",par le train
+C3-REU-Q04-O2,Sadaltager,"repeating the learner's answer back, clearly, neutral",par le puits
 C3-S10-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Les coups, c'est à vingt-trois heures. Ce n'est pas la presse : l'imprimerie ferme à vingt-deux heures."
 C3-S10-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Les coups, c'est à vingt-trois heures. Ce n'est pas la presse : l'imprimerie ferme à vingt-deux heures."
 C3-S10-ROU-01,Charon,"deep, booming and jovial","Exact ! Après vingt-deux heures, ma presse dort."
 C3-S10-ROU-01.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Exact ! Après vingt-deux heures, ma presse dort."
-C3-S10-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Cri, cri, cri : c'est la charrette de Monsieur Roussel. Chaque soir, Monsieur Hubert la prend."
-C3-S10-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Cri, cri, cri : c'est la charrette de Monsieur Roussel. Chaque soir, Monsieur Hubert la prend."
-C3-S10-HUB-01,Achird,"smooth, quick and a little breathless, nervous underneath",Non ! Je ne prends jamais de charrette !
-C3-S10-HUB-01.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non ! Je ne prends jamais de charrette !
-C3-S10-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Dans le livre : quatre étagères. Dans la cave : deux étagères vides. Et la clé, c'est vous, Hubert."
-C3-S10-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Dans le livre : quatre étagères. Dans la cave : deux étagères vides. Et la clé, c'est vous, Hubert."
-C3-S10-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Monsieur Fabre entre à quinze heures. Il ne sort pas. Vous dites :  Il part à seize heures.
-C3-S10-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Fabre entre à quinze heures. Il ne sort pas. Vous dites :  Il part à seize heures.
-C3-S10-LAG-01,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Je vois tout, moi !"
-C3-S10-LAG-01.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je vois tout, moi !"
-C3-S10-ISI-05,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et votre bougie verte, Hubert : deux centimètres. Huit heures. Hier soir, vous ne dormez pas."
-C3-S10-ISI-05.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et votre bougie verte, Hubert : deux centimètres. Huit heures. Hier soir, vous ne dormez pas."
-C3-S10-HUB-02,Achird,"smooth, quick and a little breathless, nervous underneath",Je… je… Ce n'est pas moi !
-C3-S10-HUB-02.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je… je… Ce n'est pas moi !
-C3-S10-MAI-01,Sulafat,"warm, kind and plain-spoken",Monsieur Hubert ! Et l'Ankou ?
-C3-S10-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Hubert ! Et l'Ankou ?
-C3-S10-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Il n'y a pas d'Ankou, Maïwenn. Il y a une charrette… et un neveu."
-C3-S10-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il n'y a pas d'Ankou, Maïwenn. Il y a une charrette… et un neveu."
-C3-S10-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert ! Où est Monsieur Fabre ?
-C3-S10-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert ! Où est Monsieur Fabre ?
-C3-S10-HUB-03,Achird,"smooth, quick and a little breathless, nervous underneath",Je ne sais pas ! Je pars !
-C3-S10-HUB-03.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Je ne sais pas ! Je pars !
-C3-S10-ISI-07,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Madame Lagarde, téléphonez au commissariat : un homme part ! Monsieur Roussel, le puits, dans la ruelle : fermez-le !"
-C3-S10-ISI-07.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Madame Lagarde, téléphonez au commissariat : un homme part ! Monsieur Roussel, le puits, dans la ruelle : fermez-le !"
-C3-S10-ISI-08,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","La cave, madame ! Vite !"
-C3-S10-ISI-08.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La cave, madame ! Vite !"
+C3-S10-ISI-10,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Toc, toc, toc… et toc, toc. Ce n'est pas un fantôme. C'est un signal. Quelqu'un frappe sur le tuyau, en bas, dans la galerie."
+C3-S10-ISI-10.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Toc, toc, toc… et toc, toc. Ce n'est pas un fantôme. C'est un signal. Quelqu'un frappe sur le tuyau, en bas, dans la galerie."
+C3-S10-ISI-11,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Monsieur Hubert. Vous avez la clé de la cave. Vous jouez aux cartes, et vous perdez. Et demain, vous partez à Bordeaux."
+C3-S10-ISI-11.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Monsieur Hubert. Vous avez la clé de la cave. Vous jouez aux cartes, et vous perdez. Et demain, vous partez à Bordeaux."
+C3-S10-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert ! Tu vends mon vin ?!
+C3-S10-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert ! Tu vends mon vin ?!
+C3-S10-HUB-04,Achird,"smooth, quick and a little breathless, nervous underneath","Non ! Je joue aux cartes, oui… Mais le vin, non ! Ce n'est pas moi !"
+C3-S10-HUB-04.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non ! Je joue aux cartes, oui… Mais le vin, non ! Ce n'est pas moi !"
+C3-S10-ISI-12,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Et votre bougie verte : six centimètres. Quatre heures. Et de la cire verte dans la galerie.
+C3-S10-ISI-12.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et votre bougie verte : six centimètres. Quatre heures. Et de la cire verte dans la galerie.
+C3-S10-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright","Alors, c'est Monsieur Hubert !"
+C3-S10-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Alors, c'est Monsieur Hubert !"
+C3-S10-ISI-13,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Non, Toto. Regardez bien."
+C3-S10-ISI-13.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non, Toto. Regardez bien."
+C3-S10-ISI-14,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au Café du Lion. Avec Monsieur Roussel."
+C3-S10-ISI-14.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au Café du Lion. Avec Monsieur Roussel."
+C3-S10-ROU-03,Charon,"deep, booming and jovial",C'est vrai. Il joue aux cartes avec nous. Et il perd toujours !
+C3-S10-ROU-03.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",C'est vrai. Il joue aux cartes avec nous. Et il perd toujours !
+C3-S10-MAI-02,Sulafat,"warm, kind and plain-spoken","Et à quatre heures, je le vois. Il rentre."
+C3-S10-MAI-02.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et à quatre heures, je le vois. Il rentre."
+C3-S10-ISI-15,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Alors, la nuit, la bougie verte brûle… mais Monsieur Hubert est au café. Quelqu'un prend sa bougie, dans sa chambre."
+C3-S10-ISI-15.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Alors, la nuit, la bougie verte brûle… mais Monsieur Hubert est au café. Quelqu'un prend sa bougie, dans sa chambre."
+C3-S10-ISI-16,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et les briques du mur sont dans la cave. Le voleur vient d'en bas, par le puits. Il n'a pas besoin de la clé de la cave."
+C3-S10-ISI-16.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et les briques du mur sont dans la cave. Le voleur vient d'en bas, par le puits. Il n'a pas besoin de la clé de la cave."
+C3-S10-ISI-17,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Madame Lagarde. Vous avez les clés des chambres. Et vous dites :  Monsieur Hubert ne sort jamais.  Vous voyez tout… et vous mentez.
+C3-S10-ISI-17.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame Lagarde. Vous avez les clés des chambres. Et vous dites :  Monsieur Hubert ne sort jamais.  Vous voyez tout… et vous mentez.
+C3-S10-LAG-04,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Moi ?! Non, non, non ! Je vois tout, moi !"
+C3-S10-LAG-04.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi ?! Non, non, non ! Je vois tout, moi !"
+C3-S10-ISI-18,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et votre crayon jaune, madame ? Il est dans la cave. Dans les briques."
+C3-S10-ISI-18.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et votre crayon jaune, madame ? Il est dans la cave. Dans les briques."
+C3-S10-LAG-05,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",Mon crayon…
+C3-S10-LAG-05.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mon crayon…
+C3-S10-HUB-05,Achird,"smooth, quick and a little breathless, nervous underneath","Et ma petite clé, ma tante… c'est la clé de ma boîte. Ma boîte de cartes. Pardon."
+C3-S10-HUB-05.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et ma petite clé, ma tante… c'est la clé de ma boîte. Ma boîte de cartes. Pardon."
+C3-S10-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert ! Des cartes ! Chez moi !
+C3-S10-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert ! Des cartes ! Chez moi !
+C3-S10-KER-05,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Madame Lagarde ! La police, tout de suite !"
+C3-S10-KER-05.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Madame Lagarde ! La police, tout de suite !"
+C3-S10-LAG-06,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",La police ? Ah non ! Bonsoir !
+C3-S10-LAG-06.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La police ? Ah non ! Bonsoir !
+C3-S10-HUB-06,Achird,"smooth, quick and a little breathless, nervous underneath",Ma bougie verte ! Elle prend ma bougie !
+C3-S10-HUB-06.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ma bougie verte ! Elle prend ma bougie !
+C3-S10-ISI-19,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Elle va au puits ! Monsieur Roussel, le puits, dans la ruelle : fermez-le ! Maïwenn, téléphonez au commissariat !"
+C3-S10-ISI-19.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Elle va au puits ! Monsieur Roussel, le puits, dans la ruelle : fermez-le ! Maïwenn, téléphonez au commissariat !"
+C3-S10-MAI-03,Sulafat,"warm, kind and plain-spoken",Compris ! Le commissariat !
+C3-S10-MAI-03.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Compris ! Le commissariat !
+C3-S10-ROU-02,Charon,"deep, booming and jovial",J'arrive !
+C3-S10-ROU-02.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",J'arrive !
+C3-S10-ISI-20,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le puits fermé… elle est en bas, sous la rue ! La cave, madame ! Vite !"
+C3-S10-ISI-20.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le puits fermé… elle est en bas, sous la rue ! La cave, madame ! Vite !"
 C3-S10-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Madame, restez ici !"
 C3-S10-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Madame, restez ici !"
 C3-S10-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Non ! C'est ma cave ! J'arrive !
 C3-S10-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Non ! C'est ma cave ! J'arrive !
-C3-S10-LAG-02,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Où est Toto ? Ah ! Il est parti avec eux ! Il est rapide, ce petit !"
-C3-S10-LAG-02.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Où est Toto ? Ah ! Il est parti avec eux ! Il est rapide, ce petit !"
-C3-S10-LAG-03,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Compris ! Monsieur Roussel, vite !"
-C3-S10-LAG-03.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Compris ! Monsieur Roussel, vite !"
-C3-S10-ROU-02,Charon,"deep, booming and jovial",J'arrive !
-C3-S10-ROU-02.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",J'arrive !
+C3-S10-MAI-04,Sulafat,"warm, kind and plain-spoken","Où est Toto ? Oh non ! Il part avec eux ! Il est rapide, ce petit !"
+C3-S10-MAI-04.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Où est Toto ? Oh non ! Il part avec eux ! Il est rapide, ce petit !"
+C3-S10-HUB-07,Achird,"smooth, quick and a little breathless, nervous underneath","Il est courageux, Toto. Pas moi."
+C3-S10-HUB-07.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il est courageux, Toto. Pas moi."
 C3-S11-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Cinquante-trois marches. Vite, vite !"
 C3-S11-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Cinquante-trois marches. Vite, vite !"
-C3-S11-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",La grille ! Fermée ! Hubert est de l'autre côté !
-C3-S11-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La grille ! Fermée ! Hubert est de l'autre côté !
-C3-S11-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hubert a la clé. Et nous… nous n'avons pas de clé.
-C3-S11-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert a la clé. Et nous… nous n'avons pas de clé.
-C3-S11-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Si Monsieur Fabre est là, il est seul dans le noir. Vite !"
-C3-S11-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Si Monsieur Fabre est là, il est seul dans le noir. Vite !"
+C3-S11-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",La grille ! Fermée ! Le cadenas !
+C3-S11-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La grille ! Fermée ! Le cadenas !
+C3-S11-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le cadenas de Madame Lagarde. Elle a la petite clé… et nous, nous n'avons pas de clé."
+C3-S11-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le cadenas de Madame Lagarde. Elle a la petite clé… et nous, nous n'avons pas de clé."
 C3-S11-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Madame… votre lampe. La flamme est toute petite.
 C3-S11-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame… votre lampe. La flamme est toute petite.
 C3-S11-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Plus d'huile ! Oh !
@@ -427,10 +485,16 @@ C3-S12-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind school
 C3-S12-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Quatre ?! Nous sommes trois… Qui est là ?
 C3-S12-LUL-02,Kore,"quick, cheeky and fearless, a Parisian street child","Hep ! C'est moi, Lulu ! J'entends des voix dans le puits. Je descends vite… et Monsieur Roussel ferme le puits derrière moi !"
 C3-S12-LUL-02.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Hep ! C'est moi, Lulu ! J'entends des voix dans le puits. Je descends vite… et Monsieur Roussel ferme le puits derrière moi !"
+C3-S12-LUL-09,Kore,"quick, cheeky and fearless, a Parisian street child","Après, je passe par un petit passage secret. Et voilà : je suis ici !"
+C3-S12-LUL-09.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Après, je passe par un petit passage secret. Et voilà : je suis ici !"
 C3-S12-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Lulu ! Hep ! Hep !
 C3-S12-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Lulu ! Hep ! Hep !
-C3-S12-LUL-03,Kore,"quick, cheeky and fearless, a Parisian street child","Je connais ces galeries. Il y a une porte de fer, avec un verrou. Personne ne l'ouvre. Jamais. Suivez-moi !"
-C3-S12-LUL-03.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je connais ces galeries. Il y a une porte de fer, avec un verrou. Personne ne l'ouvre. Jamais. Suivez-moi !"
+C3-S12-ISI-08,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Lulu, Madame Lagarde est de l'autre côté de la grille. Tu connais un chemin ?"
+C3-S12-ISI-08.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Lulu, Madame Lagarde est de l'autre côté de la grille. Tu connais un chemin ?"
+C3-S12-LUL-08,Kore,"quick, cheeky and fearless, a Parisian street child","Oui ! Je connais ces galeries. Il y a une vieille porte de fer, avec un verrou. Depuis un mois, elle est fermée. Bizarre ! Suivez-moi !"
+C3-S12-LUL-08.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oui ! Je connais ces galeries. Il y a une vieille porte de fer, avec un verrou. Depuis un mois, elle est fermée. Bizarre ! Suivez-moi !"
+C3-S12-LUL-10,Kore,"quick, cheeky and fearless, a Parisian street child","Moi, je n'ouvre pas les portes des autres !"
+C3-S12-LUL-10.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Moi, je n'ouvre pas les portes des autres !"
 C3-S12-ISI-05,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Nous écoutons, Lulu."
 C3-S12-ISI-05.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Nous écoutons, Lulu."
 C3-S12-LUL-04,Kore,"quick, cheeky and fearless, a Parisian street child","Pas par la grille ! Il y a un petit passage secret. Baissez la tête ! D'abord, dix pas derrière vous. Puis, à gauche."
@@ -463,62 +527,68 @@ C3-S13-LUL-01,Kore,"quick, cheeky and fearless, a Parisian street child","Vite, 
 C3-S13-LUL-01.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Vite, l'allumette brûle ! Après les croix, en haut. Dix marches."
 C3-S13-LUL-02,Kore,"quick, cheeky and fearless, a Parisian street child","Et la dernière porte, à gauche ou à droite ? À droite !"
 C3-S13-LUL-02.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et la dernière porte, à gauche ou à droite ? À droite !"
-C3-S14-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Écoutez… Trois coups… et deux coups. Là, derrière la porte !"
-C3-S14-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Écoutez… Trois coups… et deux coups. Là, derrière la porte !"
-C3-S14-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Le fantôme ! Je veux rentrer chez moi !
-C3-S14-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le fantôme ! Je veux rentrer chez moi !
-C3-S14-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un fantôme ? Non, Toto. Un fantôme ne frappe pas à vingt-trois heures. Un verrou… voilà."
-C3-S14-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un fantôme ? Non, Toto. Un fantôme ne frappe pas à vingt-trois heures. Un verrou… voilà."
-C3-S14-FAB-01,Iapetus,"weak, hoarse and very polite","Merci ! Merci ! Je suis Fabre ! Monsieur Fabre, le clerc !"
-C3-S14-FAB-01.slow,Iapetus,"weak, hoarse and very polite; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Merci ! Merci ! Je suis Fabre ! Monsieur Fabre, le clerc !"
-C3-S14-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Monsieur Fabre ! Vivant !
-C3-S14-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Monsieur Fabre ! Vivant !
-C3-S14-FAB-02,Iapetus,"weak, hoarse and very polite","Quatre jours ici. J'appelle : personne n'entend. Alors, chaque soir, j'entends l'horloge de l'église : onze coups. Et je frappe sur le tuyau, avec une bouteille : trois… et deux."
-C3-S14-FAB-02.slow,Iapetus,"weak, hoarse and very polite; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Quatre jours ici. J'appelle : personne n'entend. Alors, chaque soir, j'entends l'horloge de l'église : onze coups. Et je frappe sur le tuyau, avec une bouteille : trois… et deux."
-C3-S14-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright","C'est vous, le fantôme !"
-C3-S14-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","C'est vous, le fantôme !"
-C3-S14-FAB-03,Iapetus,"weak, hoarse and very polite","Pardon ? Du pain, s'il vous plaît…"
-C3-S14-FAB-03.slow,Iapetus,"weak, hoarse and very polite; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Pardon ? Du pain, s'il vous plaît…"
-C3-S14-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Monsieur Fabre, qui ferme la porte ?"
-C3-S14-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Monsieur Fabre, qui ferme la porte ?"
-C3-S14-FAB-04,Iapetus,"weak, hoarse and very polite","Monsieur Hubert ! Lundi, il me montre la galerie… et clac ! La porte. Chaque soir, il apporte du pain, de l'eau… et sa bougie verte."
-C3-S14-FAB-04.slow,Iapetus,"weak, hoarse and very polite; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Monsieur Hubert ! Lundi, il me montre la galerie… et clac ! La porte. Chaque soir, il apporte du pain, de l'eau… et sa bougie verte."
-C3-S14-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Verte. Hmm.
-C3-S14-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Verte. Hmm.
+C3-S14-ISI-05,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Vingt-trois heures. Écoutez…
+C3-S14-ISI-05.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Vingt-trois heures. Écoutez…
+C3-S14-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Rien. Ce soir, pas de toc, toc, toc."
+C3-S14-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Rien. Ce soir, pas de toc, toc, toc."
+C3-S14-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Le fantôme dort ?
+C3-S14-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le fantôme dort ?
+C3-S14-ISI-07,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Il n'y a pas de fantôme, Toto. Ce soir, le puits est fermé. Personne ne descend. Personne ne frappe."
+C3-S14-ISI-07.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il n'y a pas de fantôme, Toto. Ce soir, le puits est fermé. Personne ne descend. Personne ne frappe."
+C3-S14-LUL-01,Kore,"quick, cheeky and fearless, a Parisian street child","La porte de fer, c'est ici. Avec le verrou !"
+C3-S14-LUL-01.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La porte de fer, c'est ici. Avec le verrou !"
+C3-S14-ISI-08,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Un verrou… voilà.
+C3-S14-ISI-08.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un verrou… voilà.
+C3-S14-TOT-04,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Oh ! Des bouteilles !
+C3-S14-TOT-04.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Oh ! Des bouteilles !
+C3-S14-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Mon vin ! Le vin de mon mari !
+C3-S14-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mon vin ! Le vin de mon mari !
+C3-S14-ISI-09,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Le vin de votre cave, madame. Il attend ici. Mais il attend qui ?"
+C3-S14-ISI-09.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le vin de votre cave, madame. Il attend ici. Mais il attend qui ?"
+C3-S14-ISI-10,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Et là, une lampe ! Madame, prenez la lampe."
+C3-S14-ISI-10.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et là, une lampe ! Madame, prenez la lampe."
 C3-S15-LUL-01,Kore,"quick, cheeky and fearless, a Parisian street child",Hep ! Là-bas ! Une petite flamme !
 C3-S15-LUL-01.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hep ! Là-bas ! Une petite flamme !
 C3-S15-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Verte.
 C3-S15-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Verte.
-C3-S15-HUB-01,Achird,"smooth, quick and a little breathless, nervous underneath",Le puits est fermé ! Il y a la police dans la ruelle ! Madame Lagarde… elle voit tout ! Je retourne à la grille !
-C3-S15-HUB-01.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Le puits est fermé ! Il y a la police dans la ruelle ! Madame Lagarde… elle voit tout ! Je retourne à la grille !
-C3-S15-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert.
-C3-S15-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert.
-C3-S15-HUB-02,Achird,"smooth, quick and a little breathless, nervous underneath",Ma tante…
-C3-S15-HUB-02.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Ma tante…
-C3-S15-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Hubert. Là. Assis.
-C3-S15-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hubert. Là. Assis.
-C3-S15-HUB-03,Achird,"smooth, quick and a little breathless, nervous underneath","Je n'ai pas d'argent. Alors, je vends le vin de mon oncle. Lundi, Monsieur Fabre compte le vin… et il voit le trou. J'ai peur."
-C3-S15-HUB-03.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je n'ai pas d'argent. Alors, je vends le vin de mon oncle. Lundi, Monsieur Fabre compte le vin… et il voit le trou. J'ai peur."
-C3-S15-HUB-04,Achird,"smooth, quick and a little breathless, nervous underneath","Un jour, deux jours… Demain, je pars à Bordeaux. Et je dis à Madame Lagarde :  Il y a un homme dans la cave."
-C3-S15-HUB-04.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un jour, deux jours… Demain, je pars à Bordeaux. Et je dis à Madame Lagarde :  Il y a un homme dans la cave."
-C3-S15-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Quatre jours, Monsieur Hubert. Quatre."
-C3-S15-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Quatre jours, Monsieur Hubert. Quatre."
-C3-S15-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Tu es très bête, Hubert. Mon vin, mon clerc… ma cave est vide !"
-C3-S15-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Tu es très bête, Hubert. Mon vin, mon clerc… ma cave est vide !"
-C3-S15-FAB-01,Iapetus,"weak, hoarse and very polite","Merci, madame. Mais du pain, s'il vous plaît !"
-C3-S15-FAB-01.slow,Iapetus,"weak, hoarse and very polite; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Merci, madame. Mais du pain, s'il vous plaît !"
-C3-S15-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","La police attend au puits, Hubert. Montons."
-C3-S15-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","La police attend au puits, Hubert. Montons."
+C3-S15-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Verte ? C'est Monsieur Hubert !
+C3-S15-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Verte ? C'est Monsieur Hubert !
+C3-S15-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Non, Toto. Monsieur Hubert est en haut, avec Maïwenn."
+C3-S15-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non, Toto. Monsieur Hubert est en haut, avec Maïwenn."
+C3-S15-LAG-01,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Le puits est fermé ! La police est dans la ruelle ! Et les galeries… je ne trouve pas la sortie ! Vite, la grille… Oh !"
+C3-S15-LAG-01.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Le puits est fermé ! La police est dans la ruelle ! Et les galeries… je ne trouve pas la sortie ! Vite, la grille… Oh !"
+C3-S15-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Madame Lagarde.
+C3-S15-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame Lagarde.
+C3-S15-LAG-02,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",Madame…
+C3-S15-LAG-02.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame…
+C3-S15-KER-05,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Madame Lagarde. Là. Assise.
+C3-S15-KER-05.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame Lagarde. Là. Assise.
+C3-S15-LAG-03,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Oui… c'est moi. Je descends par le puits. Je casse le vieux mur. Je prends le vin, et je vends le vin."
+C3-S15-LAG-03.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oui… c'est moi. Je descends par le puits. Je casse le vieux mur. Je prends le vin, et je vends le vin."
+C3-S15-LAG-04,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","À vingt-trois heures, le marchand de vin frappe sur le tuyau : toc, toc, toc… et toc, toc. C'est notre signal."
+C3-S15-LAG-04.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À vingt-trois heures, le marchand de vin frappe sur le tuyau : toc, toc, toc… et toc, toc. C'est notre signal."
+C3-S15-LAG-05,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Et je prends la charrette de Monsieur Roussel. Cri, cri, cri… et le vin part."
+C3-S15-LAG-05.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et je prends la charrette de Monsieur Roussel. Cri, cri, cri… et le vin part."
+C3-S15-LAG-06,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Mais mardi, Madame dit :  Samedi, Monsieur Fabre compte le vin.  Deux étagères vides ! J'ai peur !"
+C3-S15-LAG-06.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mais mardi, Madame dit :  Samedi, Monsieur Fabre compte le vin.  Deux étagères vides ! J'ai peur !"
+C3-S15-LAG-07,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Monsieur Hubert sort chaque nuit. Alors, je prends sa bougie verte. Samedi, tout le monde dit :  C'est Hubert !"
+C3-S15-LAG-07.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Monsieur Hubert sort chaque nuit. Alors, je prends sa bougie verte. Samedi, tout le monde dit :  C'est Hubert !"
+C3-S15-ISI-05,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un menteur, ça ment. Mais une bougie, ça ne ment pas."
+C3-S15-ISI-05.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un menteur, ça ment. Mais une bougie, ça ne ment pas."
+C3-S15-KER-06,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Madame Lagarde ! Mon vin… et mon neveu ! Vous êtes une menteuse !
+C3-S15-KER-06.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame Lagarde ! Mon vin… et mon neveu ! Vous êtes une menteuse !
+C3-S15-ISI-06,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Votre petite clé, madame. Pour le cadenas. Montons : la police attend."
+C3-S15-ISI-06.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Votre petite clé, madame. Pour le cadenas. Montons : la police attend."
 C3-S15-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Hep ! Hep ! Allons voir la tour Eiffel !
 C3-S15-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hep ! Hep ! Allons voir la tour Eiffel !
-C3-S16-MAI-01,Sulafat,"warm, kind and plain-spoken","Pas d'Ankou ! Pas de mort ! Une charrette… et un neveu. Merci, inspecteur !"
-C3-S16-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Pas d'Ankou ! Pas de mort ! Une charrette… et un neveu. Merci, inspecteur !"
-C3-S16-LAG-01,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge","Je vois tout, moi. Les agents, les caves, les neveux !"
-C3-S16-LAG-01.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je vois tout, moi. Les agents, les caves, les neveux !"
-C3-S16-LAG-02,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge",La police prend Monsieur Hubert. Son train de huit heures part sans lui !
-C3-S16-LAG-02.slow,Aoede,"brisk, gossipy and delighted, a nosy Parisian concierge; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La police prend Monsieur Hubert. Son train de huit heures part sans lui !
-C3-S16-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Hubert, en prison. Et après, il travaille ! Chez Monsieur Roussel !"
-C3-S16-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Hubert, en prison. Et après, il travaille ! Chez Monsieur Roussel !"
+C3-S16-MAI-02,Sulafat,"warm, kind and plain-spoken","Pas d'Ankou ! Pas de mort ! Une charrette… et une concierge. Merci, inspecteur !"
+C3-S16-MAI-02.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Pas d'Ankou ! Pas de mort ! Une charrette… et une concierge. Merci, inspecteur !"
+C3-S16-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Madame Lagarde voit tout… et elle prend tout.
+C3-S16-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Madame Lagarde voit tout… et elle prend tout.
+C3-S16-HUB-01,Achird,"smooth, quick and a little breathless, nervous underneath",La police prend Madame Lagarde. Et moi… je ne pars pas à Bordeaux.
+C3-S16-HUB-01.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",La police prend Madame Lagarde. Et moi… je ne pars pas à Bordeaux.
+C3-S16-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Non, Hubert. Plus de cartes ! Tu travailles. Chez Monsieur Roussel !"
+C3-S16-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Non, Hubert. Plus de cartes ! Tu travailles. Chez Monsieur Roussel !"
 C3-S16-ROU-02,Charon,"deep, booming and jovial",Avec plaisir ! Ma presse a besoin d'un homme !
 C3-S16-ROU-02.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Avec plaisir ! Ma presse a besoin d'un homme !
 C3-S16-ROU-01,Charon,"deep, booming and jovial","Et ma charrette ? Elle chante toujours : cri, cri, cri !"
@@ -533,6 +603,46 @@ C3-S16-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind school
 C3-S16-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Oui, Toto. La tour Eiffel. Mais d'abord…"
 C3-S16-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un bruit, c'est toujours quelqu'un."
 C3-S16-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un bruit, c'est toujours quelqu'un."
+C3-S16-KER-04,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Et ce soir, à vingt heures, grand dîner chez moi ! Vous êtes tous invités !"
+C3-S16-KER-04.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et ce soir, à vingt heures, grand dîner chez moi ! Vous êtes tous invités !"
+C3-S16-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Et la tour Eiffel ?!
+C3-S16-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et la tour Eiffel ?!
+C3-S16-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Demain, Toto. Ce soir… on mange !"
+C3-S16-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Demain, Toto. Ce soir… on mange !"
+C3-S17-MAI-01,Sulafat,"warm, kind and plain-spoken","À table ! Ce soir, un vrai dîner de Paris !"
+C3-S17-MAI-01.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","À table ! Ce soir, un vrai dîner de Paris !"
+C3-S17-MAI-02,Sulafat,"warm, kind and plain-spoken","Une soupe à l'oignon, un coq au vin, du fromage… et une tarte aux pommes !"
+C3-S17-MAI-02.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une soupe à l'oignon, un coq au vin, du fromage… et une tarte aux pommes !"
+C3-S17-TOT-01,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Pas de crêpes ?
+C3-S17-TOT-01.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Pas de crêpes ?
+C3-S17-MAI-03,Sulafat,"warm, kind and plain-spoken","Ce soir, non. Ce soir, c'est Paris !"
+C3-S17-MAI-03.slow,Sulafat,"warm, kind and plain-spoken; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Ce soir, non. Ce soir, c'est Paris !"
+C3-S17-ROU-01,Charon,"deep, booming and jovial","Et voilà le pain ! Une baguette, toute chaude !"
+C3-S17-ROU-01.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Et voilà le pain ! Une baguette, toute chaude !"
+C3-S17-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Une soupe, un coq au vin, une baguette… Madame, c'est magnifique !"
+C3-S17-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Une soupe, un coq au vin, une baguette… Madame, c'est magnifique !"
+C3-S17-KER-01,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",Et maintenant… le vin de mon mari.
+C3-S17-KER-01.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et maintenant… le vin de mon mari.
+C3-S17-KER-02,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed",On ouvre une bouteille… avant le prochain voleur !
+C3-S17-KER-02.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",On ouvre une bouteille… avant le prochain voleur !
+C3-S17-TOT-02,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Aaah ! Un bruit !
+C3-S17-TOT-02.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Aaah ! Un bruit !
+C3-S17-ISI-02,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Un bruit, c'est toujours quelqu'un, Toto. Ce soir… c'est un bouchon !"
+C3-S17-ISI-02.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Un bruit, c'est toujours quelqu'un, Toto. Ce soir… c'est un bouchon !"
+C3-S17-HUB-01,Achird,"smooth, quick and a little breathless, nervous underneath","Pour moi, de l'eau, ma tante. Et plus de cartes !"
+C3-S17-HUB-01.slow,Achird,"smooth, quick and a little breathless, nervous underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Pour moi, de l'eau, ma tante. Et plus de cartes !"
+C3-S17-LUL-01,Kore,"quick, cheeky and fearless, a Parisian street child","Pour moi aussi, de l'eau… et beaucoup de tarte !"
+C3-S17-LUL-01.slow,Kore,"quick, cheeky and fearless, a Parisian street child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Pour moi aussi, de l'eau… et beaucoup de tarte !"
+C3-S17-ROU-02,Charon,"deep, booming and jovial","Santé, madame ! Santé, inspecteur !"
+C3-S17-ROU-02.slow,Charon,"deep, booming and jovial; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Santé, madame ! Santé, inspecteur !"
+C3-S17-KER-03,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed","Santé ! Et merci, inspecteur."
+C3-S17-KER-03.slow,Vindemiatrix,"bossy, crisp and lively, an energetic old lady who is used to being obeyed; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Santé ! Et merci, inspecteur."
+C3-S17-ISI-03,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Hmm… Un grand vin. Un très, très grand vin."
+C3-S17-ISI-03.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Hmm… Un grand vin. Un très, très grand vin."
+C3-S17-TOT-03,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Inspecteur ! Il pleut !
+C3-S17-TOT-03.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Il pleut !
+C3-S17-ISI-04,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Il pleut ? Très bien. Encore un peu de vin, madame, s'il vous plaît !"
+C3-S17-ISI-04.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Il pleut ? Très bien. Encore un peu de vin, madame, s'il vous plaît !"
 UI-BRAVO-1,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Bravo !
 UI-BRAVO-1.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bravo !
 UI-BRAVO-2,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Très bien !
@@ -569,7 +679,6 @@ W-cave,Sadaltager,"naming an object clearly and warmly, like a teacher pointing 
 W-bruit,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le bruit
 W-bougie,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la bougie
 W-charrette,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la charrette
-W-chapeau,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le chapeau
 W-livre,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le livre
 W-carte,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la carte
 W-imprimerie,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",l'imprimerie
@@ -598,6 +707,16 @@ W-cire,Sadaltager,"naming an object clearly and warmly, like a teacher pointing 
 W-puits,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le puits
 W-rue,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la rue
 W-centimetre,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le centimètre
+W-crayon,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le crayon
+W-cartes,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",les cartes
+W-brique,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",les briques
+W-voleur,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le voleur
+W-cafe,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le café
+W-catacombes,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",les catacombes
+W-fromage,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le fromage
+W-bouchon,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",le bouchon
+W-soupe,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la soupe
+W-tarte,Sadaltager,"naming an object clearly and warmly, like a teacher pointing at a picture",la tarte
 TAP-ISI,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Moi ? Je suis l'inspecteur Ménard !
 TAP-TOT,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Toto. Il a sept ans.
 TAP-KER,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Madame de Kerbriand. C'est sa villa.
@@ -606,20 +725,22 @@ TAP-HUB,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteache
 TAP-LAG,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Madame Lagarde. Elle est concierge.
 TAP-ROU,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Monsieur Roussel. Il est imprimeur.
 TAP-LUL,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Lulu. Elle vend des fleurs.
-TAP-FAB,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",C'est Monsieur Fabre. Il est clerc de notaire.
-CLUE-CHAPEAU,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le chapeau de Monsieur Fabre. Il est dans la cave.
 CLUE-LIVRE_CAVE,Sadaltager,"reading a note from his notebook, clear and thoughtful","Le livre de la cave : quatre étagères, vingt-quatre grands vins."
-CLUE-BOUGIES,Sadaltager,"reading a note from his notebook, clear and thoughtful","Les bougies d'hier soir : la blanche, neuf centimètres. La bleue, sept. La verte, deux."
+CLUE-BOUGIES2,Sadaltager,"reading a note from his notebook, clear and thoughtful","Les bougies d'hier soir : la blanche, neuf centimètres. La bleue, sept. La verte, six."
 CLUE-CARTE,Sadaltager,"reading a note from his notebook, clear and thoughtful",La carte de Monsieur Roussel : ouvert jusqu'à vingt-deux heures.
+CLUE-CARTES,Sadaltager,"reading a note from his notebook, clear and thoughtful",Les cartes de Monsieur Hubert. Café du Lion :  moins trois cents francs .
+CLUE-CRAYON,Sadaltager,"reading a note from his notebook, clear and thoughtful","Un petit crayon jaune, dans la cave, dans les briques."
 CLUE-MAI_PAIN,Sadaltager,"reading a note from his notebook, clear and thoughtful","Maïwenn :  À quatre heures, je me lève pour le pain."
-CLUE-MAI_LUNDI,Sadaltager,"reading a note from his notebook, clear and thoughtful","Maïwenn :  Lundi, Monsieur Fabre descend à la cave avec Monsieur Hubert."
+CLUE-MAI_HUBERT,Sadaltager,"reading a note from his notebook, clear and thoughtful","Maïwenn :  À quatre heures, je vois Monsieur Hubert : il rentre."
 CLUE-HUB_DORT,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert :  Je dors. Je n'entends rien.
-CLUE-HUB_SEIZE,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert :  Monsieur Fabre part à seize heures.
-CLUE-HUB_NON,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert :  Je ne prends jamais de charrette !
+CLUE-HUB_BOUGIE,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert :  Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre.
 CLUE-LAG_COUPS,Sadaltager,"reading a note from his notebook, clear and thoughtful","Madame Lagarde :  À vingt-trois heures : toc, toc, toc… et toc, toc."
-CLUE-LAG_FABRE,Sadaltager,"reading a note from his notebook, clear and thoughtful","Madame Lagarde :  Monsieur Fabre entre à quinze heures. Il ne sort pas. À dix-sept heures, Monsieur Hubert sort, seul."
+CLUE-LAG_HUBERT,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame Lagarde :  Monsieur Hubert ne sort jamais la nuit.
+CLUE-LAG_CRAYON,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame Lagarde :  Ce n'est pas mon crayon !
 CLUE-ROU_PRESSE,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Roussel :  Ma presse s'arrête à vingt-deux heures.
-CLUE-ROU_CHARRETTE,Sadaltager,"reading a note from his notebook, clear and thoughtful","Monsieur Roussel :  Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette."
+CLUE-ROU_PLACE,Sadaltager,"reading a note from his notebook, clear and thoughtful","Monsieur Roussel :  Le matin, ma charrette n'est pas à sa place."
+CLUE-ROU_CAFE,Sadaltager,"reading a note from his notebook, clear and thoughtful","Monsieur Roussel :  Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert joue aux cartes au café."
+CLUE-KER_SAMEDI,Sadaltager,"reading a note from his notebook, clear and thoughtful","Madame :  Samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde."
 DED-B1a,Sadaltager,"reading a note from his notebook, clear and thoughtful",Les coups : à vingt-trois heures.
 DED-B1a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-trois
 DED-B1a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vingt-deux
@@ -635,6 +756,10 @@ DED-B1d,Sadaltager,"reading a note from his notebook, clear and thoughtful","Le 
 DED-B1d-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",tuyau
 DED-B1d-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",mur
 DED-B1d-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",toit
+DED-B1e,Sadaltager,"reading a note from his notebook, clear and thoughtful",Toujours trois coups… et deux coups. C'est un signal.
+DED-B1e-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",signal
+DED-B1e-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",fantôme
+DED-B1e-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",rat
 DED-B2a,Sadaltager,"reading a note from his notebook, clear and thoughtful","Dans le livre, il y a quatre étagères."
 DED-B2a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",quatre
 DED-B2a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",deux
@@ -647,14 +772,13 @@ DED-B2c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Mada
 DED-B2c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert
 DED-B2c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Roussel
 DED-B2c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame Lagarde
-DED-B2d,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le cadenas de la grille : il faut une petite clé.
-DED-B2d-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",petite
-DED-B2d-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",grande
-DED-B2d-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",verte
-DED-B2e,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert a une grande clé et une petite clé.
-DED-B2e-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",petite
-DED-B2e-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",grande
-DED-B2e-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",verte
+DED-B2f,Sadaltager,"reading a note from his notebook, clear and thoughtful",Les briques du mur tombent dans la cave. Le voleur vient d'en bas.
+DED-B2f-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",bas
+DED-B2f-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",haut
+DED-B2g,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le voleur ne passe pas par la porte de la cave. Il passe par le trou.
+DED-B2g-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",trou
+DED-B2g-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",toit
+DED-B2g-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",grenier
 DED-B3a,Sadaltager,"reading a note from his notebook, clear and thoughtful","La nuit, dans la ruelle : cri, cri, cri. C'est une charrette."
 DED-B3a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",charrette
 DED-B3a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",voiture
@@ -663,60 +787,88 @@ DED-B3b,Sadaltager,"reading a note from his notebook, clear and thoughtful","La 
 DED-B3b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Roussel
 DED-B3b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Fabre
 DED-B3b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Hubert
-DED-B3c,Sadaltager,"reading a note from his notebook, clear and thoughtful","Chaque soir, à dix-huit heures, Monsieur Hubert prend la charrette."
-DED-B3c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Hubert
-DED-B3c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Roussel
-DED-B3c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Fabre
-DED-B3d,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Roussel dit :  Il prend ma charrette.  Monsieur Hubert dit :  Je ne prends jamais de charrette.  Monsieur Hubert ment.
-DED-B3d-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",ment
-DED-B3d-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",dort
-DED-B3d-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chante
-DED-B4a,Sadaltager,"reading a note from his notebook, clear and thoughtful","Lundi, Monsieur Fabre entre à quinze heures."
-DED-B4a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",quinze
-DED-B4a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",seize
-DED-B4a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",dix-sept
-DED-B4b,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert dit :  Il part à seize heures.  Madame Lagarde dit :  Il ne sort pas.  Monsieur Fabre est encore ici.
-DED-B4b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",ici
-DED-B4b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",à Bordeaux
-DED-B4b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chez le notaire
-DED-B4c,Sadaltager,"reading a note from his notebook, clear and thoughtful","Lundi, Monsieur Fabre descend à la cave avec Monsieur Hubert."
-DED-B4c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert
-DED-B4c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame
-DED-B4c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Lulu
-DED-B4d,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le chapeau de Monsieur Fabre est dans la cave.
-DED-B4d-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",cave
-DED-B4d-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",cuisine
-DED-B4d-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",rue
-DED-B4e,Sadaltager,"reading a note from his notebook, clear and thoughtful","À dix-sept heures, Monsieur Hubert sort seul."
-DED-B4e-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",seul
-DED-B4e-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",avec Monsieur Fabre
+DED-B3f,Sadaltager,"reading a note from his notebook, clear and thoughtful","La nuit, Monsieur Roussel est au café. Mais le matin, sa charrette n'est pas à sa place. Alors, la nuit, quelqu'un prend la charrette."
+DED-B3f-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",quelqu'un
+DED-B3f-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",personne
+DED-B3f-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Roussel
+DED-B3g,Sadaltager,"reading a note from his notebook, clear and thoughtful","Dans la ruelle, il y a un vieux puits, avec des marches pour descendre."
+DED-B3g-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",marches
+DED-B3g-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",fleurs
+DED-B3g-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",bouteilles
+DED-B3h,Sadaltager,"reading a note from his notebook, clear and thoughtful","Le puits de Lulu descend sous la rue. Et la galerie, sous la rue, va vers le puits."
+DED-B3h-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",puits
+DED-B3h-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",café
+DED-B3h-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",train
+DED-B4f,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert joue aux cartes.
+DED-B4f-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",cartes
+DED-B4f-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",bougies
+DED-B4f-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",bouteilles
+DED-B4g,Sadaltager,"reading a note from his notebook, clear and thoughtful","Au café, Monsieur Hubert perd son argent."
+DED-B4g-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",argent
+DED-B4g-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",pain
+DED-B4g-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",train
+DED-B4h,Sadaltager,"reading a note from his notebook, clear and thoughtful","Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au café."
+DED-B4h-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",café
+DED-B4h-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",lit
+DED-B4h-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",puits
+DED-B4i,Sadaltager,"reading a note from his notebook, clear and thoughtful","À quatre heures, Maïwenn voit Monsieur Hubert. Il rentre."
+DED-B4i-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",rentre
+DED-B4i-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",sort
+DED-B4i-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",dort
+DED-B4j,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert dit :  Je dors.  C'est faux.
+DED-B4j-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",faux
+DED-B4j-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vrai
 DED-B5a,Sadaltager,"reading a note from his notebook, clear and thoughtful","La bougie verte, c'est la bougie de Hubert."
 DED-B5a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Hubert
 DED-B5a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn
 DED-B5a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame
-DED-B5b,Sadaltager,"reading a note from his notebook, clear and thoughtful",Une bougie neuve : dix centimètres. La bougie verte : deux centimètres.
-DED-B5b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",deux
-DED-B5b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",neuf
-DED-B5b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",sept
-DED-B5c,Sadaltager,"reading a note from his notebook, clear and thoughtful","Une heure, un centimètre. La bougie verte brûle huit heures."
-DED-B5c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",huit
-DED-B5c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",une
-DED-B5c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",deux
+DED-B5f,Sadaltager,"reading a note from his notebook, clear and thoughtful",Une bougie neuve : dix centimètres. La bougie verte : six centimètres.
+DED-B5f-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",six
+DED-B5f-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",neuf
+DED-B5f-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",sept
+DED-B5g,Sadaltager,"reading a note from his notebook, clear and thoughtful","Une heure, un centimètre. La bougie verte brûle quatre heures."
+DED-B5g-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",quatre
+DED-B5g-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",une
+DED-B5g-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",huit
 DED-B5d,Sadaltager,"reading a note from his notebook, clear and thoughtful","Dans la galerie, il y a de la cire verte."
 DED-B5d-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",verte
 DED-B5d-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",blanche
 DED-B5d-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",bleue
-DED-B5e,Sadaltager,"reading a note from his notebook, clear and thoughtful","À vingt-trois heures, on éteint. Monsieur Hubert dit :  Je dors.  C'est faux."
-DED-B5e-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",faux
-DED-B5e-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vrai
-DED-B6a,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert ne travaille pas. Il n'a pas d'argent. Il vend le vin de Madame.
-DED-B6a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vin
-DED-B6a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",pain
-DED-B6a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",livre
-DED-B6b,Sadaltager,"reading a note from his notebook, clear and thoughtful","Lundi, Monsieur Fabre compte le vin. Monsieur Hubert a peur."
-DED-B6b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",peur
-DED-B6b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",faim
-DED-B6b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chaud
+DED-B5h,Sadaltager,"reading a note from his notebook, clear and thoughtful","La nuit, Monsieur Hubert est au café. Il n'allume pas sa bougie. Mais elle brûle quatre heures ! Alors, quelqu'un prend la bougie verte."
+DED-B5h-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",quelqu'un
+DED-B5h-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert
+DED-B5h-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame
+DED-B6h,Sadaltager,"reading a note from his notebook, clear and thoughtful","Dans la cave, dans les briques, Toto trouve un crayon jaune."
+DED-B6h-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",jaune
+DED-B6h-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vert
+DED-B6h-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",bleu
+DED-B6i,Sadaltager,"reading a note from his notebook, clear and thoughtful","Le crayon jaune, c'est le crayon de Madame Lagarde."
+DED-B6i-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame Lagarde
+DED-B6i-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Monsieur Hubert
+DED-B6i-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Maïwenn
+DED-B6j,Sadaltager,"reading a note from his notebook, clear and thoughtful","Madame Lagarde a les clés de la porte, du grenier et des chambres… mais pas la clé de la cave."
+DED-B6j-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",chambres
+DED-B6j-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",caves
+DED-B6j-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",cafés
+DED-B6k,Sadaltager,"reading a note from his notebook, clear and thoughtful","Madame Lagarde dit :  Monsieur Hubert ne sort jamais.  Monsieur Roussel et Maïwenn disent :  Il sort.  Alors,  il ne sort jamais , c'est faux."
+DED-B6k-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",faux
+DED-B6k-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",vrai
+DED-B7a,Sadaltager,"reading a note from his notebook, clear and thoughtful","Samedi, Monsieur Fabre vient compter le vin."
+DED-B7a-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",vin
+DED-B7a-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",pain
+DED-B7a-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",argent
+DED-B7b,Sadaltager,"reading a note from his notebook, clear and thoughtful","Samedi, Monsieur Fabre compte le vin. Deux étagères sont vides ! Alors, Madame Lagarde a peur."
+DED-B7b-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",peur
+DED-B7b-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",faim
+DED-B7b-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",chaud
+DED-B7c,Sadaltager,"reading a note from his notebook, clear and thoughtful",Madame Lagarde prend la bougie de Monsieur Hubert : la bougie verte.
+DED-B7c-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",verte
+DED-B7c-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",blanche
+DED-B7c-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",bleue
+DED-B7d,Sadaltager,"reading a note from his notebook, clear and thoughtful","Samedi, tout le monde dit :  Le voleur, c'est Monsieur Hubert !"
+DED-B7d-O0,Sadaltager,"reading a note from his notebook, clear and thoughtful",Hubert
+DED-B7d-O1,Sadaltager,"reading a note from his notebook, clear and thoughtful",Roussel
+DED-B7d-O2,Sadaltager,"reading a note from his notebook, clear and thoughtful",Fabre
 E-j-ai-mal-a-la-tete,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai mal à la tête
 E-j-ai-mal-a-la-tete.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",j'ai mal à la tête
 E-tout-le-monde-reste-ici,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",tout le monde reste ici
@@ -761,6 +913,16 @@ E-ca-ne-ment-pas,Sadaltager,"warm, theatrical and gently amused, like a kind sch
 E-ca-ne-ment-pas.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ça ne ment pas
 E-je-ne-prends-jamais,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je ne prends jamais
 E-je-ne-prends-jamais.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je ne prends jamais
+E-moins-trois-cents-francs,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",moins trois cents francs
+E-moins-trois-cents-francs.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",moins trois cents francs
+E-je-ne-dis-rien,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je ne dis rien
+E-je-ne-dis-rien.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je ne dis rien
+E-je-ne-sais-rien,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",je ne sais rien
+E-je-ne-sais-rien.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",je ne sais rien
+E-n-a-pas-besoin-de,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",n'a pas besoin de
+E-n-a-pas-besoin-de.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",n'a pas besoin de
+E-encore-un-peu-de,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",encore un peu de
+E-encore-un-peu-de.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",encore un peu de
 E-oh-la-la,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",oh là là
 E-oh-la-la.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",oh là là
 E-s-il-vous-plait,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",s'il vous plaît
@@ -879,6 +1041,30 @@ E-baissez-la-tete,Sadaltager,"warm, theatrical and gently amused, like a kind sc
 E-baissez-la-tete.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",baissez la tête
 E-ce-n-est-rien,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ce n'est rien
 E-ce-n-est-rien.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ce n'est rien
+E-toute-la-journee,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",toute la journée
+E-toute-la-journee.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",toute la journée
+E-a-sa-place,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à sa place
+E-a-sa-place.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à sa place
+E-trois-cents-francs,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",trois cents francs
+E-trois-cents-francs.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",trois cents francs
+E-cafe-du-lion,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",café du lion
+E-cafe-du-lion.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",café du lion
+E-marchand-de-vin,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",marchand de vin
+E-marchand-de-vin.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",marchand de vin
+E-ne-sort-jamais,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ne sort jamais
+E-ne-sort-jamais.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ne sort jamais
+E-ne-sors-jamais,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",ne sors jamais
+E-ne-sors-jamais.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",ne sors jamais
+E-joue-aux-cartes,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",joue aux cartes
+E-joue-aux-cartes.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",joue aux cartes
+E-jouez-aux-cartes,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",jouez aux cartes
+E-jouez-aux-cartes.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",jouez aux cartes
+E-soupe-a-l-oignon,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",soupe à l'oignon
+E-soupe-a-l-oignon.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",soupe à l'oignon
+E-coq-au-vin,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",coq au vin
+E-coq-au-vin.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",coq au vin
+E-tarte-aux-pommes,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",tarte aux pommes
+E-tarte-aux-pommes.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",tarte aux pommes
 E-qu-est-ce-que,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",qu'est-ce que
 E-qu-est-ce-que.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",qu'est-ce que
 E-j-ai-faim,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",j'ai faim
@@ -1065,6 +1251,16 @@ E-personne-n-entend,Sadaltager,"warm, theatrical and gently amused, like a kind 
 E-personne-n-entend.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",personne n'entend
 E-il-faut,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",il faut
 E-il-faut.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",il faut
+E-d-en-haut,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",d'en haut
+E-d-en-haut.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",d'en haut
+E-chaque-nuit,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",chaque nuit
+E-chaque-nuit.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",chaque nuit
+E-a-table,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",à table
+E-a-table.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",à table
+E-toute-chaude,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",toute chaude
+E-toute-chaude.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",toute chaude
+E-grand-vin,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",grand vin
+E-grand-vin.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",grand vin
 E-d-accord,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",d'accord
 E-d-accord.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",d'accord
 E-allons-y,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",allons-y

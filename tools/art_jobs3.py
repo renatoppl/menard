@@ -160,6 +160,67 @@ CLOSEUP_BG = [
 ]
 
 
+# Round 3 (2026-12-16, the plot rework): Madame Lagarde without her pencil (she has lost it), her pose with the green
+# candle, the pencil and the playing cards as props, and the little room behind the iron door turned into a wine store.
+# Edits of cut-outs attach a copy flattened on magenta (art/generated/base-<ID>.png, made from the keyed WebP master),
+# so the model sees the flat background it must keep.
+NOPENCIL = ("Change ONE thing only: remove the pencil stuck in her grey bun. Her tight round bun now has nothing in it: no pencil, no stick, no pin. "
+            "Everything else stays exactly identical: same face, expression, pose, clothes, colours, line weight, size and position in the picture. "
+            "Flat magenta background (pure #FF00FF), nothing else.")
+ROUND3_EDITS = [
+    ("POSE-LAG-nopencil", "POSE-LAG-standing", "Same character, same picture. " + NOPENCIL),
+    ("PORTRAIT-LAG-nopencil", "PORTRAIT-LAG", "Same portrait, same framing. " + NOPENCIL),
+    ("BG-niche-vin", "BG-niche-open", "Same image, same framing, the same heavy door swung open, the same bones, cobwebs, pipe and light. "
+     "Change ONLY what is inside the small stone room behind the open door: remove the straw bed, the grey blanket, the tin cup, the bread and the candle. "
+     "Instead the little room is now a secret wine store: old wooden wine crates stacked on the floor, many dusty dark-green bottles of fine wine "
+     "lying in straw inside the crates and in a low row along the back wall, a little straw on the floor, and an old brass oil lamp (UNLIT, no flame, no glow) "
+     "standing on the nearest crate just inside the doorway. Everything outside the doorway stays exactly identical. No text anywhere."),
+]
+ROUND3_POSES = [
+    ("POSE-LAG-candle", "LAG", A.STANDING + " Caught and frightened, out of breath: in one hand she holds out in front of her a short brass candlestick with a lit GREEN candle "
+     "(the same candlestick and candle as in the third attached image; the green candle is the only green in the picture), the other hand pressed to her cheek, "
+     "eyes wide, mouth open. Her grey bun has NOTHING stuck in it (no pencil, unlike the model sheet). Her big ring of keys hangs at her belt; "
+     "a little pale grey dust on her felt slippers and the hem of her dress. She holds exactly the candlestick."),
+]
+ROUND3_PROPS = [
+    ("PROP-crayon", "16:9", "one short, well-used wooden pencil, about the length of a hand, lying perfectly HORIZONTAL, seen from straight above: a yellow painted hexagonal body, "
+     "the sharpened point on the RIGHT showing pale bare wood and a dark grey graphite tip, a small pink eraser in a thin silver metal band on the LEFT end, "
+     "a few little tooth marks near the eraser. Nothing else."),
+    ("PROP-cartes", "4:3", "a small untidy pile of old 1930s playing cards seen from above at a slight angle: five cards fanned out loosely and overlapping, "
+     "all lying FACE DOWN so only their backs show: a simple dark-red back with a thin cream border and a plain geometric lattice pattern; "
+     "no faces, no suits, no letters, no numbers visible. Nothing else."),
+]
+
+# Round 4 (owner note, 2026-12-16): every case ends with Isidore eating. The last picture of case 3 (place `fin3`):
+# the dinner in the dining room of the Paris house, Madame's husband's wine just opened.
+FIN3 = ("Using the first attached image as the exact style reference (line, colour and finish), the second as the interior of the same Parisian townhouse "
+        "(dark wood panelling, plum curtains, warm gaslight: use it for the style of the room only, it is a different room), and the next images as the exact design "
+        "references for the characters, draw one wide comic-album panel: the happy last panel of the album.")
+FIN3_SCENE = ("Paris, 1934, Friday evening, steady rain streaming down the tall windows. The grand dining room of the townhouse: dark wood panelling, a lit crystal chandelier, "
+              "heavy plum curtains, old paintings. ONE single big table with one continuous white tablecloth (no other table anywhere in the picture), around which EVERYBODY sits, is laid for a typical Parisian dinner: a steaming tureen of onion soup, "
+              "a big copper casserole of coq au vin, a basket of sliced baguette, a cheese board with a round camembert and a wedge of brie, an apple tart, "
+              "stemmed wine glasses, and ONE old dusty wine bottle with a plain blank cream label, just opened, its cork lying beside it.")
+FIN3_PEOPLE = ("In the foreground, large in the frame, seated at the near side of that SAME big table, close to the others, and seen from the front from the waist up: the inspector (third attached sheet: "
+               "very tall and thin, long nose, clean-shaven, small round glasses, huge bushy grey eyebrows, long grey overcoat, green scarf, and his black bowler hat ON his head). "
+               "A white napkin is tucked into his collar; he raises a glass of red wine in one hand, eyes closed in bliss, eyebrows raised high, a big contented smile; "
+               "a plate of coq au vin in front of him. "
+               "Around the table, smaller and all smiling, each exactly as on their sheet: at the head of the table on the left, Madame de Kerbriand (fourth sheet: a small old lady, "
+               "white hair in a neat chignon, small round glasses, pearl necklace, a navy-and-white striped dress; indoors, so NO hat), proudly holding up the dusty bottle; "
+               "next to the inspector, Toto (fifth sheet: the small boy, blue cap, blue-and-white striped shirt), pointing at the rainy window; "
+               "Maïwenn (sixth sheet: the Breton cook, tall white lace coiffe, black dress, white apron), standing behind the table with a big serving dish; "
+               "Monsieur Roussel (seventh sheet: the stout bald printer, grey sideburns, folded newspaper hat, glasses pushed up on his forehead), laughing and raising his glass; "
+               "Monsieur Hubert (eighth sheet: the pale nephew, slicked brown hair, loud brown checked jacket, white carnation), sheepish, holding a glass of water; "
+               "Lulu (ninth sheet: the small street girl, messy black bob with a yellow ribbon, big grey cardigan), eating a slice of apple tart. "
+               "Nobody else in the picture.")
+# owner note on the first version: the inspector sat at a separate little table. The fix as an edit of the approved picture.
+FIN3_EDIT = ("KEY-FIN-3-onetable", "KEY-FIN-3", "Same picture, same people, same poses and expressions, same food, same room and light. Change ONE thing: there is only ONE table. "
+             "Remove the small separate round table in the front: the inspector now sits at the near side of the SAME big table as everyone else, "
+             "and that big table comes forward to the bottom of the picture. His plate of coq au vin, his glass of red wine and the opened bottle with its cork lie on the "
+             "big table's one continuous white tablecloth, near the others' plates and the food. Everything else stays identical. No text anywhere.")
+FIN3_JOB = ("KEY-FIN-3", ["art/refs/STYLE-02.png", "art/refs/BG-salon.png", "art/refs/CHAR-ISI.png", "art/refs/CHAR-KER.png", "art/refs/CHAR-TOT.png",
+                         "art/refs/CHAR-MAI.png", "art/refs/CHAR-ROU.png", "art/refs/CHAR-HUB.png", "art/refs/CHAR-LUL.png"])
+
+
 def main():
     A.JOBS.clear()
     out = ["# Nano Banana Pro — case 3 image jobs (generated)", "",
@@ -207,6 +268,27 @@ def main():
     for jid, desc in CLOSEUP_BG:
         out.append(A.job(jid, purpose="Close-up backdrop (the engine draws the objects and their text on it).", aspect="16:9", attach=["art/refs/BG-salon.png (colour and finish only)"],
             prompt=A.block(f"Using the attached image as the style reference (line, colour and finish ONLY), draw {desc}", "No people, no objects.", STYLE, NEG)))
+    out += ["## 8 · Round 3: the plot rework (Lagarde without her pencil, her green candle, the pencil, the cards, the wine store)", ""]
+    for jid, base, text in ROUND3_EDITS:
+        src = f"art/generated/base-{base}.png (the approved master flattened on magenta)" if not base.startswith("BG-") else f"art/refs/{base}.png"
+        out.append(A.job(jid, purpose=f"Edit of the approved {base}.", aspect="3:4" if base.startswith("POSE") else ("1:1" if base.startswith("PORTRAIT") else "16:9"),
+                         attach=[src], prompt=text, edit_of=base))
+    for jid, k, pose in ROUND3_POSES:
+        nm, desc = CH[k]
+        out.append(A.job(jid, purpose=f"{nm} — {jid.split('-', 2)[2]}.", aspect="3:4",
+                         attach=["art/refs/STYLE-02.png", f"art/refs/CHAR-{k}.png", "art/generated/base-POSE-HUB-candle.png (the candlestick and green candle only)"],
+                         prompt=A.block(f"Using the second attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw {nm}: {desc.replace('grey hair in a tight bun with a pencil stuck in it', 'grey hair in a tight bun with nothing stuck in it')}",
+                                        "Pose: " + pose, A.LOOSE, STYLE, NEG, A.MAGENTA)))
+    for jid, aspect, obj in ROUND3_PROPS:
+        out.append(A.job(jid, purpose=obj[0].upper() + obj[1:80] + "…", aspect=aspect, attach=[],
+                         prompt=A.block(f"Draw a single object: {obj} Only the object on flat magenta: no table, no floor, no room, no blur.", STYLE, NEG, A.MAGENTA)))
+    out += ["## 9 · Ending (last scene, place `fin3`)", ""]
+    jid, base, text = FIN3_EDIT
+    out.append(A.job(jid, purpose="Edit of the approved KEY-FIN-3: everybody at the same table (the approved result replaces art/refs/KEY-FIN-3.png).", aspect="16:9",
+                     attach=[f"art/refs/{base}.png"], prompt=text, edit_of=base))
+    jid, att = FIN3_JOB
+    out.append(A.job(jid, purpose="The dinner after the case: the husband's wine opened, Isidore in bliss. Full scene.", aspect="16:9", attach=att,
+                     prompt=A.block(FIN3, FIN3_SCENE, FIN3_PEOPLE, "No text anywhere, no letters or numbers on the bottle, the glasses or the paintings. Full-bleed, no frame or border.", STYLE, NEG)))
     (ROOT / "art/NANO-BANANA-JOBS-3.md").write_text("\n".join(out), encoding="utf-8")
     (ROOT / "art/jobs3.jsonl").write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in A.JOBS), encoding="utf-8")
     print(f"wrote art/NANO-BANANA-JOBS-3.md and art/jobs3.jsonl ({len(A.JOBS)} jobs)")

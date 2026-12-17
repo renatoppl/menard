@@ -11,6 +11,7 @@ Colour rule for this case: the colours of the candles (white, blue, green) belon
 ## Madame Lagarde (LAG)
 **Who:** 60, the concierge of no. 12. Nosy, warm and proud of seeing everything.
 **Visual spec:** plump and round-faced, bright curious eyes, grey hair in a tight bun with a pencil stuck in it, a flowered apron over a plain brown dress, a knitted mustard cardigan, felt slippers, a big ring of keys at her belt. She leans, peers, folds her arms.
+The model sheet shows a pencil stuck in her bun; every game picture (poses, portrait) is drawn without it (`POSE-LAG-nopencil`, `PORTRAIT-LAG-nopencil`, `POSE-LAG-candle`).
 **Voice:** brisk, gossipy, high Parisian *titi* with a laugh in it.
 
 ## Monsieur Hubert (HUB)
@@ -29,6 +30,6 @@ Colour rule for this case: the colours of the candles (white, blue, green) belon
 **Voice:** clear, quick, a streetwise child's voice. *Hep !*
 
 ## Monsieur Fabre (FAB)
-**Who:** 45, the notary's clerk, a quiet, polite man.
+**Who:** 45, the notary's clerk, a quiet, polite man. Since the v0.2 rework he is only mentioned, never seen: his pose and portrait are unused.
 **Visual spec:** thin and pale with wire glasses (one lens cracked), grey stubble, messy hair, a crumpled black clerk's suit, a limp white wing collar, ink-stained cuffs, dusty knees, no hat. He hugs an empty dark-green wine bottle.
 **Voice:** weak, hoarse, very polite.

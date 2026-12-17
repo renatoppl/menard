@@ -291,7 +291,7 @@
   function checkUnlocks() {
     // Deductions are all open from the start (see dedHTML); a set becomes "ready" once every clue it needs is found.
     const newly = C.deductions.filter(d => d.requires.every(r => G.clues.includes(r)) && !(G.ded[d.id] && G.ded[d.id]._open));
-    newly.forEach(d => { G.ded[d.id] = Object.assign(G.ded[d.id] || {}, { _open: true }); setTimeout(() => toast(`📓 <b>${d.title}</b> ✔ 📌`, 2200), 900); });
+    newly.forEach(d => { G.ded[d.id] = Object.assign(G.ded[d.id] || {}, { _open: true }); if (dedShown(d)) setTimeout(() => toast(`📓 <b>${d.title}</b> ✔ 📌`, 2200), 900); });
     save();
   }
 
@@ -486,10 +486,15 @@
     $$('#modalBody .souv-list li').forEach(li => li.onclick = () => replay(li.dataset.s));
     wireDed();
   }
+  // a set marked "hideUntilReady" (a bonus that would name the culprit) stays out of the notebook until every set the
+  // gathering needs is solved, or the gathering has begun
+  function dedShown(d) {
+    return !d.hideUntilReady || ['reunion', 'finale', 'end'].includes(G.phase) || C.reunion.requires.every(x => G.solved.includes(x));
+  }
   function dedHTML() {
     // Every deduction is open from the start, so the player knows what to look for. An item whose clue is still
     // missing shows a small 🔎 (its 💡 hint then says "keep looking"); memories (SOUVENIR:) count as found.
-    return C.deductions.map(d => {
+    return C.deductions.filter(dedShown).map(d => {
       const solved = G.solved.includes(d.id);
       const st = G.ded[d.id] || {};
       return `<div class="ded ${solved ? 'solved' : ''}" data-d="${d.id}"><div class="ded-title">${d.bonus ? '★ ' : ''}${d.title}${solved ? '<span class="stamp">CORRECT</span>' : ''}</div>

@@ -890,3 +890,145 @@ Style: classic European clear-line comic album illustration ("ligne claire"), Pa
 
 Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
 ```
+
+## 8 · Round 3: the plot rework (Lagarde without her pencil, her green candle, the pencil, the cards, the wine store)
+
+### POSE-LAG-nopencil
+Edit of the approved POSE-LAG-standing.
+
+- **Edit** in the same chat as `POSE-LAG-standing` (send only the text below) · aspect **3:4**
+- Attach:
+  1. `art/generated/base-POSE-LAG-standing.png` (the approved master flattened on magenta)
+- Save raw results as `art/generated/POSE-LAG-nopencil_v1.png`, `_v2`… · approved → `art/refs/POSE-LAG-nopencil.png` · game file → `art/final/char/LAG-nopencil.webp`
+
+```text
+Same character, same picture. Change ONE thing only: remove the pencil stuck in her grey bun. Her tight round bun now has nothing in it: no pencil, no stick, no pin. Everything else stays exactly identical: same face, expression, pose, clothes, colours, line weight, size and position in the picture. Flat magenta background (pure #FF00FF), nothing else.
+```
+
+### PORTRAIT-LAG-nopencil
+Edit of the approved PORTRAIT-LAG.
+
+- **Edit** in the same chat as `PORTRAIT-LAG` (send only the text below) · aspect **1:1**
+- Attach:
+  1. `art/generated/base-PORTRAIT-LAG.png` (the approved master flattened on magenta)
+- Save raw results as `art/generated/PORTRAIT-LAG-nopencil_v1.png`, `_v2`… · approved → `art/refs/PORTRAIT-LAG-nopencil.png` · game file → `art/final/portrait/LAG-nopencil.webp`
+
+```text
+Same portrait, same framing. Change ONE thing only: remove the pencil stuck in her grey bun. Her tight round bun now has nothing in it: no pencil, no stick, no pin. Everything else stays exactly identical: same face, expression, pose, clothes, colours, line weight, size and position in the picture. Flat magenta background (pure #FF00FF), nothing else.
+```
+
+### BG-niche-vin
+Edit of the approved BG-niche-open.
+
+- **Edit** in the same chat as `BG-niche-open` (send only the text below) · aspect **16:9**
+- Attach:
+  1. `art/refs/BG-niche-open.png`
+- Save raw results as `art/generated/BG-niche-vin_v1.png`, `_v2`… · approved → `art/refs/BG-niche-vin.png` · game file → `art/final/bg/niche-vin.webp`
+
+```text
+Same image, same framing, the same heavy door swung open, the same bones, cobwebs, pipe and light. Change ONLY what is inside the small stone room behind the open door: remove the straw bed, the grey blanket, the tin cup, the bread and the candle. Instead the little room is now a secret wine store: old wooden wine crates stacked on the floor, many dusty dark-green bottles of fine wine lying in straw inside the crates and in a low row along the back wall, a little straw on the floor, and an old brass oil lamp (UNLIT, no flame, no glow) standing on the nearest crate just inside the doorway. Everything outside the doorway stays exactly identical. No text anywhere.
+```
+
+### POSE-LAG-candle
+Madame Lagarde — candle.
+
+- **New image** · aspect **3:4**
+- Attach:
+  1. `art/refs/STYLE-02.png`
+  2. `art/refs/CHAR-LAG.png`
+  3. `art/generated/base-POSE-HUB-candle.png` (the candlestick and green candle only)
+- Save raw results as `art/generated/POSE-LAG-candle_v1.png`, `_v2`… · approved → `art/refs/POSE-LAG-candle.png` · game file → `art/final/char/LAG-candle.webp`
+
+```text
+Using the second attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw Madame Lagarde: a Parisian concierge of 60, plump and round-faced, bright curious eyes, grey hair in a tight bun with nothing stuck in it, a flowered apron over a plain brown dress, a knitted mustard-yellow cardigan, felt slippers, a big ring of keys at her belt. Nosy, warm, proud of seeing everything.
+
+Pose: Standing, full figure from hat to shoes, seen from the front at eye level, feet on an invisible floor (no floor line). Caught and frightened, out of breath: in one hand she holds out in front of her a short brass candlestick with a lit GREEN candle (the same candlestick and candle as in the third attached image; the green candle is the only green in the picture), the other hand pressed to her cheek, eyes wide, mouth open. Her grey bun has NOTHING stuck in it (no pencil, unlike the model sheet). Her big ring of keys hangs at her belt; a little pale grey dust on her felt slippers and the hem of her dress. She holds exactly the candlestick.
+
+Draw ONLY the character and what the pose explicitly mentions: no umbrella, notebook, bag, suitcase, newspaper or any other loose object unless named in the pose. Nothing lies on the invisible seat or floor.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), Paris 1934, a rainy early November. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+### PROP-crayon
+One short, well-used wooden pencil, about the length of a hand, lying perfectly …
+
+- **New image** · aspect **16:9**
+- Attach:
+  (nothing)
+- Save raw results as `art/generated/PROP-crayon_v1.png`, `_v2`… · approved → `art/refs/PROP-crayon.png` · game file → `art/final/prop/crayon.webp`
+
+```text
+Draw a single object: one short, well-used wooden pencil, about the length of a hand, lying perfectly HORIZONTAL, seen from straight above: a yellow painted hexagonal body, the sharpened point on the RIGHT showing pale bare wood and a dark grey graphite tip, a small pink eraser in a thin silver metal band on the LEFT end, a few little tooth marks near the eraser. Nothing else. Only the object on flat magenta: no table, no floor, no room, no blur.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), Paris 1934, a rainy early November. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+### PROP-cartes
+A small untidy pile of old 1930s playing cards seen from above at a slight angle…
+
+- **New image** · aspect **4:3**
+- Attach:
+  (nothing)
+- Save raw results as `art/generated/PROP-cartes_v1.png`, `_v2`… · approved → `art/refs/PROP-cartes.png` · game file → `art/final/prop/cartes.webp`
+
+```text
+Draw a single object: a small untidy pile of old 1930s playing cards seen from above at a slight angle: five cards fanned out loosely and overlapping, all lying FACE DOWN so only their backs show: a simple dark-red back with a thin cream border and a plain geometric lattice pattern; no faces, no suits, no letters, no numbers visible. Nothing else. Only the object on flat magenta: no table, no floor, no room, no blur.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), Paris 1934, a rainy early November. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+## 9 · Ending (last scene, place `fin3`)
+
+### KEY-FIN-3-onetable
+Edit of the approved KEY-FIN-3: everybody at the same table (the approved result replaces art/refs/KEY-FIN-3.png).
+
+- **Edit** in the same chat as `KEY-FIN-3` (send only the text below) · aspect **16:9**
+- Attach:
+  1. `art/refs/KEY-FIN-3.png`
+- Save raw results as `art/generated/KEY-FIN-3-onetable_v1.png`, `_v2`… · approved → `art/refs/KEY-FIN-3-onetable.png` · game file → — (reference only)
+
+```text
+Same picture, same people, same poses and expressions, same food, same room and light. Change ONE thing: there is only ONE table. Remove the small separate round table in the front: the inspector now sits at the near side of the SAME big table as everyone else, and that big table comes forward to the bottom of the picture. His plate of coq au vin, his glass of red wine and the opened bottle with its cork lie on the big table's one continuous white tablecloth, near the others' plates and the food. Everything else stays identical. No text anywhere.
+```
+
+### KEY-FIN-3
+The dinner after the case: the husband's wine opened, Isidore in bliss. Full scene.
+
+- **New image** · aspect **16:9**
+- Attach:
+  1. `art/refs/STYLE-02.png`
+  2. `art/refs/BG-salon.png`
+  3. `art/refs/CHAR-ISI.png`
+  4. `art/refs/CHAR-KER.png`
+  5. `art/refs/CHAR-TOT.png`
+  6. `art/refs/CHAR-MAI.png`
+  7. `art/refs/CHAR-ROU.png`
+  8. `art/refs/CHAR-HUB.png`
+  9. `art/refs/CHAR-LUL.png`
+- Save raw results as `art/generated/KEY-FIN-3_v1.png`, `_v2`… · approved → `art/refs/KEY-FIN-3.png` · game file → `art/final/key/fin3.webp`
+
+```text
+Using the first attached image as the exact style reference (line, colour and finish), the second as the interior of the same Parisian townhouse (dark wood panelling, plum curtains, warm gaslight: use it for the style of the room only, it is a different room), and the next images as the exact design references for the characters, draw one wide comic-album panel: the happy last panel of the album.
+
+Paris, 1934, Friday evening, steady rain streaming down the tall windows. The grand dining room of the townhouse: dark wood panelling, a lit crystal chandelier, heavy plum curtains, old paintings. ONE single big table with one continuous white tablecloth (no other table anywhere in the picture), around which EVERYBODY sits, is laid for a typical Parisian dinner: a steaming tureen of onion soup, a big copper casserole of coq au vin, a basket of sliced baguette, a cheese board with a round camembert and a wedge of brie, an apple tart, stemmed wine glasses, and ONE old dusty wine bottle with a plain blank cream label, just opened, its cork lying beside it.
+
+In the foreground, large in the frame, seated at the near side of that SAME big table, close to the others, and seen from the front from the waist up: the inspector (third attached sheet: very tall and thin, long nose, clean-shaven, small round glasses, huge bushy grey eyebrows, long grey overcoat, green scarf, and his black bowler hat ON his head). A white napkin is tucked into his collar; he raises a glass of red wine in one hand, eyes closed in bliss, eyebrows raised high, a big contented smile; a plate of coq au vin in front of him. Around the table, smaller and all smiling, each exactly as on their sheet: at the head of the table on the left, Madame de Kerbriand (fourth sheet: a small old lady, white hair in a neat chignon, small round glasses, pearl necklace, a navy-and-white striped dress; indoors, so NO hat), proudly holding up the dusty bottle; next to the inspector, Toto (fifth sheet: the small boy, blue cap, blue-and-white striped shirt), pointing at the rainy window; Maïwenn (sixth sheet: the Breton cook, tall white lace coiffe, black dress, white apron), standing behind the table with a big serving dish; Monsieur Roussel (seventh sheet: the stout bald printer, grey sideburns, folded newspaper hat, glasses pushed up on his forehead), laughing and raising his glass; Monsieur Hubert (eighth sheet: the pale nephew, slicked brown hair, loud brown checked jacket, white carnation), sheepish, holding a glass of water; Lulu (ninth sheet: the small street girl, messy black bob with a yellow ribbon, big grey cardigan), eating a slice of apple tart. Nobody else in the picture.
+
+No text anywhere, no letters or numbers on the bottle, the glasses or the paintings. Full-bleed, no frame or border.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), Paris 1934, a rainy early November. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects, no blood, no gore.
+```

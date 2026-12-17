@@ -6,8 +6,10 @@
    Clue-critical facts are drawn by the engine from state, never baked into art:
      the telegram, the printer's sign (opening hours), the plaque, the clock hands (R.time),
      the wine racks (R.racks = {full, total}), the candles and stubs with their ruler (R.candles, R.stubs, in cm),
-     the green wax drops (R.wax) and the iron pipe (R.pipe), the hat on the floor (R.hat), the cart (R.cart),
-     the green flame (R.greenFlame), the darkness (R.dark).
+     the green wax drops (R.wax) and the iron pipe (R.pipe), the pencil in the cellar bricks (R.pencil), the cards on the salon rug (R.cards),
+     the cart (R.cart), the green flame (R.greenFlame), the darkness (R.dark).
+   Madame Lagarde has lost her pencil before the story starts: she is always drawn without it (POSE-LAG-nopencil, PORTRAIT-LAG-nopencil);
+   the older art with the pencil in her bun is only a fallback.
    Real art is used whenever the file exists (art/layers.json + art/final); otherwise a flat SVG placeholder is drawn.
    ========================================================================== */
 (function () {
@@ -17,12 +19,12 @@
   const W = 1000, H = 560;
   const BGL = place => (LAY.backgrounds || {})[place] || {};
 
-  const BG = { gare: 'BG-gare', rue: 'BG-rue', salon: 'BG-salon', cuisine: 'BG-cuisine', cave: 'BG-cave', galerie: 'BG-galerie', ossuaire: 'BG-ossuaire', niche: 'BG-niche-shut' };
-  const FLAT = { gare: '#5b6a7a', rue: '#3c4656', salon: '#6b4a3a', cuisine: '#8a6a46', cave: '#3d3a45', galerie: '#3a3a44', ossuaire: '#2b2b34', niche: '#34323c', noir: '#04060b' };
+  const BG = { gare: 'BG-gare', rue: 'BG-rue', salon: 'BG-salon', cuisine: 'BG-cuisine', cave: 'BG-cave', galerie: 'BG-galerie', ossuaire: 'BG-ossuaire', niche: 'BG-niche-shut', fin3: 'KEY-FIN-3' };  // fin3: the dinner, the last picture (one full scene)
+  const FLAT = { gare: '#5b6a7a', rue: '#3c4656', salon: '#6b4a3a', cuisine: '#8a6a46', cave: '#3d3a45', galerie: '#3a3a44', ossuaire: '#2b2b34', niche: '#34323c', noir: '#04060b', fin3: '#6b3a2a' };
   function bgId(R) {
     if (R.place === 'rue') return R.morning && has('BG-rue-matin') ? 'BG-rue-matin' : 'BG-rue';
     if (R.place === 'galerie') return R.grille && has('BG-galerie-grille') ? 'BG-galerie-grille' : 'BG-galerie';
-    if (R.place === 'niche') return R.door === 'open' && has('BG-niche-open') ? 'BG-niche-open' : 'BG-niche-shut';
+    if (R.place === 'niche') return R.door === 'open' ? (['BG-niche-vin', 'BG-niche-open'].find(k => has(k)) || 'BG-niche-shut') : 'BG-niche-shut';
     return BG[R.place];
   }
   function artBg(R) {
@@ -38,7 +40,7 @@
     let s = rect(-5, -5, W + 10, H + 10, FLAT[R.dark ? 'noir' : R.place] || '#444', 'stroke="none"');
     if (R.dark) return s;
     s += rect(-5, 450, W + 10, 120, '#2a2a30', 'stroke="none"');
-    const label = { gare: 'Gare Montparnasse', rue: 'Rue de la Tombe-Issoire', salon: 'Le salon', cuisine: 'La cuisine', cave: 'La cave', galerie: 'La galerie', ossuaire: 'Les os', niche: 'La porte de fer' }[R.place] || '';
+    const label = { gare: 'Gare Montparnasse', rue: 'Rue de la Tombe-Issoire', salon: 'Le salon', cuisine: 'La cuisine', cave: 'La cave', galerie: 'La galerie', ossuaire: 'Les os', niche: 'La porte de fer', fin3: 'Le grand dîner' }[R.place] || '';
     return s + txt(500, 60, label, 28, '#d8d0bc');
   }
 
@@ -54,7 +56,8 @@
     if (id === 'KER' && R.lamp) return 'lantern';
     if (id === 'KER' && has('POSE-KER-paris')) return 'paris';
     if (id === 'TOT' && (R.scared || ['noir', 'ossuaire', 'niche'].includes(R.place))) return 'scared';
-    if (id === 'HUB' && R.greenFlame) return 'candle';
+    if (id === 'LAG' && R.greenFlame) return 'candle';  // she comes up the gallery with Hubert's green candle
+    if (id === 'LAG') return 'nopencil';
     return 'standing';
   }
   function person(id, R, x, i, n) {
@@ -112,6 +115,8 @@
   // With art: the candle picture (PROP-bougie-<colour>) is cut to the exact length, keeping its melted top and wick,
   // so the length is always the engine's number. CA.w = width in cm, CA.top = share of the picture above the rim (the wick).
   const CA = (LAY.props || {}).bougie || { w: 2.2, top: 0.065 };
+  // last night's stubs: one source of truth, the kitchen scene's render state in the case JSON (cm)
+  const STUBS = (CASE.scenes || []).map(s => (s.render || {}).stubs).find(Boolean) || { white: 9, blue: 7, green: 6 };
   let clipN = 0;
   function candle(x, bottom, cm, col, u) {
     const h = Math.max(3, cm * u), a = has('PROP-bougie-' + col);
@@ -197,10 +202,26 @@
     };
     return `<g pointer-events="none">${line('RUE DE LA', 0.43, 0.56)}${line('TOMBE-ISSOIRE', 0.66, 0.84)}</g>` + hotRect(r, 'data-w="plaque"');
   }
-  function hat(R) {
-    const h = BGL('cave').hat || [560, 505, 70];
-    if (has('PROP-chapeau')) return `<g class="hot" data-w="chapeau" data-o="chapeau">${img('PROP-chapeau', h[0], h[1], h[2])}</g>`;
-    return g(ell(h[0], h[1] - 12, 40, 12, '#222') + rect(h[0] - 26, h[1] - 44, 52, 34, '#222', 'rx="8"'), 'class="hot" data-w="chapeau" data-o="chapeau"');
+  // a small yellow pencil lying flat at (x, y), length len px, turned by rot degrees (art when it exists, else drawn)
+  function pencilAt(x, y, len, rot) {
+    const a = has('PROP-crayon');
+    if (a) { const h = len * a.h / a.w; return `<image href="${a.src}" x="${(x - len / 2).toFixed(1)}" y="${(y - h / 2).toFixed(1)}" width="${len.toFixed(1)}" height="${h.toFixed(1)}" transform="rotate(${rot} ${x} ${y})"/>`; }
+    const t = len * 0.11, L0 = x - len / 2;
+    return `<g transform="rotate(${rot} ${x} ${y})"><rect x="${L0 + len * 0.12}" y="${y - t / 2}" width="${len * 0.74}" height="${t}" fill="#f2c230" ${S} stroke-width="1.5"/>` +
+      `<rect x="${L0}" y="${y - t / 2}" width="${len * 0.12}" height="${t}" fill="#e89aa0" ${S} stroke-width="1.5"/>` +
+      `<path d="M${L0 + len * 0.86} ${y - t / 2} L${L0 + len} ${y} L${L0 + len * 0.86} ${y + t / 2} Z" fill="#e8c99a" ${S} stroke-width="1.5"/></g>`;
+  }
+  function cellarPencil(R) {  // the pencil among the fallen bricks (until Isidore picks it up)
+    const p = BGL('cave').pencil || [735, 500, 46, -14];
+    return g(pencilAt(p[0], p[1], p[2], p[3]) + hotRect([p[0] - 40, p[1] - 26, 80, 52], ''), 'class="hot" data-w="crayon"');
+  }
+  // the playing cards fallen from Hubert's pocket onto the salon rug
+  function rugCards(R) {
+    const c = BGL('salon').cards || [300, 530, 70];
+    const a = has('PROP-cartes');
+    const body = a ? img('PROP-cartes', c[0], c[1], c[2] * a.h / a.w) :
+      [[-22, -6, -14], [0, 0, 6], [20, -4, 22]].map(([dx, dy, r]) => `<rect x="${c[0] + dx - 12}" y="${c[1] + dy - 26}" width="24" height="34" rx="3" fill="#f3ecd4" ${S} stroke-width="1.5" transform="rotate(${r} ${c[0] + dx} ${c[1] + dy})"/>`).join('');
+    return g(body + hotRect([c[0] - 45, c[1] - 40, 90, 46], ''), 'class="hot" data-w="cartes"');
   }
   function greenFlame() {
     const f = BGL('galerie').flame || [500, 262];
@@ -212,20 +233,22 @@
     return `<g pointer-events="none"><radialGradient id="dk"><stop offset="0" stop-color="#1a2230" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>` +
       `<circle cx="500" cy="300" r="380" fill="url(#dk)"><animate attributeName="r" values="360;400;360" dur="5s" repeatCount="indefinite"/></circle></g>`;
   }
-  // the salon table in the hub: four clickable things (chapeau, livre, bougies, carte)
+  // the salon table in the hub: five clickable things (livre, bougies, carte, cartes, crayon)
   function salonTable(R) {
     const T = BGL('salon').table || [370, 358, 260], x0 = T[0], y = T[1], w = T[2], on = k => (R.table || []).includes(k);
     const b = y + 10;  // the objects stand on the cloth just behind its front edge
     const hot = (k, o, body, box) => g(body + hotRect(box, ''), `class="hot" data-w="${k}" data-o="${o}"`);  // a padded tap zone round small things
     let s = '';
-    if (on('chapeau')) { const cx = x0 + 0.12 * w;
-      s += hot('chapeau', 'chapeau', has('PROP-chapeau') ? img('PROP-chapeau', cx, b + 2, 40) : ell(cx, b, 34, 10, '#1b1b1b') + rect(cx - 22, b - 38, 44, 34, '#1b1b1b', 'rx="8"'), [cx - 36, b - 46, 72, 52]); }
-    if (on('livre')) { const cx = x0 + 0.36 * w;
+    if (on('livre')) { const cx = x0 + 0.1 * w;
       s += hot('livre', 'livre', has('PROP-livre') ? img('PROP-livre', cx, b + 1, 26) : rect(cx - 30, b - 18, 60, 20, '#6b3a2a', 'rx="3"') + rect(cx - 24, b - 16, 48, 4, '#e8dcb4', 'stroke-width="1"'), [cx - 34, b - 34, 68, 40]); }
-    if (on('bougies')) { const cx = x0 + 0.58 * w;  // last night's stubs, at their exact lengths (9, 7, 2 cm)
-      s += hot('bougie', 'bougies', candle(cx - 13, b, 9, 'white', 3.2) + candle(cx, b, 7, 'blue', 3.2) + candle(cx + 13, b, 2, 'green', 3.2), [cx - 28, b - 46, 56, 52]); }
-    if (on('carte')) { const cx = x0 + 0.84 * w, a = has('PROP-carte');  // lying flat on the cloth: the card picture is foreshortened
-      s += hot('carte', 'carte', a ? `<image href="${a.src}" x="${cx - 17}" y="${b - 9}" width="34" height="9" preserveAspectRatio="none"/>` : rect(cx - 20, b - 12, 40, 12, '#f1ead2', 'stroke-width="2"'), [cx - 30, b - 34, 60, 40]); }
+    if (on('bougies')) { const cx = x0 + 0.3 * w;  // last night's stubs, at their exact lengths (STUBS, cm)
+      s += hot('bougie', 'bougies', candle(cx - 13, b, STUBS.white, 'white', 3.2) + candle(cx, b, STUBS.blue, 'blue', 3.2) + candle(cx + 13, b, STUBS.green, 'green', 3.2), [cx - 26, b - 46, 52, 52]); }
+    if (on('carte')) { const cx = x0 + 0.5 * w, a = has('PROP-carte');  // lying flat on the cloth: the card picture is foreshortened
+      s += hot('carte', 'carte', a ? `<image href="${a.src}" x="${cx - 17}" y="${b - 9}" width="34" height="9" preserveAspectRatio="none"/>` : rect(cx - 20, b - 12, 40, 12, '#f1ead2', 'stroke-width="2"'), [cx - 24, b - 34, 48, 40]); }
+    if (on('cartes')) { const cx = x0 + 0.7 * w, a = has('PROP-cartes');  // the little pile of playing cards
+      s += hot('cartes', 'cartes', a ? img('PROP-cartes', cx, b + 1, 16) : rect(cx - 15, b - 10, 30, 10, '#f3ecd4', 'stroke-width="2"'), [cx - 24, b - 34, 48, 40]); }
+    if (on('crayon')) { const cx = x0 + 0.9 * w;  // the yellow pencil from the cellar, lying on the cloth
+      s += hot('crayon', 'crayon', pencilAt(cx, b - 3, 34, -8), [cx - 24, b - 34, 48, 40]); }
     return s;
   }
 
@@ -240,20 +263,20 @@
       s += circ(CK[0], CK[1], CK[2] + 2, '#fbf7ea') + L.clock(CK[0], CK[1], CK[2], R.time);  // the engine always draws the face (the art's own hands would show the wrong time)
     }
     if (R.place === 'rue') { s += shopSign(R); if (R.cart) s += cart(R); }
-    if (R.place === 'salon') s += salonTable(R);
+    if (R.place === 'salon') { s += salonTable(R); if (R.cards) s += rugCards(R); }
     if (R.place === 'cuisine') {
       const T = B.table || [250, 372], Sl = B.sill || [440, 262];
       // last night's stubs on the sill, with the ruler; tonight's new candles on the table (no second ruler: it crowded the sill)
       if (R.stubs) s += g(candleGroup(R.stubs, Sl[0], Sl[1], 6, 38, Sl[0] + 118), 'class="hot" data-w="bougie"');
       if (R.candles) s += g(candleGroup(R.candles, T[0], T[1], 6, 44, null), 'class="hot" data-w="bougie"');
     }
-    if (R.place === 'cave') { s += racks(R); if (R.hat) s += hat(R); if (R.pipe) s += pipe(R); }
+    if (R.place === 'cave') { s += racks(R); if (R.pencil) s += cellarPencil(R); if (R.pipe) s += pipe(R); }
     if (R.place === 'galerie') {
       s += plaque();  // the panel is in every picture of the gallery, so its name is too
       if (R.pipe) s += pipe(R);
       if (R.wax) s += wax(R);
       if (R.grille && !has('BG-galerie-grille')) s += g([...Array(9)].map((_, i) => `<line x1="${380 + i * 30}" y1="200" x2="${380 + i * 30}" y2="470" stroke="#111" stroke-width="7"/>`).join('') + rect(480, 330, 40, 36, '#777'), 'class="hot" data-w="grille"');
-      if (R.greenFlame && !(R.who || []).includes('HUB')) s += greenFlame();  // once Hubert is in the picture, the flame is the candle in his hand
+      if (R.greenFlame && !(R.who || []).includes('LAG')) s += greenFlame();  // once Lagarde is in the picture, the flame is the candle in her hand
     }
     s += people(R);
     if (R.telegram) s += telegram();
@@ -277,20 +300,9 @@
     return { x, y, w, h, tag: `<image href="${a.src}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}"/>` };
   }
   // where the text goes on each picture, as shares of its width and height (measured on the approved art)
-  const CUF = Object.assign({ livre: [0.07, 0.08, 0.45, 0.9], carte: [0.09, 0.13, 0.91, 0.87], dedans: [0.661, 0.217, 0.13, 0.067, 16], tableFace: 251 }, (LAY.props || {}).closeup3 || {});
+  const CUF = Object.assign({ livre: [0.07, 0.08, 0.45, 0.9], carte: [0.09, 0.13, 0.91, 0.87], tableFace: 251 }, (LAY.props || {}).closeup3 || {});
   function closeup(id) {
     const V = 'viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg"';
-    if (id === 'chapeau') {  // « Dedans : J. Fabre » — the hat turned over, the name on the label in its lining
-      const a = has('PROP-chapeau-dedans');
-      if (a) {  // zoomed in: the hat runs off the bottom of the picture, the label (upper right of the lining) stays well inside
-        const p = fitIn(a, 250, 290, 1000, 520), [fx, fy, fw, fh, slope] = CUF.dedans, cx = p.x + fx * p.w, cy = p.y + fy * p.h, lh = fh * p.h;
-        return `<svg ${V}>${cuBack('CU-table-dessus', '#3f6a4a')}${p.tag}<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)}) skewY(${slope})">` +
-          `<text x="0" y="${(lh * 0.22).toFixed(1)}" font-size="${Math.round(lh * 0.6)}" fill="#2a2a5a" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="bold" textLength="${(fw * p.w * 0.8).toFixed(1)}" lengthAdjust="spacingAndGlyphs">J. Fabre</text></g></svg>`;
-      }
-      return `<svg ${V}>${cuBack('CU-table-face', '#e9dcc2')}` +
-        (has('PROP-chapeau') ? img('PROP-chapeau', 300, 290, 220) : ell(300, 250, 150, 40, '#222') + rect(220, 150, 160, 110, '#222', 'rx="26"')) +
-        `<rect x="215" y="312" width="170" height="40" rx="6" fill="#f1ead2" ${S}/>${tx(300, 340, 'J. FABRE', 24, INK, MONO, 150)}</svg>`;
-    }
     if (id === 'livre') {  // the cellar book, open: the text sits inside the left page
       const a = has('PROP-livre-ouvert');
       let s = `<svg ${V}>${cuBack('CU-table-dessus', '#6b4a32')}`, P;
@@ -306,8 +318,8 @@
       const u = 22, b = has('CU-table-face') ? CUF.tableFace : 304;  // the candles stand on the cloth, just behind its front edge
       const tag = (x, n) => `<rect x="${x - 17}" y="${b + 18}" width="34" height="30" rx="5" fill="#f3ecd4" ${S} stroke-width="2"/>` + tx(x, b + 41, n, 22, INK, SERIF);
       return `<svg ${V}>${cuBack('CU-table-face', '#e9dcc2')}` + (has('CU-table-face') ? '' : `<rect x="40" y="${b}" width="520" height="12" fill="#b9a46c" ${S}/>`) +
-        candle(130, b, 9, 'white', u) + candle(250, b, 7, 'blue', u) + candle(370, b, 2, 'green', u) + ruler(480, b, 10, u) +
-        tag(130, '9') + tag(250, '7') + tag(370, '2') + `</svg>`;
+        candle(130, b, STUBS.white, 'white', u) + candle(250, b, STUBS.blue, 'blue', u) + candle(370, b, STUBS.green, 'green', u) + ruler(480, b, 10, u) +
+        tag(130, String(STUBS.white)) + tag(250, String(STUBS.blue)) + tag(370, String(STUBS.green)) + `</svg>`;
     }
     if (id === 'carte') {  // Roussel's card: the text sits inside its printed border
       const a = has('PROP-carte');
@@ -319,10 +331,27 @@
         `<line x1="${cx - pw * 0.42}" y1="${P[1] + ph * 0.48}" x2="${cx + pw * 0.42}" y2="${P[1] + ph * 0.48}" stroke="${INK}" stroke-width="2"/>` +
         tx(cx, P[1] + ph * 0.72, 'OUVERT DE 7 H À 22 H', Math.round(ph * 0.13), INK, MONO, pw, 0.62) + `</svg>`;
     }
+    if (id === 'cartes') {  // Hubert's playing cards and the café's score slip (its text is the engine's)
+      const a = has('PROP-cartes');
+      let s = `<svg ${V}>${cuBack('CU-table-dessus', '#3f6a4a')}`;
+      if (a) s += fitIn(a, 190, 190, 300, 300).tag;
+      else s += [[120, 150, -12], [180, 170, 4], [240, 160, 16]].map(([x, y, r]) => `<rect x="${x - 45}" y="${y - 65}" width="90" height="130" rx="8" fill="#f3ecd4" ${S} transform="rotate(${r} ${x} ${y})"/><rect x="${x - 35}" y="${y - 55}" width="70" height="110" rx="5" fill="#a8473c" transform="rotate(${r} ${x} ${y})"/>`).join('');
+      const px = 445, py = 190;  // the slip of paper, a little tilted
+      return s + `<g transform="rotate(4 ${px} ${py})"><path d="M${px - 115} ${py - 85} H${px + 115} V${py + 70} l-14 10 l-16 -8 l-18 9 l-15 -7 l-17 9 l-16 -8 l-18 8 l-15 -7 l-17 9 l-16 -8 l-18 8 l-15 -7 l-15 8 Z" fill="#f6f0dc" ${S} stroke-width="2.5"/>` +
+        tx(px, py - 45, 'CAFÉ DU LION', 26, INK, SERIF, 200, 0.75, 'letter-spacing="1"') +
+        `<line x1="${px - 90}" y1="${py - 30}" x2="${px + 90}" y2="${py - 30}" stroke="${INK}" stroke-width="2"/>` +
+        tx(px, py + 10, 'M. HUBERT :', 24, '#2a2a5a', 'font-family="Georgia, serif" font-style="italic" font-weight="bold"', 190, 0.62) +
+        tx(px, py + 52, '− 300 F', 34, '#8a2020', 'font-family="Georgia, serif" font-style="italic" font-weight="bold"', 190, 0.62) + `</g></svg>`;
+    }
+    if (id === 'crayon') {  // the little yellow pencil from the cellar bricks
+      return `<svg ${V}>${cuBack('CU-table-dessus', '#3f6a4a')}${pencilAt(300, 190, 360, -12)}</svg>`;
+    }
     return '';
   }
 
   function portrait(id) {
+    // Lagarde: the picture without her pencil (she lost it), whenever it exists
+    if (id === 'LAG' && has('PORTRAIT-LAG-nopencil')) return `<img class="portrait" src="${has('PORTRAIT-LAG-nopencil').src}" alt="">`;
     const pa = has('PORTRAIT-' + id);
     if (pa) return `<img class="portrait" src="${pa.src}" alt="">`;
     const c = (CASE.characters || {})[id] || {};

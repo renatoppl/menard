@@ -621,6 +621,34 @@
       "file": "portrait/FAB.webp",
       "kind": "portrait"
     },
+    "POSE-LAG-nopencil": {
+      "file": "char/LAG-nopencil.webp",
+      "kind": "cutout"
+    },
+    "POSE-LAG-candle": {
+      "file": "char/LAG-candle.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-LAG-nopencil": {
+      "file": "portrait/LAG-nopencil.webp",
+      "kind": "portrait"
+    },
+    "PROP-crayon": {
+      "file": "prop/crayon.webp",
+      "kind": "cutout"
+    },
+    "PROP-cartes": {
+      "file": "prop/cartes.webp",
+      "kind": "cutout"
+    },
+    "BG-niche-vin": {
+      "file": "bg/niche-vin.webp",
+      "kind": "bg"
+    },
+    "KEY-FIN-3": {
+      "file": "key/fin3.webp",
+      "kind": "key"
+    },
     "PROP-chapeau": {
       "file": "prop/chapeau.webp",
       "kind": "cutout"
@@ -1518,6 +1546,11 @@
         445,
         356,
         235
+      ],
+      "cards": [
+        300,
+        530,
+        70
       ]
     },
     "cuisine": {
@@ -1538,11 +1571,6 @@
         420,
         310
       ],
-      "hat": [
-        700,
-        512,
-        62
-      ],
       "pipe": [
         540,
         0,
@@ -1559,6 +1587,12 @@
             370
           ]
         }
+      ],
+      "pencil": [
+        748,
+        472,
+        62,
+        -18
       ]
     },
     "galerie": {
@@ -1629,6 +1663,73 @@
             118,
             1000,
             26
+          ]
+        }
+      ]
+    },
+    "fin3": {
+      "hotspots": [
+        {
+          "w": "bouteille",
+          "r": [
+            150,
+            175,
+            70,
+            185
+          ]
+        },
+        {
+          "w": "bouchon",
+          "r": [
+            186,
+            146,
+            34,
+            32
+          ]
+        },
+        {
+          "w": "fromage",
+          "r": [
+            490,
+            430,
+            160,
+            70
+          ]
+        },
+        {
+          "w": "pain",
+          "r": [
+            505,
+            380,
+            100,
+            50
+          ]
+        },
+        {
+          "w": "vin",
+          "r": [
+            475,
+            295,
+            42,
+            95
+          ]
+        },
+        {
+          "w": "soupe",
+          "r": [
+            525,
+            315,
+            95,
+            55
+          ]
+        },
+        {
+          "w": "tarte",
+          "r": [
+            670,
+            430,
+            125,
+            70
           ]
         }
       ]
@@ -1929,7 +2030,10 @@
         "TOT": 215,
         "LUL": 300,
         "LAG": 400,
-        "ROU": 720
+        "ROU": 720,
+        "KER": 430,
+        "MAI": 560,
+        "HUB": 880
       },
       "h": {
         "ISI": 430,
@@ -2014,7 +2118,8 @@
         "TOT": 520,
         "LUL": 580,
         "FAB": 760,
-        "HUB": 880
+        "HUB": 880,
+        "LAG": 860
       },
       "h": {
         "ISI": 430,

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Synthesize the case 3 sounds (free, no API, Python stdlib only).
 
-    python3 tools/sfx3.py           # writes audio/sfx/{presse,charrette,coups,vent,allumette}.m4a and audio/amb/cave.m4a
+    python3 tools/sfx3.py           # writes audio/sfx/{presse,charrette,coups,vent,allumette,bouchon}.m4a and audio/amb/cave.m4a
+    python3 tools/sfx3.py bouchon   # just the named sounds
 then: python3 tools/build.py 3
 
 presse     the printer's press: a heavy rhythmic thump-clack (~3 s), one of the "red herring" noises
@@ -9,6 +10,7 @@ charrette  a handcart with a dry squeaking wheel: cri… cri… cri (~2.4 s)
 coups      the knocks: three on a metal pipe, a pause, two (~3.2 s), with a long hollow stone echo
 vent       a cold draught rising through a gallery, a lamp flame sputtering out (~1.8 s)
 allumette  a match scraped and flaring up (~1.3 s)
+bouchon    a cork twisted and pulled with a pop, then the wine glugging into a glass (~2.2 s), for the dinner
 cave       ambience loop (30 s): low stone hum, slow drips with an echo, a distant creak
 
 Deterministic (fixed seed). Any recording with the same name can replace these at any time.
@@ -116,6 +118,29 @@ def allumette(rng):
     return t.x
 
 
+def bouchon(rng):
+    t = Track(2.3)
+    for at in (0.0, 0.2):                    # the cork twisting in the neck: two short rubbing squeaks
+        t.add(at, squeak(rng, 0.15, 820.0), 0.18)
+    n = int(0.16 * SR); ph = 0.0; pop = []
+    for i in range(n):                       # the pop: a hollow tone falling fast, plus a click
+        f = 300 + 500 * math.exp(-i / (0.012 * SR))
+        ph += 2 * math.pi * f / SR
+        pop.append(math.sin(ph) * math.exp(-i / (0.03 * SR)))
+    click = bp(nz(n, rng), 1600, 3.0)
+    t.add(0.5, [p + 1.2 * c * math.exp(-i / (0.004 * SR)) for i, (p, c) in enumerate(zip(pop, click))], 1.0)
+    for k, at in enumerate((0.95, 1.17, 1.37, 1.56, 1.74)):  # the wine glugging into the glass
+        m = int(0.11 * SR); ph = 0.0; glug = []
+        for i in range(m):
+            f = (170 + 25 * k) * (1 + 0.8 * i / m)  # a bubble: pitch rising as it opens
+            ph += 2 * math.pi * f / SR
+            glug.append(math.sin(ph) * math.sin(math.pi * i / m) ** 1.5)
+        t.add(at, glug, 0.45)
+    splash = lp(hp(nz(int(1.0 * SR), rng), 900), 4000)
+    t.add(0.92, [v * 0.6 * math.sin(math.pi * i / len(splash)) for i, v in enumerate(splash)], 0.35)
+    return t.x
+
+
 def cave(rng, seconds=30.0):
     n = int((seconds + amb.XF) * SR)
     hum = lp(lp(nz(n, rng), 140), 140)
@@ -160,12 +185,15 @@ def write(x, stem, folder, loop=False):
     print(f"  {dst.relative_to(ROOT)}")
 
 
-def main():
-    for name, fn in (("presse", presse), ("charrette", charrette), ("coups", coups), ("vent", vent), ("allumette", allumette)):
-        write(fn(random.Random(name)), name, "sfx")
-    write(cave(random.Random("cave")), "cave", "amb", loop=True)
+def main(argv):
+    only = set(argv)
+    for name, fn in (("presse", presse), ("charrette", charrette), ("coups", coups), ("vent", vent), ("allumette", allumette), ("bouchon", bouchon)):
+        if not only or name in only:
+            write(fn(random.Random(name)), name, "sfx")
+    if not only or "cave" in only:
+        write(cave(random.Random("cave")), "cave", "amb", loop=True)
     print("done. Next: python3 tools/build.py 3")
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

@@ -5,10 +5,158 @@
   "title": "Le Bruit dans la cave",
   "level": "A1+",
   "setting": "Paris, jeudi 1er novembre 1934. Il pleut.",
-  "version": "0.1",
-  "saveKey": "bruit-dans-la-cave-save-v1",
+  "version": "0.2",
+  "saveKey": "bruit-dans-la-cave-save-v2",
   "motto": "Un bruit, c'est toujours quelqu'un.",
-  "notes": "Source of truth for case 3 (generated once by a scratch script; now edit this file directly). Line IDs start with C3-; deduction items are M1a…. Darker tone: the descent into the quarries/ossuary under rue de la Tombe-Issoire, 1934."
+  "notes": "Source of truth for case 3 (edit this file directly). Line IDs start with C3-; deduction items are B1a…. v0.2 (2026-12-16): the owner's plot rework: Madame Lagarde is the thief, Hubert the red herring; changed lines got new IDs, the old ones (and FAB) are retired. Darker tone: the descent into the quarries/ossuary under rue de la Tombe-Issoire, 1934. meta.retiredAudio lists the audio IDs the v0.1 plot used and v0.2 no longer does (their files stay in audio/voice/, unused).",
+  "retiredAudio": [
+   "C3-HUB-HUB-QUI",
+   "C3-HUB-ISI-01",
+   "C3-HUB-ISI-QUI",
+   "C3-HUB-KER-QUI",
+   "C3-HUB-LAG-QUI",
+   "C3-HUB-MAI-QUI",
+   "C3-HUB-OBJ-BOUGIES",
+   "C3-HUB-OBJ-CHAPEAU",
+   "C3-HUB-ROU-OU",
+   "C3-HUB-ROU-QUI",
+   "C3-HUB-ROU-QUOI",
+   "C3-HUB-SHOW-BOUG-HUB",
+   "C3-HUB-SHOW-CHAP-LAG",
+   "C3-HUB-SHOW-CHAP-MAI",
+   "C3-HUB-SHOW-CHAR-HUB",
+   "C3-REU-Q01",
+   "C3-REU-Q02",
+   "C3-REU-Q02-O0",
+   "C3-REU-Q02-O1",
+   "C3-REU-Q02-O2",
+   "C3-S02-LAG-03",
+   "C3-S02-LUL-03",
+   "C3-S03-HUB-03",
+   "C3-S03-ISI-06",
+   "C3-S03-ISI-07",
+   "C3-S03-KER-06",
+   "C3-S03-KER-08",
+   "C3-S03-KER-09",
+   "C3-S03-KER-10",
+   "C3-S03-MAI-04",
+   "C3-S04-TOT-05",
+   "C3-S05-ISI-02",
+   "C3-S05-KER-04",
+   "C3-S05-KER-05",
+   "C3-S05-KER-06",
+   "C3-S05-TOT-01",
+   "C3-S06-ISI-08",
+   "C3-S06-ISI-10",
+   "C3-S06-ISI-15",
+   "C3-S10-HUB-01",
+   "C3-S10-HUB-02",
+   "C3-S10-HUB-03",
+   "C3-S10-ISI-02",
+   "C3-S10-ISI-03",
+   "C3-S10-ISI-04",
+   "C3-S10-ISI-05",
+   "C3-S10-ISI-06",
+   "C3-S10-ISI-07",
+   "C3-S10-ISI-08",
+   "C3-S10-KER-01",
+   "C3-S10-LAG-01",
+   "C3-S10-LAG-02",
+   "C3-S10-LAG-03",
+   "C3-S10-MAI-01",
+   "C3-S11-ISI-02",
+   "C3-S11-ISI-03",
+   "C3-S11-KER-01",
+   "C3-S12-LUL-03",
+   "C3-S14-FAB-01",
+   "C3-S14-FAB-02",
+   "C3-S14-FAB-03",
+   "C3-S14-FAB-04",
+   "C3-S14-ISI-01",
+   "C3-S14-ISI-02",
+   "C3-S14-ISI-03",
+   "C3-S14-ISI-04",
+   "C3-S14-KER-01",
+   "C3-S14-TOT-01",
+   "C3-S14-TOT-02",
+   "C3-S15-FAB-01",
+   "C3-S15-HUB-01",
+   "C3-S15-HUB-02",
+   "C3-S15-HUB-03",
+   "C3-S15-HUB-04",
+   "C3-S15-ISI-02",
+   "C3-S15-ISI-03",
+   "C3-S15-KER-01",
+   "C3-S15-KER-02",
+   "C3-S15-KER-03",
+   "C3-S16-KER-02",
+   "C3-S16-LAG-01",
+   "C3-S16-LAG-02",
+   "C3-S16-MAI-01",
+   "CLUE-BOUGIES",
+   "CLUE-CHAPEAU",
+   "CLUE-HUB_NON",
+   "CLUE-HUB_SEIZE",
+   "CLUE-LAG_FABRE",
+   "CLUE-MAI_LUNDI",
+   "CLUE-ROU_CHARRETTE",
+   "DED-B2d",
+   "DED-B2d-O0",
+   "DED-B2d-O1",
+   "DED-B2d-O2",
+   "DED-B2e",
+   "DED-B2e-O0",
+   "DED-B2e-O1",
+   "DED-B2e-O2",
+   "DED-B3c",
+   "DED-B3c-O0",
+   "DED-B3c-O1",
+   "DED-B3c-O2",
+   "DED-B3d",
+   "DED-B3d-O0",
+   "DED-B3d-O1",
+   "DED-B3d-O2",
+   "DED-B4a",
+   "DED-B4a-O0",
+   "DED-B4a-O1",
+   "DED-B4a-O2",
+   "DED-B4b",
+   "DED-B4b-O0",
+   "DED-B4b-O1",
+   "DED-B4b-O2",
+   "DED-B4c",
+   "DED-B4c-O0",
+   "DED-B4c-O1",
+   "DED-B4c-O2",
+   "DED-B4d",
+   "DED-B4d-O0",
+   "DED-B4d-O1",
+   "DED-B4d-O2",
+   "DED-B4e",
+   "DED-B4e-O0",
+   "DED-B4e-O1",
+   "DED-B5b",
+   "DED-B5b-O0",
+   "DED-B5b-O1",
+   "DED-B5b-O2",
+   "DED-B5c",
+   "DED-B5c-O0",
+   "DED-B5c-O1",
+   "DED-B5c-O2",
+   "DED-B5e",
+   "DED-B5e-O0",
+   "DED-B5e-O1",
+   "DED-B6a",
+   "DED-B6a-O0",
+   "DED-B6a-O1",
+   "DED-B6a-O2",
+   "DED-B6b",
+   "DED-B6b-O0",
+   "DED-B6b-O1",
+   "DED-B6b-O2",
+   "TAP-FAB",
+   "W-chapeau"
+  ]
  },
  "characters": {
   "ISI": {
@@ -114,19 +262,6 @@
     "rate": 1.1,
     "gender": "f"
    }
-  },
-  "FAB": {
-   "name": "Monsieur Fabre",
-   "role": "le clerc",
-   "tap": "C'est Monsieur Fabre. Il est clerc de notaire.",
-   "tapEn": "That's Mr Fabre. He's a notary's clerk.",
-   "emoji": "📜",
-   "color": "#5a5a6a",
-   "voice": {
-    "pitch": 1.0,
-    "rate": 0.9,
-    "gender": "m"
-   }
   }
  },
  "words": {
@@ -149,11 +284,6 @@
    "fr": "la charrette",
    "en": "the handcart",
    "emoji": "🛒"
-  },
-  "chapeau": {
-   "fr": "le chapeau",
-   "en": "the hat",
-   "emoji": "🎩"
   },
   "livre": {
    "fr": "le livre",
@@ -294,6 +424,56 @@
    "fr": "le centimètre",
    "en": "the centimetre",
    "emoji": "📏"
+  },
+  "crayon": {
+   "fr": "le crayon",
+   "en": "the pencil",
+   "emoji": "✏️"
+  },
+  "cartes": {
+   "fr": "les cartes",
+   "en": "the playing cards",
+   "emoji": "🃏"
+  },
+  "brique": {
+   "fr": "les briques",
+   "en": "the bricks",
+   "emoji": "🧱"
+  },
+  "voleur": {
+   "fr": "le voleur",
+   "en": "the thief",
+   "emoji": "🦹"
+  },
+  "cafe": {
+   "fr": "le café",
+   "en": "the café",
+   "emoji": "☕"
+  },
+  "catacombes": {
+   "fr": "les catacombes",
+   "en": "the catacombs",
+   "emoji": "💀"
+  },
+  "fromage": {
+   "fr": "le fromage",
+   "en": "the cheese",
+   "emoji": "🧀"
+  },
+  "bouchon": {
+   "fr": "le bouchon",
+   "en": "the cork",
+   "emoji": "🍾"
+  },
+  "soupe": {
+   "fr": "la soupe",
+   "en": "the soup",
+   "emoji": "🥣"
+  },
+  "tarte": {
+   "fr": "la tarte",
+   "en": "the tart",
+   "emoji": "🥧"
   }
  },
  "placeCues": {
@@ -332,6 +512,10 @@
   "niche": {
    "music": "noir3",
    "amb": "cave"
+  },
+  "fin3": {
+   "music": "fin3",
+   "amb": null
   }
  },
  "music": {
@@ -629,10 +813,10 @@
     },
     {
      "t": "line",
-     "id": "C3-S02-LUL-03",
+     "id": "C3-S02-LUL-04",
      "who": "LUL",
-     "fr": "Pour descendre ! Mais chut !",
-     "en": "To go down! But shh!",
+     "fr": "Pour descendre sous la rue ! Mais chut !",
+     "en": "To go down under the street! But shh!",
      "act": "Finger on her lips, grinning."
     },
     {
@@ -685,6 +869,14 @@
     },
     {
      "t": "line",
+     "id": "C3-S02-ROU-05",
+     "who": "ROU",
+     "fr": "Le soir, je joue aux cartes au Café du Lion, au coin de la rue. Avec les amis !",
+     "en": "In the evening I play cards at the Café du Lion, at the corner of the street. With my friends!",
+     "act": "Mimes dealing cards, winks."
+    },
+    {
+     "t": "line",
      "id": "C3-S02-ROU-04",
      "who": "ROU",
      "fr": "Ma charrette ? Je la prête à tout le monde. Aux voisins, aux amis…",
@@ -730,10 +922,34 @@
     },
     {
      "t": "line",
-     "id": "C3-S02-LAG-03",
+     "id": "C3-S02-LAG-05",
      "who": "LAG",
-     "fr": "J'ai les clés de la maison : la porte, le grenier… mais pas la cave !",
-     "en": "I have the keys to the house: the door, the attic… but not the cellar!",
+     "fr": "Et j'écris tout, dans mon carnet ! Avec mon crayon jaune… Mon crayon ? Où est mon crayon ?",
+     "en": "And I write everything down, in my notebook! With my yellow pencil… My pencil? Where's my pencil?",
+     "act": "Pulls out a little notebook, pats her grey bun for the pencil that always sits there: nothing."
+    },
+    {
+     "t": "line",
+     "id": "C3-S02-TOT-04",
+     "who": "TOT",
+     "fr": "Il n'est pas dans vos cheveux !",
+     "en": "It isn't in your hair!",
+     "act": "On tiptoe, peering at her bun."
+    },
+    {
+     "t": "line",
+     "id": "C3-S02-LAG-06",
+     "who": "LAG",
+     "fr": "Mon crayon est toujours dans mes cheveux. Toujours ! Et aujourd'hui… rien. Bizarre !",
+     "en": "My pencil is always in my hair. Always! And today… nothing. Strange!",
+     "act": "Puzzled, then waves it away with a laugh."
+    },
+    {
+     "t": "line",
+     "id": "C3-S02-LAG-07",
+     "who": "LAG",
+     "fr": "J'ai les clés de la maison, des grandes et des petites : la porte, le grenier, les chambres… mais pas la cave !",
+     "en": "I have the keys to the house, big ones and little ones: the door, the attic, the bedrooms… but not the cellar!",
      "act": "Jingles her big ring of keys."
     },
     {
@@ -794,7 +1010,8 @@
      "KER",
      "ISI",
      "TOT"
-    ]
+    ],
+    "cards": false
    },
    "steps": [
     {
@@ -842,10 +1059,18 @@
     },
     {
      "t": "line",
-     "id": "C3-S03-KER-10",
+     "id": "C3-S03-KER-11",
      "who": "KER",
-     "fr": "Mardi soir, je veux descendre. Mais Hubert dit : « Non, ma tante ! Les rats ! » Je déteste les rats.",
-     "en": "Tuesday evening I want to go down. But Hubert says: 'No, auntie! The rats!' I hate rats.",
+     "fr": "Sous Paris, il y a les catacombes. Ma cave touche les catacombes. Mais le vieux passage est fermé : il y a un mur. C'est le mur de mon mari.",
+     "en": "Under Paris there are the catacombs. My cellar touches the catacombs. But the old passage is closed: there's a wall. It's my husband's wall.",
+     "act": "Draws a wall in the air with her cane."
+    },
+    {
+     "t": "line",
+     "id": "C3-S03-KER-12",
+     "who": "KER",
+     "fr": "Moi, je ne descends pas. Il y a des rats. Je déteste les rats !",
+     "en": "Me, I don't go down. There are rats. I hate rats!",
      "act": "A shudder, then annoyed with herself."
     },
     {
@@ -897,6 +1122,14 @@
        "MAI"
       ]
      }
+    },
+    {
+     "t": "line",
+     "id": "C3-S03-MAI-05",
+     "who": "MAI",
+     "fr": "Les catacombes ? Les morts… sous la maison ?!",
+     "en": "The catacombs? The dead… under the house?!",
+     "act": "Crosses herself, as white as her lace coiffe."
     },
     {
      "t": "line",
@@ -981,10 +1214,10 @@
     },
     {
      "t": "line",
-     "id": "C3-S03-KER-06",
+     "id": "C3-S03-KER-13",
      "who": "KER",
-     "fr": "Voici Hubert, mon neveu. Il ne travaille pas. Il n'a pas d'argent. Il habite chez moi.",
-     "en": "This is Hubert, my nephew. He doesn't work. He has no money. He lives with me.",
+     "fr": "Voici Hubert, mon neveu. Il habite ici. Il dort toute la journée !",
+     "en": "This is Hubert, my nephew. He lives here. He sleeps all day long!",
      "act": "Dry as dust."
     },
     {
@@ -1012,6 +1245,42 @@
      "act": "Stuffs the keys into his pocket."
     },
     {
+     "t": "set",
+     "r": {
+      "cards": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C3-S03-TOT-04",
+     "who": "TOT",
+     "fr": "Oh ! Des cartes ! Par terre !",
+     "en": "Oh! Cards! On the floor!",
+     "act": "Points at the playing cards fallen on the rug."
+    },
+    {
+     "t": "line",
+     "id": "C3-S03-HUB-05",
+     "who": "HUB",
+     "fr": "Ce n'est rien ! Des cartes… pour jouer. C'est tout !",
+     "en": "It's nothing! Cards… for playing. That's all!",
+     "act": "Red in the face, one eye on his aunt."
+    },
+    {
+     "t": "line",
+     "id": "C3-S03-ISI-08",
+     "who": "ISI",
+     "fr": "Pour jouer. Hmm.",
+     "en": "For playing. Hmm.",
+     "act": "Picks up the cards and a little paper, slips them into his notebook."
+    },
+    {
+     "t": "set",
+     "r": {
+      "cards": false
+     }
+    },
+    {
      "t": "line",
      "id": "C3-S03-KER-07",
      "who": "KER",
@@ -1020,49 +1289,34 @@
     },
     {
      "t": "line",
-     "id": "C3-S03-KER-08",
+     "id": "C3-S03-KER-14",
      "who": "KER",
-     "fr": "Et il y a un autre problème. Monsieur Fabre, le clerc du notaire. Lundi, il vient compter le vin dans la cave. Pour mon testament.",
-     "en": "And there's another problem. Mr Fabre, the notary's clerk. On Monday he comes to count the wine in the cellar. For my will."
-    },
-    {
-     "t": "line",
-     "id": "C3-S03-KER-09",
-     "who": "KER",
-     "fr": "Après lundi : plus de Monsieur Fabre ! Le notaire téléphone chaque jour : « Où est mon clerc ? »",
-     "en": "After Monday: no Mr Fabre! The notary phones every day: 'Where is my clerk?'",
+     "fr": "Et samedi, Monsieur Fabre, le clerc du notaire, vient compter le vin. Pour mon testament.",
+     "en": "And on Saturday Mr Fabre, the notary's clerk, comes to count the wine. For my will.",
      "act": "Rapping her cane."
     },
     {
      "t": "line",
-     "id": "C3-S03-ISI-06",
+     "id": "C3-S03-ISI-09",
      "who": "ISI",
-     "fr": "Lundi… mardi… mercredi… jeudi. Quatre jours sans Monsieur Fabre !",
-     "en": "Monday… Tuesday… Wednesday… Thursday. Four days without Mr Fabre!",
+     "fr": "Jeudi… vendredi… samedi. Hmm.",
+     "en": "Thursday… Friday… Saturday. Hmm.",
      "act": "Counts the days on his fingers."
     },
     {
      "t": "line",
-     "id": "C3-S03-HUB-03",
-     "who": "HUB",
-     "fr": "Ma tante, Monsieur Fabre part à seize heures. Il part, c'est tout.",
-     "en": "Auntie, Mr Fabre leaves at four. He just leaves.",
-     "act": "Too smooth."
-    },
-    {
-     "t": "line",
-     "id": "C3-S03-MAI-04",
+     "id": "C3-S03-MAI-06",
      "who": "MAI",
-     "fr": "Et son chapeau est dans la cave ! Ce matin, je descends chercher du vin. Je vois un trou dans le mur… et un chapeau !",
-     "en": "And his hat is in the cellar! This morning I go down to fetch some wine. I see a hole in the wall… and a hat!",
+     "fr": "Et ce matin, je descends chercher du vin. Je vois un trou dans le mur… et des briques par terre ! J'ai peur. Je remonte vite !",
+     "en": "And this morning I go down to fetch some wine. I see a hole in the wall… and bricks on the floor! I'm scared. I come back up fast!",
      "act": "Shivering."
     },
     {
      "t": "line",
-     "id": "C3-S03-ISI-07",
+     "id": "C3-S03-ISI-10",
      "who": "ISI",
-     "fr": "Un chapeau… sans monsieur. Madame, la cave, s'il vous plaît.",
-     "en": "A hat… without a gentleman. Madame, the cellar, please.",
+     "fr": "Un trou dans le mur. Madame, la cave, s'il vous plaît.",
+     "en": "A hole in the wall. Madame, the cellar, please.",
      "act": "Tips his own bowler."
     }
    ]
@@ -1087,7 +1341,7 @@
     "stubs": {
      "white": 9,
      "blue": 7,
-     "green": 2
+     "green": 6
     }
    },
    "steps": [
@@ -1230,10 +1484,10 @@
     },
     {
      "t": "line",
-     "id": "C3-S04-TOT-05",
+     "id": "C3-S04-TOT-06",
      "who": "TOT",
-     "fr": "Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison !",
-     "en": "Oh, an iron pipe! Knock, knock, knock! It echoes through the whole house!",
+     "fr": "Oh, un tuyau de fer ! Toc, toc, toc ! Ça résonne dans toute la maison ! C'est mon signal secret !",
+     "en": "Oh, an iron pipe! Knock, knock, knock! It echoes through the whole house! It's my secret signal!",
      "act": "Taps the pipe with a spoon."
     },
     {
@@ -1271,7 +1525,7 @@
      "full": 2,
      "total": 4
     },
-    "hat": true,
+    "pencil": true,
     "hole": true,
     "pipe": true
    },
@@ -1339,34 +1593,11 @@
     },
     {
      "t": "line",
-     "id": "C3-S05-KER-04",
+     "id": "C3-S05-KER-07",
      "who": "KER",
-     "fr": "La cave a deux clés : j'ai une clé, et Hubert a l'autre clé. Lundi, je suis à Saint-Malo !",
-     "en": "The cellar has two keys: I have one, and Hubert has the other. On Monday I'm in Saint-Malo!",
-     "act": "Holds up the heavy key ring, then lets it fall."
-    },
-    {
-     "t": "line",
-     "id": "C3-S05-TOT-01",
-     "who": "TOT",
-     "fr": "Inspecteur ! Un chapeau !",
-     "en": "Inspector! A hat!",
-     "act": "Squeezed in behind Isidore."
-    },
-    {
-     "t": "line",
-     "id": "C3-S05-ISI-02",
-     "who": "ISI",
-     "fr": "Un chapeau noir. Dedans : « J. Fabre ».",
-     "en": "A black hat. Inside: 'J. Fabre'.",
-     "act": "Turns it over carefully."
-    },
-    {
-     "t": "line",
-     "id": "C3-S05-KER-05",
-     "who": "KER",
-     "fr": "Le chapeau de Monsieur Fabre ! Ici, dans ma cave !",
-     "en": "Mr Fabre's hat! Here, in my cellar!"
+     "fr": "La cave a deux clés : j'ai une clé, et Hubert a l'autre clé.",
+     "en": "The cellar has two keys: I have one, and Hubert has the other.",
+     "act": "Holds up the heavy key ring."
     },
     {
      "t": "line",
@@ -1378,11 +1609,72 @@
     },
     {
      "t": "line",
-     "id": "C3-S05-KER-06",
+     "id": "C3-S05-KER-08",
      "who": "KER",
-     "fr": "Un escalier ?! Sous ma maison ?!",
-     "en": "A staircase?! Under my house?!",
-     "act": "Raps her cane."
+     "fr": "Le vieux passage ! Le mur de mon mari !",
+     "en": "The old passage! My husband's wall!",
+     "act": "Raps her cane, outraged."
+    },
+    {
+     "t": "line",
+     "id": "C3-S05-ISI-07",
+     "who": "ISI",
+     "fr": "Regardez les briques du mur. Elles sont ici, dans la cave.",
+     "en": "Look at the bricks of the wall. They are here, in the cellar.",
+     "act": "Turns a fallen brick over with the tip of his umbrella."
+    },
+    {
+     "t": "q",
+     "id": "C3-S05-Q02",
+     "who": "ISI",
+     "fr": "Quelqu'un casse le mur. Il vient d'en haut… ou d'en bas ?",
+     "en": "Someone breaks the wall. Do they come from above… or from below?",
+     "opts": [
+      {
+       "fr": "d'en haut",
+       "icon": "⬆️"
+      },
+      {
+       "fr": "d'en bas",
+       "icon": "⬇️"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C3-S05-ISI-W02",
+      "fr": "Non… Regardez bien : les briques tombent ici, dans la cave.",
+      "en": "No… Look carefully: the bricks fall here, into the cellar."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C3-S05-ISI-08",
+     "who": "ISI",
+     "fr": "D'en bas. Hmm.",
+     "en": "From below. Hmm.",
+     "act": "Peers down into the dark hole, one eyebrow up."
+    },
+    {
+     "t": "line",
+     "id": "C3-S05-TOT-03",
+     "who": "TOT",
+     "fr": "Inspecteur ! Un crayon ! Là, dans les briques !",
+     "en": "Inspector! A pencil! There, in the bricks!",
+     "act": "Squeezed in behind Isidore, pointing."
+    },
+    {
+     "t": "line",
+     "id": "C3-S05-ISI-09",
+     "who": "ISI",
+     "fr": "Un petit crayon. Hmm.",
+     "en": "A little pencil. Hmm.",
+     "act": "Picks it up delicately, slips it into his notebook."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pencil": false
+     }
     },
     {
      "t": "line",
@@ -1543,22 +1835,6 @@
     },
     {
      "t": "line",
-     "id": "C3-S06-ISI-08",
-     "who": "ISI",
-     "fr": "Monsieur Fabre ? Monsieur Fabre !",
-     "en": "Mr Fabre? Mr Fabre!",
-     "act": "Calling into the dark."
-    },
-    {
-     "t": "line",
-     "id": "C3-S06-ISI-09",
-     "who": "ISI",
-     "fr": "Silence. Seulement l'eau : plic… plic… plic…",
-     "en": "Silence. Only the water: drip… drip… drip…",
-     "act": "Listening hard."
-    },
-    {
-     "t": "line",
      "id": "C3-S06-ISI-14",
      "who": "ISI",
      "fr": "Je frappe sur le tuyau : toc, toc, toc… et toc, toc.",
@@ -1571,18 +1847,26 @@
     },
     {
      "t": "line",
-     "id": "C3-S06-ISI-15",
+     "id": "C3-S06-ISI-09",
      "who": "ISI",
-     "fr": "… Toc. Très loin. Un écho ? Ou quelqu'un ?",
-     "en": "… Knock. Very far away. An echo? Or somebody?",
-     "act": "Holds his breath, one eyebrow very high."
+     "fr": "Silence. Seulement l'eau : plic… plic… plic…",
+     "en": "Silence. Only the water: drip… drip… drip…",
+     "act": "Listening hard."
     },
     {
      "t": "line",
-     "id": "C3-S06-ISI-10",
+     "id": "C3-S06-ISI-16",
      "who": "ISI",
-     "fr": "Regardez : la galerie continue derrière la grille… vers la ruelle ? Peut-être vers le puits de Lulu ?",
-     "en": "Look: the gallery goes on behind the gate… towards the lane? Maybe towards Lulu's well?",
+     "fr": "Personne ne répond. Hmm.",
+     "en": "Nobody answers. Hmm.",
+     "act": "One eyebrow very high."
+    },
+    {
+     "t": "line",
+     "id": "C3-S06-ISI-17",
+     "who": "ISI",
+     "fr": "Regardez : la galerie continue derrière la grille, sous la rue… Vers où ?",
+     "en": "Look: the gallery goes on behind the gate, under the street… Towards where?",
      "act": "Holds the lantern to the bars."
     },
     {
@@ -1641,17 +1925,18 @@
     "ISI"
    ],
    "table": [
-    "chapeau",
     "livre",
     "bougies",
-    "carte"
+    "carte",
+    "cartes",
+    "crayon"
    ]
   },
   "intro": {
-   "id": "C3-HUB-ISI-01",
+   "id": "C3-HUB-ISI-02",
    "who": "ISI",
-   "fr": "Le commissariat dit : « C'est la Toussaint. Demain, à six heures. » Demain ? Non ! Ce soir, je cherche la clé du cadenas. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !",
-   "en": "The police station says: 'It's All Saints' Day. Tomorrow, at six.' Tomorrow? No! Tonight I'm looking for the padlock key. Ask questions. Show the clues. Look at the objects. And the notebook… think!"
+   "fr": "Le commissariat dit : « C'est la Toussaint. Demain, à six heures. » Demain ? Non ! Ce soir, je cherche le voleur. Posez des questions. Montrez les indices. Regardez les objets. Et le carnet… pensez !",
+   "en": "The police station says: 'It's All Saints' Day. Tomorrow, at six.' Tomorrow? No! Tonight I'm looking for the thief. Ask questions. Show the clues. Look at the objects. And the notebook… think!"
   },
   "asks": {
    "ou": {
@@ -1669,11 +1954,11 @@
     "label": "Quoi ?"
    },
    "qui": {
-    "id": "C3-HUB-ISI-QUI",
-    "fr": "Cette semaine, vous voyez quoi ? Vous voyez qui ?",
-    "en": "This week, what do you see? Who do you see?",
-    "icon": "📅",
-    "label": "Lundi…"
+    "id": "C3-HUB-ISI-QUI2",
+    "fr": "Et la nuit, vous voyez qui ?",
+    "en": "And at night, who do you see?",
+    "icon": "🌙",
+    "label": "La nuit…"
    }
   },
   "people": {
@@ -1689,9 +1974,10 @@
      "en": "I'm reading. At eleven I blow out my candle. Always!"
     },
     "qui": {
-     "id": "C3-HUB-KER-QUI",
-     "fr": "Moi ? Rien. J'arrive à Paris mardi. Mais Hubert est pressé… très pressé !",
-     "en": "Me? Nothing. I arrive in Paris on Tuesday. But Hubert is in a hurry… a big hurry!"
+     "id": "C3-HUB-KER-QUI2",
+     "fr": "La nuit ? Je dors, moi. Mais samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde : à Hubert, à Maïwenn, à Madame Lagarde.",
+     "en": "At night? I sleep. But on Saturday Mr Fabre counts the wine. On Tuesday I tell everyone: Hubert, Maïwenn, Madame Lagarde.",
+     "clue": "KER_SAMEDI"
     }
    },
    "MAI": {
@@ -1707,10 +1993,10 @@
      "clue": "MAI_PAIN"
     },
     "qui": {
-     "id": "C3-HUB-MAI-QUI",
-     "fr": "Lundi, à quinze heures, je suis dans la cuisine. Monsieur Fabre descend à la cave avec Monsieur Hubert.",
-     "en": "On Monday at three I'm in the kitchen. Mr Fabre goes down to the cellar with Mr Hubert.",
-     "clue": "MAI_LUNDI"
+     "id": "C3-HUB-MAI-QUI2",
+     "fr": "À quatre heures, je me lève pour le pain. Et je vois Monsieur Hubert : il rentre ! Chaque nuit ! Chut…",
+     "en": "At four I get up for the bread. And I see Mr Hubert: he comes home! Every night! Shh…",
+     "clue": "MAI_HUBERT"
     }
    },
    "HUB": {
@@ -1726,10 +2012,9 @@
      "clue": "HUB_DORT"
     },
     "qui": {
-     "id": "C3-HUB-HUB-QUI",
-     "fr": "Monsieur Fabre ? Lundi, à seize heures, il part. C'est tout.",
-     "en": "Mr Fabre? On Monday at four he leaves. That's all.",
-     "clue": "HUB_SEIZE"
+     "id": "C3-HUB-HUB-QUI2",
+     "fr": "Personne ! Je dors, je vous dis ! Et demain, à huit heures, je pars !",
+     "en": "Nobody! I'm asleep, I tell you! And tomorrow at eight, I'm leaving!"
     }
    },
    "LAG": {
@@ -1745,44 +2030,33 @@
      "clue": "LAG_COUPS"
     },
     "qui": {
-     "id": "C3-HUB-LAG-QUI",
-     "fr": "Lundi, à quinze heures, Monsieur Fabre entre. Il ne sort pas ! Je vois tout. À dix-sept heures, Monsieur Hubert sort. Seul.",
-     "en": "On Monday at three Mr Fabre goes in. He doesn't come out! I see everything. At five, Mr Hubert goes out. Alone.",
-     "clue": "LAG_FABRE"
+     "id": "C3-HUB-LAG-QUI2",
+     "fr": "Monsieur Hubert ? Il ne sort jamais la nuit. Jamais ! Je vois tout !",
+     "en": "Mr Hubert? He never goes out at night. Never! I see everything!",
+     "clue": "LAG_HUBERT"
     }
    },
    "ROU": {
     "ou": {
-     "id": "C3-HUB-ROU-OU",
-     "fr": "Chez moi, à côté. Au lit.",
-     "en": "At home, next door. In bed."
+     "id": "C3-HUB-ROU-OU2",
+     "fr": "Au Café du Lion, au coin de la rue. Avec les amis.",
+     "en": "At the Café du Lion, at the corner of the street. With my friends."
     },
     "quoi": {
-     "id": "C3-HUB-ROU-QUOI",
-     "fr": "Ma presse ? Elle s'arrête à vingt-deux heures. Après, je dors.",
-     "en": "My press? It stops at ten p.m. After that, I sleep.",
+     "id": "C3-HUB-ROU-QUOI2",
+     "fr": "Ma presse s'arrête à vingt-deux heures. Après, je joue aux cartes !",
+     "en": "My press stops at ten p.m. After that, I play cards!",
      "clue": "ROU_PRESSE"
     },
     "qui": {
-     "id": "C3-HUB-ROU-QUI",
-     "fr": "Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette. Le matin, il la rend.",
-     "en": "Every evening at six, Mr Hubert takes my cart. In the morning he brings it back.",
-     "clue": "ROU_CHARRETTE"
+     "id": "C3-HUB-ROU-QUI2",
+     "fr": "Les amis ? Chut ! Un ami, c'est un ami. Mais ma charrette… Le matin, elle n'est pas à sa place !",
+     "en": "My friends? Shh! A friend is a friend. But my cart… In the morning, it isn't where it belongs!",
+     "clue": "ROU_PLACE"
     }
    }
   },
   "objects": [
-   {
-    "id": "chapeau",
-    "word": "chapeau",
-    "label": "le chapeau",
-    "say": {
-     "id": "C3-HUB-OBJ-CHAPEAU",
-     "fr": "Le chapeau de Monsieur Fabre. Dedans : « J. Fabre ».",
-     "en": "Mr Fabre's hat. Inside: 'J. Fabre'."
-    },
-    "clue": "CHAPEAU"
-   },
    {
     "id": "livre",
     "word": "livre",
@@ -1799,11 +2073,11 @@
     "word": "bougie",
     "label": "les bougies",
     "say": {
-     "id": "C3-HUB-OBJ-BOUGIES",
-     "fr": "Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : deux.",
-     "en": "Last night's candles. The white: nine centimetres. The blue: seven. The green: two."
+     "id": "C3-HUB-OBJ-BOUGIES2",
+     "fr": "Les bougies d'hier soir. La blanche : neuf centimètres. La bleue : sept. La verte : six.",
+     "en": "Last night's candles. The white: nine centimetres. The blue: seven. The green: six."
     },
-    "clue": "BOUGIES"
+    "clue": "BOUGIES2"
    },
    {
     "id": "carte",
@@ -1815,6 +2089,28 @@
      "en": "Mr Roussel's card: 'Open from seven to ten p.m.'"
     },
     "clue": "CARTE"
+   },
+   {
+    "id": "cartes",
+    "word": "cartes",
+    "label": "les cartes à jouer",
+    "say": {
+     "id": "C3-HUB-OBJ-CARTES",
+     "fr": "Les cartes de Monsieur Hubert. Et un papier du Café du Lion : « Monsieur Hubert : moins trois cents francs. »",
+     "en": "Mr Hubert's cards. And a paper from the Café du Lion: 'Mr Hubert: minus three hundred francs.'"
+    },
+    "clue": "CARTES"
+   },
+   {
+    "id": "crayon",
+    "word": "crayon",
+    "label": "le crayon",
+    "say": {
+     "id": "C3-HUB-OBJ-CRAYON",
+     "fr": "Un petit crayon jaune. Il est dans la cave, dans les briques.",
+     "en": "A little yellow pencil. It was in the cellar, in the bricks."
+    },
+    "clue": "CRAYON"
    }
   ],
   "show": {
@@ -1823,41 +2119,83 @@
     "fr": "Hmm… Je ne sais pas.",
     "en": "Hmm… I don't know."
    },
-   "ROU_CHARRETTE:HUB": {
-    "id": "C3-HUB-SHOW-CHAR-HUB",
-    "fr": "Une charrette ? Non, non, non ! Je ne prends jamais de charrette !",
-    "en": "A cart? No, no, no! I never take a cart!",
-    "clue": "HUB_NON"
+   "CARTES:HUB": {
+    "id": "C3-HUB-SHOW-CARTS-HUB",
+    "fr": "Chut ! Pas devant ma tante ! Oui… je joue aux cartes. Et je perds beaucoup d'argent.",
+    "en": "Shh! Not in front of my aunt! Yes… I play cards. And I lose a lot of money."
    },
-   "BOUGIES:HUB": {
-    "id": "C3-HUB-SHOW-BOUG-HUB",
-    "fr": "Ma bougie ? Euh… C'est une bougie. Voilà.",
-    "en": "My candle? Er… It's a candle. There."
+   "CARTES:KER": {
+    "id": "C3-HUB-SHOW-CARTS-KER",
+    "fr": "Des cartes ? Hubert joue aux cartes ?! Je ne sais rien, moi !",
+    "en": "Cards? Hubert plays cards?! I know nothing about it!"
    },
-   "BOUGIES:KER": {
+   "CARTES:ROU": {
+    "id": "C3-HUB-SHOW-CARTS-ROU",
+    "fr": "Le papier du Café du Lion ! Bon… oui. Monsieur Hubert joue avec nous. Chaque nuit, de vingt-deux heures à quatre heures. Et il perd toujours !",
+    "en": "The Café du Lion paper! Well… yes. Mr Hubert plays with us. Every night, from ten p.m. to four a.m. And he always loses!",
+    "clue": "ROU_CAFE"
+   },
+   "ROU_CAFE:HUB": {
+    "id": "C3-HUB-SHOW-CAFE-HUB",
+    "fr": "Chut ! Oui, c'est vrai. Je joue chaque nuit. Mais ma tante ne sait pas !",
+    "en": "Shh! Yes, it's true. I play every night. But my aunt doesn't know!"
+   },
+   "ROU_CAFE:LAG": {
+    "id": "C3-HUB-SHOW-CAFE-LAG",
+    "fr": "Au café ? Monsieur Hubert ? Non, non, non ! Il ne sort jamais. Je vois tout, moi !",
+    "en": "At the café? Mr Hubert? No, no, no! He never goes out. I see everything, me!"
+   },
+   "LAG_HUBERT:HUB": {
+    "id": "C3-HUB-SHOW-LAGH-HUB",
+    "fr": "Voilà ! Madame Lagarde a raison. Je ne sors jamais. Je dors !",
+    "en": "There you are! Madame Lagarde is right. I never go out. I sleep!"
+   },
+   "LAG_HUBERT:ROU": {
+    "id": "C3-HUB-SHOW-LAGH-ROU",
+    "fr": "Madame Lagarde dit ça ? Hmm… Un ami, c'est un ami. Je ne dis rien.",
+    "en": "Madame Lagarde says that? Hmm… A friend is a friend. I'm not saying anything."
+   },
+   "HUB_DORT:ROU": {
+    "id": "C3-HUB-SHOW-DORT-ROU",
+    "fr": "Il dort ? Ha, ha, ha ! … Pardon. Je ne dis rien.",
+    "en": "He's sleeping? Ha, ha, ha! … Sorry. I'm not saying anything."
+   },
+   "BOUGIES2:HUB": {
+    "id": "C3-HUB-SHOW-BOUG2-HUB",
+    "fr": "Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre. Toujours !",
+    "en": "My green candle? I don't light it. It stays in my room. Always!",
+    "clue": "HUB_BOUGIE"
+   },
+   "BOUGIES2:KER": {
     "id": "C3-HUB-SHOW-BOUG-KER",
     "fr": "Ma bougie blanche : neuf centimètres. Je l'éteins à vingt-trois heures. Toujours !",
     "en": "My white candle: nine centimetres. I put it out at eleven. Always!"
    },
-   "BOUGIES:MAI": {
+   "BOUGIES2:MAI": {
     "id": "C3-HUB-SHOW-BOUG-MAI",
     "fr": "Ma bougie bleue ? À quatre heures, je fais le pain. C'est normal !",
     "en": "My blue candle? At four I make the bread. That's normal!"
+   },
+   "BOUGIES2:LAG": {
+    "id": "C3-HUB-SHOW-BOUG2-LAG",
+    "fr": "Les bougies ? Moi, j'ai ma lampe. Les bougies, c'est pour Madame !",
+    "en": "The candles? Me, I have my lamp. The candles are for Madame's people!"
    },
    "CARTE:ROU": {
     "id": "C3-HUB-SHOW-CART-ROU",
     "fr": "Oui ! Vingt-deux heures. Ensuite, ma presse dort.",
     "en": "Yes! Ten p.m. After that, my press sleeps."
    },
-   "CHAPEAU:LAG": {
-    "id": "C3-HUB-SHOW-CHAP-LAG",
-    "fr": "Le chapeau de Monsieur Fabre ! Il entre avec ce chapeau, lundi, à quinze heures ! Et il ne sort pas ! Mais personne ne demande à la concierge !",
-    "en": "Mr Fabre's hat! He comes in with that hat on Monday at three! And he doesn't come out! But nobody asks the concierge!"
+   "CRAYON:LAG": {
+    "id": "C3-HUB-SHOW-CRAY-LAG",
+    "fr": "Mon crayon ! … Euh… non. Ce n'est pas mon crayon. Non, non !",
+    "en": "My pencil! … Er… no. That's not my pencil. No, no!",
+    "clue": "LAG_CRAYON"
    },
-   "CHAPEAU:MAI": {
-    "id": "C3-HUB-SHOW-CHAP-MAI",
-    "fr": "Le chapeau ! Je ne touche pas ça. Non et non !",
-    "en": "The hat! I'm not touching that. No and no!"
+   "CRAYON:HUB": {
+    "id": "C3-HUB-SHOW-CRAY-HUB",
+    "fr": "Un crayon ? Moi, je n'écris pas. Je joue… euh… je dors !",
+    "en": "A pencil? Me, I don't write. I play… er… I sleep!"
    },
    "LIVRE_CAVE:KER": {
     "id": "C3-HUB-SHOW-LIVR-KER",
@@ -1872,13 +2210,6 @@
   }
  },
  "clues": {
-  "CHAPEAU": {
-   "icon": "🎩",
-   "fr": "Le chapeau de Monsieur Fabre. Il est dans la cave.",
-   "en": "Mr Fabre's hat. It's in the cellar.",
-   "showable": true,
-   "label": "le chapeau"
-  },
   "LIVRE_CAVE": {
    "icon": "📒",
    "fr": "Le livre de la cave : quatre étagères, vingt-quatre grands vins.",
@@ -1886,10 +2217,10 @@
    "showable": true,
    "label": "le livre"
   },
-  "BOUGIES": {
+  "BOUGIES2": {
    "icon": "🕯️",
-   "fr": "Les bougies d'hier soir : la blanche, neuf centimètres. La bleue, sept. La verte, deux.",
-   "en": "Last night's candles: the white, nine centimetres. The blue, seven. The green, two.",
+   "fr": "Les bougies d'hier soir : la blanche, neuf centimètres. La bleue, sept. La verte, six.",
+   "en": "Last night's candles: the white, nine centimetres. The blue, seven. The green, six.",
    "showable": true,
    "label": "les bougies"
   },
@@ -1900,15 +2231,29 @@
    "showable": true,
    "label": "la carte"
   },
+  "CARTES": {
+   "icon": "🃏",
+   "fr": "Les cartes de Monsieur Hubert. Café du Lion : « moins trois cents francs ».",
+   "en": "Mr Hubert's cards. Café du Lion: 'minus three hundred francs'.",
+   "showable": true,
+   "label": "les cartes à jouer"
+  },
+  "CRAYON": {
+   "icon": "✏️",
+   "fr": "Un petit crayon jaune, dans la cave, dans les briques.",
+   "en": "A little yellow pencil, in the cellar, in the bricks.",
+   "showable": true,
+   "label": "le crayon"
+  },
   "MAI_PAIN": {
    "icon": "🍞",
    "fr": "Maïwenn : « À quatre heures, je me lève pour le pain. »",
    "en": "Maïwenn: 'At four I get up for the bread.'"
   },
-  "MAI_LUNDI": {
-   "icon": "🥞",
-   "fr": "Maïwenn : « Lundi, Monsieur Fabre descend à la cave avec Monsieur Hubert. »",
-   "en": "Maïwenn: 'On Monday Mr Fabre goes down to the cellar with Mr Hubert.'"
+  "MAI_HUBERT": {
+   "icon": "🍞",
+   "fr": "Maïwenn : « À quatre heures, je vois Monsieur Hubert : il rentre. »",
+   "en": "Maïwenn: 'At four I see Mr Hubert: he comes home.'"
   },
   "HUB_DORT": {
    "icon": "🧳",
@@ -1917,39 +2262,49 @@
    "showable": true,
    "label": "Hubert : « Je dors. »"
   },
-  "HUB_SEIZE": {
+  "HUB_BOUGIE": {
    "icon": "🧳",
-   "fr": "Monsieur Hubert : « Monsieur Fabre part à seize heures. »",
-   "en": "Mr Hubert: 'Mr Fabre leaves at four.'"
-  },
-  "HUB_NON": {
-   "icon": "🧳",
-   "fr": "Monsieur Hubert : « Je ne prends jamais de charrette ! »",
-   "en": "Mr Hubert: 'I never take a cart!'"
+   "fr": "Monsieur Hubert : « Ma bougie verte ? Je ne l'allume pas. Elle reste dans ma chambre. »",
+   "en": "Mr Hubert: 'My green candle? I don't light it. It stays in my room.'"
   },
   "LAG_COUPS": {
    "icon": "👂",
    "fr": "Madame Lagarde : « À vingt-trois heures : toc, toc, toc… et toc, toc. »",
    "en": "Madame Lagarde: 'At eleven: knock, knock, knock… and knock, knock.'"
   },
-  "LAG_FABRE": {
-   "icon": "🚪",
-   "fr": "Madame Lagarde : « Monsieur Fabre entre à quinze heures. Il ne sort pas. À dix-sept heures, Monsieur Hubert sort, seul. »",
-   "en": "Madame Lagarde: 'Mr Fabre goes in at three. He doesn't come out. At five, Mr Hubert goes out, alone.'",
+  "LAG_HUBERT": {
+   "icon": "👁️",
+   "fr": "Madame Lagarde : « Monsieur Hubert ne sort jamais la nuit. »",
+   "en": "Madame Lagarde: 'Mr Hubert never goes out at night.'",
    "showable": true,
-   "label": "Lagarde : « il ne sort pas »"
+   "label": "Lagarde : « il ne sort jamais »"
+  },
+  "LAG_CRAYON": {
+   "icon": "✏️",
+   "fr": "Madame Lagarde : « Ce n'est pas mon crayon ! »",
+   "en": "Madame Lagarde: 'That's not my pencil!'"
   },
   "ROU_PRESSE": {
    "icon": "🖨️",
    "fr": "Monsieur Roussel : « Ma presse s'arrête à vingt-deux heures. »",
    "en": "Mr Roussel: 'My press stops at ten p.m.'"
   },
-  "ROU_CHARRETTE": {
+  "ROU_PLACE": {
    "icon": "🛒",
-   "fr": "Monsieur Roussel : « Chaque soir, à dix-huit heures, Monsieur Hubert prend ma charrette. »",
-   "en": "Mr Roussel: 'Every evening at six, Mr Hubert takes my cart.'",
+   "fr": "Monsieur Roussel : « Le matin, ma charrette n'est pas à sa place. »",
+   "en": "Mr Roussel: 'In the morning my cart isn't where it belongs.'"
+  },
+  "ROU_CAFE": {
+   "icon": "☕",
+   "fr": "Monsieur Roussel : « Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert joue aux cartes au café. »",
+   "en": "Mr Roussel: 'Every night from ten p.m. to four a.m., Mr Hubert plays cards at the café.'",
    "showable": true,
-   "label": "Roussel : « la charrette »"
+   "label": "Roussel : « au café »"
+  },
+  "KER_SAMEDI": {
+   "icon": "📜",
+   "fr": "Madame : « Samedi, Monsieur Fabre compte le vin. Mardi, je dis ça à tout le monde. »",
+   "en": "Madame: 'On Saturday Mr Fabre counts the wine. On Tuesday I tell everyone.'"
   }
  },
  "deductions": [
@@ -2004,6 +2359,17 @@
      ],
      "ans": "tuyau",
      "hint": "SOUVENIR:C3-S04"
+    },
+    {
+     "id": "B1e",
+     "text": "Toujours trois coups… et deux coups. C'est un ___.",
+     "opts": [
+      "signal",
+      "fantôme",
+      "rat"
+     ],
+     "ans": "signal",
+     "hint": "SOUVENIR:C3-S04"
     }
    ]
   },
@@ -2011,8 +2377,7 @@
    "id": "B2",
    "title": "La cave",
    "requires": [
-    "LIVRE_CAVE",
-    "CHAPEAU"
+    "LIVRE_CAVE"
    ],
    "items": [
     {
@@ -2049,35 +2414,33 @@
      "hint": "SOUVENIR:C3-S05"
     },
     {
-     "id": "B2d",
-     "text": "Le cadenas de la grille : il faut une ___ clé.",
+     "id": "B2f",
+     "text": "Les briques du mur tombent dans la cave. Le voleur vient d'en ___.",
      "opts": [
-      "petite",
-      "grande",
-      "verte"
+      "bas",
+      "haut"
      ],
-     "ans": "petite",
-     "hint": "SOUVENIR:C3-S06"
+     "ans": "bas",
+     "hint": "SOUVENIR:C3-S05"
     },
     {
-     "id": "B2e",
-     "text": "Monsieur Hubert a une grande clé et une ___ clé.",
+     "id": "B2g",
+     "text": "Le voleur ne passe pas par la porte de la cave. Il passe par le ___.",
      "opts": [
-      "petite",
-      "grande",
-      "verte"
+      "trou",
+      "toit",
+      "grenier"
      ],
-     "ans": "petite",
-     "hint": "SOUVENIR:C3-S03"
+     "ans": "trou",
+     "hint": "SOUVENIR:C3-S05"
     }
    ]
   },
   {
    "id": "B3",
-   "title": "La charrette",
+   "title": "Le puits",
    "requires": [
-    "ROU_CHARRETTE",
-    "HUB_NON"
+    "ROU_PLACE"
    ],
    "items": [
     {
@@ -2103,92 +2466,103 @@
      "hint": "SOUVENIR:C3-S02"
     },
     {
-     "id": "B3c",
-     "text": "Chaque soir, à dix-huit heures, Monsieur ___ prend la charrette.",
+     "id": "B3f",
+     "text": "La nuit, Monsieur Roussel est au café. Mais le matin, sa charrette n'est pas à sa place. Alors, la nuit, ___ prend la charrette.",
      "opts": [
-      "Hubert",
-      "Roussel",
-      "Fabre"
+      "quelqu'un",
+      "personne",
+      "Monsieur Roussel"
      ],
-     "ans": "Hubert",
-     "hint": "ROU_CHARRETTE"
+     "ans": "quelqu'un",
+     "hint": "ROU_PLACE"
     },
     {
-     "id": "B3d",
-     "text": "Monsieur Roussel dit : « Il prend ma charrette. » Monsieur Hubert dit : « Je ne prends jamais de charrette. » Monsieur Hubert ___.",
+     "id": "B3g",
+     "text": "Dans la ruelle, il y a un vieux puits, avec des ___ pour descendre.",
      "opts": [
-      "ment",
-      "dort",
-      "chante"
+      "marches",
+      "fleurs",
+      "bouteilles"
      ],
-     "ans": "ment",
-     "hint": "HUB_NON"
+     "ans": "marches",
+     "hint": "SOUVENIR:C3-S02"
+    },
+    {
+     "id": "B3h",
+     "text": "Le puits de Lulu descend sous la rue. Et la galerie, sous la rue, va vers le ___.",
+     "opts": [
+      "puits",
+      "café",
+      "train"
+     ],
+     "ans": "puits",
+     "hint": "SOUVENIR:C3-S02"
     }
    ]
   },
   {
    "id": "B4",
-   "title": "Monsieur Fabre",
+   "title": "Les cartes",
    "requires": [
-    "LAG_FABRE",
-    "MAI_LUNDI",
-    "HUB_SEIZE",
-    "CHAPEAU"
+    "CARTES",
+    "ROU_CAFE",
+    "MAI_HUBERT",
+    "HUB_DORT"
    ],
    "items": [
     {
-     "id": "B4a",
-     "text": "Lundi, Monsieur Fabre entre à ___ heures.",
+     "id": "B4f",
+     "text": "Monsieur Hubert joue aux ___.",
      "opts": [
-      "quinze",
-      "seize",
-      "dix-sept"
+      "cartes",
+      "bougies",
+      "bouteilles"
      ],
-     "ans": "quinze",
-     "hint": "LAG_FABRE"
+     "ans": "cartes",
+     "hint": "CARTES"
     },
     {
-     "id": "B4b",
-     "text": "Monsieur Hubert dit : « Il part à seize heures. » Madame Lagarde dit : « Il ne sort pas. » Monsieur Fabre est encore ___.",
+     "id": "B4g",
+     "text": "Au café, Monsieur Hubert perd son ___.",
      "opts": [
-      "ici",
-      "à Bordeaux",
-      "chez le notaire"
+      "argent",
+      "pain",
+      "train"
      ],
-     "ans": "ici",
-     "hint": "LAG_FABRE"
+     "ans": "argent",
+     "hint": "CARTES"
     },
     {
-     "id": "B4c",
-     "text": "Lundi, Monsieur Fabre descend à la cave avec ___.",
+     "id": "B4h",
+     "text": "Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au ___.",
      "opts": [
-      "Monsieur Hubert",
-      "Madame",
-      "Lulu"
+      "café",
+      "lit",
+      "puits"
      ],
-     "ans": "Monsieur Hubert",
-     "hint": "MAI_LUNDI"
+     "ans": "café",
+     "hint": "ROU_CAFE"
     },
     {
-     "id": "B4d",
-     "text": "Le chapeau de Monsieur Fabre est dans la ___.",
+     "id": "B4i",
+     "text": "À quatre heures, Maïwenn voit Monsieur Hubert. Il ___.",
      "opts": [
-      "cave",
-      "cuisine",
-      "rue"
+      "rentre",
+      "sort",
+      "dort"
      ],
-     "ans": "cave",
-     "hint": "CHAPEAU"
+     "ans": "rentre",
+     "hint": "MAI_HUBERT"
     },
     {
-     "id": "B4e",
-     "text": "À dix-sept heures, Monsieur Hubert sort ___.",
+     "id": "B4j",
+     "text": "Monsieur Hubert dit : « Je dors. » C'est ___.",
      "opts": [
-      "seul",
-      "avec Monsieur Fabre"
+      "faux",
+      "vrai"
      ],
-     "ans": "seul",
-     "hint": "LAG_FABRE"
+     "ans": "faux",
+     "hint": "HUB_DORT"
     }
    ]
   },
@@ -2196,9 +2570,8 @@
    "id": "B5",
    "title": "Les bougies",
    "requires": [
-    "BOUGIES",
-    "HUB_DORT",
-    "MAI_PAIN"
+    "BOUGIES2",
+    "HUB_BOUGIE"
    ],
    "items": [
     {
@@ -2213,26 +2586,26 @@
      "hint": "SOUVENIR:C3-S04"
     },
     {
-     "id": "B5b",
+     "id": "B5f",
      "text": "Une bougie neuve : dix centimètres. La bougie verte : ___ centimètres.",
      "opts": [
-      "deux",
+      "six",
       "neuf",
       "sept"
      ],
-     "ans": "deux",
-     "hint": "BOUGIES"
+     "ans": "six",
+     "hint": "BOUGIES2"
     },
     {
-     "id": "B5c",
+     "id": "B5g",
      "text": "Une heure, un centimètre. La bougie verte brûle ___ heures.",
      "opts": [
-      "huit",
+      "quatre",
       "une",
-      "deux"
+      "huit"
      ],
-     "ans": "huit",
-     "hint": "BOUGIES"
+     "ans": "quatre",
+     "hint": "BOUGIES2"
     },
     {
      "id": "B5d",
@@ -2246,48 +2619,125 @@
      "hint": "SOUVENIR:C3-S06"
     },
     {
-     "id": "B5e",
-     "text": "À vingt-trois heures, on éteint. Monsieur Hubert dit : « Je dors. » C'est ___.",
+     "id": "B5h",
+     "text": "La nuit, Monsieur Hubert est au café. Il n'allume pas sa bougie. Mais elle brûle quatre heures ! Alors, ___ prend la bougie verte.",
      "opts": [
-      "faux",
-      "vrai"
+      "quelqu'un",
+      "Monsieur Hubert",
+      "Madame"
      ],
-     "ans": "faux",
-     "hint": "HUB_DORT"
+     "ans": "quelqu'un",
+     "hint": "HUB_BOUGIE"
     }
    ]
   },
   {
    "id": "B6",
-   "title": "Pourquoi ?",
+   "title": "Le crayon",
    "requires": [
-    "LIVRE_CAVE"
+    "CRAYON",
+    "LAG_HUBERT"
    ],
    "items": [
     {
-     "id": "B6a",
-     "text": "Monsieur Hubert ne travaille pas. Il n'a pas d'argent. Il vend le ___ de Madame.",
+     "id": "B6h",
+     "text": "Dans la cave, dans les briques, Toto trouve un crayon ___.",
+     "opts": [
+      "jaune",
+      "vert",
+      "bleu"
+     ],
+     "ans": "jaune",
+     "hint": "CRAYON"
+    },
+    {
+     "id": "B6i",
+     "text": "Le crayon jaune, c'est le crayon de ___.",
+     "opts": [
+      "Madame Lagarde",
+      "Monsieur Hubert",
+      "Maïwenn"
+     ],
+     "ans": "Madame Lagarde",
+     "hint": "SOUVENIR:C3-S02"
+    },
+    {
+     "id": "B6j",
+     "text": "Madame Lagarde a les clés de la porte, du grenier et des ___… mais pas la clé de la cave.",
+     "opts": [
+      "chambres",
+      "caves",
+      "cafés"
+     ],
+     "ans": "chambres",
+     "hint": "SOUVENIR:C3-S02"
+    },
+    {
+     "id": "B6k",
+     "text": "Madame Lagarde dit : « Monsieur Hubert ne sort jamais. » Monsieur Roussel et Maïwenn disent : « Il sort. » Alors, « il ne sort jamais », c'est ___.",
+     "opts": [
+      "faux",
+      "vrai"
+     ],
+     "ans": "faux",
+     "hint": "LAG_HUBERT"
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "title": "Pourquoi ?",
+   "requires": [
+    "KER_SAMEDI"
+   ],
+   "bonus": true,
+   "items": [
+    {
+     "id": "B7a",
+     "text": "Samedi, Monsieur Fabre vient compter le ___.",
      "opts": [
       "vin",
       "pain",
-      "livre"
+      "argent"
      ],
      "ans": "vin",
-     "hint": "SOUVENIR:C3-S03"
+     "hint": "KER_SAMEDI"
     },
     {
-     "id": "B6b",
-     "text": "Lundi, Monsieur Fabre compte le vin. Monsieur Hubert a ___.",
+     "id": "B7b",
+     "text": "Samedi, Monsieur Fabre compte le vin. Deux étagères sont vides ! Alors, Madame Lagarde a ___.",
      "opts": [
       "peur",
       "faim",
       "chaud"
      ],
      "ans": "peur",
-     "hint": "SOUVENIR:C3-S03"
+     "hint": "KER_SAMEDI"
+    },
+    {
+     "id": "B7c",
+     "text": "Madame Lagarde prend la bougie de Monsieur Hubert : la bougie ___.",
+     "opts": [
+      "verte",
+      "blanche",
+      "bleue"
+     ],
+     "ans": "verte",
+     "hint": "SOUVENIR:C3-S04"
+    },
+    {
+     "id": "B7d",
+     "text": "Samedi, tout le monde dit : « Le voleur, c'est Monsieur ___ ! »",
+     "opts": [
+      "Hubert",
+      "Roussel",
+      "Fabre"
+     ],
+     "ans": "Hubert",
+     "hint": "SOUVENIR:C3-S06"
     }
    ],
-   "bonus": true
+   "hideUntilReady": true
   }
  ],
  "reunion": {
@@ -2296,7 +2746,8 @@
    "B2",
    "B3",
    "B4",
-   "B5"
+   "B5",
+   "B6"
   ],
   "intro": {
    "id": "C3-REU-ISI-01",
@@ -2305,35 +2756,35 @@
    "en": "Ladies and gentlemen… Look carefully. And listen."
   },
   "qWho": {
-   "id": "C3-REU-Q01",
+   "id": "C3-REU-Q03",
    "who": "ISI",
-   "fr": "Qui ferme la grille ?",
-   "en": "Who locks the gate?",
+   "fr": "Qui prend le vin ?",
+   "en": "Who is taking the wine?",
    "opts": [
     "MAI",
     "HUB",
     "LAG",
     "ROU"
    ],
-   "ans": "HUB"
+   "ans": "LAG"
   },
   "qWhere": {
-   "id": "C3-REU-Q02",
+   "id": "C3-REU-Q04",
    "who": "ISI",
-   "fr": "Et Monsieur Fabre : il est où ?",
-   "en": "And Mr Fabre: where is he?",
+   "fr": "Et le vin : il part par où ?",
+   "en": "And the wine: which way does it leave?",
    "opts": [
     {
-     "fr": "chez le notaire",
-     "icon": "🏛️"
+     "fr": "par la porte",
+     "icon": "🚪"
     },
     {
-     "fr": "à Bordeaux",
+     "fr": "par le train",
      "icon": "🚆"
     },
     {
-     "fr": "sous la cave",
-     "icon": "⬇️"
+     "fr": "par le puits",
+     "icon": "🕳️"
     }
    ],
    "ans": 2
@@ -2363,11 +2814,15 @@
      "ISI"
     ],
     "table": [
-     "chapeau",
      "livre",
      "bougies",
-     "carte"
-    ]
+     "carte",
+     "cartes",
+     "crayon"
+    ],
+    "pose": {
+     "HUB": "candle"
+    }
    },
    "steps": [
     {
@@ -2387,79 +2842,158 @@
     },
     {
      "t": "line",
-     "id": "C3-S10-ISI-02",
+     "id": "C3-S10-ISI-10",
      "who": "ISI",
-     "fr": "Cri, cri, cri : c'est la charrette de Monsieur Roussel. Chaque soir, Monsieur Hubert la prend.",
-     "en": "Squeak, squeak, squeak: it's Mr Roussel's cart. Every evening Mr Hubert takes it."
+     "fr": "Toc, toc, toc… et toc, toc. Ce n'est pas un fantôme. C'est un signal. Quelqu'un frappe sur le tuyau, en bas, dans la galerie.",
+     "en": "Knock, knock, knock… and knock, knock. It isn't a ghost. It's a signal. Somebody knocks on the pipe, down below, in the gallery."
     },
     {
      "t": "line",
-     "id": "C3-S10-HUB-01",
+     "id": "C3-S10-ISI-11",
+     "who": "ISI",
+     "fr": "Monsieur Hubert. Vous avez la clé de la cave. Vous jouez aux cartes, et vous perdez. Et demain, vous partez à Bordeaux.",
+     "en": "Mr Hubert. You have the cellar key. You play cards, and you lose. And tomorrow you leave for Bordeaux.",
+     "act": "Slowly, one finger up for each point."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-KER-03",
+     "who": "KER",
+     "fr": "Hubert ! Tu vends mon vin ?!",
+     "en": "Hubert! You're selling my wine?!",
+     "act": "Cane raised."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-HUB-04",
      "who": "HUB",
-     "fr": "Non ! Je ne prends jamais de charrette !",
-     "en": "No! I never take a cart!",
+     "fr": "Non ! Je joue aux cartes, oui… Mais le vin, non ! Ce n'est pas moi !",
+     "en": "No! I play cards, yes… But the wine, no! It isn't me!",
      "act": "Sweating."
     },
     {
      "t": "line",
-     "id": "C3-S10-ISI-03",
+     "id": "C3-S10-ISI-12",
      "who": "ISI",
-     "fr": "Dans le livre : quatre étagères. Dans la cave : deux étagères vides. Et la clé, c'est vous, Hubert.",
-     "en": "In the book: four shelves. In the cellar: two empty shelves. And the key is you, Hubert."
+     "fr": "Et votre bougie verte : six centimètres. Quatre heures. Et de la cire verte dans la galerie.",
+     "en": "And your green candle: six centimetres. Four hours. And green wax in the gallery."
     },
     {
      "t": "line",
-     "id": "C3-S10-ISI-04",
+     "id": "C3-S10-TOT-01",
+     "who": "TOT",
+     "fr": "Alors, c'est Monsieur Hubert !",
+     "en": "So it's Mr Hubert!",
+     "act": "Triumphant, pointing."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-ISI-13",
      "who": "ISI",
-     "fr": "Monsieur Fabre entre à quinze heures. Il ne sort pas. Vous dites : « Il part à seize heures. »",
-     "en": "Mr Fabre goes in at three. He doesn't come out. You say: 'He leaves at four.'"
+     "fr": "Non, Toto. Regardez bien.",
+     "en": "No, Toto. Look carefully.",
+     "act": "Raises one eyebrow, then the other."
     },
     {
      "t": "line",
-     "id": "C3-S10-LAG-01",
-     "who": "LAG",
-     "fr": "Je vois tout, moi !",
-     "en": "I see everything, me!",
-     "act": "Triumphant."
-    },
-    {
-     "t": "line",
-     "id": "C3-S10-ISI-05",
+     "id": "C3-S10-ISI-14",
      "who": "ISI",
-     "fr": "Et votre bougie verte, Hubert : deux centimètres. Huit heures. Hier soir, vous ne dormez pas.",
-     "en": "And your green candle, Hubert: two centimetres. Eight hours. Last night you aren't sleeping.",
-     "act": "Quietly, eyebrow high."
+     "fr": "Chaque nuit, de vingt-deux heures à quatre heures, Monsieur Hubert est au Café du Lion. Avec Monsieur Roussel.",
+     "en": "Every night from ten p.m. to four a.m., Mr Hubert is at the Café du Lion. With Mr Roussel."
     },
     {
      "t": "line",
-     "id": "C3-S10-HUB-02",
-     "who": "HUB",
-     "fr": "Je… je… Ce n'est pas moi !",
-     "en": "I… I… It wasn't me!",
-     "act": "Backs away."
+     "id": "C3-S10-ROU-03",
+     "who": "ROU",
+     "fr": "C'est vrai. Il joue aux cartes avec nous. Et il perd toujours !",
+     "en": "It's true. He plays cards with us. And he always loses!",
+     "act": "An apologetic shrug at Hubert."
     },
     {
      "t": "line",
-     "id": "C3-S10-MAI-01",
+     "id": "C3-S10-MAI-02",
      "who": "MAI",
-     "fr": "Monsieur Hubert ! Et l'Ankou ?",
-     "en": "Mr Hubert! And the Ankou?",
-     "act": "Hands on hips."
+     "fr": "Et à quatre heures, je le vois. Il rentre.",
+     "en": "And at four I see him. He comes home.",
+     "act": "Quietly."
     },
     {
      "t": "line",
-     "id": "C3-S10-ISI-06",
+     "id": "C3-S10-ISI-15",
      "who": "ISI",
-     "fr": "Il n'y a pas d'Ankou, Maïwenn. Il y a une charrette… et un neveu.",
-     "en": "There's no Ankou, Maïwenn. There's a cart… and a nephew."
+     "fr": "Alors, la nuit, la bougie verte brûle… mais Monsieur Hubert est au café. Quelqu'un prend sa bougie, dans sa chambre.",
+     "en": "So at night the green candle burns… but Mr Hubert is at the café. Somebody takes his candle, from his room."
     },
     {
      "t": "line",
-     "id": "C3-S10-KER-01",
+     "id": "C3-S10-ISI-16",
+     "who": "ISI",
+     "fr": "Et les briques du mur sont dans la cave. Le voleur vient d'en bas, par le puits. Il n'a pas besoin de la clé de la cave.",
+     "en": "And the bricks of the wall are in the cellar. The thief comes from below, through the well. He doesn't need the cellar key."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-ISI-17",
+     "who": "ISI",
+     "fr": "Madame Lagarde. Vous avez les clés des chambres. Et vous dites : « Monsieur Hubert ne sort jamais. » Vous voyez tout… et vous mentez.",
+     "en": "Madame Lagarde. You have the keys to the bedrooms. And you say: 'Mr Hubert never goes out.' You see everything… and you lie.",
+     "act": "Turns slowly to the concierge."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-LAG-04",
+     "who": "LAG",
+     "fr": "Moi ?! Non, non, non ! Je vois tout, moi !",
+     "en": "Me?! No, no, no! I see everything, me!",
+     "act": "Laughs too loudly."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-ISI-18",
+     "who": "ISI",
+     "fr": "Et votre crayon jaune, madame ? Il est dans la cave. Dans les briques.",
+     "en": "And your yellow pencil, madame? It's in the cellar. In the bricks.",
+     "act": "Lays the little yellow pencil on the table."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-LAG-05",
+     "who": "LAG",
+     "fr": "Mon crayon…",
+     "en": "My pencil…",
+     "act": "Her hand flies to her empty bun. Silence."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-HUB-05",
+     "who": "HUB",
+     "fr": "Et ma petite clé, ma tante… c'est la clé de ma boîte. Ma boîte de cartes. Pardon.",
+     "en": "And my little key, auntie… it's the key to my box. My box of cards. Sorry.",
+     "act": "Miserable, holds out the little key."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-KER-04",
      "who": "KER",
-     "fr": "Hubert ! Où est Monsieur Fabre ?",
-     "en": "Hubert! Where is Mr Fabre?",
-     "act": "Cane raised."
+     "fr": "Hubert ! Des cartes ! Chez moi !",
+     "en": "Hubert! Cards! In my house!",
+     "act": "Scandalised."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-KER-05",
+     "who": "KER",
+     "fr": "Madame Lagarde ! La police, tout de suite !",
+     "en": "Madame Lagarde! The police, right now!",
+     "act": "Cane pointed at the concierge."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-LAG-06",
+     "who": "LAG",
+     "fr": "La police ? Ah non ! Bonsoir !",
+     "en": "The police? Oh no! Good evening!",
+     "act": "Snatches the lit green candle out of Hubert's hand and runs for the stairs."
     },
     {
      "t": "set",
@@ -2467,35 +3001,52 @@
       "who": [
        "KER",
        "MAI",
-       "LAG",
+       "HUB",
        "ROU",
        "TOT",
        "ISI"
-      ]
+      ],
+      "pose": {}
      }
     },
     {
      "t": "line",
-     "id": "C3-S10-HUB-03",
+     "id": "C3-S10-HUB-06",
      "who": "HUB",
-     "fr": "Je ne sais pas ! Je pars !",
-     "en": "I don't know! I'm leaving!",
-     "act": "Grabs his green candle and bolts for the stairs."
+     "fr": "Ma bougie verte ! Elle prend ma bougie !",
+     "en": "My green candle! She's taking my candle!",
+     "act": "Points at the door."
     },
     {
      "t": "line",
-     "id": "C3-S10-ISI-07",
+     "id": "C3-S10-ISI-19",
      "who": "ISI",
-     "fr": "Madame Lagarde, téléphonez au commissariat : un homme part ! Monsieur Roussel, le puits, dans la ruelle : fermez-le !",
-     "en": "Madame Lagarde, phone the police station: a man is running away! Mr Roussel, the well, in the lane: shut it!",
+     "fr": "Elle va au puits ! Monsieur Roussel, le puits, dans la ruelle : fermez-le ! Maïwenn, téléphonez au commissariat !",
+     "en": "She's going to the well! Mr Roussel, the well, in the lane: shut it! Maïwenn, phone the police station!",
      "act": "Snatches his bowler, shouting orders."
     },
     {
      "t": "line",
-     "id": "C3-S10-ISI-08",
+     "id": "C3-S10-MAI-03",
+     "who": "MAI",
+     "fr": "Compris ! Le commissariat !",
+     "en": "Understood! The police station!",
+     "act": "Runs for the telephone in the hall."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-ROU-02",
+     "who": "ROU",
+     "fr": "J'arrive !",
+     "en": "I'm coming!",
+     "act": "Runs off, apron flapping."
+    },
+    {
+     "t": "line",
+     "id": "C3-S10-ISI-20",
      "who": "ISI",
-     "fr": "La cave, madame ! Vite !",
-     "en": "The cellar, madame! Quick!"
+     "fr": "Le puits fermé… elle est en bas, sous la rue ! La cave, madame ! Vite !",
+     "en": "With the well shut… she's down below, under the street! The cellar, madame! Quick!"
     },
     {
      "t": "line",
@@ -2516,37 +3067,26 @@
      "t": "set",
      "r": {
       "who": [
-       "KER",
        "MAI",
-       "LAG",
-       "ROU",
-       "ISI"
+       "HUB"
       ]
      }
     },
     {
      "t": "line",
-     "id": "C3-S10-LAG-02",
-     "who": "LAG",
-     "fr": "Où est Toto ? Ah ! Il est parti avec eux ! Il est rapide, ce petit !",
-     "en": "Where's Toto? Ah! He's gone with them! He's quick, that little one!",
-     "act": "Hands on cheeks."
+     "id": "C3-S10-MAI-04",
+     "who": "MAI",
+     "fr": "Où est Toto ? Oh non ! Il part avec eux ! Il est rapide, ce petit !",
+     "en": "Where's Toto? Oh no! He's going with them! He's quick, that little one!",
+     "act": "Back from the telephone, hands on her cheeks."
     },
     {
      "t": "line",
-     "id": "C3-S10-LAG-03",
-     "who": "LAG",
-     "fr": "Compris ! Monsieur Roussel, vite !",
-     "en": "Understood! Mr Roussel, quick!",
-     "act": "Waving her arms."
-    },
-    {
-     "t": "line",
-     "id": "C3-S10-ROU-02",
-     "who": "ROU",
-     "fr": "J'arrive !",
-     "en": "I'm coming!",
-     "act": "Runs off, apron flapping."
+     "id": "C3-S10-HUB-07",
+     "who": "HUB",
+     "fr": "Il est courageux, Toto. Pas moi.",
+     "en": "He's brave, Toto. Not me.",
+     "act": "Sinks into an armchair."
     }
    ]
   },
@@ -2577,27 +3117,19 @@
     },
     {
      "t": "line",
-     "id": "C3-S11-KER-01",
+     "id": "C3-S11-KER-03",
      "who": "KER",
-     "fr": "La grille ! Fermée ! Hubert est de l'autre côté !",
-     "en": "The gate! Locked! Hubert is on the other side!",
+     "fr": "La grille ! Fermée ! Le cadenas !",
+     "en": "The gate! Locked! The padlock!",
      "act": "Shakes the padlock."
     },
     {
      "t": "line",
-     "id": "C3-S11-ISI-02",
+     "id": "C3-S11-ISI-06",
      "who": "ISI",
-     "fr": "Hubert a la clé. Et nous… nous n'avons pas de clé.",
-     "en": "Hubert has the key. And us… we have no key.",
+     "fr": "Le cadenas de Madame Lagarde. Elle a la petite clé… et nous, nous n'avons pas de clé.",
+     "en": "Madame Lagarde's padlock. She has the little key… and we have no key.",
      "act": "Eyebrows down, thinking."
-    },
-    {
-     "t": "line",
-     "id": "C3-S11-ISI-03",
-     "who": "ISI",
-     "fr": "Si Monsieur Fabre est là, il est seul dans le noir. Vite !",
-     "en": "If Mr Fabre is here, he's alone in the dark. Quick!",
-     "act": "Urgent."
     },
     {
      "t": "line",
@@ -2719,6 +3251,13 @@
     },
     {
      "t": "line",
+     "id": "C3-S12-LUL-09",
+     "who": "LUL",
+     "fr": "Après, je passe par un petit passage secret. Et voilà : je suis ici !",
+     "en": "Then I go through a little secret passage. And here I am!"
+    },
+    {
+     "t": "line",
      "id": "C3-S12-TOT-03",
      "who": "TOT",
      "fr": "Lulu ! Hep ! Hep !",
@@ -2727,10 +3266,25 @@
     },
     {
      "t": "line",
-     "id": "C3-S12-LUL-03",
+     "id": "C3-S12-ISI-08",
+     "who": "ISI",
+     "fr": "Lulu, Madame Lagarde est de l'autre côté de la grille. Tu connais un chemin ?",
+     "en": "Lulu, Madame Lagarde is on the other side of the gate. Do you know a way?"
+    },
+    {
+     "t": "line",
+     "id": "C3-S12-LUL-08",
      "who": "LUL",
-     "fr": "Je connais ces galeries. Il y a une porte de fer, avec un verrou. Personne ne l'ouvre. Jamais. Suivez-moi !",
-     "en": "I know these galleries. There's an iron door, with a bolt. Nobody opens it. Never. Follow me!"
+     "fr": "Oui ! Je connais ces galeries. Il y a une vieille porte de fer, avec un verrou. Depuis un mois, elle est fermée. Bizarre ! Suivez-moi !",
+     "en": "Yes! I know these galleries. There's an old iron door, with a bolt. For a month now, it's been shut. Strange! Follow me!"
+    },
+    {
+     "t": "line",
+     "id": "C3-S12-LUL-10",
+     "who": "LUL",
+     "fr": "Moi, je n'ouvre pas les portes des autres !",
+     "en": "Me, I don't open other people's doors!",
+     "act": "Proud, chin up."
     },
     {
      "t": "line",
@@ -2947,10 +3501,6 @@
      "fr": "Et la dernière porte, à gauche ou à droite ? À droite !",
      "en": "And the last door, left or right? Right!",
      "act": "The match goes out. Darkness again."
-    },
-    {
-     "t": "sfx",
-     "name": "coups"
     }
    ]
   },
@@ -2972,101 +3522,87 @@
    "steps": [
     {
      "t": "line",
-     "id": "C3-S14-ISI-01",
+     "id": "C3-S14-ISI-05",
      "who": "ISI",
-     "fr": "Écoutez… Trois coups… et deux coups. Là, derrière la porte !",
-     "en": "Listen… Three knocks… and two knocks. There, behind the door!",
-     "act": "Whispers."
+     "fr": "Vingt-trois heures. Écoutez…",
+     "en": "Eleven o'clock. Listen…",
+     "act": "Whispers, one finger up."
     },
     {
      "t": "line",
-     "id": "C3-S14-TOT-01",
+     "id": "C3-S14-ISI-06",
+     "who": "ISI",
+     "fr": "Rien. Ce soir, pas de toc, toc, toc.",
+     "en": "Nothing. Tonight, no knock, knock, knock.",
+     "act": "Listens for a long moment."
+    },
+    {
+     "t": "line",
+     "id": "C3-S14-TOT-03",
      "who": "TOT",
-     "fr": "Le fantôme ! Je veux rentrer chez moi !",
-     "en": "The ghost! I want to go home!"
+     "fr": "Le fantôme dort ?",
+     "en": "Is the ghost asleep?",
+     "act": "Tiny voice."
     },
     {
      "t": "line",
-     "id": "C3-S14-ISI-02",
+     "id": "C3-S14-ISI-07",
      "who": "ISI",
-     "fr": "Un fantôme ? Non, Toto. Un fantôme ne frappe pas à vingt-trois heures. Un verrou… voilà.",
-     "en": "A ghost? No, Toto. A ghost doesn't knock at eleven. A bolt… there.",
+     "fr": "Il n'y a pas de fantôme, Toto. Ce soir, le puits est fermé. Personne ne descend. Personne ne frappe.",
+     "en": "There's no ghost, Toto. Tonight the well is shut. Nobody comes down. Nobody knocks."
+    },
+    {
+     "t": "line",
+     "id": "C3-S14-LUL-01",
+     "who": "LUL",
+     "fr": "La porte de fer, c'est ici. Avec le verrou !",
+     "en": "The iron door is here. With the bolt!",
+     "act": "Points at the iron-banded door."
+    },
+    {
+     "t": "line",
+     "id": "C3-S14-ISI-08",
+     "who": "ISI",
+     "fr": "Un verrou… voilà.",
+     "en": "A bolt… there.",
      "act": "Slides the bolt."
     },
     {
      "t": "set",
      "r": {
-      "door": "open",
-      "who": [
-       "ISI",
-       "KER",
-       "TOT",
-       "LUL",
-       "FAB"
-      ]
+      "door": "open"
      }
     },
     {
      "t": "line",
-     "id": "C3-S14-FAB-01",
-     "who": "FAB",
-     "fr": "Merci ! Merci ! Je suis Fabre ! Monsieur Fabre, le clerc !",
-     "en": "Thank you! Thank you! I'm Fabre! Mr Fabre, the clerk!",
-     "act": "Thin, pale, four days of beard, hugging an empty wine bottle."
+     "id": "C3-S14-TOT-04",
+     "who": "TOT",
+     "fr": "Oh ! Des bouteilles !",
+     "en": "Oh! Bottles!"
     },
     {
      "t": "line",
-     "id": "C3-S14-KER-01",
+     "id": "C3-S14-KER-02",
      "who": "KER",
-     "fr": "Monsieur Fabre ! Vivant !",
-     "en": "Mr Fabre! Alive!",
+     "fr": "Mon vin ! Le vin de mon mari !",
+     "en": "My wine! My husband's wine!",
      "act": "Her cane drops."
     },
     {
      "t": "line",
-     "id": "C3-S14-FAB-02",
-     "who": "FAB",
-     "fr": "Quatre jours ici. J'appelle : personne n'entend. Alors, chaque soir, j'entends l'horloge de l'église : onze coups. Et je frappe sur le tuyau, avec une bouteille : trois… et deux.",
-     "en": "Four days here. I call out: nobody hears. So every evening I hear the church clock: eleven strikes. And I knock on the pipe, with a bottle: three… and two.",
-     "act": "Shows his knocking bottle."
-    },
-    {
-     "t": "line",
-     "id": "C3-S14-TOT-02",
-     "who": "TOT",
-     "fr": "C'est vous, le fantôme !",
-     "en": "You're the ghost!"
-    },
-    {
-     "t": "line",
-     "id": "C3-S14-FAB-03",
-     "who": "FAB",
-     "fr": "Pardon ? Du pain, s'il vous plaît…",
-     "en": "Pardon? Bread, please…",
-     "act": "Faint, very polite."
-    },
-    {
-     "t": "line",
-     "id": "C3-S14-ISI-03",
+     "id": "C3-S14-ISI-09",
      "who": "ISI",
-     "fr": "Monsieur Fabre, qui ferme la porte ?",
-     "en": "Mr Fabre, who shuts the door?"
-    },
-    {
-     "t": "line",
-     "id": "C3-S14-FAB-04",
-     "who": "FAB",
-     "fr": "Monsieur Hubert ! Lundi, il me montre la galerie… et clac ! La porte. Chaque soir, il apporte du pain, de l'eau… et sa bougie verte.",
-     "en": "Mr Hubert! On Monday he shows me the gallery… and clack! The door. Every evening he brings bread, water… and his green candle.",
-     "act": "Still shocked."
-    },
-    {
-     "t": "line",
-     "id": "C3-S14-ISI-04",
-     "who": "ISI",
-     "fr": "Verte. Hmm.",
-     "en": "Green. Hmm.",
+     "fr": "Le vin de votre cave, madame. Il attend ici. Mais il attend qui ?",
+     "en": "The wine from your cellar, madame. It waits here. But who is it waiting for?",
      "act": "Closes his notebook with a little snap."
+    },
+    {
+     "t": "line",
+     "id": "C3-S14-ISI-10",
+     "who": "ISI",
+     "fr": "Et là, une lampe ! Madame, prenez la lampe.",
+     "en": "And there, a lamp! Madame, take the lamp.",
+     "act": "Points at the lamp burning on a crate. Someone was here a moment ago."
     }
    ]
   },
@@ -3081,8 +3617,7 @@
      "ISI",
      "KER",
      "TOT",
-     "LUL",
-     "FAB"
+     "LUL"
     ],
     "lamp": true,
     "grille": true,
@@ -3106,6 +3641,22 @@
      "act": "Eyebrow up."
     },
     {
+     "t": "line",
+     "id": "C3-S15-TOT-02",
+     "who": "TOT",
+     "fr": "Verte ? C'est Monsieur Hubert !",
+     "en": "Green? It's Mr Hubert!",
+     "act": "Hides behind Madame."
+    },
+    {
+     "t": "line",
+     "id": "C3-S15-ISI-04",
+     "who": "ISI",
+     "fr": "Non, Toto. Monsieur Hubert est en haut, avec Maïwenn.",
+     "en": "No, Toto. Mr Hubert is upstairs, with Maïwenn.",
+     "act": "Calm, one eyebrow up."
+    },
+    {
      "t": "set",
      "r": {
       "who": [
@@ -3113,89 +3664,101 @@
        "KER",
        "TOT",
        "LUL",
-       "FAB",
-       "HUB"
+       "LAG"
       ]
      }
     },
     {
      "t": "line",
-     "id": "C3-S15-HUB-01",
-     "who": "HUB",
-     "fr": "Le puits est fermé ! Il y a la police dans la ruelle ! Madame Lagarde… elle voit tout ! Je retourne à la grille !",
-     "en": "The well is shut! The police are in the lane! Madame Lagarde… she sees everything! I'm going back to the gate!",
-     "act": "Stumbles into the light, green candle in hand, out of breath."
+     "id": "C3-S15-LAG-01",
+     "who": "LAG",
+     "fr": "Le puits est fermé ! La police est dans la ruelle ! Et les galeries… je ne trouve pas la sortie ! Vite, la grille… Oh !",
+     "en": "The well is shut! The police are in the lane! And the galleries… I can't find the way out! Quick, the gate… Oh!",
+     "act": "Stumbles into the light with Hubert's green candle, out of breath; stops dead."
     },
     {
      "t": "line",
-     "id": "C3-S15-KER-01",
+     "id": "C3-S15-KER-04",
      "who": "KER",
-     "fr": "Hubert.",
-     "en": "Hubert.",
+     "fr": "Madame Lagarde.",
+     "en": "Madame Lagarde.",
      "act": "Cold. Her cane thumps the floor."
     },
     {
      "t": "line",
-     "id": "C3-S15-HUB-02",
-     "who": "HUB",
-     "fr": "Ma tante…",
-     "en": "Auntie…",
-     "act": "Small voice."
+     "id": "C3-S15-LAG-02",
+     "who": "LAG",
+     "fr": "Madame…",
+     "en": "Madame…",
+     "act": "A small voice."
     },
     {
      "t": "line",
-     "id": "C3-S15-KER-02",
+     "id": "C3-S15-KER-05",
      "who": "KER",
-     "fr": "Hubert. Là. Assis.",
-     "en": "Hubert. There. Sit."
+     "fr": "Madame Lagarde. Là. Assise.",
+     "en": "Madame Lagarde. There. Sit."
     },
     {
      "t": "line",
-     "id": "C3-S15-HUB-03",
-     "who": "HUB",
-     "fr": "Je n'ai pas d'argent. Alors, je vends le vin de mon oncle. Lundi, Monsieur Fabre compte le vin… et il voit le trou. J'ai peur.",
-     "en": "I have no money. So I sell my uncle's wine. On Monday Mr Fabre counts the wine… and he sees the hole. I'm scared.",
-     "act": "Sits on a crate, head in hands."
+     "id": "C3-S15-LAG-03",
+     "who": "LAG",
+     "fr": "Oui… c'est moi. Je descends par le puits. Je casse le vieux mur. Je prends le vin, et je vends le vin.",
+     "en": "Yes… it's me. I go down through the well. I break the old wall. I take the wine, and I sell the wine.",
+     "act": "Sits on a crate, the green candle shaking in her hand."
     },
     {
      "t": "line",
-     "id": "C3-S15-HUB-04",
-     "who": "HUB",
-     "fr": "Un jour, deux jours… Demain, je pars à Bordeaux. Et je dis à Madame Lagarde : « Il y a un homme dans la cave. »",
-     "en": "One day, two days… Tomorrow I leave for Bordeaux. And I tell Madame Lagarde: 'There's a man in the cellar.'",
+     "id": "C3-S15-LAG-04",
+     "who": "LAG",
+     "fr": "À vingt-trois heures, le marchand de vin frappe sur le tuyau : toc, toc, toc… et toc, toc. C'est notre signal.",
+     "en": "At eleven the wine merchant knocks on the pipe: knock, knock, knock… and knock, knock. It's our signal."
+    },
+    {
+     "t": "line",
+     "id": "C3-S15-LAG-05",
+     "who": "LAG",
+     "fr": "Et je prends la charrette de Monsieur Roussel. Cri, cri, cri… et le vin part.",
+     "en": "And I take Mr Roussel's cart. Squeak, squeak, squeak… and the wine goes away."
+    },
+    {
+     "t": "line",
+     "id": "C3-S15-LAG-06",
+     "who": "LAG",
+     "fr": "Mais mardi, Madame dit : « Samedi, Monsieur Fabre compte le vin. » Deux étagères vides ! J'ai peur !",
+     "en": "But on Tuesday Madame says: 'On Saturday Mr Fabre counts the wine.' Two empty shelves! I'm scared!"
+    },
+    {
+     "t": "line",
+     "id": "C3-S15-LAG-07",
+     "who": "LAG",
+     "fr": "Monsieur Hubert sort chaque nuit. Alors, je prends sa bougie verte. Samedi, tout le monde dit : « C'est Hubert ! »",
+     "en": "Mr Hubert goes out every night. So I take his green candle. On Saturday everyone says: 'It's Hubert!'",
      "act": "Miserable."
     },
     {
      "t": "line",
-     "id": "C3-S15-ISI-02",
+     "id": "C3-S15-ISI-05",
      "who": "ISI",
-     "fr": "Quatre jours, Monsieur Hubert. Quatre.",
-     "en": "Four days, Mr Hubert. Four.",
-     "act": "Holds up four fingers."
+     "fr": "Un menteur, ça ment. Mais une bougie, ça ne ment pas.",
+     "en": "A liar lies. But a candle doesn't lie.",
+     "act": "Eyebrow up."
     },
     {
      "t": "line",
-     "id": "C3-S15-KER-03",
+     "id": "C3-S15-KER-06",
      "who": "KER",
-     "fr": "Tu es très bête, Hubert. Mon vin, mon clerc… ma cave est vide !",
-     "en": "You are very stupid, Hubert. My wine, my clerk… my cellar is empty!",
+     "fr": "Madame Lagarde ! Mon vin… et mon neveu ! Vous êtes une menteuse !",
+     "en": "Madame Lagarde! My wine… and my nephew! You are a liar!",
      "act": "Dry as a bone."
     },
     {
      "t": "line",
-     "id": "C3-S15-FAB-01",
-     "who": "FAB",
-     "fr": "Merci, madame. Mais du pain, s'il vous plaît !",
-     "en": "Thank you, madame. But bread, please!",
-     "act": "Hugging his bottle."
-    },
-    {
-     "t": "line",
-     "id": "C3-S15-ISI-03",
+     "id": "C3-S15-ISI-06",
      "who": "ISI",
-     "fr": "La police attend au puits, Hubert. Montons.",
-     "en": "The police are waiting at the well, Hubert. Let's go up.",
-     "act": "Opens his notebook, closes it with a snap."
+     "fr": "Votre petite clé, madame. Pour le cadenas. Montons : la police attend.",
+     "en": "Your little key, madame. For the padlock. Let's go up: the police are waiting.",
+     "act": "Holds out his hand; she drops the little padlock key into it."
     },
     {
      "t": "line",
@@ -3219,7 +3782,7 @@
      "LUL",
      "KER",
      "MAI",
-     "LAG",
+     "HUB",
      "ROU"
     ],
     "sign": true,
@@ -3229,34 +3792,34 @@
    "steps": [
     {
      "t": "line",
-     "id": "C3-S16-MAI-01",
+     "id": "C3-S16-MAI-02",
      "who": "MAI",
-     "fr": "Pas d'Ankou ! Pas de mort ! Une charrette… et un neveu. Merci, inspecteur !",
-     "en": "No Ankou! No Death! A cart… and a nephew. Thank you, inspector!",
+     "fr": "Pas d'Ankou ! Pas de mort ! Une charrette… et une concierge. Merci, inspecteur !",
+     "en": "No Ankou! No Death! A cart… and a concierge. Thank you, inspector!",
      "act": "Laughing and crying."
     },
     {
      "t": "line",
-     "id": "C3-S16-LAG-01",
-     "who": "LAG",
-     "fr": "Je vois tout, moi. Les agents, les caves, les neveux !",
-     "en": "I see everything, me. The policemen, the cellars, the nephews!",
-     "act": "Proud."
+     "id": "C3-S16-ISI-03",
+     "who": "ISI",
+     "fr": "Madame Lagarde voit tout… et elle prend tout.",
+     "en": "Madame Lagarde sees everything… and takes everything.",
+     "act": "Dry, one eyebrow up."
     },
     {
      "t": "line",
-     "id": "C3-S16-LAG-02",
-     "who": "LAG",
-     "fr": "La police prend Monsieur Hubert. Son train de huit heures part sans lui !",
-     "en": "The police are taking Mr Hubert. His eight o'clock train leaves without him!",
-     "act": "Delighted."
+     "id": "C3-S16-HUB-01",
+     "who": "HUB",
+     "fr": "La police prend Madame Lagarde. Et moi… je ne pars pas à Bordeaux.",
+     "en": "The police are taking Madame Lagarde. And me… I'm not going to Bordeaux.",
+     "act": "Sheepish."
     },
     {
      "t": "line",
-     "id": "C3-S16-KER-02",
+     "id": "C3-S16-KER-03",
      "who": "KER",
-     "fr": "Hubert, en prison. Et après, il travaille ! Chez Monsieur Roussel !",
-     "en": "Hubert, to prison. And afterwards, he works! At Mr Roussel's!",
+     "fr": "Non, Hubert. Plus de cartes ! Tu travailles. Chez Monsieur Roussel !",
+     "en": "No, Hubert. No more cards! You're going to work. At Mr Roussel's!",
      "act": "Stern, then a glint of mischief."
     },
     {
@@ -3314,6 +3877,182 @@
      "fr": "Un bruit, c'est toujours quelqu'un.",
      "en": "A noise is always somebody.",
      "act": "Opens his umbrella. It is raining. Of course."
+    },
+    {
+     "t": "line",
+     "id": "C3-S16-KER-04",
+     "who": "KER",
+     "fr": "Et ce soir, à vingt heures, grand dîner chez moi ! Vous êtes tous invités !",
+     "en": "And tonight at eight, a grand dinner at my house! You are all invited!",
+     "act": "Raps her cane on the cobbles, delighted."
+    },
+    {
+     "t": "line",
+     "id": "C3-S16-TOT-02",
+     "who": "TOT",
+     "fr": "Et la tour Eiffel ?!",
+     "en": "And the Eiffel Tower?!",
+     "act": "Outraged."
+    },
+    {
+     "t": "line",
+     "id": "C3-S16-ISI-04",
+     "who": "ISI",
+     "fr": "Demain, Toto. Ce soir… on mange !",
+     "en": "Tomorrow, Toto. Tonight… we eat!",
+     "act": "Rubs his hands, eyebrows dancing."
+    }
+   ]
+  },
+  {
+   "id": "C3-S17",
+   "title": "Le grand dîner",
+   "time": "20h00",
+   "timeSay": "Il est vingt heures.",
+   "render": {
+    "place": "fin3",
+    "who": []
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C3-S17-MAI-01",
+     "who": "MAI",
+     "fr": "À table ! Ce soir, un vrai dîner de Paris !",
+     "en": "Dinner's ready! Tonight, a real Paris dinner!",
+     "act": "Carries in a steaming tureen."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-MAI-02",
+     "who": "MAI",
+     "fr": "Une soupe à l'oignon, un coq au vin, du fromage… et une tarte aux pommes !",
+     "en": "An onion soup, a coq au vin, some cheese… and an apple tart!",
+     "act": "Proud, ticking the dishes off on her fingers."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-TOT-01",
+     "who": "TOT",
+     "fr": "Pas de crêpes ?",
+     "en": "No crêpes?",
+     "act": "Disappointed."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-MAI-03",
+     "who": "MAI",
+     "fr": "Ce soir, non. Ce soir, c'est Paris !",
+     "en": "Not tonight. Tonight, it's Paris!",
+     "act": "Laughing."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-ROU-01",
+     "who": "ROU",
+     "fr": "Et voilà le pain ! Une baguette, toute chaude !",
+     "en": "And here's the bread! A baguette, nice and hot!",
+     "act": "Booming, waving a long loaf."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-ISI-01",
+     "who": "ISI",
+     "fr": "Une soupe, un coq au vin, une baguette… Madame, c'est magnifique !",
+     "en": "A soup, a coq au vin, a baguette… Madame, it's magnificent!",
+     "act": "Tucks his napkin into his collar."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-KER-01",
+     "who": "KER",
+     "fr": "Et maintenant… le vin de mon mari.",
+     "en": "And now… my husband's wine.",
+     "act": "Holds up an old, dusty bottle."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-KER-02",
+     "who": "KER",
+     "fr": "On ouvre une bouteille… avant le prochain voleur !",
+     "en": "Let's open a bottle… before the next thief comes!",
+     "act": "A wicked little smile, corkscrew already in hand."
+    },
+    {
+     "t": "sfx",
+     "name": "bouchon"
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-TOT-02",
+     "who": "TOT",
+     "fr": "Aaah ! Un bruit !",
+     "en": "Aaah! A noise!",
+     "act": "Jumps on his chair."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-ISI-02",
+     "who": "ISI",
+     "fr": "Un bruit, c'est toujours quelqu'un, Toto. Ce soir… c'est un bouchon !",
+     "en": "A noise is always somebody, Toto. Tonight… it's a cork!",
+     "act": "Eyebrow up, very pleased with himself."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-HUB-01",
+     "who": "HUB",
+     "fr": "Pour moi, de l'eau, ma tante. Et plus de cartes !",
+     "en": "Water for me, auntie. And no more cards!",
+     "act": "Sheepish, hand on heart."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-LUL-01",
+     "who": "LUL",
+     "fr": "Pour moi aussi, de l'eau… et beaucoup de tarte !",
+     "en": "Water for me too… and lots of tart!",
+     "act": "Already eyeing the apple tart."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-ROU-02",
+     "who": "ROU",
+     "fr": "Santé, madame ! Santé, inspecteur !",
+     "en": "Cheers, madame! Cheers, inspector!",
+     "act": "Raises his glass high."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-KER-03",
+     "who": "KER",
+     "fr": "Santé ! Et merci, inspecteur.",
+     "en": "Cheers! And thank you, inspector.",
+     "act": "Warm, for once."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-ISI-03",
+     "who": "ISI",
+     "fr": "Hmm… Un grand vin. Un très, très grand vin.",
+     "en": "Mmm… A great wine. A very, very great wine.",
+     "act": "Tastes, eyes closed in bliss."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-TOT-03",
+     "who": "TOT",
+     "fr": "Inspecteur ! Il pleut !",
+     "en": "Inspector! It's raining!",
+     "act": "Nose against the window."
+    },
+    {
+     "t": "line",
+     "id": "C3-S17-ISI-04",
+     "who": "ISI",
+     "fr": "Il pleut ? Très bien. Encore un peu de vin, madame, s'il vous plaît !",
+     "en": "It's raining? Very good. A little more wine, madame, please!",
+     "act": "Holds out his glass, perfectly happy."
     }
    ]
   }
@@ -3403,7 +4142,7 @@
   }
  },
  "bonus": {
-  "id": "B6",
+  "id": "B7",
   "done": "★ Bonus : Pourquoi ? ✔",
   "todo": "★ Bonus : Pourquoi ? (Carnet → Déductions)"
  },
