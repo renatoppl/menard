@@ -111,6 +111,9 @@ html, body { margin: 0; height: 100%; background: var(--wood); color: var(--pape
     b.setAttribute('aria-label', `${c.title}, ${c.level}`);
     b.innerHTML = `<span class="in"><span class="t">${esc(c.title)}</span><span class="lv">${esc(c.level)}</span></span>${i === next ? CLIP : ''}`;
     scene.appendChild(b);
+    // a title wider than its tab's top edge shrinks to fit (measured here: the typewriter font differs between systems)
+    const t = b.querySelector('.t'), fit = b.clientWidth * .94 / t.offsetWidth;
+    if (fit < 1) t.style.fontSize = `${.84 * fit}cqw`;
   });
 
   function open(i, focus = true) {

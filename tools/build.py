@@ -18,18 +18,16 @@ import csv, json, re, collections, pathlib, shutil, sys, unicodedata
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # One entry per case. Audio is shared (audio/voice/<id>), so case 2+ line IDs carry a prefix (C2-) to stay unique.
+# Optional "hidden": True builds the case as its own page but leaves it out of the drawer (index.html).
 CASES = {
     1: {"json": "script/case1.json", "html": "game/dist/case1.html", "md": "script/valise-rouge.md", "csv": "script/lines.csv",
         "vocab": "script/vocab.md", "gloss": ["script/gloss.json"], "art": ["game/src/art.js"]},
     2: {"json": "script/case2.json", "html": "game/dist/case2.html", "md": "script/perles-de-madame.md", "csv": "script/lines2.csv",
         "vocab": "script/vocab2.md", "gloss": ["script/gloss.json", "script/gloss2.json"], "art": ["game/src/art.js", "game/src/art2.js"]},
-    # "hidden": built as its own page but not yet filed in the drawer (index.html); remove the flag to publish the link
     3: {"json": "script/case3.json", "html": "game/dist/case3.html", "md": "script/bruit-dans-la-cave.md", "csv": "script/lines3.csv",
-        "vocab": "script/vocab3.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss3.json"], "art": ["game/src/art.js", "game/src/art3.js"],
-        "hidden": True},
+        "vocab": "script/vocab3.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss3.json"], "art": ["game/src/art.js", "game/src/art3.js"]},
     4: {"json": "script/case4.json", "html": "game/dist/case4.html", "md": "script/treize-desserts.md", "csv": "script/lines4.csv",
-        "vocab": "script/vocab4.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json"], "art": ["game/src/art.js", "game/src/art4.js"],
-        "hidden": True},
+        "vocab": "script/vocab4.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json"], "art": ["game/src/art.js", "game/src/art4.js"]},
 }
 CFG, CASE, CH, GLOSS = None, None, None, None
 
