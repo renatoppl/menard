@@ -3,6 +3,7 @@
 
 Outputs
   game/dist/index.html                the entry screen: Ménard's drawer of case folders (game/src/drawer.html)
+  game/dist/who.html                  « Qui est Ménard ? »: who he is + how to play, FR and EN (game/src/who.html)
 Per case (see CASES below)
   game/dist/case1.html · case2.html   playable game (open index.html in a browser)
   game/dist/assets/                   art + audio copied from art/final/ and audio/ (only files that exist, shared by every case)
@@ -257,6 +258,15 @@ def build_drawer():
     print(f"entry screen built: game/dist/index.html ({len(cases)} cases{'' if art.exists() else '; no drawer art yet'})")
 
 
+def build_who():
+    """game/dist/who.html: "Qui est Ménard ?", the FAQ + how to play (game/src/who.html), linked from the drawer."""
+    art = ROOT / "art/final/key/qui.webp"
+    html = (ROOT / "game/src/who.html").read_text(encoding="utf-8")
+    html = html.replace("__ART__", copy_asset(art, "art/key/qui.webp") if art.exists() else "")
+    (ROOT / "game/dist/who.html").write_text(html, encoding="utf-8")
+    print(f"who page built: game/dist/who.html{'' if art.exists() else ' (no picture yet)'}")
+
+
 def build_csv():
     with open(ROOT / CFG["csv"], "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -394,3 +404,4 @@ if __name__ == "__main__":
         print(f"case {n} built: {CFG['html']} · {CFG['md']} · {CFG['csv']} ({len(LINES)} lines) · {CFG['vocab']}")
         print(f"  art: {len(ART_AVAILABLE)} layers in art/final/ · voice: {nv}/{len(LINES)} lines recorded · music: {len(AUDIO_AVAILABLE['music'])} cues · ambience: {len(AUDIO_AVAILABLE['amb'])} · sfx: {len(AUDIO_AVAILABLE['sfx'])}")
     build_drawer()
+    build_who()

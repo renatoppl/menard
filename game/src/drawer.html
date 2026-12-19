@@ -58,6 +58,15 @@ html, body { margin: 0; height: 100%; background: var(--wood); color: var(--pape
              padding: clamp(9px, .9vw, 14px) clamp(14px, 1.5vw, 24px); }
 .card a.go:hover, .card a.go:focus-visible { background: #3a3128; outline: 3px solid var(--gold); }
 
+/* the link to who.html (« Qui est Ménard ? »): a paper tag in the top-left corner, over the cabinet */
+.who { position: fixed; left: max(14px, env(safe-area-inset-left)); top: max(12px, env(safe-area-inset-top)); z-index: 40; background: var(--paper); color: var(--ink);
+       border: 2px solid var(--ink); border-radius: 6px; padding: 6px 12px 5px; font: bold clamp(13px, 1.05vw, 17px)/1.25 var(--tw); text-decoration: none;
+       box-shadow: 0 4px 12px #0006; text-align: center; }
+.who span { display: block; }
+.who .en { font-weight: normal; font-size: .86em; color: #5d5446; }
+.who:hover, .who:focus-visible, .who:hover .en, .who:focus-visible .en { color: var(--red); }
+.who:hover, .who:focus-visible { outline: 3px solid var(--gold); }
+
 /* phones held upright: zoom in on the drawer and Ménard; the card sits under the picture */
 @media (max-aspect-ratio: 1/1) {
   #wrap { flex-direction: column; align-items: flex-start; justify-content: center; padding: max(16px, env(safe-area-inset-top)) 0 max(16px, env(safe-area-inset-bottom)); }
@@ -66,6 +75,7 @@ html, body { margin: 0; height: 100%; background: var(--wood); color: var(--pape
   .bubble { left: 44%; top: 2.5%; width: 16%; font-size: 1.6cqw; }
   .bubble::after { left: auto; right: 12%; }
   .card { position: static; transform: none; align-self: center; margin-top: 18px; width: calc(100vw - 32px); animation: none; }
+  .who { position: static; align-self: center; margin-top: 16px; box-shadow: none; }
 }
 </style>
 </head>
@@ -78,6 +88,7 @@ html, body { margin: 0; height: 100%; background: var(--wood); color: var(--pape
     <div class="bubble">Alors… quelle affaire&nbsp;?</div>
   </div>
   <div class="card" id="card" hidden></div>
+  <a class="who" href="who.html"><span lang="fr">Qui est Ménard&nbsp;?</span><span class="en" lang="en">Who is Ménard?</span></a>
 </div>
 <script>
 (() => {

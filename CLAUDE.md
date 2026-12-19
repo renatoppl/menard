@@ -25,8 +25,8 @@ script/valise-rouge.md ← generated readable script (FR + EN + directions)
 script/lines.csv       ← generated line sheet: every utterance with a stable audio ID + recorded/todo status
 script/vocab.md        ← generated vocabulary audit
 script/gloss.json      ← English per word + multi-word expressions for EN mode (build warns on any untranslated word)
-game/src/              ← drawer.html (entry screen: the drawer of case folders), template.html, style.css, art.js (case 1 scenes + shared helpers), art2.js (case 2 scenes), engine.js (every case)
-game/dist/             ← generated: index.html (entry screen, the drawer), case1.html, case2.html + shared assets/ (art + audio copied in by the build). Not in git: GitHub Actions rebuilds it on push.
+game/src/              ← drawer.html (entry screen: the drawer of case folders), who.html (« Qui est Ménard ? »: who he is + how to play, FR and EN side by side, one at a time on phones; linked from the drawer), template.html, style.css, art.js (case 1 scenes + shared helpers), art2.js (case 2 scenes), engine.js (every case)
+game/dist/             ← generated: index.html (entry screen, the drawer), who.html, case1.html, case2.html + shared assets/ (art + audio copied in by the build). Not in git: GitHub Actions rebuilds it on push.
 tools/build.py         ← builds all generated files, embeds the art/audio manifests
 tools/playtest.py      ← headless full play-through (Playwright + your Chrome), screenshots in tools/shots/
 tools/scene_states.py  ← every distinct scene state → tools/shots/states/SHEET.jpg (placement pass); --tune tries layers.json tweaks side by side

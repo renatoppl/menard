@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qui est Ménard ? · Les Enquêtes de l'inspecteur Ménard</title>
+<!-- "Who is Ménard?": a short FAQ + how to play. English (left) and French (right) side by side on wide screens (one row per
+     paragraph, so the two languages line up); on narrow screens one language at a time, with an FR/EN switch.
+     Built by tools/build.py into game/dist/who.html (art: art/final/key/qui.webp). No spoilers on this page. -->
+<style>
+:root { --ink: #1b1b1b; --paper: #f4ecd8; --buff: #e9d9b0; --red: #c2382f; --gold: #d9b44a; --wood: #2a2018; --muted: #5d5446;
+        --rule: #cdbd96; --tw: "American Typewriter", "Courier New", Courier, monospace; }
+* { box-sizing: border-box; }
+html { background: var(--wood); }
+body { margin: 0; color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; -webkit-text-size-adjust: 100%; }
+a { color: inherit; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover, a:focus-visible { color: var(--red); }
+
+/* top bar: back to the drawer; the FR/EN switch shows only where one language is shown at a time */
+.bar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+       padding: 10px max(18px, env(safe-area-inset-left)) 10px max(18px, env(safe-area-inset-right)); background: var(--wood); color: var(--paper);
+       font: 15px var(--tw); border-bottom: 1px solid #00000055; }
+.bar a { text-decoration: none; }
+.bar a:hover, .bar a:focus-visible { color: var(--gold); }
+.bar .series { opacity: .75; letter-spacing: .04em; }
+.lang { display: none; border: 2px solid var(--paper); border-radius: 8px; overflow: hidden; }
+.lang button { font: bold 15px var(--tw); letter-spacing: .08em; padding: 6px 14px; background: transparent; color: var(--paper); border: 0; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+
+/* the picture: a banner framed on the desk (art/final/key/qui.webp is 16:9; the crop keeps the shelf and the inspector) */
+.hero { max-width: 1100px; margin: 22px auto 0; padding: 0 22px; }
+.hero img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 30%; border: 3px solid var(--ink); border-radius: 4px; box-shadow: 0 14px 40px #000a; background: #b4773f; }
+
+/* the text: a buff case folder with a tab, then a paper sheet */
+.folder { position: relative; max-width: 1100px; margin: 46px auto 60px; padding: 0 22px; }
+.folder .tab { position: absolute; top: -30px; left: 52px; background: var(--buff); border: 2px solid var(--ink); border-bottom: 0; border-radius: 10px 10px 0 0;
+               padding: 5px 22px 3px; font: bold 15px var(--tw); letter-spacing: .12em; }
+.sheet { background: var(--paper); border: 2px solid var(--ink); border-radius: 6px; padding: 34px 48px 40px; box-shadow: 0 10px 30px #0008; }
+
+.row { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.row > :nth-child(2) { border-left: 1px solid var(--rule); padding-left: 28px; margin-left: -28px; }
+.row + .row { margin-top: 8px; }
+.row.sec { border-top: 1px dashed var(--rule); margin-top: 26px; padding-top: 22px; }
+.heads { font: bold 13px var(--tw); letter-spacing: .14em; color: var(--muted); text-transform: uppercase; margin-bottom: 10px; }
+
+.kicker { font: 14px var(--tw); letter-spacing: .1em; color: var(--muted); margin: 0; }
+h1 { font: bold 44px/1.1 Georgia, serif; margin: 6px 0 4px; }
+h2 { font: bold 25px/1.2 Georgia, serif; margin: 0 0 8px; }
+h2 .q { font-family: var(--tw); font-size: .7em; color: var(--red); letter-spacing: .06em; margin-right: 8px; vertical-align: 2px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 20px; }
+cite { font-style: italic; }
+
+/* how to play: numbered steps */
+.step h3 { font: bold 20px/1.25 Georgia, serif; margin: 0 0 4px; display: flex; align-items: baseline; gap: 12px; }
+.step h3 .n { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: var(--paper);
+              font: bold 17px var(--tw); transform: translateY(-2px); }
+.step p { margin-left: 44px; }
+.row.step { margin-top: 18px; }
+/* the game's own buttons, drawn as they look in the game */
+.k { display: inline-block; font: bold 14px/1 var(--tw); background: var(--ink); color: var(--paper); border-radius: 6px; padding: 4px 7px 3px; white-space: nowrap; vertical-align: 1px; }
+
+.motto { text-align: center; }
+.motto p { font: italic 22px/1.35 Georgia, serif; margin: 0 0 16px; }
+.go { display: inline-block; font: bold 18px var(--tw); background: var(--ink); color: var(--paper); text-decoration: none; border-radius: 8px; padding: 11px 22px; }
+.go:hover, .go:focus-visible { background: #3a3128; color: var(--paper); outline: 3px solid var(--gold); }
+.note { font-size: 15px; color: var(--muted); margin-top: 18px; }
+
+/* narrow screens: one language at a time */
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .bar .series { display: none; }
+  .lang { display: flex; }
+  .hero { margin-top: 0; padding: 0; }
+  .hero img { aspect-ratio: 2 / 1; object-position: 50% 45%; border: 0; border-bottom: 3px solid var(--ink); border-radius: 0; box-shadow: none; }
+  .folder { margin: 40px auto 34px; padding: 0 10px; }
+  .folder .tab { left: 26px; font-size: 13px; }
+  .sheet { padding: 24px 20px 28px; }
+  .row { grid-template-columns: 1fr; }
+  .row > :nth-child(2) { border-left: 0; padding-left: 0; margin-left: 0; }
+  .heads { display: none; }
+  body[data-lang="fr"] .row > .en, body[data-lang="en"] .row > .fr { display: none; }
+  h1 { font-size: 34px; }
+  h2 { font-size: 22px; }
+  .step p { margin-left: 0; }
+}
+</style>
+</head>
+<body data-lang="fr">
+<div class="bar">
+  <a href="index.html" id="back"><span>← Le tiroir</span></a>
+  <span class="series">Les Enquêtes de l'inspecteur Ménard</span>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+
+<div class="hero"><img id="art" src="__ART__" width="1600" height="893" alt="L'inspecteur Ménard dans son fauteuil, devant l'étagère de ses souvenirs."></div>
+
+<div class="folder">
+  <div class="tab">MÉNARD, Isidore</div>
+  <main class="sheet">
+
+    <div class="row heads"><div class="en">In English</div><div class="fr">En français</div></div>
+
+    <div class="row">
+      <div class="en" lang="en"><p class="kicker">The Cases of Inspector Ménard</p><h1>Who is Ménard?</h1></div>
+      <div class="fr" lang="fr"><p class="kicker">Les Enquêtes de l'inspecteur Ménard</p><h1>Qui est Ménard&nbsp;?</h1></div>
+    </div>
+
+    <!-- 1 · the inspector -->
+    <div class="row sec">
+      <div class="en" lang="en">
+        <h2>The inspector</h2>
+        <p class="lead">Isidore Ménard taught primary school in Paris for thirty years. Hundreds of children learned their French from him.</p>
+        <p>Today he is an inspector, called in wherever French is spoken: Belgium, Brittany, Provence, Martinique, Shanghai…</p>
+        <p>He never goes anywhere without his bowler hat, his green scarf and his umbrella. He counts everything. He asks questions. He raises an eyebrow. But he never gives you the answer: finding it is your job.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h2>L'inspecteur</h2>
+        <p class="lead">Isidore Ménard a été instituteur à Paris pendant trente ans. Il a appris le français à des centaines d'enfants.</p>
+        <p>Aujourd'hui, il est inspecteur. On l'appelle partout où on parle français&nbsp;: en Belgique, en Bretagne, en Provence, en Martinique, à Shanghai…</p>
+        <p>Il a toujours son chapeau melon, son écharpe verte et son parapluie. Il compte tout. Il pose des questions. Il lève un sourcil. Mais il ne donne jamais la réponse&nbsp;: la réponse, c'est vous qui la trouvez.</p>
+      </div>
+    </div>
+
+    <!-- 2 · the idea -->
+    <div class="row sec">
+      <div class="en" lang="en">
+        <h2>Learning by investigating</h2>
+        <p>Every case is a real mystery, in French. To find the truth you have to understand the witnesses, and to understand the witnesses you have to learn French.</p>
+        <p>The two go together. Learning to solve the case is learning the language behind it.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h2>Apprendre en enquêtant</h2>
+        <p>Chaque affaire est un vrai mystère, en français. Pour trouver la vérité, il faut comprendre les témoins. Pour comprendre les témoins, il faut apprendre le français.</p>
+        <p>Les deux vont ensemble. Apprendre à résoudre l'affaire, c'est apprendre la langue qui est derrière.</p>
+      </div>
+    </div>
+
+    <!-- 3 · zero French -->
+    <div class="row sec">
+      <div class="en" lang="en">
+        <h2><span class="q">Q.</span>I don't speak any French. Can I play?</h2>
+        <p>Yes! Start with zero French: that is what Ménard is made for. The pictures, the gestures and the voices carry you. The important words come back again and again. And the inspector speaks slowly: he used to be a schoolteacher.</p>
+        <p>Everything in the game is in French, but everything is fair: every clue is set up beforehand, in a simple scene. Little by little you understand more. And one day you solve a case… in French.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h2><span class="q">Q.</span>Je ne parle pas français. Je peux jouer&nbsp;?</h2>
+        <p>Oui&nbsp;! Commencez avec zéro mot de français&nbsp;: Ménard est fait pour ça. Les images, les gestes et les voix vous aident. Les mots importants reviennent souvent. Et l'inspecteur parle lentement&nbsp;: c'est un ancien instituteur.</p>
+        <p>Dans le jeu, tout est en français, mais tout est juste&nbsp;: chaque indice est préparé avant, dans une scène simple. Petit à petit, vous comprenez. Et un jour, vous résolvez une affaire… en français.</p>
+      </div>
+    </div>
+
+    <!-- 4 · the names (Borges) -->
+    <div class="row sec">
+      <div class="en" lang="en">
+        <h2><span class="q">Q.</span>Why “Isidore Ménard”?</h2>
+        <p>His first name comes from another detective: <a href="https://openlibrary.org/works/OL110951W" target="_blank" rel="noopener">Don Isidro Parodi</a>, created in 1942 by Jorge Luis Borges and Adolfo Bioy Casares. Parodi sits in prison, in cell 273, for a crime he did not commit, and he never leaves it. People come to see him and tell him their stories… and Parodi listens. From other people's words, he finds the truth. So will you.</p>
+        <p>His surname comes from another Borges character: <a href="https://en.wikipedia.org/wiki/Pierre_Menard,_Author_of_the_Quixote" target="_blank" rel="noopener"><cite>Pierre Menard, Author of the Quixote</cite></a>. Menard, a French writer, sets out to write <cite>Don Quixote</cite>. Not to copy it: to write it, word for word, by his own road. With the inspector you do something similar: you reach the words of French by your own road, one clue at a time.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h2><span class="q">Q.</span>Pourquoi «&nbsp;Isidore Ménard&nbsp;»&nbsp;?</h2>
+        <p>Son prénom vient d'un autre détective&nbsp;: <a href="https://openlibrary.org/works/OL110951W" target="_blank" rel="noopener">don Isidro Parodi</a>, inventé en 1942 par Jorge Luis Borges et Adolfo Bioy Casares. Parodi est en prison, dans la cellule 273, pour un crime qu'il n'a pas commis. Il ne sort jamais. Les gens viennent le voir et racontent leur histoire… et Parodi écoute. Avec les mots des autres, il trouve la vérité. Vous aussi.</p>
+        <p>Son nom vient d'un autre personnage de Borges&nbsp;: <a href="https://fr.wikipedia.org/wiki/Pierre_M%C3%A9nard,_auteur_du_Quichotte" target="_blank" rel="noopener"><cite>Pierre Ménard, auteur du Quichotte</cite></a>. Ménard, un écrivain français, veut écrire le <cite>Don Quichotte</cite>. Pas le copier&nbsp;: l'écrire, mot pour mot, par son propre chemin. Avec l'inspecteur, vous faites un peu la même chose&nbsp;: vous arrivez aux mots du français par votre propre chemin, un indice après l'autre.</p>
+      </div>
+    </div>
+
+    <!-- 5 · how to play -->
+    <div class="row sec">
+      <div class="en" lang="en"><h2>How to play</h2></div>
+      <div class="fr" lang="fr"><h2>Comment jouer&nbsp;?</h2></div>
+    </div>
+
+    <div class="row step">
+      <div class="en" lang="en">
+        <h3><span class="n">1</span>Pick a case.</h3>
+        <p>Open the inspector's drawer and tap a folder. Start with case no.&nbsp;1. Turn the sound on: every line is spoken. On a phone, hold it sideways.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h3><span class="n">1</span>Choisissez une affaire.</h3>
+        <p>Ouvrez le tiroir de l'inspecteur et touchez un dossier. Commencez par l'affaire n°&nbsp;1. Mettez le son&nbsp;: tout est dit à voix haute. Sur un téléphone, tournez-le à l'horizontale.</p>
+      </div>
+    </div>
+
+    <div class="row step">
+      <div class="en" lang="en">
+        <h3><span class="n">2</span>Follow the story.</h3>
+        <p>Listen, look, and tap <span class="k">▶</span> to go on. A hard word? Tap it to hear it on its own. <span class="k">🔁</span> repeats the line, <span class="k">Pardon&nbsp;?</span> says it more simply, <span class="k">🐢</span> slows the voices down. Now and then the inspector asks you a question: pick the answer.</p>
+        <p>Really lost? Switch on <span class="k">EN</span> and tap a word to see it in English. One word, never a whole sentence.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h3><span class="n">2</span>Suivez l'histoire.</h3>
+        <p>Écoutez, regardez, et touchez <span class="k">▶</span> pour continuer. Un mot difficile&nbsp;? Touchez-le&nbsp;: vous l'entendez seul. <span class="k">🔁</span> répète la phrase, <span class="k">Pardon&nbsp;?</span> la redit plus simplement, <span class="k">🐢</span> parle plus lentement. Parfois, l'inspecteur vous pose une question&nbsp;: choisissez la réponse.</p>
+        <p>Vraiment perdu&nbsp;? Avec <span class="k">EN</span>, touchez un mot&nbsp;: il est traduit en anglais. Un mot, jamais une phrase entière.</p>
+      </div>
+    </div>
+
+    <div class="row step">
+      <div class="en" lang="en">
+        <h3><span class="n">3</span>Investigate.</h3>
+        <p>Question the witnesses: where? what? who? Look closely at the objects. Show a clue to someone (<span class="k">🔍 Montrer</span>): their reaction can change everything. Every clue goes into your notebook.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h3><span class="n">3</span>Enquêtez.</h3>
+        <p>Interrogez les témoins&nbsp;: où&nbsp;? quoi&nbsp;? qui&nbsp;? Regardez bien les objets. Montrez un indice à quelqu'un (<span class="k">🔍 Montrer</span>)&nbsp;: sa réaction peut tout changer. Chaque indice va dans votre carnet.</p>
+      </div>
+    </div>
+
+    <div class="row step">
+      <div class="en" lang="en">
+        <h3><span class="n">4</span>Think it through.</h3>
+        <p>At the top of the screen, open the <span class="k">📓 Carnet</span> (your notebook) at <span class="k">🧠 Déductions</span>. Fill in the sentences with the right words: what you have worked out. A magnifying glass 🔎 next to a sentence? You are missing a clue: keep looking.</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h3><span class="n">4</span>Réfléchissez.</h3>
+        <p>En haut de l'écran, ouvrez le <span class="k">📓 Carnet</span>, page <span class="k">🧠 Déductions</span>. Complétez les phrases avec les bons mots&nbsp;: c'est ce que vous avez compris. Une loupe 🔎 à côté d'une phrase&nbsp;? Il vous manque un indice&nbsp;: cherchez encore.</p>
+      </div>
+    </div>
+
+    <div class="row step">
+      <div class="en" lang="en">
+        <h3><span class="n">5</span>The gathering.</h3>
+        <p>When your deductions are ready, the <span class="k">⚖️ La réunion</span> button unlocks. Everyone is gathered. The inspector asks: who? where? You answer. If you are right… case solved!</p>
+      </div>
+      <div class="fr" lang="fr">
+        <h3><span class="n">5</span>La réunion.</h3>
+        <p>Quand vos déductions sont prêtes, le bouton <span class="k">⚖️ La réunion</span> s'ouvre. Tout le monde est là. L'inspecteur demande&nbsp;: qui&nbsp;? où&nbsp;? Vous répondez. Si vous avez raison… affaire résolue&nbsp;!</p>
+      </div>
+    </div>
+
+    <div class="row sec motto">
+      <div class="en" lang="en"><p>“Look carefully. Words don't lie.”</p><a class="go" href="index.html">Open the drawer →</a></div>
+      <div class="fr" lang="fr"><p>«&nbsp;Regardez bien. Les mots ne mentent pas.&nbsp;»</p><a class="go" href="index.html">Ouvrir le tiroir →</a></div>
+    </div>
+    <div class="row">
+      <div class="en note" lang="en">Your progress stays in this browser, on this device.</div>
+      <div class="fr note" lang="fr">Votre progression reste dans ce navigateur, sur cet appareil.</div>
+    </div>
+
+  </main>
+</div>
+<script>
+(() => {
+  const KEY = 'menard-who-lang', body = document.body, back = document.querySelector('#back span');
+  const art = document.getElementById('art');
+  art.onerror = () => art.parentNode.remove();
+  function set(l) {
+    body.dataset.lang = l;
+    document.documentElement.lang = l;
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+    back.textContent = l === 'en' ? '← The drawer' : '← Le tiroir';
+    try { localStorage.setItem(KEY, l); } catch (e) {}
+  }
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  set(saved === 'en' ? 'en' : 'fr');
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => set(b.dataset.l)));
+})();
+</script>
+</body>
+</html>

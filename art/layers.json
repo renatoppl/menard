@@ -237,6 +237,10 @@
       "file": "key/tiroir.webp",
       "kind": "key"
     },
+    "KEY-QUI": {
+      "file": "key/qui.webp",
+      "kind": "key"
+    },
     "BG-plage": {
       "file": "bg/plage.webp",
       "kind": "bg"
