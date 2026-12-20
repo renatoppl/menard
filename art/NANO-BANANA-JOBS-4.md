@@ -792,3 +792,187 @@ Do not include: any text, letters, numbers, speech bubbles, captions, signatures
 
 Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
 ```
+
+## 8 · Owner notes, v0.2 (2026-12-17)
+
+The baby Jesus in the manger, Toto's drawing (the engine still draws its twelve baubles), Pépé moved once he knows why, and a last picture of the inspector eating with everyone.
+
+### PROP-jesus4
+The clay baby Jesus that Mireille lays in the manger (the engine places it).
+
+- **New image** · aspect **4:3**
+- Attach:
+  (nothing)
+- Save raw results as `art/generated/PROP-jesus4_v1.png`, `_v2`… · approved → `art/refs/PROP-jesus4.png` · game file → `art/final/prop/jesus4.webp`
+
+```text
+Draw a single object: a small painted clay crib figure of the BABY JESUS, a traditional Provençal santon about 10 cm long, lying on his back, seen from slightly above and from the side so the whole little body reads clearly, his head on the LEFT: a round chubby baby face with rosy cheeks, eyes open and smiling, a little light-brown curly hair, both small arms raised and open in welcome; he is wrapped from the chest down in WHITE swaddling cloth with a few pale blue folds, his bare feet just showing. Simple painted clay with a soft sheen, like the other santons of a village crib. ONLY the baby: no manger, no straw, no halo, no cradle, no blanket under him, no shadow.
+
+The figure is centred and fills about 70% of the picture width, with a generous empty margin all round.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), France 1934, Provence in winter: cold bright mistral light. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+### PROP-dessin-toto
+Toto's crayon drawing of the tree for his mum (the engine draws the twelve baubles on it).
+
+- **New image** · aspect **3:2**
+- Attach:
+  (nothing)
+- Save raw results as `art/generated/PROP-dessin-toto_v1.png`, `_v2`… · approved → `art/refs/PROP-dessin-toto.png` · game file → `art/final/prop/dessin-toto.webp`
+
+```text
+A real child's drawing, made with thick WAX CRAYONS by a happy seven-year-old boy, on a sheet of slightly creased cream drawing paper, seen flat and straight on, the paper filling the whole picture edge to edge: a BIG Christmas fir tree in the middle, drawn as one tall green triangle filled with energetic green scribbles that go a little over the lines, on a short brown trunk, standing on a wobbly green line of ground; ONE big yellow five-pointed star on its very tip. To the right of the tree, two cheerful stick-like crayon figures: a VERY tall thin man in a long grey coat with a black bowler hat and a green scarf, as tall as the tree, and a very small boy in a blue cap and a blue-and-white striped shirt, holding the man's hand, both smiling. A little yellow crayon sun in the top left corner.
+
+The tree is EMPTY of decorations: NO balls, NO baubles, NO round shapes, NO dots, NO candles, NO garlands on it at all (they will be added later), only its green scribbles and the star. Exact layout (percent of the picture width from the left, height from the top): the star on the tip at 50% width, 6–14% height; the tree's green triangle from its tip at 50% width, 12% height down to its wide base from 28% to 72% width at 82% height; the trunk 46–54% width, 82–92% height. The two figures stand at 76–95% of the width. Leave the bottom right corner (80–98% width, 88–98% height) empty paper.
+
+Naive child's art: wobbly crayon lines, bright crayon colours with the paper grain showing through, no perspective. NOT a comic-album drawing, no ink outlines. No text, no letters, no numbers, no signature, no name anywhere.
+```
+
+### POSE-PEP-moved
+Pépé moved and ashamed, once he knows why (no key: its cut ribbon only).
+
+- **New image** · aspect **3:4**
+- Attach:
+  1. `art/refs/STYLE-04.png`
+  2. `art/refs/CHAR-PEP.png`
+- Save raw results as `art/generated/POSE-PEP-moved_v1.png`, `_v2`… · approved → `art/refs/POSE-PEP-moved.png` · game file → `art/final/char/PEP-moved.webp`
+
+```text
+Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw Pépé Fortuné, the old santon-maker: a small, wiry, slightly bent Provençal old man of 80, a maker of clay crib figures. Tanned, weather-beaten face; a HUGE white handlebar moustache; bushy white eyebrows (smaller than the inspector's); sharp black eyes. A WIDE-BRIMMED, FLAT-CROWNED BLACK FELT HAT (a Provençal countryman's hat, never a bowler hat). A white collarless shirt, a black waistcoat, a wide RED flannel sash wound round his waist, brown corduroy trousers, heavy black boots. An olive-wood walking cane. Grey clay smudges on his thumbs.
+
+Pose: Standing, full figure from hat to shoes, seen from the front at eye level, feet on an invisible floor (no floor line). No longer angry at all: deeply moved and ashamed, the old tyrant gone soft. He has taken off his wide black hat and holds it against his chest with both hands (his white hair shows, a little untidy); his olive-wood cane hangs hooked over his forearm; his head is slightly bowed, his bushy white eyebrows lifted in the middle, his eyes wet and gentle, his mouth closed under the big moustache in a sad, tender expression. Round his neck only a SHORT CUT END of red ribbon dangles (NO key at all).
+
+Draw ONLY the character and what the pose explicitly mentions: no umbrella, notebook, bag, suitcase, newspaper or any other loose object unless named in the pose. Nothing lies on the invisible seat or floor.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), France 1934, Provence in winter: cold bright mistral light. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+### KEY-FIN-4b
+After the crib: Christmas lunch, the inspector eating with everyone. Full scene (place `fin4b`).
+
+- **New image** · aspect **16:9**
+- Attach:
+  1. `art/refs/STYLE-04.png`
+  2. `art/refs/BG-mas.png` (the room)
+  3. `art/refs/CHAR-ISI.png`
+  4. `art/refs/CHAR-TOT.png`
+  5. `art/refs/CHAR-PEP.png`
+  6. `art/refs/CHAR-CLA.png`
+  7. `art/refs/CHAR-GTN.png`
+  8. `art/refs/CHAR-MIR.png`
+  9. `art/refs/CHAR-TIT.png`
+- Save raw results as `art/generated/KEY-FIN-4b_v1.png`, `_v2`… · approved → `art/refs/KEY-FIN-4b.png` · game file → `art/final/key/fin4b.webp`
+
+```text
+Using the first attached image as the exact style reference, the second as the exact room, and the next seven as the exact design references for the characters, draw one wide comic-album panel: the happy last panel of the album.
+
+Christmas Day 1934, lunchtime, in the big room of the Provençal farmhouse, bright winter sun through the window, the fire crackling. ONE single long table with white tablecloths, around which EVERYBODY sits together, laden with Provençal Christmas food: a round golden olive-oil sweet bread (pompe à l'huile) already broken into pieces BY HAND, plates of dried figs, almonds, dates, oranges and mandarins, white nougat, calissons, a loaf of country bread, an earthenware jug, stemmed glasses of dark sweet wine. The Christmas tree is OUT of the picture.
+
+In the foreground, large in the frame, seated at the near side of that SAME table and seen from the front from the waist up: the inspector (third sheet), his black bowler hat ON his head, a white napkin tucked into his collar, eyes closed in pure bliss, eyebrows raised high, happily biting into a big piece of the golden pompe held in his hand, crumbs on his napkin. Next to him on one side, Toto (fourth sheet) laughing and pointing at him; on the other side, Oncle Gaston (seventh sheet) leaning towards him and holding out a piece of WHITE nougat, grinning. At the head of the table, Pépé (fifth sheet, his wide black hat on, his small iron key back on a new red ribbon on his chest) with Tante Clarisse (sixth sheet) beside him, his old hand resting on hers; both smiling, she a little moved. Mireille (eighth sheet) smiling and passing a plate; Titin the shepherd (ninth sheet) at the far end, his little white lamb peeking out on his knees. Everyone smiling, warm and festive; each character exactly as on their sheet.
+
+No text anywhere. Full-bleed, no frame or border.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), France 1934, Provence in winter: cold bright mistral light. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects.
+```
+
+### KEY-FIN-4b-fix
+Edit of KEY-FIN-4b v1 (approved result replaces art/refs/KEY-FIN-4b.png): Pépé on model, the inspector's glasses.
+
+- **Edit** in the same chat as `KEY-FIN-4b` (send only the text below) · aspect **16:9**
+- Attach:
+  1. `art/refs/KEY-FIN-4b.png`
+  2. `art/refs/CHAR-PEP.png`
+  3. `art/refs/CHAR-ISI.png`
+- Save raw results as `art/generated/KEY-FIN-4b-fix_v1.png`, `_v2`… · approved → `art/refs/KEY-FIN-4b-fix.png` · game file → — (reference only)
+
+```text
+Same picture, same composition, same table, food, room, light and everybody else exactly as they are. Change ONLY two things. 1) The old man at the head of the table, beside the woman in black, must be Pépé exactly as on the second attached sheet: a small wiry old Provençal countryman with a HUGE white handlebar moustache, bushy white eyebrows, his WIDE-BRIMMED flat black felt hat, a white collarless shirt, a BLACK WAISTCOAT and a wide RED flannel sash round his waist (NOT a black cassock or a priest's coat: no row of buttons, no clerical collar); his small iron key hangs on a red ribbon on his chest; same place, same smile, his hand still resting on her hand. 2) The inspector in the foreground must match the third attached sheet: give him his small ROUND wire-rimmed glasses and his very large, bushy grey eyebrows, and show the end of his green wool scarf under the white napkin; keep his bowler hat, his blissful closed eyes and the bite of golden bread. Everything else stays identical. No text anywhere.
+```
+
+## 9 · Owner notes (2026-12-19): Mireille empty-handed
+
+POSE-MIR-standing holds out a santon: right in the workshop only. Elsewhere she uses these.
+
+### POSE-MIR-calm
+Mireille — calm.
+
+- **New image** · aspect **3:4**
+- Attach:
+  1. `art/refs/STYLE-04.png`
+  2. `art/refs/CHAR-MIR.png`
+- Save raw results as `art/generated/POSE-MIR-calm_v1.png`, `_v2`… · approved → `art/refs/POSE-MIR-calm.png` · game file → `art/final/char/MIR-calm.webp`
+
+```text
+Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw Mireille: a shy, slim Provençal girl of 17: dark eyes, dark-brown hair in ONE long braid over her shoulder, a gentle face. A simple blue wool dress with a small white collar; a little grey clay under her fingernails.
+
+Pose: Standing, full figure from hat to shoes, seen from the front at eye level, feet on an invisible floor (no floor line). Indoors. Her hands are EMPTY, loosely clasped in front of her at waist height; a shy, gentle smile, her head tilted a little to one side. Nothing in her hands, nothing at her feet.
+
+Draw ONLY the character and what the pose explicitly mentions: no umbrella, notebook, bag, suitcase, newspaper or any other loose object unless named in the pose. Nothing lies on the invisible seat or floor.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), France 1934, Provence in winter: cold bright mistral light. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+### POSE-MIR-shawl
+Mireille — shawl.
+
+- **New image** · aspect **3:4**
+- Attach:
+  1. `art/refs/STYLE-04.png`
+  2. `art/refs/CHAR-MIR.png`
+- Save raw results as `art/generated/POSE-MIR-shawl_v1.png`, `_v2`… · approved → `art/refs/POSE-MIR-shawl.png` · game file → `art/final/char/MIR-shawl.webp`
+
+```text
+Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw Mireille: a shy, slim Provençal girl of 17: dark eyes, dark-brown hair in ONE long braid over her shoulder, a gentle face. A simple blue wool dress with a small white collar; a little grey clay under her fingernails.
+
+Pose: Standing, full figure from hat to shoes, seen from the front at eye level, feet on an invisible floor (no floor line). Outdoors on a cold, windy winter night: over her simple blue wool dress she wears a long dark-brown knitted wool shawl wrapped round her shoulders, holding it closed at her chest with one hand; the other hand is empty, a little raised against the wind; her long braid and the fringe of the shawl blown sideways by the wind; laughing. Nothing in her hands.
+
+Draw ONLY the character and what the pose explicitly mentions: no umbrella, notebook, bag, suitcase, newspaper or any other loose object unless named in the pose. Nothing lies on the invisible seat or floor.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), France 1934, Provence in winter: cold bright mistral light. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```
+
+## 10 · Owner notes (2026-12-19): Clarisse empty-handed
+
+POSE-CLA-standing holds the programme card: right only while she reads it at supper. Elsewhere she uses this (and `sad` in the confession).
+
+### POSE-CLA-calm
+Tante Clarisse — calm, hands empty.
+
+- **New image** · aspect **3:4**
+- Attach:
+  1. `art/refs/STYLE-04.png`
+  2. `art/refs/CHAR-CLA.png`
+- Save raw results as `art/generated/POSE-CLA-calm_v1.png`, `_v2`… · approved → `art/refs/POSE-CLA-calm.png` · game file → `art/final/char/CLA-calm.webp`
+
+```text
+Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw Tante Clarisse: a tall, very straight Provençal woman of 52 who runs the house: a long pale face, thin lips, dark eyes, straight black eyebrows, black hair in a tight bun. Traditional Arles-style dress: a long black dress, a white lace fichu (shawl) crossed over the chest, a small black ribboned headdress on the bun. At her waist hangs a chatelaine chain with a ring of iron keys, a small pair of scissors and a little gold thimble. Severe, efficient, dignified.
+
+Pose: Standing, full figure from hat to shoes, seen from the front at eye level, feet on an invisible floor (no floor line). Standing very straight, chin up, composed and attentive, a faint polite smile. Her hands are EMPTY, one resting over the other in front of her at waist height. The ring of iron keys, the small scissors and the little gold thimble hang at her waist from the chatelaine chain. Nothing in her hands: no card, no paper, no cloth.
+
+Draw ONLY the character and what the pose explicitly mentions: no umbrella, notebook, bag, suitcase, newspaper or any other loose object unless named in the pose. Nothing lies on the invisible seat or floor.
+
+Style: classic European clear-line comic album illustration ("ligne claire"), France 1934, Provence in winter: cold bright mistral light. Uniform black ink outlines of constant thickness on every shape, completely flat colours, no hatching, no cross-hatching, no gradients, no airbrush, no texture, no painterly effects; at most one flat darker tone for shadows. Simplified, expressive cartoon characters with small round eyes and expressive eyebrows; realistic, carefully researched period backgrounds. Bright, clean, printed-album finish.
+
+Do not include: any text, letters, numbers, speech bubbles, captions, signatures, watermarks, logos, panel borders, photographic rendering, 3D rendering, anime or manga style, modern objects.
+
+Background: one perfectly flat, solid magenta colour (pure #FF00FF, RGB 255,0,255) filling the whole image edge to edge — no gradient, no floor, no cast shadow, no vignette, no texture. Never use magenta or hot pink on the subject itself. The whole subject is visible with a generous empty margin on every side; nothing touches the image edges.
+```

@@ -464,6 +464,18 @@ C4-HUB-SHOW-RUBAN-PEP,Algenib,"a gravelly, loud old Provençal grandfather with 
 C4-HUB-SHOW-RUBAN-PEP.slow,Algenib,"a gravelly, loud old Provençal grandfather with a southern accent, gruff but warm underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mon ruban ! Ma clé ! Trouvez ma clé !
 C4-HUB-SHOW-DEFAULT,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Hmm ? Je ne sais pas.
 C4-HUB-SHOW-DEFAULT.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-PEP,Algenib,"a gravelly, loud old Provençal grandfather with a southern accent, gruff but warm underneath",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-PEP.slow,Algenib,"a gravelly, loud old Provençal grandfather with a southern accent, gruff but warm underneath; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-CLA,Erinome,"precise, calm and clipped, a severe housekeeper; a little warmer when she speaks to the child",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-CLA.slow,Erinome,"precise, calm and clipped, a severe housekeeper; a little warmer when she speaks to the child; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-GTN,Sadachbia,"jovial, loud and cheerful, a sunny Marseille accent, always a little greedy",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-GTN.slow,Sadachbia,"jovial, loud and cheerful, a sunny Marseille accent, always a little greedy; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-MIR,Achernar,"a shy, gentle girl of seventeen, soft and clear",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-MIR.slow,Achernar,"a shy, gentle girl of seventeen, soft and clear; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TIT,Zubenelgenubi,"a warm, rough, slow old shepherd with a thick Provençal accent",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TIT.slow,Zubenelgenubi,"a warm, rough, slow old shepherd with a thick Provençal accent; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TOT,Leda,"a cheerful, excited seven-year-old boy, quick and bright",Hmm ? Je ne sais pas.
+C4-HUB-SHOW-DEFAULT-TOT.slow,Leda,"a cheerful, excited seven-year-old boy, quick and bright; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Hmm ? Je ne sais pas.
 C4-REU-ISI-01,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Mesdames, messieurs… Regardez bien."
 C4-REU-ISI-01.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Mesdames, messieurs… Regardez bien."
 C4-REU-Q04,Sadaltager,"slow and solemn, the decisive question","À minuit, qui ouvre le coffre ?"
@@ -591,6 +603,14 @@ C4-S11-ISI-04,Sadaltager,"delighted, greedy, about to take a big bite",Et mainte
 C4-S11-ISI-04.slow,Sadaltager,"delighted, greedy, about to take a big bite; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Et maintenant… la pompe. Avec la main !
 C4-S11-ISI-03,Sadaltager,"joyful, warm, raising a glass",Joyeux Noël !
 C4-S11-ISI-03.slow,Sadaltager,"joyful, warm, raising a glass; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Joyeux Noël !
+C4-S11-GTN-02,Sadachbia,"loud and jovial, offering, mouth full, a callback to the first day",Inspecteur ! Vous aimez le nougat ?
+C4-S11-GTN-02.slow,Sadachbia,"loud and jovial, offering, mouth full, a callback to the first day; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Vous aimez le nougat ?
+C4-S11-ISI-05,Sadaltager,"mouth full, blissful, savouring, slow",Mmm… Oui ! J'aime le nougat. Et la pompe. Et les figues…
+C4-S11-ISI-05.slow,Sadaltager,"mouth full, blissful, savouring, slow; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mmm… Oui ! J'aime le nougat. Et la pompe. Et les figues…
+C4-S11-TOT-06,Leda,"laughing, delighted and teasing",Inspecteur ! Vous mangez tous les desserts !
+C4-S11-TOT-06.slow,Leda,"laughing, delighted and teasing; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Inspecteur ! Vous mangez tous les desserts !
+C4-S11-ISI-06,Sadaltager,"mock-serious, a teacher's dignity, mouth full, amused","Je compte les desserts, Toto. Un par un !"
+C4-S11-ISI-06.slow,Sadaltager,"mock-serious, a teacher's dignity, mouth full, amused; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion","Je compte les desserts, Toto. Un par un !"
 UI-BRAVO-1,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Bravo !
 UI-BRAVO-1.slow,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Bravo !
 UI-BRAVO-2,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Très bien !

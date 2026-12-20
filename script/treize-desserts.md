@@ -640,6 +640,7 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   ↳ *Pardon ?* → **Trente ans… je travaille. Pas un franc pour moi.**
 - `C4-S10-CLA-05` **Tante Clarisse** — **Ma sœur n'a pas d'argent. Alors, chaque mois… un petit billet. Pour Toto.**  
   *My sister has no money. So every month… a small banknote. For Toto.*  [Looking at Toto.]
+- ⚙️ *scene change: {"pose": {"PEP": "moved", "TOT": "standing", "CLA": "sad"}}*
 - `C4-S10-CLA-06` **Tante Clarisse** — **Demain, Pépé va compter. Sans le cahier, personne ne sait. Alors… le cahier, dans le feu.**  
   *Tomorrow Pépé is going to count. Without the book, nobody knows. So… the book, into the fire.*
 - `C4-S10-CLA-08` **Tante Clarisse** — **Minuit… les cloches. Pépé bouge ! J'ai peur. Vite, les ciseaux… Et la clé, dans le sapin. Comme mon dé.**  
@@ -699,3 +700,12 @@ Legend: **bold** = spoken French · *italic* = English gloss (never shown to pla
   *And now… the pompe. By hand!*  [He breaks the round olive-oil bread with his hands, no knife this time, and takes a big happy bite.]
 - `C4-S11-ISI-03` **Isidore Ménard** — **Joyeux Noël !**  
   *Merry Christmas!*  [Mouth full, to the player, raising his glass of cooked wine.]
+- ⚙️ *scene change: {"place": "fin4b", "who": []}*
+- `C4-S11-GTN-02` **Oncle Gaston** — **Inspecteur ! Vous aimez le nougat ?**  
+  *Inspector! Do you like nougat?*  [Holding out a piece of white nougat across the lunch table, exactly as on the first day.]
+- `C4-S11-ISI-05` **Isidore Ménard** — **Mmm… Oui ! J'aime le nougat. Et la pompe. Et les figues…**  
+  *Mmm… Yes! I like nougat. And the pompe. And the figs…*  [Mouth full, eyes closed in bliss.]
+- `C4-S11-TOT-06` **Toto** — **Inspecteur ! Vous mangez tous les desserts !**  
+  *Inspector! You're eating all the desserts!*  [Laughing.]
+- `C4-S11-ISI-06` **Isidore Ménard** — **Je compte les desserts, Toto. Un par un !**  
+  *I'm counting the desserts, Toto. One by one!*  [He takes another one. Everyone laughs.]

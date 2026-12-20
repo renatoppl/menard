@@ -29,6 +29,12 @@ CASES = {
         "vocab": "script/vocab3.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss3.json"], "art": ["game/src/art.js", "game/src/art3.js"]},
     4: {"json": "script/case4.json", "html": "game/dist/case4.html", "md": "script/treize-desserts.md", "csv": "script/lines4.csv",
         "vocab": "script/vocab4.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json"], "art": ["game/src/art.js", "game/src/art4.js"]},
+    5: {"json": "script/case5.json", "html": "game/dist/case5.html", "md": "script/diable-rouge.md", "csv": "script/lines5.csv",
+        "vocab": "script/vocab5.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json", "script/gloss5.json"],
+        "art": ["game/src/art.js", "game/src/art5.js"]},
+    6: {"json": "script/case6.json", "html": "game/dist/case6.html", "md": "script/disque-de-shanghai.md", "csv": "script/lines6.csv",
+        "vocab": "script/vocab6.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json", "script/gloss6.json"],
+        "art": ["game/src/art.js", "game/src/art6.js"]},
 }
 CFG, CASE, CH, GLOSS = None, None, None, None
 
@@ -162,7 +168,7 @@ def lines_in_order():
         add(sec, {"id": e["id"], "fr": e["k"], "en": e["en"]}, "ISI")
     sec = "TIME · the clock"
     for t, say in CASE.get("times", {}).items():
-        add(sec, {"id": f"TIME-{t}", "fr": say, "en": t}, "ISI")
+        add(sec, {"id": f"TIME-{CASE['meta'].get('timeIdPrefix', '')}{t}", "fr": say, "en": t}, "ISI")  # engine.js TIME_ID
     return out
 
 

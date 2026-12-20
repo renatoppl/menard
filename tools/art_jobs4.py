@@ -156,6 +156,76 @@ def main():
         out.append(A.job(jid, purpose="Seven plated desserts on magenta (one sheet, cut into seven layers).", aspect="16:9", attach=[],
             prompt=A.block("Draw seven separate plates of traditional Provençal Christmas desserts (the 'treize desserts', 1934) as simple comic-album objects, " + items, PLATE,
                            "Only the plates on flat magenta: no floor, no table, no room, no smoke or blur.", STYLE, NEG, A.MAGENTA)))
+    out += ["## 8 · Owner notes, v0.2 (2026-12-17)", "",
+            "The baby Jesus in the manger, Toto's drawing (the engine still draws its twelve baubles), Pépé moved once he knows why, "
+            "and a last picture of the inspector eating with everyone.", ""]
+    out.append(A.job("PROP-jesus4", purpose="The clay baby Jesus that Mireille lays in the manger (the engine places it).", aspect="4:3", attach=[],
+        prompt=A.block("Draw a single object: a small painted clay crib figure of the BABY JESUS, a traditional Provençal santon about 10 cm long, "
+                       "lying on his back, seen from slightly above and from the side so the whole little body reads clearly, his head on the LEFT: a round chubby baby face with rosy cheeks, "
+                       "eyes open and smiling, a little light-brown curly hair, both small arms raised and open in welcome; he is wrapped from the chest down in WHITE swaddling cloth with a few "
+                       "pale blue folds, his bare feet just showing. Simple painted clay with a soft sheen, like the other santons of a village crib. "
+                       "ONLY the baby: no manger, no straw, no halo, no cradle, no blanket under him, no shadow.",
+                       "The figure is centred and fills about 70% of the picture width, with a generous empty margin all round.", STYLE, NEG, A.MAGENTA)))
+    out.append(A.job("PROP-dessin-toto", purpose="Toto's crayon drawing of the tree for his mum (the engine draws the twelve baubles on it).", aspect="3:2", attach=[],
+        prompt=A.block("A real child's drawing, made with thick WAX CRAYONS by a happy seven-year-old boy, on a sheet of slightly creased cream drawing paper, seen flat and straight on, "
+                       "the paper filling the whole picture edge to edge: a BIG Christmas fir tree in the middle, drawn as one tall green triangle filled with energetic green scribbles that "
+                       "go a little over the lines, on a short brown trunk, standing on a wobbly green line of ground; ONE big yellow five-pointed star on its very tip. "
+                       "To the right of the tree, two cheerful stick-like crayon figures: a VERY tall thin man in a long grey coat with a black bowler hat and a green scarf, as tall as the tree, "
+                       "and a very small boy in a blue cap and a blue-and-white striped shirt, holding the man's hand, both smiling. A little yellow crayon sun in the top left corner.",
+                       "The tree is EMPTY of decorations: NO balls, NO baubles, NO round shapes, NO dots, NO candles, NO garlands on it at all (they will be added later), only its green scribbles and the star. "
+                       "Exact layout (percent of the picture width from the left, height from the top): the star on the tip at 50% width, 6–14% height; the tree's green triangle from its tip at 50% width, 12% height "
+                       "down to its wide base from 28% to 72% width at 82% height; the trunk 46–54% width, 82–92% height. The two figures stand at 76–95% of the width. Leave the bottom right corner (80–98% width, "
+                       "88–98% height) empty paper.",
+                       "Naive child's art: wobbly crayon lines, bright crayon colours with the paper grain showing through, no perspective. NOT a comic-album drawing, no ink outlines. "
+                       "No text, no letters, no numbers, no signature, no name anywhere.")))
+    out.append(A.job("POSE-PEP-moved", purpose="Pépé moved and ashamed, once he knows why (no key: its cut ribbon only).", aspect="3:4", attach=["art/refs/STYLE-04.png", "art/refs/CHAR-PEP.png"],
+        prompt=A.block(f"Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw {CH['PEP'][0]}: {CH['PEP'][1]}",
+                       "Pose: " + A.STANDING + " No longer angry at all: deeply moved and ashamed, the old tyrant gone soft. He has taken off his wide black hat and holds it against his chest "
+                       "with both hands (his white hair shows, a little untidy); his olive-wood cane hangs hooked over his forearm; his head is slightly bowed, his bushy white eyebrows lifted "
+                       "in the middle, his eyes wet and gentle, his mouth closed under the big moustache in a sad, tender expression. Round his neck only a SHORT CUT END of red ribbon dangles "
+                       "(NO key at all).", A.LOOSE, STYLE, NEG, A.MAGENTA)))
+    out.append(A.job("KEY-FIN-4b", purpose="After the crib: Christmas lunch, the inspector eating with everyone. Full scene (place `fin4b`).", aspect="16:9",
+        attach=["art/refs/STYLE-04.png", "art/refs/BG-mas.png (the room)", "art/refs/CHAR-ISI.png", "art/refs/CHAR-TOT.png", "art/refs/CHAR-PEP.png",
+                "art/refs/CHAR-CLA.png", "art/refs/CHAR-GTN.png", "art/refs/CHAR-MIR.png", "art/refs/CHAR-TIT.png"],
+        prompt=A.block("Using the first attached image as the exact style reference, the second as the exact room, and the next seven as the exact design references for the characters, "
+                       "draw one wide comic-album panel: the happy last panel of the album.",
+                       "Christmas Day 1934, lunchtime, in the big room of the Provençal farmhouse, bright winter sun through the window, the fire crackling. ONE single long table with white tablecloths, "
+                       "around which EVERYBODY sits together, laden with Provençal Christmas food: a round golden olive-oil sweet bread (pompe à l'huile) already broken into pieces BY HAND, "
+                       "plates of dried figs, almonds, dates, oranges and mandarins, white nougat, calissons, a loaf of country bread, an earthenware jug, stemmed glasses of dark sweet wine. "
+                       "The Christmas tree is OUT of the picture.",
+                       "In the foreground, large in the frame, seated at the near side of that SAME table and seen from the front from the waist up: the inspector (third sheet), his black bowler hat ON his head, "
+                       "a white napkin tucked into his collar, eyes closed in pure bliss, eyebrows raised high, happily biting into a big piece of the golden pompe held in his hand, crumbs on his napkin. "
+                       "Next to him on one side, Toto (fourth sheet) laughing and pointing at him; on the other side, Oncle Gaston (seventh sheet) leaning towards him and holding out a piece of WHITE nougat, grinning. "
+                       "At the head of the table, Pépé (fifth sheet, his wide black hat on, his small iron key back on a new red ribbon on his chest) with Tante Clarisse (sixth sheet) beside him, "
+                       "his old hand resting on hers; both smiling, she a little moved. Mireille (eighth sheet) smiling and passing a plate; Titin the shepherd (ninth sheet) at the far end, "
+                       "his little white lamb peeking out on his knees. Everyone smiling, warm and festive; each character exactly as on their sheet.",
+                       "No text anywhere. Full-bleed, no frame or border.", STYLE, NEG)))
+    out.append(A.job("KEY-FIN-4b-fix", purpose="Edit of KEY-FIN-4b v1 (approved result replaces art/refs/KEY-FIN-4b.png): Pépé on model, the inspector's glasses.", aspect="16:9",
+        attach=["art/refs/KEY-FIN-4b.png", "art/refs/CHAR-PEP.png", "art/refs/CHAR-ISI.png"], edit_of="KEY-FIN-4b",
+        prompt=("Same picture, same composition, same table, food, room, light and everybody else exactly as they are. Change ONLY two things. "
+                "1) The old man at the head of the table, beside the woman in black, must be Pépé exactly as on the second attached sheet: a small wiry old Provençal "
+                "countryman with a HUGE white handlebar moustache, bushy white eyebrows, his WIDE-BRIMMED flat black felt hat, a white collarless shirt, a BLACK WAISTCOAT "
+                "and a wide RED flannel sash round his waist (NOT a black cassock or a priest's coat: no row of buttons, no clerical collar); his small iron key hangs on a "
+                "red ribbon on his chest; same place, same smile, his hand still resting on her hand. "
+                "2) The inspector in the foreground must match the third attached sheet: give him his small ROUND wire-rimmed glasses and his very large, bushy grey "
+                "eyebrows, and show the end of his green wool scarf under the white napkin; keep his bowler hat, his blissful closed eyes and the bite of golden bread. "
+                "Everything else stays identical. No text anywhere.")))
+    out += ["## 9 · Owner notes (2026-12-19): Mireille empty-handed", "",
+            "POSE-MIR-standing holds out a santon: right in the workshop only. Elsewhere she uses these.", ""]
+    nm, desc = CH["MIR"]
+    for jid, pose in (("POSE-MIR-calm", A.STANDING + " Indoors. Her hands are EMPTY, loosely clasped in front of her at waist height; a shy, gentle smile, her head tilted a little to one side. Nothing in her hands, nothing at her feet."),
+                      ("POSE-MIR-shawl", A.STANDING + " Outdoors on a cold, windy winter night: over her simple blue wool dress she wears a long dark-brown knitted wool shawl wrapped round her shoulders, holding it closed at her chest with one hand; the other hand is empty, a little raised against the wind; her long braid and the fringe of the shawl blown sideways by the wind; laughing. Nothing in her hands.")):
+        out.append(A.job(jid, purpose=f"{nm} — {jid.split('-', 2)[2]}.", aspect="3:4", attach=["art/refs/STYLE-04.png", "art/refs/CHAR-MIR.png"],
+            prompt=A.block(f"Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw {nm}: {desc}",
+                           "Pose: " + pose, A.LOOSE, STYLE, NEG, A.MAGENTA)))
+    out += ["## 10 · Owner notes (2026-12-19): Clarisse empty-handed", "",
+            "POSE-CLA-standing holds the programme card: right only while she reads it at supper. Elsewhere she uses this (and `sad` in the confession).", ""]
+    nm, desc = CH["CLA"]
+    out.append(A.job("POSE-CLA-calm", purpose=f"{nm} — calm, hands empty.", aspect="3:4", attach=["art/refs/STYLE-04.png", "art/refs/CHAR-CLA.png"],
+        prompt=A.block(f"Using the attached model sheet as the exact design reference (same face, proportions, clothes, colours and line weight), draw {nm}: {desc}",
+                       "Pose: " + A.STANDING + " Standing very straight, chin up, composed and attentive, a faint polite smile. Her hands are EMPTY, one resting over the other in front of "
+                       "her at waist height. The ring of iron keys, the small scissors and the little gold thimble hang at her waist from the chatelaine chain. Nothing in her hands: "
+                       "no card, no paper, no cloth.", A.LOOSE, STYLE, NEG, A.MAGENTA)))
     (ROOT / "art/NANO-BANANA-JOBS-4.md").write_text("\n".join(out), encoding="utf-8")
     (ROOT / "art/jobs4.jsonl").write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in A.JOBS), encoding="utf-8")
     print(f"wrote art/NANO-BANANA-JOBS-4.md and art/jobs4.jsonl ({len(A.JOBS)} jobs)")

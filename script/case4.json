@@ -451,6 +451,9 @@
   },
   "fin4": {
    "music": "fin2"
+  },
+  "fin4b": {
+   "music": "fin2"
   }
  },
  "music": {
@@ -3584,6 +3587,16 @@
      "act": "Looking at Toto."
     },
     {
+     "t": "set",
+     "r": {
+      "pose": {
+       "PEP": "moved",
+       "TOT": "standing",
+       "CLA": "sad"
+      }
+     }
+    },
+    {
      "t": "line",
      "id": "C4-S10-CLA-06",
      "who": "CLA",
@@ -3817,6 +3830,45 @@
      "fr": "Joyeux Noël !",
      "en": "Merry Christmas!",
      "act": "Mouth full, to the player, raising his glass of cooked wine."
+    },
+    {
+     "t": "set",
+     "r": {
+      "place": "fin4b",
+      "who": []
+     }
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-GTN-02",
+     "who": "GTN",
+     "fr": "Inspecteur ! Vous aimez le nougat ?",
+     "en": "Inspector! Do you like nougat?",
+     "act": "Holding out a piece of white nougat across the lunch table, exactly as on the first day."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-ISI-05",
+     "who": "ISI",
+     "fr": "Mmm… Oui ! J'aime le nougat. Et la pompe. Et les figues…",
+     "en": "Mmm… Yes! I like nougat. And the pompe. And the figs…",
+     "act": "Mouth full, eyes closed in bliss."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-TOT-06",
+     "who": "TOT",
+     "fr": "Inspecteur ! Vous mangez tous les desserts !",
+     "en": "Inspector! You're eating all the desserts!",
+     "act": "Laughing."
+    },
+    {
+     "t": "line",
+     "id": "C4-S11-ISI-06",
+     "who": "ISI",
+     "fr": "Je compte les desserts, Toto. Un par un !",
+     "en": "I'm counting the desserts, Toto. One by one!",
+     "act": "He takes another one. Everyone laughs."
     }
    ]
   }

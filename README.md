@@ -6,6 +6,7 @@ Learn French by solving a real mystery. Everything is in French; you understand 
 Open **`game/dist/index.html`**: Inspector Ménard's office, with a drawer of case folders. Click a folder, then **Enquêter**.
 - **Affaire n° 1 · *La Valise rouge*** (a train from Ostend to Brussels), `game/dist/case1.html`.
 - **Affaire n° 2 · *Les Perles de Madame*** (Saint-Malo, summer), `game/dist/case2.html`.
+- **Affaire n° 6 · *Le Disque de Shanghai*** (Shanghai, January 1935), `game/dist/case6.html`.
 
 The drawer remembers which cases you started or solved (*RÉSOLUE*), in this browser only: no account, nothing leaves your device. 🗄 in the game goes back to the drawer.
 

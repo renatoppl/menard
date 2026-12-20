@@ -81,6 +81,10 @@
   function basePose(id, R) {
     if (id === 'TOT' && ['gare_aubagne', 'eglise_village', 'oliviers'].includes(R.place)) return 'winter';
     if (id === 'TIT') return 'lamb';
+    // Mireille's 'standing' pose holds out her santon: only in the workshop. Elsewhere empty-handed (a shawl on the night road).
+    if (id === 'MIR') return R.place === 'atelier4' ? 'standing' : R.place === 'oliviers' ? 'shawl' : 'calm';
+    // Clarisse's 'standing' pose holds the programme card: only while she reads it at supper (R.card). Otherwise her hands are empty.
+    if (id === 'CLA') return R.card ? 'standing' : 'calm';
     return 'standing';
   }
   function person(id, R, xDefault, y, scale) {
@@ -106,7 +110,7 @@
   }
 
   // ---------- backgrounds ----------
-  const BG_ID = { gare_aubagne: 'BG-gare4', atelier4: 'BG-atelier4', eglise_village: 'BG-eglise4', oliviers: 'BG-oliviers', fin4: 'KEY-FIN-4' };
+  const BG_ID = { gare_aubagne: 'BG-gare4', atelier4: 'BG-atelier4', eglise_village: 'BG-eglise4', oliviers: 'BG-oliviers', fin4: 'KEY-FIN-4', fin4b: 'KEY-FIN-4b' };
   function bgId(R) {
     if (R.place === 'mas') return { jour: 'BG-mas', soir: 'BG-mas-soir', nuit: 'BG-mas-nuit' }[R.light || 'jour'];
     return BG_ID[R.place];
@@ -332,7 +336,10 @@
     }
     const MG = BE.manger || [820, 340, 120, 50];
     s += hotRect(MG, 'data-w="creche"');
-    if (R.jesus === 'creche') {
+    if (R.jesus === 'creche' && has('PROP-jesus4')) {
+      const a = has('PROP-jesus4'), [jx, jb, jw] = BE.jesus || [MG[0] + MG[2] / 2, MG[1] + MG[3] * 0.62, MG[2] * 0.7];
+      s += g(img('PROP-jesus4', jx, jb, jw * a.h / a.w), 'class="hot" data-w="creche"');
+    } else if (R.jesus === 'creche') {
       const x = MG[0] + MG[2] / 2, y = MG[1] + MG[3] * 0.45;
       s += g(ell(x, y, 22, 11, '#f6f2e6') + circ(x + 16, y - 4, 8, SKIN) + path(`M${x - 18} ${y - 2} q18 -8 34 0`, 'none', 'stroke-width="1.5"'), 'class="hot" data-w="creche"');
     }
@@ -369,7 +376,7 @@
   }
 
   function render(R) {
-    const inner = { gare_aubagne: gare, mas, atelier4: atelier, eglise_village: eglise, oliviers, fin4 }[R.place] || mas;
+    const inner = { gare_aubagne: gare, mas, atelier4: atelier, eglise_village: eglise, oliviers, fin4, fin4b: fin4 }[R.place] || mas;
     return `<svg viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" class="scene-svg" role="img">${inner(R)}<rect x="2" y="2" width="996" height="556" fill="none" stroke="${INK}" stroke-width="6"/></svg>`;
   }
 
@@ -430,6 +437,16 @@
       `<text x="210" y="96" font-size="15" fill="${INK}" text-anchor="end" ${HAND}>1 trait = 5 gouttes</text>` +
       `<line x1="364" y1="112" x2="392" y2="124" stroke="#1d3d6b" stroke-width="2"/><text x="398" y="132" font-size="18" fill="#1d3d6b" ${HAND}>− 5 gouttes</text>` +
       `<rect x="200" y="150" width="200" height="84" fill="#fbf7ea" stroke="${INK}" stroke-width="2.5" rx="4"/><text x="300" y="182" font-size="22" text-anchor="middle" fill="${INK}" ${HAND}>Gouttes</text><text x="300" y="215" font-size="19" text-anchor="middle" fill="#8a2a22" ${HAND} font-weight="bold">5 gouttes, le soir</text></svg>`;
+    if (id === 'dessin' && has('PROP-dessin-toto')) {
+      const a = has('PROP-dessin-toto'), D = (LAY.props || {}).dessin4 || { apex: [0.5, 0.12], baseY: 0.82, halfW: 0.22 };
+      const [ax, ay] = [D.apex[0] * a.w, D.apex[1] * a.h], H = (D.baseY - D.apex[1]) * a.h, hw = D.halfW * a.w, r = a.w * 0.019;
+      let s = `<svg viewBox="0 0 ${a.w} ${a.h}" xmlns="http://www.w3.org/2000/svg"><image href="${a.src}" width="${a.w}" height="${a.h}"/>`;
+      BAUBLE_SLOTS.forEach(([u, v], i) => {  // wax-crayon baubles: a yellow disc, a wobbly orange ring
+        const x = ax + u * hw * v, y = ay + H * v, w = (i % 3 - 1) * r * 0.12;
+        s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#f6cc22" opacity=".92"/><ellipse cx="${x + w}" cy="${y - w}" rx="${r * 1.04}" ry="${r * 0.97}" fill="none" stroke="#d9861a" stroke-width="${r * 0.32}" stroke-linecap="round" opacity=".9"/>`;
+      });
+      return s + `<text x="${a.w * 0.13}" y="${a.h * 0.9}" font-size="${a.h * 0.07}" fill="#3e7cc2" text-anchor="middle" ${HAND}>Toto</text></svg>`;
+    }
     if (id === 'dessin') {  // Toto's crayon drawing: the tree with twelve baubles
       let s = `<svg ${W}><rect width="600" height="380" fill="#fbf7ea"/><rect x="20" y="20" width="560" height="340" fill="#fffdf6" stroke="#c8c0aa" stroke-width="2"/>`;
       s += `<path d="M300 40 L420 320 L180 320 Z" fill="#3f9a4a" stroke="#2a6a2a" stroke-width="5" stroke-linejoin="round" opacity=".9"/><rect x="285" y="320" width="30" height="30" fill="#7a4a2a"/>`;

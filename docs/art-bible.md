@@ -14,6 +14,15 @@ European clear-line comic style ("ligne claire"), 1930s: **uniform black outline
 6. **Readability:** every clue object must read at 375 px width. Things the player counts never overlap.
 7. **Composition:** eye-level, stage-like framing (the player sits opposite the bench). Leave clear space above heads for speech bubbles.
 8. **Text:** no text baked into images except signage (OSTENDE · OOSTENDE, BRUGGE · BRUGES, BRUXELLES-MIDI). Telegram, ticket, label and all dialogue are rendered by the engine so accents (É, Ê) are always correct.
+9. **Dignity (every case, and above all the faraway ones, from case 5 on):** the clear-line tradition has its own history of colonial caricature, and this series refuses it. Every face gets the **same degree of simplification as the inspector's**: natural, individual features and proportions, researched period clothing, no exaggerated lips, noses or eyes, no exotic cliché, nobody drawn as a "type". Local people are the experts of their own place. Every prompt carries this rule (`DIGNITY` in `tools/art_jobs5.py`), and every image is reviewed against it; one failure means the image is rejected, however good the rest is.
+   - **Describe, never just name, what a costume is.** The word "headwrap" makes the model draw a bow-knotted rag with two floppy "ears": the mammy silhouette. A Martinican woman's head-tie is a *tête en madras*: a stiff, starched madras scarf wrapped smoothly round the head, its folded ends standing up as two or three neat pointed tips on top, to one side, often pinned with a small gold brooch; never a bow knot at the front. A child wears a madras headband tied with a small flat knot at the side.
+   - **No servant shorthand** on a local woman unless the script makes her a servant: no white bib apron, no mop cap, no tray.
+   - **Children's faces** follow the adults' rules: natural almond eyes with lids (never round white-ringed "saucer" eyes), a natural smile (never a gaping grin with the tongue showing). A missing milk tooth is a small detail, not the joke.
+   - **Comedy comes from the situation**, never from a body: a man in a wedding dress is funny; a fur-pelt arm is not.
+   - **Mouths and eyes:** an open smile always has drawn lips (and tooth lines if the teeth show). Dot eyes with an unlined white crescent grin are never acceptable on a Black or brown-skinned face: that pair is the minstrel signal, even when each part alone is house style. Give local characters lidded eyes, as Siméon has.
+   - **One cut-out repeated is a crowd of clones:** use few copies, mirror them, vary their size, and mix in other figures.
+   - **Check at the size the player sees.** A face that passes at 2K can read as a caricature at 1000 px; review the rendered scenes (`tools/scene_states.py`), not only the masters.
+   - **Review with fresh eyes.** Case 5's first round passed my own review and failed an independent one (2026-12-17: Rosette's front-facing grin, Man Lucie's head-tie, an apron in the last picture). Have every new cast reviewed against this rule by someone (or an agent) who did not approve it.
 
 ## Production approach: layers, not finished panels
 Generate and approve **separately**:
@@ -50,4 +59,5 @@ The engine composes them, so counts, positions and states (asleep, curtain, open
 - [ ] Palette rule respected (red only on suitcases)
 - [ ] Period-correct (1934): no modern objects, clothes or signage
 - [ ] Not derivative: does not resemble any existing comic character
+- [ ] Dignity (rule 9): same simplification as the inspector's face, no caricature of any kind
 - [ ] Usable as a layer: plain background, full figure, nothing cropped, no stray text

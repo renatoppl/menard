@@ -96,7 +96,7 @@ html, body { margin: 0; height: 100%; background: var(--wood); color: var(--pape
   // Folder tabs in the picture, front to back: top-left and top-right corners of each tab's top edge, in units of a
   // 1168-wide picture (height 637.3). The first case goes on the front folder. Measured on art/refs/KEY-TIROIR.png.
   const TABS = [[290, 369, 386, 343], [216, 333, 308, 307], [443, 303, 524, 280], [394, 273, 474, 255],
-                [138, 272, 228, 253], [326, 230, 416, 209], [66, 222, 160, 203], [240, 191, 326, 173]];
+                [138, 272, 228, 253], [327, 230, 406, 212], [66, 222, 160, 203], [240, 191, 326, 173]];
   const W = 1168, H = 637.3, REC = 'menard-affaires-v1';
   const $ = s => document.querySelector(s), scene = $('#scene'), card = $('#card');
   const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };

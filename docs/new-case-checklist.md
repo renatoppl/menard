@@ -29,6 +29,7 @@ Claude: read this together with `CLAUDE.md` before starting a new case. Tick the
   - The player recognizes, chooses and connects, and never types unseen French.
 - [ ] **Clue-critical facts are drawn by the engine, never baked into art.** This covers counts (cases, balls of wool), text (telegrams, tickets, labels, station names), accents and clock times.
 - [ ] **Gendered lines** use `{prêt}` / `{anglais}`, and their audio has `.m` / `.f` variants.
+- [ ] **The last scene: Ménard eats.** Every case ends with the inspector eating or drinking the local speciality (frites, a crêpe, the great wine, the thirteen desserts, accras), in a last painted picture.
 - [ ] **Edit JSON as text.** `script/case1.json` has a hand-made compact layout. Re-dumping it with `json.dumps` rewrites thousands of lines. Insert lines as text and parse the result to check it.
 
 ## 2 · English glosses (`script/gloss.json`)
@@ -91,6 +92,7 @@ Then open `tools/shots/states/SHEET.jpg`. It has one tile for every distinct sta
 - [ ] **Containers.** Contents sit *inside*: the basket's front rim is drawn over the balls of wool. Counts must still be easy to read.
 - [ ] **Held objects.** Each one is in the character's hands (see §3). If it isn't, fix the art, not the coordinates.
 - [ ] **Signs behind window bars.** The bar hides part of the name (`backgrounds.<place>.occlude`), and the name stays readable.
+- [ ] **Text on a board follows the board's perspective.** Every engine-drawn text laid on a painted surface (chalkboards, signs, labels) must sit inside that surface and lean, tilt and shrink with it. Measure the surface's four corners in scene units and map the text onto them: an affine fit for a nearly flat sign (case 4 `signQuad`), one affine matrix per line for a board seen at an angle (case 5 `boardQuad`, `boardQuadSVG` in game/src/art5.js). Check it zoomed in, in every scene where the surface appears.
 - [ ] **Tap targets on real art.** Use invisible hot rectangles, never a drawn square over the art (this was the doctor's newspaper). Every tappable word still works.
 - [ ] **Clue variants.** Check every curtain, station, asleep and open-case variant in its exact form.
 - [ ] **Scale.** People in the same place keep consistent relative heights (`docs/characters.md` line-up), and props are sized to the people.

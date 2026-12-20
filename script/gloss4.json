@@ -303,7 +303,9 @@
   "lit": "bed",
   "bouge": "moves",
   "grande": "big (main)",
-  "peur": "fear"
+  "peur": "fear",
+  "figues": "figs",
+  "mangez": "eat (you eat)"
  },
  "lines": {}
 }

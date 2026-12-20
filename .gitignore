@@ -12,6 +12,8 @@ tools/shots/
 # batch image tool: requests (big, inline refs), results, job state
 art/batch/
 art/batch4/
+art/batch5/
+art/batch6/
 output/
 state/
 # batch voice/music tools: raw results (game files go to audio/voice, audio/music)
@@ -23,15 +25,14 @@ output_music/
 # --- GitHub (plan C): the repo holds sources + a starter kit, not every master ---
 # the game is built by .github/workflows/pages.yml, so the built copy stays local
 game/dist/
-# art masters: keep only the ones reused as image-model references
-# (style, character sheets, the drawer). One-off masters stay local; their
-# game-ready versions are in art/final/. Full set: local branch archive-before-github.
+# art masters: the full-size PNGs stay local (game-ready versions are in art/final/;
+# full set: local branch archive-before-github). Only the drawer goes up as PNG.
+# The STYLE-*/CHAR-* sheets of cases 1-4 went up as PNG before 2026-12-20 and stay
+# tracked (git keeps tracking a file once it is in); from case 5 on they are WebP twins too.
 art/refs/*
 !art/refs/.gitkeep
-!art/refs/STYLE-*.png
-!art/refs/CHAR-*.png
 !art/refs/KEY-TIROIR.png
-# every other master as a compact WebP twin (cut-outs already keyed to transparency, quality 95):
+# every master as a compact WebP twin (cut-outs already keyed to transparency, quality 95):
 # enough to re-process (tools/art_process.py) or attach as a reference (tools/batch_images.py falls back to it)
 !art/refs/*.webp
 # other local-only material

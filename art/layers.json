@@ -453,6 +453,34 @@
       "file": "key/fin4.webp",
       "kind": "key"
     },
+    "KEY-FIN-4b": {
+      "file": "key/fin4b.webp",
+      "kind": "key"
+    },
+    "POSE-PEP-moved": {
+      "file": "char/PEP-moved.webp",
+      "kind": "cutout"
+    },
+    "POSE-MIR-calm": {
+      "file": "char/MIR-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-CLA-calm": {
+      "file": "char/CLA-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-MIR-shawl": {
+      "file": "char/MIR-shawl.webp",
+      "kind": "cutout"
+    },
+    "PROP-jesus4": {
+      "file": "prop/jesus4.webp",
+      "kind": "cutout"
+    },
+    "PROP-dessin-toto": {
+      "file": "prop/dessin-toto.webp",
+      "kind": "closeup"
+    },
     "POSE-TOT-winter": {
       "file": "char/TOT-winter.webp",
       "kind": "cutout"
@@ -819,6 +847,337 @@
     "PROP-chapeau-dedans": {
       "file": "prop/chapeau-dedans.webp",
       "kind": "cutout"
+    },
+    "BG-quai6": {
+      "file": "bg/quai6.webp",
+      "kind": "bg"
+    },
+    "BG-avenue6": {
+      "file": "bg/avenue6.webp",
+      "kind": "bg"
+    },
+    "BG-cafe6": {
+      "file": "bg/cafe6.webp",
+      "kind": "bg"
+    },
+    "BG-cafe6-soir": {
+      "file": "bg/cafe6-soir.webp",
+      "kind": "bg"
+    },
+    "BG-studio6": {
+      "file": "bg/studio6.webp",
+      "kind": "bg"
+    },
+    "BG-studio6-matin": {
+      "file": "bg/studio6-matin.webp",
+      "kind": "bg"
+    },
+    "KEY-FIN-6": {
+      "file": "key/fin6.webp",
+      "kind": "key"
+    },
+    "POSE-NGU-standing": {
+      "file": "char/NGU-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-NGU-stop": {
+      "file": "char/NGU-stop.webp",
+      "kind": "cutout"
+    },
+    "POSE-AHF-standing": {
+      "file": "char/AHF-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-AHF-count": {
+      "file": "char/AHF-count.webp",
+      "kind": "cutout"
+    },
+    "POSE-LIN-standing": {
+      "file": "char/LIN-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-LIN-sing": {
+      "file": "char/LIN-sing.webp",
+      "kind": "cutout"
+    },
+    "POSE-VAS-standing": {
+      "file": "char/VAS-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-VAS-violon": {
+      "file": "char/VAS-violon.webp",
+      "kind": "cutout"
+    },
+    "POSE-VAS-carton": {
+      "file": "char/VAS-carton.webp",
+      "kind": "cutout"
+    },
+    "POSE-VAS-disque": {
+      "file": "char/VAS-disque.webp",
+      "kind": "cutout"
+    },
+    "POSE-BER-standing": {
+      "file": "char/BER-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-BER-panic": {
+      "file": "char/BER-panic.webp",
+      "kind": "cutout"
+    },
+    "POSE-OLG-standing": {
+      "file": "char/OLG-standing.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-NGU": {
+      "file": "portrait/NGU.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-AHF": {
+      "file": "portrait/AHF.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-LIN": {
+      "file": "portrait/LIN.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-VAS": {
+      "file": "portrait/VAS.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-BER": {
+      "file": "portrait/BER.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-OLG": {
+      "file": "portrait/OLG.webp",
+      "kind": "portrait"
+    },
+    "BG-port5": {
+      "file": "bg/port5.webp",
+      "kind": "bg"
+    },
+    "BG-marche5": {
+      "file": "bg/marche5.webp",
+      "kind": "bg"
+    },
+    "BG-bureau5": {
+      "file": "bg/bureau5.webp",
+      "kind": "bg"
+    },
+    "BG-bureau5-nuit": {
+      "file": "bg/bureau5-nuit.webp",
+      "kind": "bg"
+    },
+    "BG-rue5": {
+      "file": "bg/rue5.webp",
+      "kind": "bg"
+    },
+    "BG-rue5-nuit": {
+      "file": "bg/rue5-nuit.webp",
+      "kind": "bg"
+    },
+    "BG-savane5": {
+      "file": "bg/savane5.webp",
+      "kind": "bg"
+    },
+    "KEY-FIN-5": {
+      "file": "key/fin5.webp",
+      "kind": "key"
+    },
+    "POSE-ISI-noirblanc": {
+      "file": "char/ISI-noirblanc.webp",
+      "kind": "cutout"
+    },
+    "POSE-ROS-standing": {
+      "file": "char/ROS-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-ROS-masque": {
+      "file": "char/ROS-masque.webp",
+      "kind": "cutout"
+    },
+    "POSE-ROS-noirblanc": {
+      "file": "char/ROS-noirblanc.webp",
+      "kind": "cutout"
+    },
+    "POSE-SIM-standing": {
+      "file": "char/SIM-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-SIM-clarinette": {
+      "file": "char/SIM-clarinette.webp",
+      "kind": "cutout"
+    },
+    "POSE-MLU-standing": {
+      "file": "char/MLU-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-MLU-noirblanc": {
+      "file": "char/MLU-noirblanc.webp",
+      "kind": "cutout"
+    },
+    "POSE-LAR-standing": {
+      "file": "char/LAR-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-LAR-mariee": {
+      "file": "char/LAR-mariee.webp",
+      "kind": "cutout"
+    },
+    "POSE-LAR-honte": {
+      "file": "char/LAR-honte.webp",
+      "kind": "cutout"
+    },
+    "POSE-ALC-standing": {
+      "file": "char/ALC-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-ALC-diable": {
+      "file": "char/ALC-diable.webp",
+      "kind": "cutout"
+    },
+    "PROP-diable5": {
+      "file": "prop/diable5.webp",
+      "kind": "cutout"
+    },
+    "PROP-mariee5": {
+      "file": "prop/mariee5.webp",
+      "kind": "cutout"
+    },
+    "PROP-pleureuse5": {
+      "file": "prop/pleureuse5.webp",
+      "kind": "cutout"
+    },
+    "PROP-charrette5": {
+      "file": "prop/charrette5.webp",
+      "kind": "cutout"
+    },
+    "PROP-coffre5": {
+      "file": "prop/coffre5.webp",
+      "kind": "cutout"
+    },
+    "PROP-coffre5-ouvert": {
+      "file": "prop/coffre5-ouvert.webp",
+      "kind": "cutout"
+    },
+    "PROP-robe5": {
+      "file": "prop/robe5.webp",
+      "kind": "cutout"
+    },
+    "PROP-bourse5": {
+      "file": "prop/bourse5.webp",
+      "kind": "cutout"
+    },
+    "PROP-masque5": {
+      "file": "prop/masque5.webp",
+      "kind": "cutout"
+    },
+    "PORTRAIT-ROS": {
+      "file": "portrait/ROS.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-SIM": {
+      "file": "portrait/SIM.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MLU": {
+      "file": "portrait/MLU.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-LAR": {
+      "file": "portrait/LAR.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-ALC": {
+      "file": "portrait/ALC.webp",
+      "kind": "portrait"
+    },
+    "KEY-FIN-5b": {
+      "file": "key/fin5b.webp",
+      "kind": "key"
+    },
+    "PROP-disques6": {
+      "file": "prop/disques6-sheet.webp",
+      "kind": "sheet",
+      "parts": [
+        "PROP-disque6-1",
+        "PROP-disque6-2",
+        "PROP-disque6-3",
+        "PROP-disque6-4",
+        "PROP-disque6-5",
+        "PROP-disque6-6",
+        "PROP-disque6-7",
+        "PROP-disque6-8",
+        "PROP-disque6-9",
+        "PROP-disque6-10",
+        "PROP-disque6-11",
+        "PROP-disque6-12",
+        "PROP-disque6-cire"
+      ]
+    },
+    "PROP-disque6-1": {
+      "file": "prop/disque6-1.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-2": {
+      "file": "prop/disque6-2.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-3": {
+      "file": "prop/disque6-3.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-4": {
+      "file": "prop/disque6-4.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-5": {
+      "file": "prop/disque6-5.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-6": {
+      "file": "prop/disque6-6.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-7": {
+      "file": "prop/disque6-7.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-8": {
+      "file": "prop/disque6-8.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-9": {
+      "file": "prop/disque6-9.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-10": {
+      "file": "prop/disque6-10.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-11": {
+      "file": "prop/disque6-11.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-12": {
+      "file": "prop/disque6-12.webp",
+      "kind": "part"
+    },
+    "PROP-disque6-cire": {
+      "file": "prop/disque6-cire.webp",
+      "kind": "part"
+    },
+    "PROP-cire6": {
+      "file": "prop/cire6.webp",
+      "kind": "cutout"
+    },
+    "PROP-boite6": {
+      "file": "prop/boite6.webp",
+      "kind": "cutout"
+    },
+    "KEY-FIN-6b": {
+      "file": "key/fin6b.webp",
+      "kind": "key"
     }
   },
   "_bgDoc": "Per background: hotspots replace the clickable parts of the SVG placeholder (word = data-w, obj = data-o in the investigation). sign = where the engine writes the station name over the blank enamel sign. clock = where the engine draws clock hands over the hand-less clock. rain = region where the animated rain overlay runs (the window glass). occlude = x ranges [x0, x1] of window frame that pass in front of the sign: the engine clips the station name there.",
@@ -1464,6 +1823,11 @@
             260
           ]
         }
+      ],
+      "jesus": [
+        808,
+        368,
+        80
       ]
     },
     "oliviers": {
@@ -1758,6 +2122,679 @@
           ]
         }
       ]
+    },
+    "quai6": {
+      "clock": [
+        549,
+        154,
+        14
+      ],
+      "clockFace": true,
+      "hotspots": [
+        {
+          "w": "douane",
+          "r": [
+            512,
+            30,
+            76,
+            270
+          ]
+        },
+        {
+          "w": "fleuve",
+          "r": [
+            560,
+            300,
+            440,
+            110
+          ]
+        },
+        {
+          "w": "bateau",
+          "r": [
+            690,
+            420,
+            310,
+            140
+          ]
+        },
+        {
+          "w": "bateau",
+          "r": [
+            800,
+            170,
+            200,
+            170
+          ]
+        },
+        {
+          "w": "arbre",
+          "r": [
+            250,
+            40,
+            120,
+            350
+          ]
+        },
+        {
+          "w": "quai",
+          "r": [
+            0,
+            420,
+            440,
+            140
+          ]
+        }
+      ]
+    },
+    "avenue6": {
+      "hotspots": [
+        {
+          "w": "tramway",
+          "r": [
+            300,
+            240,
+            150,
+            140
+          ]
+        },
+        {
+          "w": "police",
+          "r": [
+            120,
+            255,
+            70,
+            135
+          ]
+        },
+        {
+          "w": "police",
+          "r": [
+            855,
+            255,
+            70,
+            140
+          ]
+        },
+        {
+          "w": "arbre",
+          "r": [
+            30,
+            30,
+            90,
+            340
+          ]
+        },
+        {
+          "w": "avenue",
+          "r": [
+            450,
+            330,
+            300,
+            230
+          ]
+        },
+        {
+          "w": "frontiere",
+          "r": [
+            480,
+            260,
+            40,
+            80
+          ]
+        }
+      ]
+    },
+    "cafe6": {
+      "pendule": [
+        497,
+        152,
+        30
+      ],
+      "shelf": [
+        812,
+        120,
+        172,
+        82
+      ],
+      "hotspots": [
+        {
+          "w": "samovar",
+          "r": [
+            20,
+            150,
+            140,
+            250
+          ]
+        },
+        {
+          "w": "gateau",
+          "r": [
+            210,
+            250,
+            80,
+            80
+          ]
+        },
+        {
+          "w": "the",
+          "r": [
+            5,
+            390,
+            160,
+            90
+          ]
+        },
+        {
+          "w": "gramophone",
+          "r": [
+            845,
+            240,
+            140,
+            150
+          ]
+        },
+        {
+          "w": "fenetre",
+          "r": [
+            255,
+            95,
+            170,
+            240
+          ]
+        },
+        {
+          "w": "fenetre",
+          "r": [
+            565,
+            95,
+            175,
+            240
+          ]
+        },
+        {
+          "w": "cafe",
+          "r": [
+            390,
+            320,
+            340,
+            200
+          ]
+        }
+      ],
+      "recordShelf": {
+        "base": [
+          [
+            812,
+            204
+          ],
+          [
+            966,
+            178
+          ]
+        ],
+        "h": [
+          42,
+          72
+        ],
+        "fill": [
+          0.03,
+          0.97
+        ]
+      },
+      "shelfZoom": [
+        785,
+        70,
+        205,
+        150
+      ]
+    },
+    "studio6": {
+      "cabinet": [
+        840,
+        160,
+        100,
+        320
+      ],
+      "discShelf": [
+        848,
+        239,
+        86
+      ],
+      "boxShelf": [
+        848,
+        470,
+        86
+      ],
+      "lamp": [
+        500,
+        108,
+        18
+      ],
+      "hotspots": [
+        {
+          "w": "fenetre",
+          "r": [
+            35,
+            30,
+            175,
+            360
+          ],
+          "o": "fenetre"
+        },
+        {
+          "w": "machine",
+          "r": [
+            215,
+            260,
+            200,
+            190
+          ]
+        },
+        {
+          "w": "micro",
+          "r": [
+            470,
+            195,
+            120,
+            300
+          ]
+        },
+        {
+          "w": "piano",
+          "r": [
+            590,
+            270,
+            180,
+            200
+          ]
+        },
+        {
+          "w": "porte",
+          "r": [
+            440,
+            160,
+            110,
+            120
+          ]
+        },
+        {
+          "w": "lampe",
+          "r": [
+            470,
+            80,
+            60,
+            60
+          ]
+        }
+      ],
+      "discStack": {
+        "base": [
+          895,
+          411
+        ],
+        "w": 50,
+        "shear": 0.25
+      },
+      "boxSpot": {
+        "base": [
+          906,
+          236
+        ],
+        "w": 44,
+        "shear": -0.12
+      },
+      "zoom": [
+        830,
+        165,
+        120,
+        300
+      ]
+    },
+    "port5": {
+      "board": [
+        33,
+        195,
+        134,
+        138
+      ],
+      "boardQuad": [
+        [
+          31,
+          195
+        ],
+        [
+          166,
+          204
+        ],
+        [
+          166,
+          332
+        ],
+        [
+          31,
+          368
+        ]
+      ]
+    },
+    "marche5": {},
+    "bureau5": {
+      "window": [
+        600,
+        75,
+        300,
+        325
+      ],
+      "hotspots": [
+        {
+          "w": "fenetre",
+          "r": [
+            650,
+            90,
+            200,
+            300
+          ],
+          "o": "fenetre"
+        },
+        {
+          "w": "registre",
+          "r": [
+            20,
+            290,
+            310,
+            60
+          ]
+        },
+        {
+          "w": "ventilateur",
+          "r": [
+            420,
+            0,
+            180,
+            50
+          ]
+        },
+        {
+          "w": "rhum",
+          "r": [
+            0,
+            60,
+            140,
+            220
+          ]
+        }
+      ]
+    },
+    "rue5": {
+      "sign": [
+        392,
+        240,
+        222,
+        42
+      ],
+      "dancer": [
+        505,
+        528,
+        235
+      ],
+      "crowd": [
+        [
+          40,
+          488,
+          172,
+          0
+        ],
+        [
+          140,
+          486,
+          176,
+          1
+        ],
+        [
+          290,
+          486,
+          170,
+          0
+        ],
+        [
+          690,
+          487,
+          174,
+          1
+        ],
+        [
+          790,
+          486,
+          176,
+          0
+        ],
+        [
+          900,
+          488,
+          172,
+          1
+        ],
+        [
+          975,
+          487,
+          170,
+          0
+        ],
+        [
+          180,
+          522,
+          212,
+          1
+        ],
+        [
+          745,
+          524,
+          214,
+          0
+        ],
+        [
+          955,
+          526,
+          216,
+          1
+        ]
+      ],
+      "hotspots": [
+        {
+          "w": "balcon",
+          "r": [
+            420,
+            120,
+            170,
+            90
+          ]
+        },
+        {
+          "w": "escalier",
+          "r": [
+            460,
+            300,
+            110,
+            160
+          ]
+        },
+        {
+          "w": "tonneau",
+          "r": [
+            400,
+            380,
+            70,
+            90
+          ]
+        },
+        {
+          "w": "rue",
+          "r": [
+            0,
+            500,
+            1000,
+            60
+          ]
+        }
+      ],
+      "drop": [
+        600,
+        207,
+        470
+      ],
+      "crowd_mariees": [
+        [
+          150,
+          487,
+          170,
+          0
+        ],
+        [
+          845,
+          489,
+          180,
+          1
+        ]
+      ]
+    },
+    "savane5": {
+      "crowd": [
+        [
+          40,
+          470,
+          160,
+          0
+        ],
+        [
+          175,
+          466,
+          150,
+          1
+        ],
+        [
+          330,
+          470,
+          166,
+          0
+        ],
+        [
+          800,
+          470,
+          165,
+          1
+        ],
+        [
+          975,
+          468,
+          158,
+          0
+        ]
+      ],
+      "hotspots": [
+        {
+          "w": "vaval",
+          "r": [
+            520,
+            40,
+            190,
+            300
+          ]
+        },
+        {
+          "w": "feu",
+          "r": [
+            430,
+            330,
+            330,
+            160
+          ]
+        },
+        {
+          "w": "palmier",
+          "r": [
+            180,
+            80,
+            80,
+            340
+          ]
+        },
+        {
+          "w": "soleil",
+          "r": [
+            330,
+            320,
+            110,
+            60
+          ]
+        }
+      ]
+    },
+    "fin5b": {
+      "hotspots": [
+        {
+          "w": "accras",
+          "r": [
+            278,
+            228,
+            48,
+            48
+          ]
+        },
+        {
+          "w": "accras",
+          "r": [
+            350,
+            275,
+            60,
+            65
+          ]
+        },
+        {
+          "w": "accras",
+          "r": [
+            500,
+            278,
+            80,
+            45
+          ]
+        },
+        {
+          "w": "bateau",
+          "r": [
+            715,
+            10,
+            285,
+            300
+          ]
+        },
+        {
+          "w": "port",
+          "r": [
+            720,
+            340,
+            280,
+            200
+          ]
+        },
+        {
+          "w": "chapeau",
+          "r": [
+            200,
+            105,
+            125,
+            82
+          ]
+        },
+        {
+          "w": "tonneau",
+          "r": [
+            0,
+            415,
+            110,
+            135
+          ]
+        }
+      ]
     }
   },
   "_charDoc": "Where each character stands/sits per place, and how tall the cut-out is drawn (scene units, top of hat to feet). Seated poses include legs down to the floor. Optional dy: per-character vertical nudge (negative = up), e.g. a short child whose feet should dangle above the floor.",
@@ -1932,7 +2969,7 @@
       }
     },
     "gare_aubagne": {
-      "y": 548,
+      "y": 506,
       "x": {
         "ISI": 560,
         "TOT": 700,
@@ -2010,6 +3047,9 @@
         "GTN": 335,
         "MIR": 315,
         "TIT": 340
+      },
+      "xPose": {
+        "MIR-marie2": 905
       }
     },
     "oliviers": {
@@ -2220,10 +3260,198 @@
       "dy": {
         "FAB": -30
       }
+    },
+    "port5": {
+      "y": 552,
+      "x": {
+        "ISI": 300,
+        "ROS": 420,
+        "LAR": 560,
+        "ALC": 690
+      },
+      "h": {
+        "ISI": 420,
+        "ROS": 255,
+        "LAR": 360,
+        "ALC": 370
+      }
+    },
+    "marche5": {
+      "y": 552,
+      "x": {
+        "ISI": 100,
+        "ROS": 215,
+        "SIM": 320,
+        "MLU": 760
+      },
+      "h": {
+        "ISI": 420,
+        "ROS": 255,
+        "SIM": 365,
+        "MLU": 340
+      }
+    },
+    "bureau5": {
+      "y": 552,
+      "x": {
+        "LAR": 95,
+        "ALC": 205,
+        "SIM": 315,
+        "MLU": 700,
+        "ROS": 800,
+        "ISI": 915
+      },
+      "h": {
+        "LAR": 342,
+        "ALC": 352,
+        "SIM": 347,
+        "MLU": 323,
+        "ROS": 242,
+        "ISI": 399
+      }
+    },
+    "rue5": {
+      "y": 553,
+      "x": {
+        "ISI": 95,
+        "SIM": 255,
+        "ROS": 410,
+        "LAR": 620,
+        "MLU": 860
+      },
+      "h": {
+        "ISI": 302,
+        "SIM": 263,
+        "ROS": 184,
+        "LAR": 259,
+        "MLU": 245
+      },
+      "xPose": {
+        "SIM-clarinette": 250
+      },
+      "yPose": {
+        "SIM-clarinette": 470
+      },
+      "hPose": {
+        "SIM-clarinette": 250,
+        "LAR-mariee": 262,
+        "ROS-masque": 215
+      }
+    },
+    "savane5": {
+      "y": 552,
+      "x": {
+        "ISI": 75,
+        "ROS": 180,
+        "LAR": 295,
+        "ALC": 400,
+        "SIM": 820,
+        "MLU": 930
+      },
+      "h": {
+        "ISI": 361,
+        "ROS": 219,
+        "LAR": 310,
+        "ALC": 318,
+        "SIM": 314,
+        "MLU": 292
+      }
+    },
+    "quai6": {
+      "y": 552,
+      "x": {
+        "ISI": 110,
+        "NGU": 250,
+        "AHF": 380
+      },
+      "h": {
+        "ISI": 420,
+        "NGU": 340,
+        "AHF": 250,
+        "LIN": 320,
+        "VAS": 380,
+        "BER": 300,
+        "OLG": 315
+      }
+    },
+    "avenue6": {
+      "y": 552,
+      "x": {
+        "ISI": 150,
+        "NGU": 290,
+        "AHF": 410,
+        "VAS": 760,
+        "LIN": 870,
+        "BER": 640
+      },
+      "h": {
+        "ISI": 420,
+        "NGU": 340,
+        "AHF": 250,
+        "LIN": 320,
+        "VAS": 380,
+        "BER": 300,
+        "OLG": 315
+      },
+      "far": [
+        800,
+        412,
+        0.42
+      ]
+    },
+    "cafe6": {
+      "y": 552,
+      "x": {
+        "ISI": 385,
+        "NGU": 475,
+        "OLG": 565,
+        "VAS": 665,
+        "LIN": 745,
+        "BER": 830,
+        "AHF": 925
+      },
+      "h": {
+        "ISI": 420,
+        "NGU": 340,
+        "AHF": 250,
+        "LIN": 320,
+        "VAS": 380,
+        "BER": 300,
+        "OLG": 315
+      }
+    },
+    "studio6": {
+      "y": 552,
+      "x": {
+        "ISI": 75,
+        "NGU": 200,
+        "BER": 325,
+        "LIN": 445,
+        "VAS": 565,
+        "OLG": 675,
+        "AHF": 765
+      },
+      "h": {
+        "ISI": 420,
+        "NGU": 340,
+        "AHF": 250,
+        "LIN": 320,
+        "VAS": 380,
+        "BER": 300,
+        "OLG": 315
+      }
     }
   },
   "_propDoc": "Prop placements, bottom-centre anchored. Wool balls are placed one by one by the engine from the 'pelotes' count (never baked into art).",
   "props": {
+    "dessin4": {
+      "apex": [
+        0.496,
+        0.14
+      ],
+      "baseY": 0.785,
+      "halfW": 0.218
+    },
     "rack": {
       "y": 57,
       "h": 48,
@@ -2336,6 +3564,87 @@
     },
     "tuyau": {
       "axis": 0.44
+    },
+    "coffre5": {
+      "bureau": [
+        585,
+        470,
+        112
+      ]
+    },
+    "robe5": {
+      "mur": [
+        500,
+        418,
+        300
+      ],
+      "etal": [
+        463,
+        374,
+        300
+      ],
+      "pocket": [
+        0.585,
+        0.535,
+        0.77,
+        0.6
+      ]
+    },
+    "charrette5": {
+      "rue": [
+        250,
+        553,
+        175
+      ]
+    },
+    "mirrorBox": {
+      "POSE-ROS-masque": [
+        0.42,
+        0.06,
+        0.82,
+        0.19
+      ],
+      "POSE-ALC-diable": [
+        0.47,
+        0.15,
+        0.67,
+        0.31
+      ],
+      "PROP-diable5": [
+        0.47,
+        0.15,
+        0.67,
+        0.31
+      ],
+      "PROP-masque5": [
+        0.29,
+        0.22,
+        0.79,
+        0.62
+      ]
+    },
+    "cire6": {
+      "band": 0.233
+    },
+    "boite6": {
+      "label": [
+        [
+          0.368,
+          0.364
+        ],
+        [
+          0.753,
+          0.37
+        ],
+        [
+          0.753,
+          0.626
+        ],
+        [
+          0.368,
+          0.634
+        ]
+      ]
     }
   }
 }

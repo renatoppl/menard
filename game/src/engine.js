@@ -15,6 +15,8 @@
   const AUD = window.AUDIO || { voice: {}, music: {}, amb: {}, sfx: {} };
 
   const TIME_SAY = C.times || {}; // '10h00' → 'Il est dix heures.' (script/case1.json)
+  // audio ID of a clock time; a case that says its times another way (case 6: « trois heures et quart ») prefixes them (meta.timeIdPrefix)
+  const TIME_ID = t => 'TIME-' + ((C.meta && C.meta.timeIdPrefix) || '') + t;
 
   // ---------------- state ----------------
   const fresh = () => ({ gender: null, phase: 'title', si: 0, st: 0, R: null, words: [], clues: [], ded: {}, solved: [], seen: [], replay: null, reu: 0, hubIntro: false, asked: {} });
@@ -130,12 +132,15 @@
       a._f = setInterval(() => { const p = Math.min(1, (performance.now() - t0) / ms); a.volume = Math.max(0, Math.min(1, from + (to - from) * p)); if (p >= 1) { clearInterval(a._f); then && then(); } }, 40);
     }
   };
-  // One-shot sound effects (audio/sfx/<name>.*), on the 🎵 toggle like the music. Missing file → silence.
-  function sfx(name, vol = 0.5) {
+  // One-shot sound effects (audio/sfx/<name>.*), on the 🎵 toggle like the music (force: a sound the player asked to hear).
+  // Missing file → silence. Returns the playing Audio (or null); a sound that cannot start fires its onerror.
+  function sfx(name, vol = 0.5, force = false) {
     const src = (AUD.sfx || {})[name];
-    if (!src || settings.music === false) return;
-    try { const a = new Audio(src); a.volume = vol; a.play().catch(() => {}); } catch (e) {}
+    if (!src || (settings.music === false && !force)) return null;
+    try { const a = new Audio(src); a.volume = vol; a.play().catch(() => a.onerror && a.onerror()); return a; } catch (e) { return null; }
   }
+  let listenEl = null;  // a recording played from a close-up (object "listen")
+  function stopListen() { if (listenEl) { listenEl.onended = listenEl.onerror = null; listenEl.pause(); listenEl = null; } }
   // The train leaves (platform → on board, or a station sign goes away) or arrives (a station sign appears).
   const ONBOARD = ['compartiment', 'restaurant'];
   function trainEvent(a, b) {
@@ -223,7 +228,7 @@
   }
 
   let current = null; // the line currently shown (for replay / pardon)
-  function showLine(line, who) {
+  function showLine(line, who, then) {
     who = who || line.who || 'ISI';
     current = { line, who };
     const ch = C.characters[who] || C.characters.ISI;
@@ -231,7 +236,7 @@
     $('#fr').innerHTML = frHTML(tpl(line.fr), line.id);
     setSpeaking(who);
     highlight(line.hl);
-    play(line, who, {}, () => setSpeaking(null));
+    play(line, who, {}, () => { setSpeaking(null); then && then(); });
   }
   // "hl": [IDs] on a line makes those characters glow one after another (Isidore pointing while he counts)
   function highlight(ids) {
@@ -320,7 +325,21 @@
       Object.assign(G.R, step.r);
       renderScene(); G.st++; save(); return runStep();
     }
-    if (step.t === 'sfx') { sfx(step.name, step.vol); G.st++; save(); return runStep(); }  // one-shot sound (audio/sfx/<name>)
+    if (step.t === 'sfx' && !step.wait) { sfx(step.name, step.vol); G.st++; save(); return runStep(); }  // one-shot sound (audio/sfx/<name>)
+    if (step.t === 'sfx') {  // "wait": the story holds until the sound ends (the chimes are counted); ▶ skips it
+      const at = [G.phase, G.si, G.st];
+      let a = null, done = false;
+      const go = () => {
+        if (done) return; done = true; if (next === go) next = null;
+        if (a) { a.onended = a.onerror = null; a.pause(); }
+        if (G.phase === at[0] && G.si === at[1] && G.st === at[2]) { G.st++; save(); runStep(); }
+      };
+      a = sfx(step.name, step.vol == null ? 0.75 : step.vol);
+      if (!a) { G.st++; save(); return runStep(); }
+      a.onended = go; a.onerror = go;
+      setControls({ label: '🔔 ▶' }); next = go;
+      return;
+    }
     if (step.t === 'line') { showLine(step); setControls({}); return; }
     if (step.t === 'look') {
       showLine(step, 'ISI');
@@ -462,12 +481,15 @@
       return;
     }
     let side = 'front';
+    // "listen": a recording (audio/sfx/<name>) that plays after Isidore's line, and again on 🔊
+    const hear = () => { stopVoice(); stopListen(); listenEl = sfx(o.listen, 0.9, true); };
     const draw = () => {
-      modal(`<h3>${C.words[o.word].emoji} ${o.label}</h3><div class="closeup">${ART.closeup(id, side)}</div>${o.back ? `<button class="act" id="flip">↻ Tournez</button>` : ''}`);
+      modal(`<h3>${C.words[o.word].emoji} ${o.label}</h3><div class="closeup">${ART.closeup(id, side)}</div>${o.back ? `<button class="act" id="flip">↻ Tournez</button>` : ''}${o.listen ? `<button class="act" id="listen">🔊 Écoutez</button>` : ''}`);
       if (o.back) $('#flip').onclick = () => { side = side === 'front' ? 'back' : 'front'; draw(); if (side === 'back') { showLine(o.back, 'ISI'); addClue(o.clueBack); } else showLine(o.say, 'ISI'); };
+      if (o.listen) $('#listen').onclick = hear;
     };
     draw();
-    showLine(o.say, 'ISI');
+    showLine(o.say, 'ISI', o.listen ? hear : null);
     if (o.clue) addClue(o.clue);
   }
 
@@ -615,7 +637,7 @@
 
   // ---------------- modal ----------------
   function modal(html, cls = '') { const m = $('#modal'); m.className = 'modal ' + cls; $('#modalBody').innerHTML = html; m.hidden = false; }
-  function closeModal() { $('#modal').hidden = true; }
+  function closeModal() { $('#modal').hidden = true; stopListen(); }
 
   // ---------------- scene taps ----------------
   function onSceneClick(e) {
@@ -623,7 +645,7 @@
     if (G.phase === 'hub' && o) return openCloseup(o.dataset.o);
     if (w) {
       const k = w.dataset.w;
-      if (w.dataset.time) { const t = TIME_SAY[G.R.time] || ''; speak('TIME-' + G.R.time, t, 'ISI'); floatLabel(e, `🕰 ${t}`); addWord(k); return; }
+      if (w.dataset.time) { const t = TIME_SAY[G.R.time] || ''; speak(TIME_ID(G.R.time), t, 'ISI'); floatLabel(e, `🕰 ${t}`); addWord(k); return; }
       const word = C.words[k]; if (!word) return;
       addWord(k); sayWord(k); floatLabel(e, `${word.emoji} ${word.fr}`);
       return;
@@ -697,7 +719,7 @@
     $('#slowBtn').onclick = () => { settings.slow = !settings.slow; $('#slowBtn').classList.toggle('on', settings.slow); save(); };
     $('#enBtn').onclick = () => { settings.en = !settings.en; $('#enBtn').classList.toggle('on', settings.en); if (!settings.en) clearGloss(); save(); };
     $('#voiceSel').onchange = e => { settings.voiceName = e.target.value || null; save(); };
-    $('#clock').onclick = () => G.R && speak('TIME-' + G.R.time, TIME_SAY[G.R.time] || '', 'ISI');
+    $('#clock').onclick = () => G.R && speak(TIME_ID(G.R.time), TIME_SAY[G.R.time] || '', 'ISI');
     $('#musicBtn').onclick = () => { settings.music = settings.music === false; $('#musicBtn').classList.toggle('on', settings.music); Music.refresh(); save(); };
     $('#musicBtn').classList.toggle('on', settings.music !== false);
     $('#fr').addEventListener('click', onLineWordTap);

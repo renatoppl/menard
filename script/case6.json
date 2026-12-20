@@ -1,0 +1,4271 @@
+{
+ "meta": {
+  "series": "Les Enquêtes de l'inspecteur Ménard",
+  "case": 6,
+  "title": "Le Disque de Shanghai",
+  "level": "A1",
+  "setting": "Shanghai, la Concession française, janvier 1935. Il fait froid. Il y a du brouillard sur le fleuve.",
+  "version": "0.1",
+  "saveKey": "disque-de-shanghai-save-v1",
+  "timeIdPrefix": "C6-",
+  "motto": "Une fois : et quart. Deux fois : et demie. Trois fois : moins le quart.",
+  "notes": "Source of truth for case 6 (edit this file directly; drafted once by tools/make_case6.py). Every explicit line ID starts with C6-. Deduction items are H1a…, so their engine IDs (DED-H1a) are unique. Clock times are spoken the everyday way (trois heures et quart), so their audio IDs carry the case prefix (TIME-C6-15h15, meta.timeIdPrefix). The chimes are engine-drawn (render key carillon = [phrases, hour strokes]) and synthesized (tools/sfx6.py). Design notes with the solution: script/ideas/disque-de-shanghai.md."
+ },
+ "characters": {
+  "ISI": {
+   "name": "Isidore Ménard",
+   "role": "l'inspecteur",
+   "tap": "Moi ? Je suis l'inspecteur Ménard !",
+   "tapEn": "Me? I'm Inspector Ménard!",
+   "emoji": "🎩",
+   "color": "#6f7a82",
+   "voice": {
+    "pitch": 0.85,
+    "rate": 0.82,
+    "gender": "m"
+   }
+  },
+  "NGU": {
+   "name": "Brigadier Nguyen",
+   "role": "le policier",
+   "tap": "C'est le brigadier Nguyen. Il est policier. Et c'est mon ancien élève !",
+   "tapEn": "That's Sergeant Nguyen. He's a policeman. And he's my former pupil!",
+   "emoji": "👮",
+   "color": "#2f4f7a",
+   "voice": {
+    "pitch": 1.0,
+    "rate": 0.95,
+    "gender": "m"
+   }
+  },
+  "AHF": {
+   "name": "Ah-Fu",
+   "role": "le vendeur de journaux",
+   "tap": "C'est Ah-Fu. Il a dix ans. Il vend le journal.",
+   "tapEn": "That's Ah-Fu. He's ten. He sells the newspaper.",
+   "emoji": "📰",
+   "color": "#c8642a",
+   "voice": {
+    "pitch": 1.7,
+    "rate": 1.05,
+    "gender": "m"
+   }
+  },
+  "LIN": {
+   "name": "Lin Mei",
+   "role": "la chanteuse",
+   "tap": "C'est Lin Mei. Elle chante. C'est une vedette !",
+   "tapEn": "That's Lin Mei. She sings. She's a star!",
+   "emoji": "🎤",
+   "color": "#a8283e",
+   "voice": {
+    "pitch": 1.2,
+    "rate": 0.95,
+    "gender": "f"
+   }
+  },
+  "VAS": {
+   "name": "Vassiliev",
+   "role": "le violoniste",
+   "tap": "C'est Vassiliev. Il joue du violon. Il est russe.",
+   "tapEn": "That's Vassiliev. He plays the violin. He's Russian.",
+   "emoji": "🎻",
+   "color": "#4a3a5a",
+   "voice": {
+    "pitch": 0.85,
+    "rate": 0.9,
+    "gender": "m"
+   }
+  },
+  "BER": {
+   "name": "Monsieur Bertin",
+   "role": "le directeur",
+   "tap": "C'est Monsieur Bertin. Le directeur des Disques Étoile.",
+   "tapEn": "That's Mr Bertin. The director of Étoile Records.",
+   "emoji": "💼",
+   "color": "#7a5a2a",
+   "voice": {
+    "pitch": 0.8,
+    "rate": 0.95,
+    "gender": "m"
+   }
+  },
+  "OLG": {
+   "name": "Madame Olga",
+   "role": "la patronne du café",
+   "tap": "C'est Madame Olga. Elle est russe. Son café est le café des musiciens.",
+   "tapEn": "That's Madame Olga. She's Russian. Her café is the musicians' café.",
+   "emoji": "🫖",
+   "color": "#8a2a3a",
+   "voice": {
+    "pitch": 1.0,
+    "rate": 0.95,
+    "gender": "f"
+   }
+  }
+ },
+ "words": {
+  "horloge": {
+   "fr": "l'horloge",
+   "en": "the clock",
+   "emoji": "🕰️"
+  },
+  "carillon": {
+   "fr": "le carillon",
+   "en": "the chimes",
+   "emoji": "🔔"
+  },
+  "douane": {
+   "fr": "la Douane",
+   "en": "the Customs House",
+   "emoji": "🏛️"
+  },
+  "quai": {
+   "fr": "le quai",
+   "en": "the quay",
+   "emoji": "⚓"
+  },
+  "fleuve": {
+   "fr": "le fleuve",
+   "en": "the river",
+   "emoji": "🌊"
+  },
+  "bateau": {
+   "fr": "le bateau",
+   "en": "the boat",
+   "emoji": "🚢"
+  },
+  "brouillard": {
+   "fr": "le brouillard",
+   "en": "the fog",
+   "emoji": "🌫️"
+  },
+  "journal": {
+   "fr": "le journal",
+   "en": "the newspaper",
+   "emoji": "📰"
+  },
+  "montre": {
+   "fr": "la montre",
+   "en": "the watch",
+   "emoji": "⌚"
+  },
+  "tramway": {
+   "fr": "le tramway",
+   "en": "the tram",
+   "emoji": "🚋"
+  },
+  "avenue": {
+   "fr": "l'avenue",
+   "en": "the avenue",
+   "emoji": "🛣️"
+  },
+  "arbre": {
+   "fr": "l'arbre",
+   "en": "the tree",
+   "emoji": "🌳"
+  },
+  "frontiere": {
+   "fr": "la frontière",
+   "en": "the border",
+   "emoji": "🚧"
+  },
+  "police": {
+   "fr": "la police",
+   "en": "the police",
+   "emoji": "👮"
+  },
+  "cafe": {
+   "fr": "le café",
+   "en": "the café",
+   "emoji": "☕"
+  },
+  "the": {
+   "fr": "le thé",
+   "en": "the tea",
+   "emoji": "🍵"
+  },
+  "samovar": {
+   "fr": "le samovar",
+   "en": "the samovar (Russian tea urn)",
+   "emoji": "🫖"
+  },
+  "gateau": {
+   "fr": "le gâteau",
+   "en": "the cake",
+   "emoji": "🍰"
+  },
+  "disque": {
+   "fr": "le disque",
+   "en": "the record",
+   "emoji": "💿"
+  },
+  "pendule": {
+   "fr": "la pendule",
+   "en": "the (wall) clock",
+   "emoji": "⏰"
+  },
+  "violon": {
+   "fr": "le violon",
+   "en": "the violin",
+   "emoji": "🎻"
+  },
+  "etui": {
+   "fr": "l'étui",
+   "en": "the (violin) case",
+   "emoji": "🧳"
+  },
+  "studio": {
+   "fr": "le studio",
+   "en": "the studio",
+   "emoji": "🎚️"
+  },
+  "machine": {
+   "fr": "la machine",
+   "en": "the (recording) machine",
+   "emoji": "⚙️"
+  },
+  "cire": {
+   "fr": "la cire",
+   "en": "the wax",
+   "emoji": "🕯️"
+  },
+  "armoire": {
+   "fr": "l'armoire",
+   "en": "the cabinet",
+   "emoji": "🗄️"
+  },
+  "boite": {
+   "fr": "la boîte",
+   "en": "the box",
+   "emoji": "📦"
+  },
+  "etiquette": {
+   "fr": "l'étiquette",
+   "en": "the (record) label",
+   "emoji": "🏷️"
+  },
+  "piano": {
+   "fr": "le piano",
+   "en": "the piano",
+   "emoji": "🎹"
+  },
+  "micro": {
+   "fr": "le micro",
+   "en": "the microphone",
+   "emoji": "🎙️"
+  },
+  "fenetre": {
+   "fr": "la fenêtre",
+   "en": "the window",
+   "emoji": "🪟"
+  },
+  "lampe": {
+   "fr": "la lampe",
+   "en": "the lamp",
+   "emoji": "💡"
+  },
+  "carte": {
+   "fr": "la carte",
+   "en": "the (business) card",
+   "emoji": "🪪"
+  },
+  "sac": {
+   "fr": "le sac",
+   "en": "the bag",
+   "emoji": "👜"
+  },
+  "porte": {
+   "fr": "la porte",
+   "en": "the door",
+   "emoji": "🚪"
+  },
+  "cle": {
+   "fr": "la clé",
+   "en": "the key",
+   "emoji": "🔑"
+  },
+  "gramophone": {
+   "fr": "le gramophone",
+   "en": "the gramophone",
+   "emoji": "📯"
+  },
+  "chanson": {
+   "fr": "la chanson",
+   "en": "the song",
+   "emoji": "🎵"
+  },
+  "lune": {
+   "fr": "la lune",
+   "en": "the moon",
+   "emoji": "🌙"
+  }
+ },
+ "placeCues": {
+  "quai6": {
+   "music": "quai6"
+  },
+  "avenue6": {
+   "music": "tram6"
+  },
+  "cafe6": {
+   "music": "cafe6"
+  },
+  "studio6": {
+   "music": "studio6"
+  },
+  "fin6": {
+   "music": "fin6"
+  },
+  "fin6b": {
+   "music": "tram6"
+  }
+ },
+ "music": {
+  "title": "titre6",
+  "hub": "enquete6",
+  "hubAmb": null,
+  "reunion": "reunion6",
+  "end": "fin6"
+ },
+ "scenes": [
+  {
+   "id": "C6-S01",
+   "title": "Le quai de France",
+   "time": "15h00",
+   "timeSay": "Il est trois heures.",
+   "render": {
+    "place": "quai6",
+    "who": [
+     "ISI"
+    ],
+    "fog": true
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "sirene",
+     "vol": 0.45
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-01",
+     "who": "ISI",
+     "fr": "Bonjour ! C'est moi, l'inspecteur Ménard.",
+     "en": "Hello! It's me, Inspector Ménard.",
+     "act": "Steps off the gangway of the steamer from Marseille, tips his bowler hat."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-02",
+     "who": "ISI",
+     "fr": "Je suis à Shanghai. En Chine ! Cinq semaines de bateau…",
+     "en": "I'm in Shanghai. In China! Five weeks on a boat…",
+     "simple": "Shanghai… la Chine… le bateau.",
+     "act": "Wobbles: his legs still think they are at sea."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-03",
+     "who": "ISI",
+     "fr": "Shanghai… Le mystère ! Les dragons ! Les bandits !",
+     "en": "Shanghai… Mystery! Dragons! Bandits!",
+     "act": "Peers into the river mist, eyes wide, delighted and a little scared."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-01",
+     "who": "NGU",
+     "fr": "Monsieur Ménard ! Bonjour, monsieur le professeur !",
+     "en": "Mr Ménard! Hello, sir, my teacher!",
+     "act": "A young officer in the dark uniform of the Concession police salutes, then can't help a big smile."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-04",
+     "who": "ISI",
+     "fr": "Nguyen ! Mon petit Nguyen !",
+     "en": "Nguyen! My little Nguyen!",
+     "act": "Moved. Shakes his hand with both of his."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-05",
+     "who": "ISI",
+     "fr": "En 1920, à Paris, Nguyen est un petit garçon. C'est mon élève.",
+     "en": "In 1920, in Paris, Nguyen is a little boy. He's my pupil.",
+     "simple": "Paris, 1920 : Nguyen, petit garçon, mon élève.",
+     "act": "To the player, proudly."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-02",
+     "who": "NGU",
+     "fr": "Aujourd'hui, je suis brigadier. Dans la police de la Concession française.",
+     "en": "Today I'm a sergeant. In the police of the French Concession.",
+     "simple": "Aujourd'hui… brigadier. Police française."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-06",
+     "who": "ISI",
+     "fr": "Brigadier ! Bravo !",
+     "en": "A sergeant! Well done!"
+    },
+    {
+     "t": "q",
+     "id": "C6-S01-Q01",
+     "who": "ISI",
+     "fr": "Nguyen, c'est… ?",
+     "en": "Nguyen is… ?",
+     "opts": [
+      {
+       "fr": "un policier",
+       "icon": "👮"
+      },
+      {
+       "fr": "un bandit",
+       "icon": "🦹"
+      },
+      {
+       "fr": "un chanteur",
+       "icon": "🎤"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C6-S01-ISI-W01",
+      "fr": "Non… Regardez l'uniforme. Il est brigadier !",
+      "en": "No… Look at the uniform. He's a sergeant!"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-07",
+     "who": "ISI",
+     "fr": "Alors, Nguyen… les bandits ? Les dragons ? Le mystère ?",
+     "en": "So, Nguyen… the bandits? The dragons? The mystery?",
+     "act": "Rubbing his hands."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-03",
+     "who": "NGU",
+     "fr": "Le mystère ? Monsieur… ici, il y a des tramways, des banques, des cinémas.",
+     "en": "The mystery? Sir… here there are trams, banks, cinemas.",
+     "simple": "Ici : tramways, banques, cinémas. Pas de dragons.",
+     "act": "Patient, amused."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-04",
+     "who": "NGU",
+     "fr": "Et en janvier, il fait froid. Comme à Paris.",
+     "en": "And in January it's cold. Like in Paris."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-08",
+     "who": "ISI",
+     "fr": "Il fait froid… Il y a du brouillard… Comme à Paris !",
+     "en": "It's cold… There's fog… Like in Paris!",
+     "act": "Deeply disappointed, turns up his collar."
+    },
+    {
+     "t": "q",
+     "id": "C6-S01-Q02",
+     "who": "ISI",
+     "fr": "À Shanghai, en janvier, il fait chaud ou il fait froid ?",
+     "en": "In Shanghai in January, is it hot or cold?",
+     "opts": [
+      {
+       "fr": "Il fait chaud.",
+       "icon": "☀️"
+      },
+      {
+       "fr": "Il fait froid.",
+       "icon": "🥶"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S01-ISI-W02",
+      "fr": "Non… Nguyen dit : il fait froid. Comme à Paris.",
+      "en": "No… Nguyen says: it's cold. Like in Paris."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       4,
+       3
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-h3",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-09",
+     "who": "ISI",
+     "fr": "Oh ! Qu'est-ce que c'est ?",
+     "en": "Oh! What's that?",
+     "act": "Looks up, startled, at the bells rolling over the water."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-05",
+     "who": "NGU",
+     "fr": "C'est l'horloge de la Douane. Là-bas, sur le quai.",
+     "en": "It's the Customs House clock. Over there, on the quay.",
+     "act": "Points along the waterfront to a tall clock tower in the mist."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "AHF"
+      ],
+      "carillon": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-01",
+     "who": "AHF",
+     "fr": "Journal ! Journal ! Le journal en français !",
+     "en": "Paper! Paper! The newspaper in French!",
+     "act": "A small boy runs up with a stack of newspapers under his arm."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-02",
+     "who": "AHF",
+     "fr": "Monsieur ! C'est le carillon ! Quatre fois… et trois BONG. Il est trois heures !",
+     "en": "Sir! It's the chimes! Four times… and three BONGs. It's three o'clock!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-06",
+     "who": "NGU",
+     "fr": "C'est Ah-Fu. Il vend le journal. Il connaît tout : les tramways, les rues… et l'horloge !",
+     "en": "This is Ah-Fu. He sells the newspaper. He knows everything: the trams, the streets… and the clock!",
+     "simple": "Ah-Fu vend le journal. Il connaît l'horloge."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-03",
+     "who": "AHF",
+     "fr": "J'ai dix ans. À la maison, je parle chinois. À l'école, je parle français !",
+     "en": "I'm ten. At home I speak Chinese. At school I speak French!",
+     "act": "Proud."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-10",
+     "who": "ISI",
+     "fr": "Bonjour, Ah-Fu. Moi, je ne parle pas chinois. Pas un mot !",
+     "en": "Hello, Ah-Fu. Me, I don't speak Chinese. Not a word!",
+     "act": "Rueful."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "AHF": "count"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-04",
+     "who": "AHF",
+     "fr": "Écoutez, monsieur. C'est un jeu. Le jeu du carillon !",
+     "en": "Listen, sir. It's a game. The chimes game!",
+     "act": "He counts on his fingers like a teacher."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-05",
+     "who": "AHF",
+     "fr": "La petite musique, une fois : et quart.",
+     "en": "The little tune, once: quarter past.",
+     "act": "One finger."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-06",
+     "who": "AHF",
+     "fr": "Deux fois : et demie.",
+     "en": "Twice: half past.",
+     "act": "Two fingers."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-07",
+     "who": "AHF",
+     "fr": "Trois fois : moins le quart.",
+     "en": "Three times: quarter to.",
+     "act": "Three fingers."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-08",
+     "who": "AHF",
+     "fr": "Quatre fois… et BONG, BONG : c'est l'heure !",
+     "en": "Four times… and BONG, BONG: it's the hour!",
+     "act": "Four fingers, then he swings both arms like a bell."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-12",
+     "who": "AHF",
+     "fr": "Attention ! Quatre heures moins le quart, c'est avant quatre heures !",
+     "en": "Careful! A quarter to four is before four o'clock!",
+     "act": "Wags a finger at the inspector."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-11",
+     "who": "ISI",
+     "fr": "Une fois, et quart. Deux fois, et demie. Trois fois, moins le quart. Très bien !",
+     "en": "Once, quarter past. Twice, half past. Three times, quarter to. Very good!",
+     "simple": "Une fois : et quart. Deux fois : et demie. Trois fois : moins le quart.",
+     "act": "Repeats it slowly, counting on his own long fingers."
+    },
+    {
+     "t": "q",
+     "id": "C6-S01-Q03",
+     "who": "AHF",
+     "fr": "Deux fois, c'est… ?",
+     "en": "Twice is… ?",
+     "opts": [
+      {
+       "fr": "et quart",
+       "icon": "1️⃣"
+      },
+      {
+       "fr": "et demie",
+       "icon": "2️⃣"
+      },
+      {
+       "fr": "moins le quart",
+       "icon": "3️⃣"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S01-AHF-W03",
+      "fr": "Non ! Deux fois : et demie !",
+      "en": "No! Twice: half past!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       1,
+       0
+      ],
+      "pose": {}
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-1",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-09",
+     "who": "AHF",
+     "fr": "Écoutez !",
+     "en": "Listen!"
+    },
+    {
+     "t": "q",
+     "id": "C6-S01-Q04",
+     "who": "AHF",
+     "fr": "Une fois. Il est… ?",
+     "en": "Once. It's… ?",
+     "opts": [
+      {
+       "fr": "trois heures et quart",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "trois heures et demie",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "quatre heures moins le quart",
+       "icon": "🕰️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C6-S01-AHF-W04",
+      "fr": "Non ! Une fois : et quart. Trois heures et quart !",
+      "en": "No! Once: quarter past. A quarter past three!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null,
+      "watch": "15h05",
+      "time": "15h15"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-12",
+     "who": "ISI",
+     "fr": "Trois heures et quart ? Ma montre dit : trois heures cinq.",
+     "en": "A quarter past three? My watch says: five past three.",
+     "act": "Pulls out an old pocket watch and frowns at it."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-10",
+     "who": "AHF",
+     "fr": "Votre montre n'est pas à l'heure, monsieur. L'horloge de la Douane, elle, est toujours à l'heure !",
+     "en": "Your watch isn't right, sir. The Customs House clock is always right!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-13",
+     "who": "ISI",
+     "fr": "Alors, j'écoute l'horloge. Pas ma montre.",
+     "en": "Then I'll listen to the clock. Not my watch.",
+     "act": "Puts the watch away, solemn."
+    },
+    {
+     "t": "set",
+     "r": {
+      "watch": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-07",
+     "who": "NGU",
+     "fr": "Aujourd'hui, c'est jeudi. Et ce soir, une surprise : le studio des Disques Étoile !",
+     "en": "Today is Thursday. And tonight, a surprise: the Étoile Records studio!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-08",
+     "who": "NGU",
+     "fr": "La grande chanteuse Lin Mei fait un disque. Une chanson en français !",
+     "en": "The great singer Lin Mei is making a record. A song in French!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-14",
+     "who": "ISI",
+     "fr": "Un disque ? Une chanteuse ? Ce n'est pas un mystère, ça.",
+     "en": "A record? A singer? That's not a mystery.",
+     "act": "A little disappointed."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-09",
+     "who": "NGU",
+     "fr": "Non, monsieur. C'est de la musique.",
+     "en": "No, sir. It's music.",
+     "act": "Smiling."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-AHF-11",
+     "who": "AHF",
+     "fr": "Le studio est près du quai. Le soir, je vends le journal en bas, à la grande porte !",
+     "en": "The studio is near the quay. In the evening I sell the newspaper downstairs, at the main door!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-NGU-10",
+     "who": "NGU",
+     "fr": "Mais d'abord… le tramway ! Et un café russe.",
+     "en": "But first… the tram! And a Russian café."
+    },
+    {
+     "t": "line",
+     "id": "C6-S01-ISI-15",
+     "who": "ISI",
+     "fr": "Un café… russe ? À Shanghai ?",
+     "en": "A café… a Russian one? In Shanghai?",
+     "act": "One eyebrow up."
+    }
+   ],
+   "music": "quai6"
+  },
+  {
+   "id": "C6-S02",
+   "title": "Le tramway",
+   "time": "15h20",
+   "timeSay": "Il est trois heures vingt.",
+   "render": {
+    "place": "avenue6",
+    "who": [
+     "ISI",
+     "NGU",
+     "AHF"
+    ]
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "tram",
+     "vol": 0.5
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-AHF-01",
+     "who": "AHF",
+     "fr": "Le tramway ! Ding ding ! Vite, monsieur !",
+     "en": "The tram! Ding ding! Quick, sir!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-ISI-01",
+     "who": "ISI",
+     "fr": "Un tramway ! Comme à Paris !",
+     "en": "A tram! Like in Paris!",
+     "act": "Delighted, at last something he knows."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-NGU-01",
+     "who": "NGU",
+     "fr": "Voilà l'avenue Édouard-VII. Regardez bien.",
+     "en": "Here is Avenue Édouard-VII. Look carefully."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-NGU-02",
+     "who": "NGU",
+     "fr": "À gauche, c'est la Concession française. Ici, je suis policier.",
+     "en": "On the left is the French Concession. Here, I'm a policeman.",
+     "act": "Points left."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-NGU-03",
+     "who": "NGU",
+     "fr": "À droite, c'est la Concession internationale. Là-bas, il y a une autre police.",
+     "en": "On the right is the International Settlement. Over there, there's another police force.",
+     "act": "Points right."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-NGU-04",
+     "who": "NGU",
+     "fr": "Là-bas, je ne suis pas policier.",
+     "en": "Over there, I'm not a policeman.",
+     "simple": "Ici, oui. Là-bas, non."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-ISI-02",
+     "who": "ISI",
+     "fr": "Deux polices… dans une avenue !",
+     "en": "Two police forces… in one avenue!",
+     "act": "Amazed."
+    },
+    {
+     "t": "q",
+     "id": "C6-S02-Q01",
+     "who": "ISI",
+     "fr": "Nguyen est policier… à gauche ou à droite ?",
+     "en": "Nguyen is a policeman… on the left or on the right?",
+     "opts": [
+      {
+       "fr": "à gauche : la Concession française",
+       "icon": "⬅️"
+      },
+      {
+       "fr": "à droite : la Concession internationale",
+       "icon": "➡️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C6-S02-ISI-W01",
+      "fr": "Non… Nguyen dit : à gauche, ici, je suis policier.",
+      "en": "No… Nguyen says: on the left, here, I'm a policeman."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-2",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-AHF-02",
+     "who": "AHF",
+     "fr": "Écoutez ! Le carillon ! Combien de fois ?",
+     "en": "Listen! The chimes! How many times?"
+    },
+    {
+     "t": "q",
+     "id": "C6-S02-Q02",
+     "who": "AHF",
+     "fr": "Deux fois ! Il est… ?",
+     "en": "Twice! It's… ?",
+     "opts": [
+      {
+       "fr": "trois heures et quart",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "trois heures et demie",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "quatre heures moins le quart",
+       "icon": "🕰️"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S02-AHF-W02",
+      "fr": "Non ! Deux fois : et demie !",
+      "en": "No! Twice: half past!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null,
+      "time": "15h30"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-AHF-03",
+     "who": "AHF",
+     "fr": "Ce tramway va du quai à l'avenue Joffre. Quinze minutes ! Je connais tous les tramways.",
+     "en": "This tram goes from the quay to Avenue Joffre. Fifteen minutes! I know all the trams."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-ISI-03",
+     "who": "ISI",
+     "fr": "Quinze minutes. Merci, Ah-Fu.",
+     "en": "Fifteen minutes. Thank you, Ah-Fu.",
+     "act": "Writes it in his little notebook."
+    },
+    {
+     "t": "q",
+     "id": "C6-S02-Q03",
+     "who": "ISI",
+     "fr": "Le tramway, du quai à l'avenue Joffre : combien de minutes ?",
+     "en": "The tram, from the quay to Avenue Joffre: how many minutes?",
+     "opts": [
+      {
+       "fr": "cinq minutes",
+       "icon": "5️⃣"
+      },
+      {
+       "fr": "quinze minutes",
+       "icon": "🚋"
+      },
+      {
+       "fr": "une heure",
+       "icon": "🐌"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S02-ISI-W03",
+      "fr": "Non… Ah-Fu dit : quinze minutes.",
+      "en": "No… Ah-Fu says: fifteen minutes."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-AHF-04",
+     "who": "AHF",
+     "fr": "Moi, je descends ici. Au revoir, monsieur ! Ce soir, au studio !",
+     "en": "I get off here. Goodbye, sir! Tonight, at the studio!",
+     "act": "Jumps off the moving tram with his papers."
+    },
+    {
+     "t": "line",
+     "id": "C6-S02-ISI-04",
+     "who": "ISI",
+     "fr": "Au revoir, Ah-Fu !",
+     "en": "Goodbye, Ah-Fu!",
+     "act": "Waves, worried, then relieved: the boy lands perfectly."
+    }
+   ],
+   "music": "tram6"
+  },
+  {
+   "id": "C6-S03",
+   "title": "Le café d'Olga",
+   "time": "16h00",
+   "timeSay": "Il est quatre heures.",
+   "render": {
+    "place": "cafe6",
+    "light": "jour",
+    "who": [
+     "ISI",
+     "NGU",
+     "OLG"
+    ],
+    "records": 12
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-01",
+     "who": "OLG",
+     "fr": "Bonjour, bonjour ! Entrez ! Il fait froid ! Du thé ?",
+     "en": "Hello, hello! Come in! It's cold! Some tea?",
+     "act": "Bustling out from behind the counter and her big brass samovar."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-NGU-01",
+     "who": "NGU",
+     "fr": "Voici l'avenue Joffre. Et voici Madame Olga. Elle est russe. Son café, c'est le café des musiciens.",
+     "en": "Here's Avenue Joffre. And here's Madame Olga. She's Russian. Her café is the musicians' café.",
+     "simple": "L'avenue Joffre. Madame Olga. Le café des musiciens."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-02",
+     "who": "OLG",
+     "fr": "À Shanghai, il y a beaucoup de Russes. Moi, je suis de Moscou.",
+     "en": "In Shanghai there are many Russians. Me, I'm from Moscow.",
+     "act": "Pours tea from the samovar."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-ISI-01",
+     "who": "ISI",
+     "fr": "Des Russes, à Shanghai… Encore une surprise !",
+     "en": "Russians, in Shanghai… Another surprise!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-03",
+     "who": "OLG",
+     "fr": "Du thé, un gâteau… et de la musique ! Regardez mes disques.",
+     "en": "Tea, a cake… and music! Look at my records.",
+     "act": "Waves proudly at a shelf of gramophone records."
+    },
+    {
+     "t": "set",
+     "r": {
+      "shelfZoom": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-04",
+     "who": "OLG",
+     "fr": "Douze disques. Douze chansons russes. Je connais toutes les chansons !",
+     "en": "Twelve records. Twelve Russian songs. I know all the songs!"
+    },
+    {
+     "t": "q",
+     "id": "C6-S03-Q01",
+     "who": "ISI",
+     "fr": "Madame Olga a combien de disques ?",
+     "en": "How many records does Madame Olga have?",
+     "opts": [
+      {
+       "fr": "dix",
+       "icon": "🔟"
+      },
+      {
+       "fr": "douze",
+       "icon": "💿"
+      },
+      {
+       "fr": "treize",
+       "icon": "➕"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S03-ISI-W01",
+      "fr": "Non… Comptez : un, deux, trois… douze.",
+      "en": "No… Count: one, two, three… twelve."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "shelfZoom": null,
+      "who": [
+       "ISI",
+       "NGU",
+       "OLG",
+       "VAS"
+      ],
+      "pose": {
+       "VAS": "violon"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-ISI-02",
+     "who": "ISI",
+     "fr": "Oh… C'est beau. Qui joue ?",
+     "en": "Oh… It's beautiful. Who's playing?",
+     "act": "A violin is playing a slow, tender melody in the corner."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-05",
+     "who": "OLG",
+     "fr": "C'est Vassiliev. Il joue ici tous les soirs.",
+     "en": "It's Vassiliev. He plays here every evening."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "VAS": "standing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-VAS-01",
+     "who": "VAS",
+     "fr": "Bonjour, monsieur.",
+     "en": "Good afternoon, sir.",
+     "act": "Lowers his violin, bows slightly. A worn, elegant coat, tired eyes."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-NGU-02",
+     "who": "NGU",
+     "fr": "Monsieur Vassiliev est violoniste. Et il fait la musique des chansons.",
+     "en": "Mr Vassiliev is a violinist. And he makes the music for songs."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-ISI-03",
+     "who": "ISI",
+     "fr": "Cette musique… c'est une chanson ?",
+     "en": "That music… is it a song?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-VAS-02",
+     "who": "VAS",
+     "fr": "Oui. « La Lune de Shanghai ». C'est la chanson de Lin Mei. Ce soir, nous faisons le disque.",
+     "en": "Yes. 'The Moon of Shanghai'. It's Lin Mei's song. Tonight we make the record.",
+     "simple": "« La Lune de Shanghai ». Lin Mei. Le disque : ce soir."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-VAS-03",
+     "who": "VAS",
+     "fr": "Cette musique, c'est ma musique. Le compositeur, c'est moi. Pour Lin Mei.",
+     "en": "This music is my music. The composer is me. For Lin Mei.",
+     "act": "Quietly proud."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-06",
+     "who": "OLG",
+     "fr": "Vassiliev compose tout ! Mais il ne dit rien. Il est trop gentil.",
+     "en": "Vassiliev composes everything! But he says nothing. He's too kind."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-VAS-04",
+     "who": "VAS",
+     "fr": "Olga… s'il te plaît.",
+     "en": "Olga… please.",
+     "act": "Embarrassed."
+    },
+    {
+     "t": "q",
+     "id": "C6-S03-Q02",
+     "who": "ISI",
+     "fr": "La musique de « La Lune de Shanghai », c'est de qui ?",
+     "en": "Whose is the music of 'The Moon of Shanghai'?",
+     "opts": [
+      {
+       "fr": "de Vassiliev",
+       "icon": "🎻"
+      },
+      {
+       "fr": "de Lin Mei",
+       "icon": "🎤"
+      },
+      {
+       "fr": "d'Olga",
+       "icon": "🫖"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C6-S03-ISI-W02",
+      "fr": "Non… Vassiliev dit : c'est ma musique.",
+      "en": "No… Vassiliev says: it's my music."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-ISI-04",
+     "who": "ISI",
+     "fr": "Et vous, monsieur, vous connaissez le studio ?",
+     "en": "And you, sir, do you know the studio?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-VAS-05",
+     "who": "VAS",
+     "fr": "Oui. Je connais tout : le piano, la machine, la cire. Je travaille là-bas tous les jours.",
+     "en": "Yes. I know everything: the piano, the machine, the wax. I work there every day.",
+     "simple": "Le studio ? Je connais tout. Tous les jours."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-OLG-07",
+     "who": "OLG",
+     "fr": "Mangez ! Un gâteau ! Et toi, Vassiliev : au studio ! Six heures !",
+     "en": "Eat! A cake! And you, Vassiliev: to the studio! Six o'clock!",
+     "act": "Pushes plates at everyone, then shoos Vassiliev."
+    },
+    {
+     "t": "line",
+     "id": "C6-S03-VAS-06",
+     "who": "VAS",
+     "fr": "Oui, oui. À six heures, au studio.",
+     "en": "Yes, yes. At six o'clock, at the studio.",
+     "act": "Lays his violin in its case."
+    }
+   ],
+   "music": "lune6"
+  },
+  {
+   "id": "C6-S04",
+   "title": "Le studio",
+   "time": "18h00",
+   "timeSay": "Il est six heures.",
+   "render": {
+    "place": "studio6",
+    "light": "soir",
+    "who": [
+     "ISI",
+     "NGU",
+     "BER"
+    ],
+    "waxes": 5
+   },
+   "steps": [
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       4,
+       6
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-h6",
+     "wait": true
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-ISI-01",
+     "who": "ISI",
+     "fr": "Le studio est au deuxième étage. Quarante marches ! Ouf !",
+     "en": "The studio is on the second floor. Forty steps! Phew!",
+     "act": "Arrives at the top of the stairs, out of breath, holding his hat."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-01",
+     "who": "BER",
+     "fr": "Bienvenue aux Disques Étoile ! Je suis Monsieur Bertin. Le directeur !",
+     "en": "Welcome to Étoile Records! I'm Mr Bertin. The director!",
+     "act": "A round, important man in a fine suit, arms wide."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-ISI-06",
+     "who": "ISI",
+     "fr": "Bonsoir, monsieur. Il fait chaud, ici !",
+     "en": "Good evening, sir. It's hot in here!",
+     "act": "Already unwinding his scarf."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-02",
+     "who": "BER",
+     "fr": "Ce sont les lampes. Et l'armoire : la cire est toujours chaude.",
+     "en": "It's the lamps. And the cabinet: the wax is always warm.",
+     "act": "Pats a tall metal cabinet with a little heater glowing under it."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-03",
+     "who": "BER",
+     "fr": "Regardez : les disques de cire. Sans musique. Pour la machine.",
+     "en": "Look: the wax discs. Without music. For the machine.",
+     "act": "Opens the cabinet: blank wax discs, amber and smooth, on the top shelf."
+    },
+    {
+     "t": "set",
+     "r": {
+      "cabZoom": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-04",
+     "who": "BER",
+     "fr": "Un, deux, trois, quatre, cinq. Cinq disques sans musique.",
+     "en": "One, two, three, four, five. Five discs without music.",
+     "act": "Counts them with a fat finger."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-16",
+     "who": "BER",
+     "fr": "Un disque de cire est épais. Et fragile !",
+     "en": "A wax disc is thick. And fragile!",
+     "act": "Taps the edge of one, very carefully."
+    },
+    {
+     "t": "q",
+     "id": "C6-S04-Q01",
+     "who": "ISI",
+     "fr": "Combien de disques sans musique ?",
+     "en": "How many discs without music?",
+     "opts": [
+      {
+       "fr": "trois",
+       "icon": "3️⃣"
+      },
+      {
+       "fr": "cinq",
+       "icon": "5️⃣"
+      },
+      {
+       "fr": "sept",
+       "icon": "7️⃣"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S04-ISI-W01",
+      "fr": "Non… Comptez : un, deux, trois, quatre, cinq.",
+      "en": "No… Count: one, two, three, four, five."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "cabZoom": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-ISI-07",
+     "who": "ISI",
+     "fr": "Et la fenêtre est ouverte ? En janvier ?",
+     "en": "And the window is open? In January?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-05",
+     "who": "BER",
+     "fr": "Avec les lampes, il fait trop chaud. La fenêtre est toujours ouverte.",
+     "en": "With the lamps it's too hot. The window is always open."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "BER",
+       "LIN",
+       "VAS"
+      ],
+      "pose": {
+       "VAS": "violon"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-LIN-01",
+     "who": "LIN",
+     "fr": "Bonsoir ! Je suis Lin Mei.",
+     "en": "Good evening! I'm Lin Mei.",
+     "act": "A young star in a long dark-blue qipao and a short fur jacket, simple and warm."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-ISI-02",
+     "who": "ISI",
+     "fr": "Mademoiselle… enchanté !",
+     "en": "Mademoiselle… delighted!",
+     "act": "Bows very low. A fan."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-LIN-02",
+     "who": "LIN",
+     "fr": "Ce soir, je chante « La Lune de Shanghai ». En français !",
+     "en": "Tonight I sing 'The Moon of Shanghai'. In French!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-06",
+     "who": "BER",
+     "fr": "Silence ! On commence ! Vassiliev, la machine !",
+     "en": "Silence! We're starting! Vassiliev, the machine!",
+     "act": "Claps his hands."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-VAS-01",
+     "who": "VAS",
+     "fr": "La machine est prête.",
+     "en": "The machine is ready.",
+     "act": "Sets the cutting needle on a wax disc, then picks up his violin."
+    },
+    {
+     "t": "set",
+     "r": {
+      "rec": true,
+      "waxes": 4,
+      "pose": {
+       "VAS": "violon",
+       "LIN": "sing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-LIN-03",
+     "who": "LIN",
+     "fr": "La lune… la lune de Shanghai…",
+     "en": "The moon… the moon of Shanghai…",
+     "act": "She sings, eyes closed. The violin answers her."
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-1",
+     "wait": true
+    },
+    {
+     "t": "set",
+     "r": {
+      "rec": false,
+      "pose": {
+       "VAS": "violon"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-07",
+     "who": "BER",
+     "fr": "Stop ! Stop ! Le carillon !",
+     "en": "Stop! Stop! The chimes!",
+     "act": "Furious, waving both arms."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-08",
+     "who": "BER",
+     "fr": "Le carillon est sur le disque ! Une fois !",
+     "en": "The chimes are on the record! Once!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-ISI-03",
+     "who": "ISI",
+     "fr": "Le carillon est sur le disque… Alors, le disque dit l'heure !",
+     "en": "The chimes are on the record… So the record tells the time!",
+     "act": "Fascinated."
+    },
+    {
+     "t": "q",
+     "id": "C6-S04-Q02",
+     "who": "NGU",
+     "fr": "Sur le disque, le carillon : une fois. Il est… ?",
+     "en": "On the record, the chimes: once. It's… ?",
+     "opts": [
+      {
+       "fr": "six heures et quart",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "six heures et demie",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "sept heures moins le quart",
+       "icon": "🕰️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C6-S04-NGU-W02",
+      "fr": "Non… Une fois : et quart. Six heures et quart.",
+      "en": "No… Once: quarter past. A quarter past six."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "18h15"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-09",
+     "who": "BER",
+     "fr": "Un disque de cire… perdu ! Je le casse.",
+     "en": "One wax disc… wasted! I'll break it.",
+     "act": "Snaps the spoiled disc in two and drops it in the bin."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-10",
+     "who": "BER",
+     "fr": "La règle : le carillon sonne… et après, on chante. Quinze minutes sans carillon !",
+     "en": "The rule: the chimes ring… and after that, we sing. Fifteen minutes without chimes!",
+     "simple": "Le carillon… et après, on chante !"
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-VAS-02",
+     "who": "VAS",
+     "fr": "Nous attendons. Six heures et demie.",
+     "en": "We wait. Half past six.",
+     "act": "Calm, tuning his violin."
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "18h30",
+      "carillon": [
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-2",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-11",
+     "who": "BER",
+     "fr": "Deux fois ! Six heures et demie. Maintenant… on chante !",
+     "en": "Twice! Half past six. Now… we sing!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null,
+      "rec": true,
+      "waxes": 3,
+      "pose": {
+       "VAS": "violon",
+       "LIN": "sing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-LIN-04",
+     "who": "LIN",
+     "fr": "La lune… la lune de Shanghai… la lune sur le fleuve…",
+     "en": "The moon… the moon of Shanghai… the moon on the river…",
+     "act": "She sings the whole song. Everyone holds their breath."
+    },
+    {
+     "t": "set",
+     "r": {
+      "rec": false,
+      "pose": {
+       "VAS": "violon"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-12",
+     "who": "BER",
+     "fr": "Parfait ! C'est le bon !",
+     "en": "Perfect! That's the one!",
+     "act": "Ecstatic."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-LIN-05",
+     "who": "LIN",
+     "fr": "Merci, Vassiliev. Votre violon… c'est la lune !",
+     "en": "Thank you, Vassiliev. Your violin… it's the moon!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-VAS-03",
+     "who": "VAS",
+     "fr": "Merci, Lin Mei.",
+     "en": "Thank you, Lin Mei.",
+     "act": "Moved, very quiet."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-13",
+     "who": "BER",
+     "fr": "J'écris dans la cire : « Prise 2 ». Et maintenant, dans la boîte !",
+     "en": "I write in the wax: 'Take 2'. And now, into the box!",
+     "act": "Scratches the number into the centre of the wax with a stylus, slides the disc into a flat box."
+    },
+    {
+     "t": "set",
+     "r": {
+      "box": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-14",
+     "who": "BER",
+     "fr": "La boîte, dans l'armoire. Et je ferme à clé.",
+     "en": "The box, in the cabinet. And I lock it.",
+     "act": "Turns a little key."
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-ISI-04",
+     "who": "ISI",
+     "fr": "La clé de l'armoire… Vous avez la clé ? Vous seul ?",
+     "en": "The cabinet key… You have the key? You alone?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S04-BER-15",
+     "who": "BER",
+     "fr": "Moi… et Vassiliev. Il travaille ici tous les jours.",
+     "en": "Me… and Vassiliev. He works here every day."
+    },
+    {
+     "t": "set",
+     "r": {
+      "cabZoom": true
+     }
+    },
+    {
+     "t": "q",
+     "id": "C6-S04-Q03",
+     "who": "ISI",
+     "fr": "Maintenant, combien de disques sans musique ?",
+     "en": "Now, how many discs without music?",
+     "opts": [
+      {
+       "fr": "trois",
+       "icon": "3️⃣"
+      },
+      {
+       "fr": "quatre",
+       "icon": "4️⃣"
+      },
+      {
+       "fr": "cinq",
+       "icon": "5️⃣"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C6-S04-ISI-W03",
+      "fr": "Non… Comptez : un, deux, trois. Deux disques ont la chanson.",
+      "en": "No… Count: one, two, three. Two discs have the song."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "cabZoom": null
+     }
+    }
+   ],
+   "music": "studio6"
+  },
+  {
+   "id": "C6-S05",
+   "title": "L'étiquette",
+   "time": "18h40",
+   "timeSay": "Il est sept heures moins vingt.",
+   "render": {
+    "place": "studio6",
+    "light": "soir",
+    "who": [
+     "ISI",
+     "NGU",
+     "BER",
+     "LIN",
+     "VAS"
+    ],
+    "waxes": 3,
+    "box": true
+   },
+   "steps": [
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       3,
+       0
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-3",
+     "wait": true
+    },
+    {
+     "t": "q",
+     "id": "C6-S05-Q01",
+     "who": "NGU",
+     "fr": "Trois fois. Il est… ?",
+     "en": "Three times. It's… ?",
+     "opts": [
+      {
+       "fr": "sept heures et quart",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "sept heures et demie",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "sept heures moins le quart",
+       "icon": "🕰️"
+      }
+     ],
+     "ans": 2,
+     "wrong": {
+      "id": "C6-S05-NGU-W01",
+      "fr": "Non… Trois fois : moins le quart. Sept heures moins le quart.",
+      "en": "No… Three times: quarter to. A quarter to seven."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null,
+      "time": "18h45"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-BER-01",
+     "who": "BER",
+     "fr": "Et voilà l'étiquette du disque ! Regardez !",
+     "en": "And here's the record's label! Look!",
+     "act": "Holds up a round printed paper label, very proud."
+    },
+    {
+     "t": "set",
+     "r": {
+      "label": "bertin"
+     }
+    },
+    {
+     "t": "look",
+     "id": "C6-S05-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "The printed label credits the music to L. Bertin."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-LIN-01",
+     "who": "LIN",
+     "fr": "« Musique : L. Bertin » ? Mais… la musique, c'est Vassiliev !",
+     "en": "'Music: L. Bertin'? But… the music is Vassiliev's!",
+     "act": "Shocked."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-BER-02",
+     "who": "BER",
+     "fr": "Le studio, c'est moi. Le piano, c'est moi. La cire, c'est moi. Alors… la musique, c'est moi !",
+     "en": "The studio is me. The piano is me. The wax is me. So… the music is me!",
+     "simple": "Le studio est à moi. Alors, la musique… aussi !",
+     "act": "Pompous logic, finger raised."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-VAS-01",
+     "who": "VAS",
+     "fr": "Bien sûr, monsieur le directeur.",
+     "en": "Of course, Director.",
+     "act": "Cold, perfectly controlled. Only his hand tightens on the violin case."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-ISI-01",
+     "who": "ISI",
+     "fr": "Hmm.",
+     "en": "Hmm.",
+     "act": "One eyebrow up. He writes something in his notebook."
+    },
+    {
+     "t": "q",
+     "id": "C6-S05-Q02",
+     "who": "ISI",
+     "fr": "Sur l'étiquette, la musique est de qui ?",
+     "en": "On the label, whose is the music?",
+     "opts": [
+      {
+       "fr": "Vassiliev",
+       "icon": "🎻"
+      },
+      {
+       "fr": "Bertin",
+       "icon": "💼"
+      },
+      {
+       "fr": "Lin Mei",
+       "icon": "🎤"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C6-S05-ISI-W02",
+      "fr": "Non… Regardez l'étiquette : « Musique : L. Bertin ».",
+      "en": "No… Look at the label: 'Music: L. Bertin'."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "label": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-BER-03",
+     "who": "BER",
+     "fr": "Demain, vendredi, à dix heures du matin, l'usine fait les disques. Mille disques !",
+     "en": "Tomorrow, Friday, at ten in the morning, the factory makes the records. A thousand records!",
+     "simple": "Demain matin, dix heures : l'usine. Mille disques !"
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-LIN-02",
+     "who": "LIN",
+     "fr": "Moi, je reste ici. Avec Vassiliev, je répète la deuxième chanson. Au piano.",
+     "en": "I'm staying here. With Vassiliev, I'm rehearsing the second song. At the piano.",
+     "simple": "Je reste. Je répète avec Vassiliev."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-BER-04",
+     "who": "BER",
+     "fr": "Moi, je dîne au Cercle. Bonsoir !",
+     "en": "Me, I'm dining at the Club. Good evening!",
+     "act": "Puts on his hat and coat."
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "19h00",
+      "carillon": [
+       4,
+       7
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-h7",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-NGU-01",
+     "who": "NGU",
+     "fr": "Sept heures ! On mange ? Chez Madame Olga !",
+     "en": "Seven o'clock! Shall we eat? At Madame Olga's!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-ISI-02",
+     "who": "ISI",
+     "fr": "Bonsoir, mademoiselle. Bonsoir, monsieur Vassiliev.",
+     "en": "Good evening, mademoiselle. Good evening, Mr Vassiliev."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-VAS-02",
+     "who": "VAS",
+     "fr": "Bonsoir.",
+     "en": "Good evening.",
+     "act": "Doesn't look up from the piano."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "AHF",
+       "LIN",
+       "VAS"
+      ],
+      "pose": {
+       "VAS": "standing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-AHF-01",
+     "who": "AHF",
+     "fr": "Journal ! Le journal du soir !",
+     "en": "Paper! The evening paper!",
+     "act": "Pops his head in at the door."
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-AHF-02",
+     "who": "AHF",
+     "fr": "Le soir, je suis en bas, à la grande porte. Jusqu'à huit heures et quart !",
+     "en": "In the evening I'm downstairs, at the main door. Until a quarter past eight!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S05-ISI-03",
+     "who": "ISI",
+     "fr": "Jusqu'à huit heures et quart… Bon courage, Ah-Fu !",
+     "en": "Until a quarter past eight… Good luck, Ah-Fu!",
+     "act": "Buys a paper."
+    }
+   ],
+   "music": "studio6"
+  },
+  {
+   "id": "C6-S06",
+   "title": "Le soir chez Olga",
+   "time": "20h45",
+   "timeSay": "Il est neuf heures moins le quart.",
+   "render": {
+    "place": "cafe6",
+    "light": "soir",
+    "who": [
+     "ISI",
+     "NGU",
+     "OLG"
+    ],
+    "records": 12
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C6-S06-OLG-01",
+     "who": "OLG",
+     "fr": "Du bortsch ! Des pirojki ! Mangez, mangez !",
+     "en": "Borscht! Pirozhki! Eat, eat!",
+     "act": "Plates everywhere. Steam from the samovar."
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-ISI-01",
+     "who": "ISI",
+     "fr": "Délicieux, madame !",
+     "en": "Delicious, madame!",
+     "act": "Mouth full."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "OLG",
+       "VAS"
+      ],
+      "pose": {
+       "VAS": "carton"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-OLG-02",
+     "who": "OLG",
+     "fr": "Ah ! Vassiliev ! Neuf heures moins le quart ! Tu es en retard !",
+     "en": "Ah! Vassiliev! A quarter to nine! You're late!",
+     "act": "Points at her wall clock, scolding."
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-VAS-01",
+     "who": "VAS",
+     "fr": "En retard ? Je suis parti du studio à huit heures moins le quart. Le tramway est lent.",
+     "en": "Late? I left the studio at a quarter to eight. The tram is slow.",
+     "simple": "Parti à huit heures moins le quart. Le tramway… lent.",
+     "act": "A little too quick. He carries his violin case and a big flat music portfolio."
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-ISI-02",
+     "who": "ISI",
+     "fr": "Huit heures moins le quart…",
+     "en": "A quarter to eight…",
+     "act": "To himself. One eyebrow rises, all alone."
+    },
+    {
+     "t": "q",
+     "id": "C6-S06-Q01",
+     "who": "ISI",
+     "fr": "Vassiliev arrive au café à quelle heure ?",
+     "en": "What time does Vassiliev arrive at the café?",
+     "opts": [
+      {
+       "fr": "huit heures moins le quart",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "huit heures et demie",
+       "icon": "🕰️"
+      },
+      {
+       "fr": "neuf heures moins le quart",
+       "icon": "🕰️"
+      }
+     ],
+     "ans": 2,
+     "wrong": {
+      "id": "C6-S06-ISI-W01",
+      "fr": "Non… Regardez la pendule. Olga dit : neuf heures moins le quart !",
+      "en": "No… Look at the clock. Olga says: a quarter to nine!"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-OLG-05",
+     "who": "OLG",
+     "fr": "Et ce grand carton ?",
+     "en": "And this big portfolio?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-VAS-03",
+     "who": "VAS",
+     "fr": "Ma musique, Olga.",
+     "en": "My music, Olga.",
+     "act": "Puts the portfolio down by the record shelf."
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-VAS-02",
+     "who": "VAS",
+     "fr": "Olga, je joue ?",
+     "en": "Olga, shall I play?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-OLG-03",
+     "who": "OLG",
+     "fr": "Joue !",
+     "en": "Play!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "VAS": "violon"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-NGU-01",
+     "who": "NGU",
+     "fr": "Monsieur Ménard… la vie à Shanghai, c'est ça : du thé, de la musique, des amis.",
+     "en": "Mr Ménard… life in Shanghai is this: tea, music, friends.",
+     "act": "Warm, raising his tea glass."
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-ISI-03",
+     "who": "ISI",
+     "fr": "Et le mystère ?",
+     "en": "And the mystery?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-NGU-02",
+     "who": "NGU",
+     "fr": "Pas de mystère, monsieur. Pas ce soir.",
+     "en": "No mystery, sir. Not tonight.",
+     "act": "Laughs."
+    },
+    {
+     "t": "set",
+     "r": {
+      "time": "21h45",
+      "records": 13,
+      "pose": {
+       "VAS": "standing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-ISI-04",
+     "who": "ISI",
+     "fr": "Dix heures moins le quart ! Au lit !",
+     "en": "A quarter to ten! Bedtime!",
+     "act": "Stands, stretches, yawns hugely."
+    },
+    {
+     "t": "set",
+     "r": {
+      "shelfZoom": true
+     }
+    },
+    {
+     "t": "look",
+     "id": "C6-S06-LOOK2",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "Olga's shelf now holds thirteen records (the master is there)."
+    },
+    {
+     "t": "set",
+     "r": {
+      "shelfZoom": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S06-OLG-04",
+     "who": "OLG",
+     "fr": "Bonne nuit, monsieur l'inspecteur !",
+     "en": "Good night, inspector!"
+    }
+   ],
+   "music": "cafe6"
+  },
+  {
+   "id": "C6-S07",
+   "title": "Le disque !",
+   "time": "8h00",
+   "timeSay": "Il est huit heures du matin.",
+   "render": {
+    "place": "studio6",
+    "light": "matin",
+    "who": [
+     "ISI",
+     "NGU",
+     "BER"
+    ],
+    "waxes": 2,
+    "box": true,
+    "pose": {
+     "BER": "panic"
+    }
+   },
+   "steps": [
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       4,
+       8
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-h8",
+     "wait": true
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-BER-01",
+     "who": "BER",
+     "fr": "Inspecteur ! Brigadier ! Le disque ! Le disque de Lin Mei !",
+     "en": "Inspector! Sergeant! The record! Lin Mei's record!",
+     "act": "Hair everywhere, no tie, in a panic."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-ISI-01",
+     "who": "ISI",
+     "fr": "Calmez-vous, monsieur. Qu'est-ce qu'il y a ?",
+     "en": "Calm down, sir. What's the matter?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-BER-02",
+     "who": "BER",
+     "fr": "Ce matin, vendredi, à sept heures et demie, j'ouvre l'armoire. La boîte est là.",
+     "en": "This morning, Friday, at half past seven, I open the cabinet. The box is there."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-BER-03",
+     "who": "BER",
+     "fr": "Mais le disque dans la boîte… il n'a pas de numéro ! Pas de « Prise 2 » !",
+     "en": "But the disc in the box… it has no number! No 'Take 2'!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-BER-04",
+     "who": "BER",
+     "fr": "J'écoute… et c'est un violon ! Ce n'est pas Lin Mei !",
+     "en": "I listen… and it's a violin! It isn't Lin Mei!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-ISI-02",
+     "who": "ISI",
+     "fr": "Alors, le disque de Lin Mei…",
+     "en": "So, Lin Mei's record…"
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-BER-05",
+     "who": "BER",
+     "fr": "Volé ! Et à dix heures, l'usine ! Mille disques !",
+     "en": "Stolen! And at ten, the factory! A thousand records!",
+     "act": "Collapses onto the piano stool."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-NGU-01",
+     "who": "NGU",
+     "fr": "Monsieur Bertin, et la grande porte, la nuit ?",
+     "en": "Mr Bertin, and the main door, at night?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-BER-06",
+     "who": "BER",
+     "fr": "La grande porte ? Le soir, à dix heures, je ferme. La clé de la grande porte : moi seul ! Ce matin, elle est fermée.",
+     "en": "The main door? In the evening, at ten, I lock it. The key to the main door: me alone! This morning it's locked.",
+     "simple": "Dix heures du soir : je ferme. Ma clé. Seulement moi."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-ISI-03",
+     "who": "ISI",
+     "fr": "Huit heures. L'usine, à dix heures. Nous avons deux heures.",
+     "en": "Eight o'clock. The factory, at ten. We have two hours.",
+     "act": "Takes out his notebook. Suddenly very calm."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "BER",
+       "LIN",
+       "VAS",
+       "OLG",
+       "AHF"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-LIN-01",
+     "who": "LIN",
+     "fr": "Mon disque ? Volé ?",
+     "en": "My record? Stolen?",
+     "act": "Arriving, pale."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-VAS-01",
+     "who": "VAS",
+     "fr": "Volé ? … Non.",
+     "en": "Stolen? … No.",
+     "act": "Arriving behind her with his violin case. Very still."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-OLG-01",
+     "who": "OLG",
+     "fr": "Des pirojki pour tout le monde ! … Oh. Qu'est-ce qu'il y a ?",
+     "en": "Pirozhki for everyone! … Oh. What's going on?",
+     "act": "A basket on her arm."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-AHF-01",
+     "who": "AHF",
+     "fr": "Journal ! … Monsieur ? Pourquoi tout le monde est triste ?",
+     "en": "Paper! … Sir? Why is everyone sad?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-NGU-02",
+     "who": "NGU",
+     "fr": "Monsieur Ménard… c'est un mystère. Enfin !",
+     "en": "Mr Ménard… it's a mystery. At last!",
+     "act": "Half a smile."
+    },
+    {
+     "t": "line",
+     "id": "C6-S07-ISI-04",
+     "who": "ISI",
+     "fr": "Enfin. Au travail !",
+     "en": "At last. To work!"
+    }
+   ],
+   "music": "drame6"
+  }
+ ],
+ "investigation": {
+  "render": {
+   "place": "studio6",
+   "light": "matin",
+   "time": "8h30",
+   "who": [
+    "ISI",
+    "NGU",
+    "BER",
+    "LIN",
+    "VAS",
+    "OLG",
+    "AHF"
+   ],
+   "waxes": 2,
+   "box": true
+  },
+  "intro": {
+   "id": "C6-HUB-ISI-01",
+   "who": "ISI",
+   "fr": "Huit heures et demie. Le disque de Lin Mei… volé. À dix heures, l'usine. Posez des questions. Regardez. Écoutez. Et avec le carnet : pensez !",
+   "en": "Half past eight. Lin Mei's record… stolen. At ten, the factory. Ask questions. Look. Listen. And the notebook… think!"
+  },
+  "asks": {
+   "ou": {
+    "id": "C6-HUB-ISI-OU",
+    "fr": "Hier soir, après sept heures, vous êtes où ?",
+    "en": "Last night, after seven, where are you?",
+    "icon": "📍",
+    "label": "Où ?"
+   },
+   "quoi": {
+    "id": "C6-HUB-ISI-QUOI",
+    "fr": "Qu'est-ce que vous faites ?",
+    "en": "What are you doing?",
+    "icon": "✋",
+    "label": "Quoi ?"
+   },
+   "qui": {
+    "id": "C6-HUB-ISI-QUI",
+    "fr": "Vous voyez qui ?",
+    "en": "Who do you see?",
+    "icon": "👀",
+    "label": "Qui ?"
+   }
+  },
+  "people": {
+   "LIN": {
+    "ou": {
+     "id": "C6-HUB-LIN-OU",
+     "fr": "Ici, au studio. Et à huit heures, je pars. J'entends le carillon : quatre fois, et huit BONG.",
+     "en": "Here, at the studio. And at eight I leave. I hear the chimes: four times, and eight BONGs.",
+     "clue": "LIN_PART"
+    },
+    "quoi": {
+     "id": "C6-HUB-LIN-QUOI",
+     "fr": "Je répète la deuxième chanson, avec Vassiliev, au piano. Pas de machine, pas de disque.",
+     "en": "I rehearse the second song, with Vassiliev, at the piano. No machine, no record.",
+     "clue": "LIN_REPETE"
+    },
+    "qui": {
+     "id": "C6-HUB-LIN-QUI",
+     "fr": "Vassiliev. À huit heures moins le quart, il dit : « Bonsoir ! » Et il sort du studio. Avant moi.",
+     "en": "Vassiliev. At a quarter to eight, he says: 'Good evening!' And he goes out of the studio. Before me.",
+     "clue": "LIN_VAS"
+    }
+   },
+   "VAS": {
+    "ou": {
+     "id": "C6-HUB-VAS-OU",
+     "fr": "Ici, avec Lin Mei. Et à huit heures moins le quart, je pars.",
+     "en": "Here, with Lin Mei. And at a quarter to eight, I leave.",
+     "clue": "VAS_PART"
+    },
+    "quoi": {
+     "id": "C6-HUB-VAS-QUOI",
+     "fr": "Je prends le tramway. Et chez Olga, je joue du violon. Jusqu'à minuit.",
+     "en": "I take the tram. And at Olga's, I play the violin. Until midnight."
+    },
+    "qui": {
+     "id": "C6-HUB-VAS-QUI",
+     "fr": "Lin Mei, au piano. Après, la rue, le brouillard… personne. Et chez Olga : vous !",
+     "en": "Lin Mei, at the piano. Then the street, the fog… nobody. And at Olga's: you!"
+    }
+   },
+   "BER": {
+    "ou": {
+     "id": "C6-HUB-BER-OU",
+     "fr": "Au Cercle. Je dîne de sept heures et demie à neuf heures et demie.",
+     "en": "At the Club. I dine from half past seven to half past nine."
+    },
+    "quoi": {
+     "id": "C6-HUB-BER-QUOI",
+     "fr": "À dix heures, je reviens ici. Je ferme la grande porte, à clé. Tout est noir. Je ne monte pas au studio.",
+     "en": "At ten I come back here. I lock the main door. Everything is dark. I don't go up to the studio.",
+     "clue": "PORTE_NUIT"
+    },
+    "qui": {
+     "id": "C6-HUB-BER-QUI",
+     "fr": "Au Cercle ? Des banquiers. Et mon dîner !",
+     "en": "At the Club? Bankers. And my dinner!"
+    }
+   },
+   "OLG": {
+    "ou": {
+     "id": "C6-HUB-OLG-OU",
+     "fr": "Dans mon café. Toute la soirée. Toute !",
+     "en": "In my café. All evening. All of it!"
+    },
+    "quoi": {
+     "id": "C6-HUB-OLG-QUOI",
+     "fr": "Je fais le bortsch. Et Vassiliev arrive à neuf heures moins le quart. Ma pendule ne ment pas !",
+     "en": "I make the borscht. And Vassiliev arrives at a quarter to nine. My clock doesn't lie!",
+     "clue": "VAS_OLGA"
+    },
+    "qui": {
+     "id": "C6-HUB-OLG-QUI",
+     "fr": "Vassiliev joue chez moi jusqu'à minuit. Et l'inspecteur, le brigadier… et des musiciens !",
+     "en": "Vassiliev plays at my place until midnight. And the inspector, the sergeant… and musicians!"
+    }
+   },
+   "AHF": {
+    "ou": {
+     "id": "C6-HUB-AHF-OU",
+     "fr": "En bas, à la grande porte. Je vends le journal du soir. Jusqu'à huit heures et quart.",
+     "en": "Downstairs, at the main door. I sell the evening paper. Until a quarter past eight.",
+     "clue": "AHF_PORTE"
+    },
+    "quoi": {
+     "id": "C6-HUB-AHF-QUOI",
+     "fr": "À huit heures, Mademoiselle Lin Mei part. Je compte les BONG avec elle : huit ! Et à huit heures et quart, je rentre à la maison.",
+     "en": "At eight, Miss Lin Mei leaves. I count the BONGs with her: eight! And at a quarter past eight I go home."
+    },
+    "qui": {
+     "id": "C6-HUB-AHF-QUI",
+     "fr": "Vous et le brigadier, à sept heures. Après, Mademoiselle Lin Mei. Seulement elle. La grande porte, c'est la seule porte ! Et Monsieur Vassiliev ? Je ne le vois pas.",
+     "en": "You and the sergeant, at seven. Then Miss Lin Mei. Only her. The main door is the only door! And Mr Vassiliev? I don't see him.",
+     "clue": "AHF_PAS_VAS"
+    }
+   }
+  },
+  "objects": [
+   {
+    "id": "armoire",
+    "word": "armoire",
+    "label": "l'armoire",
+    "say": {
+     "id": "C6-HUB-OBJ-ARMOIRE",
+     "fr": "L'armoire. Elle n'est pas cassée. La boîte de « La Lune de Shanghai »… et les disques sans musique. Comptons : un, deux. Deux disques.",
+     "en": "The cabinet. It isn't broken. The box of 'The Moon of Shanghai'… and the discs without music. Let's count: one, two. Two discs."
+    },
+    "clue": "CIRE_2"
+   },
+   {
+    "id": "disque",
+    "word": "disque",
+    "label": "le disque de la boîte",
+    "listen": "disque-violon",
+    "say": {
+     "id": "C6-HUB-OBJ-DISQUE",
+     "fr": "Le disque de la boîte. Pas de numéro. Écoutons…",
+     "en": "The disc from the box. No number. Let's listen…"
+    },
+    "clue": "DISQUE_VIOLON"
+   },
+   {
+    "id": "etiquette",
+    "word": "etiquette",
+    "label": "l'étiquette",
+    "say": {
+     "id": "C6-HUB-OBJ-ETIQ",
+     "fr": "L'étiquette du disque : « Musique : L. Bertin ».",
+     "en": "The record's label: 'Music: L. Bertin'."
+    },
+    "clue": "ETIQ_BERTIN"
+   },
+   {
+    "id": "carte",
+    "word": "carte",
+    "label": "la carte",
+    "say": {
+     "id": "C6-HUB-OBJ-CARTE",
+     "fr": "Par terre, près de l'armoire, une carte : « Disques Lotus. Rue de Nankin. Vendredi, dix heures. »",
+     "en": "On the floor, near the cabinet, a card: 'Lotus Records. Nanking Road. Friday, ten o'clock.'"
+    },
+    "clue": "CARTE_LOTUS"
+   },
+   {
+    "id": "fenetre",
+    "word": "fenetre",
+    "label": "la fenêtre",
+    "say": {
+     "id": "C6-HUB-OBJ-FENETRE",
+     "fr": "La fenêtre est ouverte. Là-bas, dans le brouillard : l'horloge de la Douane.",
+     "en": "The window is open. Over there, in the fog: the Customs House clock."
+    },
+    "clue": "FENETRE"
+   }
+  ],
+  "show": {
+   "DISQUE_VIOLON:OLG": {
+    "id": "C6-HUB-SHOW-DISQ-OLG",
+    "fr": "Un disque de cire ? Épais ? … Oh ! Ce matin, chez moi, il y a treize disques. Treize ! Un disque épais. Sans étiquette.",
+    "en": "A wax disc? Thick? … Oh! This morning, at my place, there are thirteen records. Thirteen! A thick record. With no label.",
+    "clue": "OLGA_13"
+   },
+   "DISQUE_VIOLON:LIN": {
+    "id": "C6-HUB-SHOW-DISQ-LIN",
+    "fr": "Ce violon… c'est Vassiliev. Personne ne joue comme lui.",
+    "en": "That violin… it's Vassiliev. Nobody plays like him.",
+    "clue": "VIOLON_VAS"
+   },
+   "DISQUE_VIOLON:BER": {
+    "id": "C6-HUB-SHOW-DISQ-BER",
+    "fr": "Un violon ! Moi, je ne joue pas du violon. Je joue… un peu de piano.",
+    "en": "A violin! I don't play the violin. I play… a little piano."
+   },
+   "DISQUE_VIOLON:VAS": {
+    "id": "C6-HUB-SHOW-DISQ-VAS",
+    "fr": "Un violon. À Shanghai, il y a beaucoup de violons.",
+    "en": "A violin. In Shanghai there are lots of violins."
+   },
+   "DISQUE_VIOLON:AHF": {
+    "id": "C6-HUB-SHOW-DISQ-AHF",
+    "fr": "Le carillon est dans le disque ! Écoutez bien, monsieur. Combien de fois ?",
+    "en": "The chimes are in the record! Listen carefully, sir. How many times?"
+   },
+   "CARTE_LOTUS:LIN": {
+    "id": "C6-HUB-SHOW-CARTE-LIN",
+    "fr": "Disques Lotus… Oui, j'ai la même carte. Dans mon sac. Regardez. Monsieur Chen, le directeur de Lotus, veut ma voix. C'est un homme honnête. Mais je dis non.",
+    "en": "Lotus Records… Yes, I have the same card. In my bag. Look. Mr Chen, the director of Lotus, wants my voice. He's an honest man. But I say no.",
+    "clue": "LIN_CARTE"
+   },
+   "CARTE_LOTUS:BER": {
+    "id": "C6-HUB-SHOW-CARTE-BER2",
+    "fr": "Lotus ! Ils veulent toutes mes chansons ! … Lin Mei, c'est votre carte ?",
+    "en": "Lotus! They want all my songs! … Lin Mei, is this your card?"
+   },
+   "CARTE_LOTUS:VAS": {
+    "id": "C6-HUB-SHOW-CARTE-VAS",
+    "fr": "Une carte… Je ne sais pas.",
+    "en": "A card… I don't know."
+   },
+   "CARTE_LOTUS:OLG": {
+    "id": "C6-HUB-SHOW-CARTE-OLG",
+    "fr": "La rue de Nankin ? C'est de l'autre côté de l'avenue. La Concession internationale.",
+    "en": "Nanking Road? It's on the other side of the avenue. The International Settlement."
+   },
+   "CARTE_LOTUS:AHF": {
+    "id": "C6-HUB-SHOW-CARTE-AHF2",
+    "fr": "Lotus ? Rue de Nankin ? Le tramway, et après, à pied. Je connais !",
+    "en": "Lotus? Nanking Road? The tram, and then on foot. I know it!"
+   },
+   "ETIQ_BERTIN:VAS": {
+    "id": "C6-HUB-SHOW-ETIQ-VAS",
+    "fr": "« Musique : L. Bertin »… Dix chansons. Dix ! Et sur les disques, jamais mon nom.",
+    "en": "'Music: L. Bertin'… Ten songs. Ten! And on the records, never my name.",
+    "clue": "VAS_NOM"
+   },
+   "ETIQ_BERTIN:LIN": {
+    "id": "C6-HUB-SHOW-ETIQ-LIN",
+    "fr": "Ce n'est pas juste. La musique est de Vassiliev.",
+    "en": "It's not fair. The music is Vassiliev's."
+   },
+   "ETIQ_BERTIN:BER": {
+    "id": "C6-HUB-SHOW-ETIQ-BER",
+    "fr": "Le studio paie tout. Alors, mon nom ! C'est normal.",
+    "en": "The studio pays for everything. So, my name! It's normal."
+   },
+   "ETIQ_BERTIN:OLG": {
+    "id": "C6-HUB-SHOW-ETIQ-OLG",
+    "fr": "Pauvre Vassiliev. Toujours le nom d'un autre.",
+    "en": "Poor Vassiliev. Always someone else's name."
+   },
+   "CIRE_2:BER": {
+    "id": "C6-HUB-SHOW-CIRE-BER",
+    "fr": "Deux disques sans musique ? Mais hier soir : trois ! Et l'armoire est fermée à clé. La clé de l'armoire : moi… et Vassiliev.",
+    "en": "Two discs without music? But last night: three! And the cabinet is locked. The cabinet key: me… and Vassiliev.",
+    "clue": "CLES"
+   },
+   "CIRE_2:VAS": {
+    "id": "C6-HUB-SHOW-CIRE-VAS",
+    "fr": "La cire ? Je ne compte pas la cire, moi.",
+    "en": "The wax? I don't count the wax."
+   },
+   "AHF_PAS_VAS:VAS": {
+    "id": "C6-HUB-SHOW-AHF-VAS",
+    "fr": "L'enfant ne voit pas bien. Il y a du brouillard !",
+    "en": "The child doesn't see well. There's fog!"
+   },
+   "AHF_PAS_VAS:AHF": {
+    "id": "C6-HUB-SHOW-AHF-AHF",
+    "fr": "Je vois très bien ! Je vois tous les tramways !",
+    "en": "I see very well! I see all the trams!"
+   },
+   "VAS_OLGA:VAS": {
+    "id": "C6-HUB-SHOW-OLGA-VAS2",
+    "fr": "Neuf heures moins le quart… Oui. Le tramway est lent.",
+    "en": "A quarter to nine… Yes. The tram is slow."
+   },
+   "VAS_OLGA:AHF": {
+    "id": "C6-HUB-SHOW-OLGA-AHF",
+    "fr": "Du quai à l'avenue Joffre ? Quinze minutes. Toujours !",
+    "en": "From the quay to Avenue Joffre? Fifteen minutes. Always!",
+    "clue": "TRAM_15"
+   },
+   "VAS_PART:AHF": {
+    "id": "C6-HUB-SHOW-PART-AHF",
+    "fr": "Huit heures moins le quart ? Je ne vois pas Monsieur Vassiliev ! Et du quai à l'avenue Joffre, en tramway : quinze minutes.",
+    "en": "A quarter to eight? I don't see Mr Vassiliev! And from the quay to Avenue Joffre, by tram: fifteen minutes.",
+    "clue": "TRAM_15"
+   },
+   "VAS_PART:LIN": {
+    "id": "C6-HUB-SHOW-PART-LIN",
+    "fr": "Oui. À huit heures moins le quart, il dit « Bonsoir ! ». Et il sort du studio.",
+    "en": "Yes. At a quarter to eight, he says 'Good evening!'. And he goes out of the studio."
+   },
+   "VAS_PART:OLG": {
+    "id": "C6-HUB-SHOW-PART-OLG",
+    "fr": "Huit heures moins le quart ? Mais il arrive chez moi à neuf heures moins le quart !",
+    "en": "A quarter to eight? But he arrives at my place at a quarter to nine!"
+   },
+   "VAS_OLGA:OLG": {
+    "id": "C6-HUB-SHOW-OLGA-OLG",
+    "fr": "Neuf heures moins le quart. Et ce matin, mes disques… treize ! Un disque épais, sans étiquette.",
+    "en": "A quarter to nine. And this morning, my records… thirteen! A thick record, with no label.",
+    "clue": "OLGA_13"
+   },
+   "CIRE_2:OLG": {
+    "id": "C6-HUB-SHOW-CIRE-OLG",
+    "fr": "Des disques de cire ? Épais ? … Chez moi, ce matin, il y a un disque épais. Treize disques !",
+    "en": "Wax discs? Thick? … At my place this morning there's a thick record. Thirteen records!",
+    "clue": "OLGA_13"
+   },
+   "default": {
+    "id": "C6-HUB-SHOW-DEF",
+    "fr": "Hmm ? Je ne sais pas.",
+    "en": "Hmm? I don't know."
+   }
+  }
+ },
+ "clues": {
+  "LIN_PART": {
+   "icon": "🕗",
+   "fr": "Lin Mei part du studio à huit heures. Elle entend le carillon : quatre fois, et huit BONG.",
+   "en": "Lin Mei leaves the studio at eight. She hears the chimes: four times, and eight BONGs.",
+   "showable": false,
+   "label": "Lin Mei part"
+  },
+  "LIN_REPETE": {
+   "icon": "🎹",
+   "fr": "Avant huit heures, Lin Mei et Vassiliev répètent au piano. Pas de machine, pas de disque.",
+   "en": "Before eight, Lin Mei and Vassiliev rehearse at the piano. No machine, no record.",
+   "showable": false,
+   "label": "le piano"
+  },
+  "LIN_VAS": {
+   "icon": "👋",
+   "fr": "Lin Mei : à huit heures moins le quart, Vassiliev dit « Bonsoir ! » et il sort du studio.",
+   "en": "Lin Mei: at a quarter to eight, Vassiliev says 'Good evening!' and goes out of the studio.",
+   "showable": false,
+   "label": "« Bonsoir ! »"
+  },
+  "VAS_PART": {
+   "icon": "🗣️",
+   "fr": "Vassiliev dit : « Je pars du studio à huit heures moins le quart. »",
+   "en": "Vassiliev says: 'I leave the studio at a quarter to eight.'",
+   "showable": true,
+   "label": "Vassiliev part"
+  },
+  "VAS_OLGA": {
+   "icon": "☕",
+   "fr": "Olga : Vassiliev arrive au café, avenue Joffre, à neuf heures moins le quart.",
+   "en": "Olga: Vassiliev arrives at the café, on Avenue Joffre, at a quarter to nine.",
+   "showable": true,
+   "label": "chez Olga"
+  },
+  "TRAM_15": {
+   "icon": "🚋",
+   "fr": "Ah-Fu : du quai à l'avenue Joffre, en tramway : quinze minutes. Toujours.",
+   "en": "Ah-Fu: from the quay to Avenue Joffre, by tram: fifteen minutes. Always.",
+   "showable": false,
+   "label": "le tramway"
+  },
+  "CLES": {
+   "icon": "🔑",
+   "fr": "L'armoire est fermée à clé. La clé de l'armoire : Bertin et Vassiliev.",
+   "en": "The cabinet is locked. The cabinet key: Bertin and Vassiliev.",
+   "showable": false,
+   "label": "la clé"
+  },
+  "PORTE_NUIT": {
+   "icon": "🚪",
+   "fr": "À dix heures du soir, Bertin ferme la grande porte. La clé de la grande porte : lui seul.",
+   "en": "At ten in the evening, Bertin locks the main door. The main door key: only he has it.",
+   "showable": false,
+   "label": "la grande porte"
+  },
+  "AHF_PORTE": {
+   "icon": "📰",
+   "fr": "Ah-Fu est en bas, à la grande porte, jusqu'à huit heures et quart.",
+   "en": "Ah-Fu is downstairs, at the main door, until a quarter past eight.",
+   "showable": false,
+   "label": "Ah-Fu à la porte"
+  },
+  "AHF_PAS_VAS": {
+   "icon": "🚫",
+   "fr": "La grande porte, c'est la seule porte. Ah-Fu ne voit pas Vassiliev partir.",
+   "en": "The main door is the only door. Ah-Fu doesn't see Vassiliev leave.",
+   "showable": true,
+   "label": "une seule porte"
+  },
+  "CIRE_2": {
+   "icon": "🕯️",
+   "fr": "Ce matin, dans l'armoire : deux disques sans musique. Hier soir : trois.",
+   "en": "This morning, in the cabinet: two discs without music. Last night: three.",
+   "showable": true,
+   "label": "la cire"
+  },
+  "DISQUE_VIOLON": {
+   "icon": "🎻",
+   "fr": "Le disque de la boîte : un violon joue « La Lune de Shanghai ». Et on entend le carillon !",
+   "en": "The disc in the box: a violin plays 'The Moon of Shanghai'. And you can hear the chimes!",
+   "showable": true,
+   "label": "le disque de la boîte"
+  },
+  "ETIQ_BERTIN": {
+   "icon": "🏷️",
+   "fr": "L'étiquette dit : « Musique : L. Bertin ».",
+   "en": "The label says: 'Music: L. Bertin'.",
+   "showable": true,
+   "label": "l'étiquette"
+  },
+  "CARTE_LOTUS": {
+   "icon": "🪷",
+   "fr": "Par terre : une carte des Disques Lotus. « Vendredi, dix heures. »",
+   "en": "On the floor: a Lotus Records card. 'Friday, ten o'clock.'",
+   "showable": true,
+   "label": "la carte"
+  },
+  "FENETRE": {
+   "icon": "🪟",
+   "fr": "La fenêtre du studio est ouverte. On entend le carillon de la Douane.",
+   "en": "The studio window is open. You can hear the Customs House chimes.",
+   "showable": false,
+   "label": "la fenêtre"
+  },
+  "VIOLON_VAS": {
+   "icon": "🎻",
+   "fr": "Lin Mei : ce violon, c'est Vassiliev. Personne ne joue comme lui.",
+   "en": "Lin Mei: that violin is Vassiliev. Nobody plays like him.",
+   "showable": false,
+   "label": "le violon"
+  },
+  "LIN_CARTE": {
+   "icon": "👜",
+   "fr": "Lin Mei a sa carte des Disques Lotus dans son sac.",
+   "en": "Lin Mei has her Lotus Records card in her bag.",
+   "showable": false,
+   "label": "le sac"
+  },
+  "VAS_NOM": {
+   "icon": "✍️",
+   "fr": "Vassiliev : dix chansons, et jamais son nom sur les disques.",
+   "en": "Vassiliev: ten songs, and never his name on the records.",
+   "showable": false,
+   "label": "le nom"
+  },
+  "OLGA_13": {
+   "icon": "💿",
+   "fr": "Chez Olga, ce matin : treize disques. Un disque épais, sans étiquette.",
+   "en": "At Olga's this morning: thirteen records. A thick record with no label.",
+   "showable": false,
+   "label": "treize disques"
+  }
+ },
+ "deductions": [
+  {
+   "id": "H1",
+   "title": "Le carillon",
+   "requires": [
+    "FENETRE",
+    "DISQUE_VIOLON"
+   ],
+   "items": [
+    {
+     "id": "H1a",
+     "text": "La fenêtre du studio est ___ : on entend le carillon.",
+     "opts": [
+      "ouverte",
+      "fermée"
+     ],
+     "ans": "ouverte",
+     "hint": "FENETRE"
+    },
+    {
+     "id": "H1b",
+     "text": "Une fois, c'est ___.",
+     "opts": [
+      "et quart",
+      "et demie",
+      "moins le quart"
+     ],
+     "ans": "et quart",
+     "hint": "SOUVENIR:C6-S01"
+    },
+    {
+     "id": "H1c",
+     "text": "Deux fois, c'est ___.",
+     "opts": [
+      "et quart",
+      "et demie",
+      "moins le quart"
+     ],
+     "ans": "et demie",
+     "hint": "SOUVENIR:C6-S02"
+    },
+    {
+     "id": "H1d",
+     "text": "Trois fois, c'est ___.",
+     "opts": [
+      "et quart",
+      "et demie",
+      "moins le quart"
+     ],
+     "ans": "moins le quart",
+     "hint": "SOUVENIR:C6-S05"
+    },
+    {
+     "id": "H1e",
+     "text": "Dans le disque de la boîte, le carillon sonne ___.",
+     "opts": [
+      "une fois",
+      "deux fois",
+      "trois fois"
+     ],
+     "ans": "une fois",
+     "hint": "DISQUE_VIOLON"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "title": "Le disque de la boîte",
+   "requires": [
+    "CIRE_2",
+    "CLES",
+    "DISQUE_VIOLON",
+    "VIOLON_VAS"
+   ],
+   "items": [
+    {
+     "id": "H2a",
+     "text": "Hier soir, après « La Lune de Shanghai » : ___ disques sans musique.",
+     "opts": [
+      "trois",
+      "cinq",
+      "deux"
+     ],
+     "ans": "trois",
+     "hint": "SOUVENIR:C6-S04"
+    },
+    {
+     "id": "H2b",
+     "text": "Ce matin, il y a ___ disques sans musique.",
+     "opts": [
+      "deux",
+      "trois",
+      "quatre"
+     ],
+     "ans": "deux",
+     "hint": "CIRE_2"
+    },
+    {
+     "id": "H2c",
+     "text": "Alors, hier soir, quelqu'un fait ___.",
+     "opts": [
+      "un disque",
+      "deux disques",
+      "trois disques"
+     ],
+     "ans": "un disque",
+     "hint": "CIRE_2"
+    },
+    {
+     "id": "H2d",
+     "text": "L'armoire n'est pas cassée. La clé de l'armoire : Bertin et ___.",
+     "opts": [
+      "Vassiliev",
+      "Lin Mei",
+      "Olga"
+     ],
+     "ans": "Vassiliev",
+     "hint": "CLES"
+    },
+    {
+     "id": "H2e",
+     "text": "Dans le disque de la boîte, on entend ___.",
+     "opts": [
+      "un violon",
+      "Lin Mei",
+      "un piano"
+     ],
+     "ans": "un violon",
+     "hint": "DISQUE_VIOLON"
+    },
+    {
+     "id": "H2f",
+     "text": "Ce violon, c'est ___.",
+     "opts": [
+      "Vassiliev",
+      "Bertin",
+      "Ah-Fu"
+     ],
+     "ans": "Vassiliev",
+     "hint": "VIOLON_VAS"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "title": "L'heure du disque",
+   "requires": [
+    "LIN_REPETE",
+    "LIN_PART",
+    "VAS_OLGA",
+    "PORTE_NUIT",
+    "DISQUE_VIOLON"
+   ],
+   "items": [
+    {
+     "id": "H3a",
+     "text": "Avant huit heures, Lin Mei et Vassiliev répètent. Pas de ___.",
+     "opts": [
+      "machine",
+      "piano",
+      "musique"
+     ],
+     "ans": "machine",
+     "hint": "LIN_REPETE"
+    },
+    {
+     "id": "H3b",
+     "text": "Lin Mei part à ___.",
+     "opts": [
+      "huit heures",
+      "sept heures",
+      "huit heures et demie"
+     ],
+     "ans": "huit heures",
+     "hint": "LIN_PART"
+    },
+    {
+     "id": "H3c",
+     "text": "Vassiliev arrive chez Olga à ___.",
+     "opts": [
+      "neuf heures moins le quart",
+      "huit heures et demie",
+      "huit heures moins le quart"
+     ],
+     "ans": "neuf heures moins le quart",
+     "hint": "VAS_OLGA"
+    },
+    {
+     "id": "H3d",
+     "text": "À neuf heures et quart, Vassiliev est ___.",
+     "opts": [
+      "chez Olga",
+      "au studio",
+      "au Cercle"
+     ],
+     "ans": "chez Olga",
+     "hint": "SOUVENIR:C6-S06"
+    },
+    {
+     "id": "H3e",
+     "text": "La nuit, après dix heures, la grande porte est ___.",
+     "opts": [
+      "fermée",
+      "ouverte"
+     ],
+     "ans": "fermée",
+     "hint": "PORTE_NUIT"
+    },
+    {
+     "id": "H3f",
+     "text": "Le disque de la boîte : le carillon sonne une fois. C'est à ___.",
+     "opts": [
+      "sept heures et quart",
+      "huit heures et quart",
+      "neuf heures et quart"
+     ],
+     "ans": "huit heures et quart",
+     "hint": "DISQUE_VIOLON"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "title": "Huit heures moins le quart",
+   "requires": [
+    "VAS_PART",
+    "LIN_VAS",
+    "AHF_PORTE",
+    "AHF_PAS_VAS",
+    "TRAM_15",
+    "VAS_OLGA"
+   ],
+   "items": [
+    {
+     "id": "H4a",
+     "text": "Vassiliev dit : « Je pars à ___. »",
+     "opts": [
+      "huit heures moins le quart",
+      "huit heures",
+      "huit heures et quart"
+     ],
+     "ans": "huit heures moins le quart",
+     "hint": "VAS_PART"
+    },
+    {
+     "id": "H4b",
+     "text": "Huit heures moins le quart, et quinze minutes de tramway : ___.",
+     "opts": [
+      "huit heures",
+      "huit heures et demie",
+      "neuf heures moins le quart"
+     ],
+     "ans": "huit heures",
+     "hint": "TRAM_15"
+    },
+    {
+     "id": "H4c",
+     "text": "Mais Vassiliev arrive chez Olga à ___.",
+     "opts": [
+      "neuf heures moins le quart",
+      "huit heures",
+      "huit heures moins le quart"
+     ],
+     "ans": "neuf heures moins le quart",
+     "hint": "VAS_OLGA"
+    },
+    {
+     "id": "H4d",
+     "text": "Ah-Fu est à la porte jusqu'à ___.",
+     "opts": [
+      "huit heures et quart",
+      "sept heures",
+      "huit heures moins le quart"
+     ],
+     "ans": "huit heures et quart",
+     "hint": "AHF_PORTE"
+    },
+    {
+     "id": "H4e",
+     "text": "Pour sortir, il y a ___.",
+     "opts": [
+      "une porte",
+      "deux portes",
+      "trois portes"
+     ],
+     "ans": "une porte",
+     "hint": "AHF_PAS_VAS"
+    },
+    {
+     "id": "H4f",
+     "text": "Ah-Fu ___ Vassiliev partir.",
+     "opts": [
+      "ne voit pas",
+      "voit"
+     ],
+     "ans": "ne voit pas",
+     "hint": "AHF_PAS_VAS"
+    },
+    {
+     "id": "H4g",
+     "text": "Alors, après « Bonsoir ! », Vassiliev reste ___.",
+     "opts": [
+      "en haut",
+      "dans la rue",
+      "chez Olga"
+     ],
+     "ans": "en haut",
+     "hint": "LIN_VAS"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "title": "Pourquoi ?",
+   "requires": [
+    "ETIQ_BERTIN",
+    "VAS_NOM",
+    "CARTE_LOTUS",
+    "LIN_CARTE"
+   ],
+   "items": [
+    {
+     "id": "H5a",
+     "text": "Sur l'étiquette, la musique est de ___.",
+     "opts": [
+      "Bertin",
+      "Vassiliev",
+      "Olga"
+     ],
+     "ans": "Bertin",
+     "hint": "ETIQ_BERTIN"
+    },
+    {
+     "id": "H5b",
+     "text": "Mais le compositeur, c'est ___.",
+     "opts": [
+      "Vassiliev",
+      "Bertin",
+      "Olga"
+     ],
+     "ans": "Vassiliev",
+     "hint": "SOUVENIR:C6-S03"
+    },
+    {
+     "id": "H5c",
+     "text": "Vassiliev : dix chansons, et ___ son nom sur les disques.",
+     "opts": [
+      "jamais",
+      "toujours"
+     ],
+     "ans": "jamais",
+     "hint": "VAS_NOM"
+    },
+    {
+     "id": "H5d",
+     "text": "La carte par terre : Disques Lotus, vendredi, à ___.",
+     "opts": [
+      "dix heures",
+      "huit heures",
+      "midi"
+     ],
+     "ans": "dix heures",
+     "hint": "CARTE_LOTUS"
+    },
+    {
+     "id": "H5e",
+     "text": "Lin Mei a sa carte dans ___.",
+     "opts": [
+      "son sac",
+      "la boîte",
+      "l'armoire"
+     ],
+     "ans": "son sac",
+     "hint": "LIN_CARTE"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "title": "Le café d'Olga",
+   "requires": [
+    "OLGA_13",
+    "VAS_OLGA"
+   ],
+   "items": [
+    {
+     "id": "H6a",
+     "text": "Jeudi, à quatre heures, Olga a ___ disques.",
+     "opts": [
+      "douze",
+      "treize",
+      "dix"
+     ],
+     "ans": "douze",
+     "hint": "SOUVENIR:C6-S03"
+    },
+    {
+     "id": "H6b",
+     "text": "Jeudi, à neuf heures moins le quart, ___ arrive au café.",
+     "opts": [
+      "Vassiliev",
+      "Lin Mei",
+      "Bertin"
+     ],
+     "ans": "Vassiliev",
+     "hint": "VAS_OLGA"
+    },
+    {
+     "id": "H6c",
+     "text": "Jeudi soir, à dix heures moins le quart, Olga a ___ disques.",
+     "opts": [
+      "treize",
+      "douze",
+      "onze"
+     ],
+     "ans": "treize",
+     "hint": "SOUVENIR:C6-S06"
+    },
+    {
+     "id": "H6d",
+     "text": "Le disque numéro treize est épais. Comme un disque de ___.",
+     "opts": [
+      "cire",
+      "papier",
+      "verre"
+     ],
+     "ans": "cire",
+     "hint": "OLGA_13"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "title": "La montre de l'inspecteur",
+   "requires": [],
+   "items": [
+    {
+     "id": "H7a",
+     "text": "Sur le quai, le carillon sonne une fois : il est trois heures ___.",
+     "opts": [
+      "et quart",
+      "et demie",
+      "moins le quart"
+     ],
+     "ans": "et quart",
+     "hint": "SOUVENIR:C6-S01"
+    },
+    {
+     "id": "H7b",
+     "text": "La montre de l'inspecteur dit : trois heures ___.",
+     "opts": [
+      "cinq",
+      "dix",
+      "vingt"
+     ],
+     "ans": "cinq",
+     "hint": "SOUVENIR:C6-S01"
+    },
+    {
+     "id": "H7c",
+     "text": "La montre a ___ minutes de retard.",
+     "opts": [
+      "dix",
+      "cinq",
+      "quinze"
+     ],
+     "ans": "dix",
+     "hint": "SOUVENIR:C6-S01"
+    }
+   ],
+   "bonus": true
+  }
+ ],
+ "reunion": {
+  "requires": [
+   "H1",
+   "H2",
+   "H3",
+   "H4",
+   "H5",
+   "H6"
+  ],
+  "intro": {
+   "id": "C6-REU-ISI-01",
+   "who": "ISI",
+   "fr": "Mesdames, messieurs… Il est dix heures moins le quart. Écoutez bien.",
+   "en": "Ladies and gentlemen… It's a quarter to ten. Listen carefully."
+  },
+  "qWho": {
+   "id": "C6-REU-Q01",
+   "who": "ISI",
+   "fr": "Hier soir, qui prend le disque de Lin Mei ?",
+   "en": "Last night, who takes Lin Mei's record?",
+   "opts": [
+    "BER",
+    "LIN",
+    "VAS",
+    "OLG",
+    "AHF"
+   ],
+   "ans": "VAS"
+  },
+  "qWhere": {
+   "id": "C6-REU-Q02",
+   "who": "ISI",
+   "fr": "Et maintenant, le disque de Lin Mei… il est où ?",
+   "en": "And now, Lin Mei's record… where is it?",
+   "opts": [
+    {
+     "fr": "chez Olga, avec les disques russes",
+     "icon": "🫖"
+    },
+    {
+     "fr": "chez les Disques Lotus",
+     "icon": "🪷"
+    },
+    {
+     "fr": "dans l'armoire du studio",
+     "icon": "🗄️"
+    }
+   ],
+   "ans": 0
+  },
+  "qMore": [
+   {
+    "id": "C6-REU-Q04",
+    "who": "ISI",
+    "fr": "Et le disque de la boîte : Vassiliev fait ce disque à quelle heure ?",
+    "en": "And the disc in the box: at what time does Vassiliev make it?",
+    "opts": [
+     {
+      "fr": "à sept heures et quart",
+      "icon": "🕰️"
+     },
+     {
+      "fr": "à huit heures et quart",
+      "icon": "🕰️"
+     },
+     {
+      "fr": "à neuf heures et quart",
+      "icon": "🕰️"
+     }
+    ],
+    "ans": 1
+   }
+  ],
+  "wrong": {
+   "id": "C6-REU-ISI-W",
+   "who": "ISI",
+   "fr": "Hmm… non. Regardez le carnet.",
+   "en": "Hmm… no. Look at the notebook."
+  }
+ },
+ "finale": [
+  {
+   "id": "C6-S08",
+   "title": "La solution",
+   "time": "9h45",
+   "timeSay": "Il est dix heures moins le quart.",
+   "render": {
+    "place": "studio6",
+    "light": "matin",
+    "who": [
+     "ISI",
+     "NGU",
+     "BER",
+     "LIN",
+     "VAS",
+     "OLG",
+     "AHF"
+    ],
+    "waxes": 2,
+    "box": true
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-01",
+     "who": "ISI",
+     "fr": "Hier soir, à six heures et demie, Lin Mei chante. Le disque est parfait. Il va dans la boîte.",
+     "en": "Last night at half past six, Lin Mei sings. The record is perfect. It goes into the box."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-02",
+     "who": "ISI",
+     "fr": "Cinq disques sans musique. Deux prises. Il reste trois disques.",
+     "en": "Five discs without music. Two takes. Three discs are left."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-03",
+     "who": "ISI",
+     "fr": "Ce matin : deux disques. Alors, la nuit, quelqu'un fait un disque. Ici.",
+     "en": "This morning: two discs. So in the night, someone makes a record. Here."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-04",
+     "who": "ISI",
+     "fr": "Un disque avec un violon. Et un violon comme ça, à Shanghai… c'est Vassiliev.",
+     "en": "A record with a violin. And a violin like that, in Shanghai… is Vassiliev."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-VAS-01",
+     "who": "VAS",
+     "fr": "Un violon, c'est un violon.",
+     "en": "A violin is a violin.",
+     "act": "Cold."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-05",
+     "who": "ISI",
+     "fr": "Mais ce disque dit l'heure. Le carillon ! Écoutez !",
+     "en": "But this record tells the time. The chimes! Listen!",
+     "act": "Lowers the needle onto the disc from the box."
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       1,
+       0,
+       7.1
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "disque-violon",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-AHF-01",
+     "who": "AHF",
+     "fr": "Une fois ! Et quart !",
+     "en": "Once! Quarter past!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-06",
+     "who": "ISI",
+     "fr": "Et quart… Mais quelle heure ?",
+     "en": "Quarter past… But which hour?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-07",
+     "who": "ISI",
+     "fr": "Avant huit heures, Lin Mei est là. Pas de machine. Pas de disque.",
+     "en": "Before eight, Lin Mei is here. No machine. No record."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-LIN-01",
+     "who": "LIN",
+     "fr": "Nous répétons au piano. C'est tout.",
+     "en": "We rehearse at the piano. That's all."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-08",
+     "who": "ISI",
+     "fr": "À huit heures, Lin Mei part. Ah-Fu compte les BONG.",
+     "en": "At eight, Lin Mei leaves. Ah-Fu counts the BONGs."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-09",
+     "who": "ISI",
+     "fr": "Et à neuf heures moins le quart, Vassiliev arrive chez Olga.",
+     "en": "And at a quarter to nine, Vassiliev arrives at Olga's."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-OLG-01",
+     "who": "OLG",
+     "fr": "Neuf heures moins le quart. Ma pendule ne ment pas.",
+     "en": "A quarter to nine. My clock doesn't lie.",
+     "act": "Sadly."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-17",
+     "who": "ISI",
+     "fr": "Sept heures et quart ? Non : Lin Mei est là. Neuf heures et quart ? Non : Vassiliev est chez Olga.",
+     "en": "A quarter past seven? No: Lin Mei is here. A quarter past nine? No: Vassiliev is at Olga's."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-10",
+     "who": "ISI",
+     "fr": "Alors, le carillon sonne une fois… à huit heures et quart !",
+     "en": "So the chimes ring once… at a quarter past eight!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-11",
+     "who": "ISI",
+     "fr": "Monsieur Vassiliev, vous dites : je pars à huit heures moins le quart.",
+     "en": "Mr Vassiliev, you say: I leave at a quarter to eight."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-12",
+     "who": "ISI",
+     "fr": "Mais Ah-Fu est en bas, à la grande porte. C'est la seule porte. Et Ah-Fu ne vous voit pas.",
+     "en": "But Ah-Fu is downstairs, at the main door. It's the only door. And Ah-Fu doesn't see you."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-AHF-02",
+     "who": "AHF",
+     "fr": "Après sept heures, je vois seulement Mademoiselle Lin Mei !",
+     "en": "After seven, I only see Miss Lin Mei!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-13",
+     "who": "ISI",
+     "fr": "Vous dites « Bonsoir ! » à Lin Mei… et vous restez en haut. Pas dans la rue.",
+     "en": "You say 'Good evening!' to Lin Mei… and you stay upstairs. Not in the street."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-14",
+     "who": "ISI",
+     "fr": "À huit heures et quart, vous faites un disque de violon. Pour la boîte.",
+     "en": "At a quarter past eight, you make a violin record. For the box."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-15",
+     "who": "ISI",
+     "fr": "Et le disque de Lin Mei… dans votre carton. Chez Olga. Avec les disques russes.",
+     "en": "And Lin Mei's record… in your portfolio. To Olga's. With the Russian records."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-18",
+     "who": "ISI",
+     "fr": "Et la carte de Lotus, par terre… c'est votre carte, monsieur Vassiliev.",
+     "en": "And the Lotus card on the floor… it's your card, Mr Vassiliev."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-OLG-02",
+     "who": "OLG",
+     "fr": "Chez moi ? Le disque épais ! Treize disques !",
+     "en": "At my place? The thick record! Thirteen records!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-ISI-16",
+     "who": "ISI",
+     "fr": "Où cacher un disque ? Avec les disques !",
+     "en": "Where do you hide a record? With the records!",
+     "act": "Very pleased with himself."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-VAS-02",
+     "who": "VAS",
+     "fr": "… Oui. C'est moi.",
+     "en": "… Yes. It's me.",
+     "act": "A long silence. Very quietly."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-VAS-03",
+     "who": "VAS",
+     "fr": "Dix chansons. Dix ! Et sur les disques, jamais mon nom. Toujours « Bertin ».",
+     "en": "Ten songs. Ten! And on the records, never my name. Always 'Bertin'."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-VAS-04",
+     "who": "VAS",
+     "fr": "Monsieur Chen, des Disques Lotus, dit : « Chez nous, votre nom. » Mais il ne sait pas : ce disque est volé.",
+     "en": "Mr Chen, of Lotus Records, says: 'With us, your name.' But he doesn't know: this record is stolen."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-VAS-05",
+     "who": "VAS",
+     "fr": "Le disque de la boîte… c'est ma signature. C'est ma musique.",
+     "en": "The disc in the box… is my signature. It's my music."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-BER-01",
+     "who": "BER",
+     "fr": "Voleur ! Brigadier, arrêtez-le !",
+     "en": "Thief! Sergeant, arrest him!",
+     "act": "Purple."
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-VAS-06",
+     "who": "VAS",
+     "fr": "Pardon, Lin Mei.",
+     "en": "Forgive me, Lin Mei.",
+     "act": "He grabs his violin case and runs out of the door."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "BER",
+       "LIN",
+       "OLG",
+       "AHF"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S08-NGU-01",
+     "who": "NGU",
+     "fr": "Il part ! Chez Olga ! Vite !",
+     "en": "He's leaving! To Olga's! Quick!"
+    }
+   ],
+   "music": "reunion6"
+  },
+  {
+   "id": "C6-S09",
+   "title": "La frontière",
+   "time": "10h00",
+   "timeSay": "Il est dix heures.",
+   "render": {
+    "place": "avenue6",
+    "who": [
+     "ISI",
+     "NGU",
+     "AHF"
+    ]
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "tram",
+     "vol": 0.5
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-AHF-01",
+     "who": "AHF",
+     "fr": "Le tramway ! Ding ding ! Vite, monsieur !",
+     "en": "The tram! Ding ding! Quick, sir!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "AHF",
+       "VAS"
+      ],
+      "pose": {
+       "VAS": "disque"
+      },
+      "vasFar": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-NGU-01",
+     "who": "NGU",
+     "fr": "Là ! Vassiliev ! Avec le disque !",
+     "en": "There! Vassiliev! With the record!",
+     "act": "Across the avenue, a tall figure in a worn coat clutches a thick record in a plain cardboard sleeve."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "VAS": "disque",
+       "NGU": "stop"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-NGU-02",
+     "who": "NGU",
+     "fr": "Il traverse l'avenue Édouard-VII… Je ne peux pas. Là-bas, ce n'est pas ma police.",
+     "en": "He's crossing Avenue Édouard-VII… I can't. Over there, it isn't my police.",
+     "simple": "Là-bas : pas ma police. Je ne peux pas.",
+     "act": "Stops dead at the kerb, furious."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-ISI-01",
+     "who": "ISI",
+     "fr": "Vous, non. Mais moi… ici, je ne suis pas policier. Je suis… un touriste !",
+     "en": "You can't. But me… here, I'm not a policeman. I'm… a tourist!",
+     "act": "Raises his umbrella like a flag and crosses the tram lines with long strides."
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       4,
+       10
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-h10",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-AHF-02",
+     "who": "AHF",
+     "fr": "Quatre fois… et dix BONG ! Dix heures !",
+     "en": "Four times… and ten BONGs! Ten o'clock!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null,
+      "vasFar": false
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-ISI-02",
+     "who": "ISI",
+     "fr": "Dix heures, monsieur Vassiliev. Monsieur Chen attend. Vous allez chez lui ?",
+     "en": "Ten o'clock, Mr Vassiliev. Mr Chen is waiting. Are you going to him?",
+     "act": "Gently, standing beside him on the far side."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-VAS-01",
+     "who": "VAS",
+     "fr": "Je… je ne sais pas.",
+     "en": "I… I don't know."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-ISI-03",
+     "who": "ISI",
+     "fr": "Votre nom… sur un disque volé ? C'est ça que vous voulez ?",
+     "en": "Your name… on a stolen record? Is that what you want?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-VAS-02",
+     "who": "VAS",
+     "fr": "Non.",
+     "en": "No.",
+     "act": "Looks at the box in his hands for a long time."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "NGU",
+       "AHF",
+       "VAS",
+       "LIN",
+       "BER"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-LIN-01",
+     "who": "LIN",
+     "fr": "Vassiliev ! Votre musique est belle. Ne volez pas : signez !",
+     "en": "Vassiliev! Your music is beautiful. Don't steal: sign!",
+     "act": "Out of breath, arriving with Bertin."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-ISI-04",
+     "who": "ISI",
+     "fr": "Monsieur Bertin… une nouvelle étiquette, peut-être ?",
+     "en": "Mr Bertin… a new label, perhaps?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-BER-01",
+     "who": "BER",
+     "fr": "Une nouvelle étiquette ? … Bon. Bon ! « Musique : V. Vassiliev ».",
+     "en": "A new label? … All right. All right! 'Music: V. Vassiliev'.",
+     "act": "Grumbling, then, to his own surprise, sincere."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-VAS-03",
+     "who": "VAS",
+     "fr": "Merci.",
+     "en": "Thank you.",
+     "act": "He walks back across the avenue and gives the record to Lin Mei."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "VAS": "standing"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-NGU-03",
+     "who": "NGU",
+     "fr": "Monsieur Vassiliev, le disque est là. Mais demain : au bureau de police. Et des excuses.",
+     "en": "Mr Vassiliev, the record is here. But tomorrow: the police station. And apologies.",
+     "act": "Firm, but not unkind."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-VAS-04",
+     "who": "VAS",
+     "fr": "Oui, brigadier.",
+     "en": "Yes, sergeant."
+    },
+    {
+     "t": "line",
+     "id": "C6-S09-ISI-05",
+     "who": "ISI",
+     "fr": "Et maintenant… vite, à l'usine !",
+     "en": "And now… quick, to the factory!"
+    }
+   ],
+   "music": "poursuite6"
+  },
+  {
+   "id": "C6-S10",
+   "title": "Une semaine après",
+   "time": "20h00",
+   "timeSay": "Il est huit heures du soir.",
+   "render": {
+    "place": "cafe6",
+    "light": "soir",
+    "who": [
+     "ISI",
+     "NGU",
+     "OLG",
+     "LIN",
+     "VAS",
+     "BER",
+     "AHF"
+    ],
+    "records": 12,
+    "label": "vassiliev"
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C6-S10-OLG-01",
+     "who": "OLG",
+     "fr": "Silence ! Le disque !",
+     "en": "Silence! The record!",
+     "act": "Winds the café gramophone with great ceremony."
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-LIN-01",
+     "who": "LIN",
+     "fr": "« Musique : V. Vassiliev. » Enfin !",
+     "en": "'Music: V. Vassiliev.' At last!",
+     "act": "Reads the label aloud, beaming."
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-VAS-01",
+     "who": "VAS",
+     "fr": "Mon nom… sur un disque.",
+     "en": "My name… on a record.",
+     "act": "Holds the record up to the light. His eyes shine."
+    },
+    {
+     "t": "set",
+     "r": {
+      "label": null,
+      "place": "fin6"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-BER-01",
+     "who": "BER",
+     "fr": "Mille disques ! Toute la Concession danse !",
+     "en": "A thousand records! The whole Concession is dancing!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-AHF-01",
+     "who": "AHF",
+     "fr": "Et moi, je vends le disque avec le journal !",
+     "en": "And I sell the record with the newspaper!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-NGU-01",
+     "who": "NGU",
+     "fr": "Alors, monsieur Ménard… Shanghai, c'est le mystère ?",
+     "en": "So, Mr Ménard… is Shanghai mystery?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-ISI-01",
+     "who": "ISI",
+     "fr": "Non, Nguyen. Shanghai, c'est un tramway, une chanson… et une horloge.",
+     "en": "No, Nguyen. Shanghai is a tram, a song… and a clock."
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-OLG-02",
+     "who": "OLG",
+     "fr": "Et maintenant… on danse ! Inspecteur, venez !",
+     "en": "And now… we dance! Inspector, come!",
+     "act": "Grabs Isidore by both hands."
+    },
+    {
+     "t": "line",
+     "id": "C6-S10-ISI-02",
+     "who": "ISI",
+     "fr": "Moi ? Danser ? Oh là là…",
+     "en": "Me? Dance? Oh dear…",
+     "act": "He dances. Badly. Happily."
+    }
+   ],
+   "music": "fin6"
+  },
+  {
+   "id": "C6-S11",
+   "title": "Le dernier jour",
+   "time": "12h00",
+   "timeSay": "Il est midi.",
+   "render": {
+    "place": "fin6b",
+    "who": []
+   },
+   "music": "tram6",
+   "steps": [
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-01",
+     "who": "ISI",
+     "fr": "Le dernier jour à Shanghai. Mon bateau part à une heure.",
+     "en": "My last day in Shanghai. My boat leaves at one.",
+     "act": "A small, steamy dumpling restaurant in the old town. Isidore sits at a wooden table, his suitcase at his feet."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-AHF-01",
+     "who": "AHF",
+     "fr": "Monsieur, avant le bateau : des petits raviolis de Shanghai !",
+     "en": "Sir, before the boat: little Shanghai dumplings!",
+     "act": "Sets a round bamboo basket on the table and lifts the lid: steam."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-02",
+     "who": "ISI",
+     "fr": "Des raviolis ? Qu'est-ce que c'est ?",
+     "en": "Dumplings? What are they?"
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-AHF-02",
+     "who": "AHF",
+     "fr": "Des petits raviolis… avec de la soupe dedans !",
+     "en": "Little dumplings… with soup inside!"
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-03",
+     "who": "ISI",
+     "fr": "De la soupe… dans un ravioli ? C'est un mystère !",
+     "en": "Soup… inside a dumpling? It's a mystery!",
+     "act": "One eyebrow all the way up."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-NGU-01",
+     "who": "NGU",
+     "fr": "Voilà les baguettes, monsieur.",
+     "en": "Here are the chopsticks, sir.",
+     "act": "Hands him two chopsticks."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-04",
+     "who": "ISI",
+     "fr": "Des baguettes ? Mais ce n'est pas du pain !",
+     "en": "Baguettes? But that's not bread!",
+     "act": "Turns the chopsticks over, baffled: in French, a baguette is also a loaf."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-AHF-03",
+     "who": "AHF",
+     "fr": "Une baguette, deux baguettes. Comme ça ! Et la cuillère, en dessous.",
+     "en": "One chopstick, two chopsticks. Like this! And the spoon underneath.",
+     "act": "Shows him, very serious, like a little schoolmaster."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-05",
+     "who": "ISI",
+     "fr": "Un, deux… Oh ! Le ravioli tombe !",
+     "en": "One, two… Oh! The dumpling falls!",
+     "act": "The dumpling escapes and lands back in the basket."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-NGU-02",
+     "who": "NGU",
+     "fr": "Doucement, monsieur. Doucement.",
+     "en": "Gently, sir. Gently.",
+     "act": "Laughing."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-06",
+     "who": "ISI",
+     "fr": "Ah ! … Aïe, c'est chaud ! … Mmm. Délicieux !",
+     "en": "Ah! … Ouch, it's hot! … Mmm. Delicious!",
+     "act": "Got it. The hot soup surprises him, then he beams."
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-AHF-04",
+     "who": "AHF",
+     "fr": "Vous voyez ? La soupe est dedans. Ce n'est pas un mystère !",
+     "en": "You see? The soup is inside. It's not a mystery!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": [
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "carillon-1",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-AHF-05",
+     "who": "AHF",
+     "fr": "Une fois ! Midi et quart, monsieur !",
+     "en": "Once! A quarter past twelve, sir!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "carillon": null,
+      "time": "12h15"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C6-S11-ISI-07",
+     "who": "ISI",
+     "fr": "Midi et quart… Encore un ravioli. Le bateau peut attendre !",
+     "en": "A quarter past twelve… One more dumpling. The boat can wait!",
+     "act": "Takes one more, very carefully this time."
+    }
+   ]
+  }
+ ],
+ "ui": {
+  "bravo": [
+   {
+    "id": "UI-BRAVO-1",
+    "fr": "Bravo !",
+    "en": "Well done!"
+   },
+   {
+    "id": "UI-BRAVO-2",
+    "fr": "Très bien !",
+    "en": "Very good!"
+   },
+   {
+    "id": "UI-BRAVO-3",
+    "fr": "Exact !",
+    "en": "Exactly!"
+   }
+  ],
+  "look": {
+   "id": "UI-LOOK",
+   "fr": "Regardez bien !",
+   "en": "Look carefully!"
+  },
+  "newClue": {
+   "id": "UI-CLUE",
+   "fr": "Un indice !",
+   "en": "A clue!"
+  },
+  "correct": {
+   "id": "UI-CORRECT",
+   "fr": "Correct ! Très bien !",
+   "en": "Correct! Very good!"
+  },
+  "errors1": {
+   "id": "UI-ERR-1",
+   "fr": "Une erreur.",
+   "en": "One mistake."
+  },
+  "errors2": {
+   "id": "UI-ERR-2",
+   "fr": "Deux erreurs.",
+   "en": "Two mistakes."
+  },
+  "errors3": {
+   "id": "UI-ERR-3",
+   "fr": "Trois erreurs.",
+   "en": "Three mistakes."
+  },
+  "hint": {
+   "id": "UI-HINT",
+   "fr": "Regardez bien :",
+   "en": "Look carefully:"
+  },
+  "hintSouvenir": {
+   "id": "UI-HINT-SOUV",
+   "fr": "Regardez les souvenirs.",
+   "en": "Look at the memories."
+  },
+  "reunionReady": {
+   "id": "UI-REU-READY",
+   "fr": "Bravo ! La réunion… c'est maintenant !",
+   "en": "Well done! The gathering… it's now!"
+  },
+  "fin": {
+   "id": "UI-FIN",
+   "fr": "Affaire résolue !",
+   "en": "Case solved!"
+  },
+  "hubAgain": {
+   "id": "UI-HUB",
+   "fr": "Qui ? Où ? Quoi ?",
+   "en": "Who? Where? What?"
+  },
+  "lookObjects": {
+   "id": "UI-LOOK-OBJ",
+   "fr": "Regardez les objets !",
+   "en": "Look at the objects first!"
+  },
+  "searchMore": {
+   "id": "UI-SEARCH",
+   "fr": "Cherchez encore !",
+   "en": "Keep looking!"
+  }
+ },
+ "bonus": {
+  "id": "H7",
+  "done": "★ Bonus : La montre de l'inspecteur ✔",
+  "todo": "★ Bonus : La montre de l'inspecteur ? (Carnet → Déductions)"
+ },
+ "times": {
+  "15h00": "Il est trois heures.",
+  "15h15": "Il est trois heures et quart.",
+  "15h20": "Il est trois heures vingt.",
+  "15h30": "Il est trois heures et demie.",
+  "16h00": "Il est quatre heures.",
+  "18h00": "Il est six heures.",
+  "18h15": "Il est six heures et quart.",
+  "18h30": "Il est six heures et demie.",
+  "18h40": "Il est sept heures moins vingt.",
+  "18h45": "Il est sept heures moins le quart.",
+  "19h00": "Il est sept heures.",
+  "20h45": "Il est neuf heures moins le quart.",
+  "21h45": "Il est dix heures moins le quart.",
+  "8h00": "Il est huit heures.",
+  "8h30": "Il est huit heures et demie.",
+  "9h45": "Il est dix heures moins le quart.",
+  "10h00": "Il est dix heures.",
+  "20h00": "Il est huit heures.",
+  "12h00": "Il est midi.",
+  "12h15": "Il est midi et quart."
+ }
+}
