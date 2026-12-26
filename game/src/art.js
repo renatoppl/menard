@@ -484,5 +484,18 @@
 
   window.ART = { render, closeup, portrait, figure, has };
   // shared drawing helpers for other cases' scene files (game/src/art2.js reuses them)
-  window.ART_LIB = { INK, SKIN, S, g, rect, circ, ell, path, txt, img, has, hotRect, figure, hands, clock, rain, umbrella, LAY, CHAR, eyes, brows, mouth };
+  // Lettering painted on a board that is seen at an angle. Q = the board's corners [top-left, top-right, bottom-right,
+  // bottom-left] in scene units; v = the baseline, from 0 (top edge) to 1 (bottom edge). SVG has no perspective transform, so
+  // each line gets its own matrix from the board's edges at that height: it tilts, leans and narrows with the board.
+  // o: size (text height as a share of the board's height), share (width of the text, as a share of the board's width), fill, extra
+  function quadText(Q, v, str, o = {}) {
+    const [TL, TR, BR, BL] = Q, mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+    const W = (TR[0] - TL[0] + BR[0] - BL[0]) / 2, H = (BL[1] - TL[1] + BR[1] - TR[1]) / 2;
+    const l = mix(TL, BL, v), r = mix(TR, BR, v), top = mix(TL, TR, 0.5), bot = mix(BL, BR, 0.5), c = mix(l, r, 0.5);
+    const m = [(r[0] - l[0]) / W, (r[1] - l[1]) / W, (bot[0] - top[0]) / H, (bot[1] - top[1]) / H, c[0], c[1]].map(n => n.toFixed(4)).join(' ');
+    return `<text transform="matrix(${m})" x="0" y="0" font-size="${(H * (o.size || 0.5)).toFixed(2)}" fill="${o.fill || INK}" text-anchor="middle" ` +
+      `${/font-family/.test(o.extra || '') ? '' : 'font-family="Georgia, serif"'}${o.share ? ` textLength="${(W * o.share).toFixed(1)}" lengthAdjust="spacingAndGlyphs"` : ''} ${o.extra || ''}>${str}</text>`;
+  }
+
+  window.ART_LIB = { quadText, INK, SKIN, S, g, rect, circ, ell, path, txt, img, has, hotRect, figure, hands, clock, rain, umbrella, LAY, CHAR, eyes, brows, mouth };
 })();

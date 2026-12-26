@@ -7,6 +7,7 @@ Open **`game/dist/index.html`**: Inspector Ménard's office, with a drawer of ca
 - **Affaire n° 1 · *La Valise rouge*** (a train from Ostend to Brussels), `game/dist/case1.html`.
 - **Affaire n° 2 · *Les Perles de Madame*** (Saint-Malo, summer), `game/dist/case2.html`.
 - **Affaire n° 6 · *Le Disque de Shanghai*** (Shanghai, January 1935), `game/dist/case6.html`.
+- **Affaire n° 7 · *Le Passager du brouillard*** (Chamonix, February 1935; the first A2 case), `game/dist/case7.html`.
 
 The drawer remembers which cases you started or solved (*RÉSOLUE*), in this browser only: no account, nothing leaves your device. 🗄 in the game goes back to the drawer.
 

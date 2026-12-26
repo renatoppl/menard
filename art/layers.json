@@ -1178,6 +1178,334 @@
     "KEY-FIN-6b": {
       "file": "key/fin6b.webp",
       "kind": "key"
+    },
+    "BG-sommet7": {
+      "file": "bg/sommet7.webp",
+      "kind": "bg"
+    },
+    "BG-cabine7": {
+      "file": "bg/cabine7.webp",
+      "kind": "bg"
+    },
+    "BG-machines7": {
+      "file": "bg/machines7.webp",
+      "kind": "bg"
+    },
+    "BG-skis7": {
+      "file": "bg/skis7.webp",
+      "kind": "bg"
+    },
+    "BG-restaurant7": {
+      "file": "bg/restaurant7.webp",
+      "kind": "bg"
+    },
+    "BG-salon7": {
+      "file": "bg/salon7.webp",
+      "kind": "bg"
+    },
+    "BG-grenier7": {
+      "file": "bg/grenier7.webp",
+      "kind": "bg"
+    },
+    "BG-gare7": {
+      "file": "bg/gare7.webp",
+      "kind": "bg"
+    },
+    "BG-planpraz7": {
+      "file": "bg/planpraz7.webp",
+      "kind": "bg"
+    },
+    "BG-sommet7-soir": {
+      "file": "bg/sommet7-soir.webp",
+      "kind": "bg"
+    },
+    "BG-sommet7-nuit": {
+      "file": "bg/sommet7-nuit.webp",
+      "kind": "bg"
+    },
+    "BG-cabine7-brume": {
+      "file": "bg/cabine7-brume.webp",
+      "kind": "bg"
+    },
+    "BG-cabine7-ouverte": {
+      "file": "bg/cabine7-ouverte.webp",
+      "kind": "bg"
+    },
+    "BG-salon7-nuit": {
+      "file": "bg/salon7-nuit.webp",
+      "kind": "bg"
+    },
+    "CU-toit7-ferme": {
+      "file": "closeup/toit7.webp",
+      "kind": "closeup"
+    },
+    "POSE-ISI-vertige": {
+      "file": "char/ISI-vertige.webp",
+      "kind": "cutout"
+    },
+    "POSE-ISI-luge": {
+      "file": "char/ISI-luge.webp",
+      "kind": "cutout"
+    },
+    "POSE-COL-standing": {
+      "file": "char/COL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-COL-seated": {
+      "file": "char/COL-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-COL-luge": {
+      "file": "char/COL-luge.webp",
+      "kind": "cutout"
+    },
+    "POSE-COL-nuit": {
+      "file": "char/COL-nuit.webp",
+      "kind": "cutout"
+    },
+    "POSE-FEL-standing": {
+      "file": "char/FEL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-FEL-luge": {
+      "file": "char/FEL-luge.webp",
+      "kind": "cutout"
+    },
+    "POSE-MOL-standing": {
+      "file": "char/MOL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-MOL-inquiet": {
+      "file": "char/MOL-inquiet.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOL-standing": {
+      "file": "char/JOL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOL-panique": {
+      "file": "char/JOL-panique.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAU-standing": {
+      "file": "char/FAU-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAU-seated": {
+      "file": "char/FAU-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAU-skis": {
+      "file": "char/FAU-skis.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAU-neige": {
+      "file": "char/FAU-neige.webp",
+      "kind": "cutout"
+    },
+    "POSE-HEL-standing": {
+      "file": "char/HEL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-HEL-pleure": {
+      "file": "char/HEL-pleure.webp",
+      "kind": "cutout"
+    },
+    "POSE-HEL-froide": {
+      "file": "char/HEL-froide.webp",
+      "kind": "cutout"
+    },
+    "POSE-REY-standing": {
+      "file": "char/REY-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-REY-colere": {
+      "file": "char/REY-colere.webp",
+      "kind": "cutout"
+    },
+    "POSE-REY-seated": {
+      "file": "char/REY-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-DEL-standing": {
+      "file": "char/DEL-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-DEL-seated": {
+      "file": "char/DEL-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-DEL-telephone": {
+      "file": "char/DEL-telephone.webp",
+      "kind": "cutout"
+    },
+    "POSE-DEL-lampe": {
+      "file": "char/DEL-lampe.webp",
+      "kind": "cutout"
+    },
+    "POSE-MAR-standing": {
+      "file": "char/MAR-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-MAR-seated": {
+      "file": "char/MAR-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-MAR-aveu": {
+      "file": "char/MAR-aveu.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOS-standing": {
+      "file": "char/JOS-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOS-seated": {
+      "file": "char/JOS-seated.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOS-choc": {
+      "file": "char/JOS-choc.webp",
+      "kind": "cutout"
+    },
+    "POSE-MAT-standing": {
+      "file": "char/MAT-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-MAT-manteau": {
+      "file": "char/MAT-manteau.webp",
+      "kind": "cutout"
+    },
+    "POSE-GAI-standing": {
+      "file": "char/GAI-standing.webp",
+      "kind": "cutout"
+    },
+    "POSE-GAI-accuse": {
+      "file": "char/GAI-accuse.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAN-fantome": {
+      "file": "char/FAN-fantome.webp",
+      "kind": "cutout"
+    },
+    "PROP-manteau7": {
+      "file": "prop/manteau7.webp",
+      "kind": "cutout"
+    },
+    "PROP-luge7": {
+      "file": "prop/luge7.webp",
+      "kind": "cutout"
+    },
+    "PROP-skis7": {
+      "file": "prop/skis7.webp",
+      "kind": "cutout"
+    },
+    "KEY-LUGE-7": {
+      "file": "key/luge7.webp",
+      "kind": "key"
+    },
+    "KEY-FIN-7": {
+      "file": "key/fin7.webp",
+      "kind": "key"
+    },
+    "PORTRAIT-COL": {
+      "file": "portrait/COL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-FEL": {
+      "file": "portrait/FEL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MOL": {
+      "file": "portrait/MOL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-JOL": {
+      "file": "portrait/JOL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-FAU": {
+      "file": "portrait/FAU.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-HEL": {
+      "file": "portrait/HEL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-REY": {
+      "file": "portrait/REY.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-DEL": {
+      "file": "portrait/DEL.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MAR": {
+      "file": "portrait/MAR.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-JOS": {
+      "file": "portrait/JOS.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-MAT": {
+      "file": "portrait/MAT.webp",
+      "kind": "portrait"
+    },
+    "PORTRAIT-GAI": {
+      "file": "portrait/GAI.webp",
+      "kind": "portrait"
+    },
+    "CU-scope7": {
+      "file": "closeup/scope7.webp",
+      "kind": "closeup"
+    },
+    "PROP-sac7": {
+      "file": "prop/sac7.webp",
+      "kind": "cutout"
+    },
+    "POSE-FEL-calm": {
+      "file": "char/FEL-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-COL-calm": {
+      "file": "char/COL-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOS-calm": {
+      "file": "char/JOS-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-FAU-calm": {
+      "file": "char/FAU-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-DEL-calm": {
+      "file": "char/DEL-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-REY-calm": {
+      "file": "char/REY-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOS-peur": {
+      "file": "char/JOS-peur.webp",
+      "kind": "cutout"
+    },
+    "POSE-ISI-calm": {
+      "file": "char/ISI-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-JOL-calm": {
+      "file": "char/JOL-calm.webp",
+      "kind": "cutout"
+    },
+    "POSE-FEL-grave": {
+      "file": "char/FEL-grave.webp",
+      "kind": "cutout"
+    },
+    "KEY-VUE-7": {
+      "file": "key/vue7.webp",
+      "kind": "key"
     }
   },
   "_bgDoc": "Per background: hotspots replace the clickable parts of the SVG placeholder (word = data-w, obj = data-o in the investigation). sign = where the engine writes the station name over the blank enamel sign. clock = where the engine draws clock hands over the hand-less clock. rain = region where the animated rain overlay runs (the window glass). occlude = x ranges [x0, x1] of window frame that pass in front of the sign: the engine clips the station name there.",
@@ -1414,7 +1742,25 @@
           182,
           4
         ]
-      }
+      },
+      "boardQuad": [
+        [
+          851.7,
+          212.6
+        ],
+        [
+          928.5,
+          211.3
+        ],
+        [
+          928.5,
+          276.9
+        ],
+        [
+          852,
+          274.9
+        ]
+      ]
     },
     "villa": {
       "board": [
@@ -2795,6 +3141,544 @@
           ]
         }
       ]
+    },
+    "gare7": {
+      "hotspots": [
+        {
+          "w": "montagne",
+          "r": [
+            90,
+            20,
+            470,
+            160
+          ]
+        },
+        {
+          "w": "cabine",
+          "r": [
+            722,
+            290,
+            84,
+            150
+          ]
+        },
+        {
+          "w": "neige",
+          "r": [
+            0,
+            470,
+            420,
+            90
+          ]
+        }
+      ],
+      "signQuad": [
+        [
+          593,
+          241
+        ],
+        [
+          775.5,
+          232.4
+        ],
+        [
+          775.5,
+          272.7
+        ],
+        [
+          593.2,
+          278.9
+        ]
+      ],
+      "billetsQuad": [
+        [
+          509.5,
+          313
+        ],
+        [
+          641.6,
+          309.9
+        ],
+        [
+          641.9,
+          328.8
+        ],
+        [
+          510.5,
+          331.9
+        ]
+      ]
+    },
+    "cabine7": {
+      "bolt": [
+        716,
+        23,
+        1.35
+      ],
+      "hotspots": [
+        {
+          "w": "trappe",
+          "r": [
+            556,
+            8,
+            285,
+            90
+          ]
+        },
+        {
+          "w": "lampe",
+          "r": [
+            332,
+            22,
+            92,
+            58
+          ]
+        },
+        {
+          "w": "telephone",
+          "r": [
+            160,
+            190,
+            60,
+            140
+          ]
+        },
+        {
+          "w": "fenetre",
+          "r": [
+            222,
+            146,
+            176,
+            182
+          ]
+        },
+        {
+          "w": "fenetre",
+          "r": [
+            418,
+            146,
+            176,
+            182
+          ]
+        },
+        {
+          "w": "fenetre",
+          "r": [
+            612,
+            146,
+            176,
+            182
+          ]
+        }
+      ]
+    },
+    "planpraz7": {
+      "hotspots": [
+        {
+          "w": "cabine",
+          "r": [
+            645,
+            220,
+            265,
+            240
+          ]
+        },
+        {
+          "w": "cable",
+          "r": [
+            400,
+            20,
+            330,
+            300
+          ]
+        },
+        {
+          "w": "brouillard",
+          "r": [
+            0,
+            30,
+            620,
+            300
+          ]
+        },
+        {
+          "w": "lampe",
+          "r": [
+            120,
+            170,
+            70,
+            90
+          ]
+        }
+      ]
+    },
+    "sommet7": {
+      "hotspots": [
+        {
+          "w": "montagne",
+          "r": [
+            0,
+            140,
+            510,
+            125
+          ]
+        },
+        {
+          "w": "brouillard",
+          "r": [
+            0,
+            268,
+            530,
+            90
+          ]
+        },
+        {
+          "w": "cabine",
+          "r": [
+            582,
+            190,
+            82,
+            100
+          ]
+        },
+        {
+          "w": "cable",
+          "r": [
+            330,
+            230,
+            220,
+            190
+          ]
+        },
+        {
+          "w": "longue-vue",
+          "r": [
+            186,
+            302,
+            110,
+            215
+          ]
+        },
+        {
+          "w": "neige",
+          "r": [
+            520,
+            330,
+            200,
+            130
+          ]
+        }
+      ]
+    },
+    "machines7": {
+      "stand": [
+        500,
+        420
+      ],
+      "board": [
+        575,
+        248,
+        0.503
+      ],
+      "hotspots": [
+        {
+          "w": "roue",
+          "r": [
+            80,
+            105,
+            190,
+            395
+          ]
+        },
+        {
+          "w": "telephone",
+          "r": [
+            716,
+            270,
+            50,
+            90
+          ]
+        },
+        {
+          "w": "galerie",
+          "r": [
+            250,
+            95,
+            560,
+            115
+          ]
+        },
+        {
+          "w": "grenier",
+          "r": [
+            650,
+            0,
+            150,
+            50
+          ]
+        }
+      ]
+    },
+    "skis7": {
+      "slots": [
+        467,
+        549,
+        631,
+        713,
+        799,
+        886
+      ],
+      "rail": 407,
+      "skiH": 268,
+      "names": 78,
+      "hotspots": [
+        {
+          "w": "neige",
+          "r": [
+            375,
+            480,
+            190,
+            60
+          ]
+        }
+      ]
+    },
+    "restaurant7": {
+      "hotspots": [
+        {
+          "w": "montagne",
+          "r": [
+            300,
+            60,
+            410,
+            210
+          ]
+        }
+      ]
+    },
+    "salon7": {
+      "coat": [
+        925,
+        512,
+        335
+      ],
+      "ghost": [
+        528,
+        384,
+        196
+      ],
+      "clock": [
+        710.4,
+        227.2,
+        13
+      ],
+      "hotspots": [
+        {
+          "w": "grenier",
+          "r": [
+            370,
+            8,
+            190,
+            68
+          ]
+        },
+        {
+          "w": "telephone",
+          "r": [
+            298,
+            212,
+            44,
+            84
+          ]
+        },
+        {
+          "w": "neige",
+          "r": [
+            95,
+            150,
+            95,
+            120
+          ]
+        },
+        {
+          "w": "ski",
+          "r": [
+            232,
+            118,
+            66,
+            176
+          ]
+        }
+      ]
+    },
+    "grenier7": {
+      "hotspots": [
+        {
+          "w": "jambon",
+          "r": [
+            490,
+            340,
+            115,
+            62
+          ]
+        },
+        {
+          "w": "lampe",
+          "r": [
+            400,
+            210,
+            54,
+            100
+          ]
+        },
+        {
+          "w": "portefeuille",
+          "r": [
+            548,
+            410,
+            56,
+            36
+          ]
+        },
+        {
+          "w": "cable",
+          "r": [
+            30,
+            240,
+            235,
+            270
+          ]
+        },
+        {
+          "w": "neige",
+          "r": [
+            790,
+            80,
+            170,
+            380
+          ]
+        }
+      ]
+    },
+    "luge7": {
+      "hotspots": [
+        {
+          "w": "montagne",
+          "r": [
+            0,
+            150,
+            480,
+            125
+          ]
+        },
+        {
+          "w": "longue-vue",
+          "r": [
+            186,
+            302,
+            110,
+            215
+          ]
+        },
+        {
+          "w": "luge",
+          "r": [
+            468,
+            395,
+            245,
+            122
+          ]
+        },
+        {
+          "w": "cabine",
+          "r": [
+            590,
+            125,
+            85,
+            120
+          ]
+        },
+        {
+          "w": "neige",
+          "r": [
+            690,
+            330,
+            300,
+            220
+          ]
+        }
+      ]
+    },
+    "fin7": {
+      "hotspots": [
+        {
+          "w": "montagne",
+          "r": [
+            668,
+            165,
+            150,
+            80
+          ]
+        },
+        {
+          "w": "fondue",
+          "r": [
+            430,
+            345,
+            205,
+            85
+          ]
+        }
+      ]
+    },
+    "vue7": {
+      "hotspots": [
+        {
+          "w": "montagne",
+          "r": [
+            335,
+            75,
+            600,
+            215
+          ]
+        },
+        {
+          "w": "brouillard",
+          "r": [
+            430,
+            300,
+            400,
+            250
+          ]
+        },
+        {
+          "w": "cabine",
+          "r": [
+            157,
+            262,
+            254,
+            252
+          ]
+        },
+        {
+          "c": "JOL",
+          "r": [
+            167,
+            312,
+            52,
+            90
+          ]
+        },
+        {
+          "c": "ISI",
+          "r": [
+            278,
+            316,
+            48,
+            90
+          ]
+        }
+      ]
     }
   },
   "_charDoc": "Where each character stands/sits per place, and how tall the cut-out is drawn (scene units, top of hat to feet). Seated poses include legs down to the floor. Optional dy: per-character vertical nudge (negative = up), e.g. a short child whose feet should dangle above the floor.",
@@ -3440,7 +4324,358 @@
         "BER": 300,
         "OLG": 315
       }
-    }
+    },
+    "gare7": {
+      "y": 552,
+      "x": {
+        "ISI": 85,
+        "FAU": 245,
+        "COL": 385,
+        "DEL": 470,
+        "MAR": 832,
+        "JOS": 915
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {}
+    },
+    "cabine7": {
+      "y": 556,
+      "x": {
+        "ISI": 72,
+        "JOL": 183,
+        "DEL": 283,
+        "COL": 368,
+        "REY": 472,
+        "FAU": 612,
+        "MAR": 752,
+        "JOS": 845
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {
+        "DEL": -38,
+        "COL": -38,
+        "REY": -38,
+        "FAU": -38,
+        "MAR": -38,
+        "JOS": -38
+      },
+      "hPose": {
+        "DEL-seated": 285,
+        "COL-seated": 205,
+        "REY-seated": 300,
+        "FAU-seated": 305,
+        "MAR-seated": 298,
+        "JOS-seated": 275,
+        "JOS-peur": 275
+      },
+      "flip": [
+        "JOS-seated",
+        "JOS-peur"
+      ]
+    },
+    "planpraz7": {
+      "y": 554,
+      "x": {
+        "ISI": 72,
+        "FAU": 208,
+        "REY": 322,
+        "DEL": 405,
+        "COL": 482,
+        "MAR": 570,
+        "JOS": 655,
+        "JOL": 938
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {}
+    },
+    "sommet7": {
+      "y": 554,
+      "x": {
+        "ISI": 88,
+        "JOL": 190,
+        "FEL": 330,
+        "MOL": 432,
+        "MAT": 425,
+        "DEL": 520,
+        "COL": 614,
+        "REY": 662,
+        "HEL": 925,
+        "GAI": 752,
+        "FAU": 790,
+        "MAR": 856,
+        "JOS": 922
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {
+        "JOL": -45,
+        "REY": -45,
+        "GAI": -45
+      },
+      "k": {
+        "JOL": 0.9,
+        "REY": 0.9,
+        "GAI": 0.9
+      },
+      "yPose": {
+        "COL-luge": 500,
+        "FEL-luge": 545
+      },
+      "xPose": {
+        "COL-luge": 575,
+        "FEL-luge": 448,
+        "HEL-pleure": 785
+      }
+    },
+    "machines7": {
+      "y": 554,
+      "x": {
+        "ISI": 100,
+        "COL": 300,
+        "FEL": 388,
+        "MOL": 835,
+        "MAT": 940
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {}
+    },
+    "skis7": {
+      "y": 554,
+      "x": {
+        "ISI": 70,
+        "REY": 214,
+        "FEL": 318,
+        "COL": 402,
+        "DEL": 510,
+        "FAU": 910
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {},
+      "xPose": {
+        "REY-colere": 244
+      }
+    },
+    "restaurant7": {
+      "y": 470,
+      "x": {
+        "FAU": 226,
+        "REY": 384,
+        "ISI": 488,
+        "DEL": 600,
+        "COL": 668,
+        "MAR": 730,
+        "JOS": 796
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {
+        "ISI": 28
+      },
+      "yPose": {
+        "COL-standing": 418,
+        "COL-calm": 418
+      }
+    },
+    "salon7": {
+      "y": 554,
+      "x": {
+        "ISI": 72,
+        "GAI": 190,
+        "COL": 325,
+        "FEL": 420,
+        "MAT": 530,
+        "MAR": 655,
+        "JOS": 762,
+        "JOL": 285,
+        "DEL": 378,
+        "MOL": 468,
+        "HEL": 598,
+        "REY": 708
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {
+        "JOL": -52,
+        "DEL": -52,
+        "MOL": -52,
+        "HEL": -52,
+        "REY": -52
+      },
+      "k": {
+        "JOL": 0.9,
+        "DEL": 0.9,
+        "MOL": 0.9,
+        "HEL": 0.9,
+        "REY": 0.9
+      },
+      "xPose": {
+        "DEL-lampe": 386,
+        "COL-nuit": 210,
+        "REY-colere": 846,
+        "GAI-accuse": 478
+      },
+      "yPose": {
+        "DEL-lampe": 392
+      },
+      "hPose": {
+        "DEL-lampe": 226
+      },
+      "flip": [
+        "GAI-accuse"
+      ],
+      "front": [
+        "GAI-accuse"
+      ]
+    },
+    "grenier7": {
+      "y": 554,
+      "x": {
+        "ISI": 70,
+        "GAI": 195,
+        "MOL": 300,
+        "MAT": 650,
+        "FAU": 830
+      },
+      "h": {
+        "ISI": 420,
+        "FEL": 255,
+        "COL": 228,
+        "MOL": 335,
+        "JOL": 315,
+        "FAU": 365,
+        "HEL": 345,
+        "REY": 350,
+        "DEL": 325,
+        "MAR": 350,
+        "JOS": 312,
+        "MAT": 330,
+        "GAI": 355
+      },
+      "dy": {
+        "MOL": -45
+      },
+      "k": {
+        "MOL": 0.9
+      },
+      "yPose": {
+        "FAU-skis": 520,
+        "FAU-neige": 470
+      },
+      "hPose": {
+        "FAU-neige": 200
+      }
+    },
+    "luge7": {},
+    "vue7": {}
   },
   "_propDoc": "Prop placements, bottom-centre anchored. Wool balls are placed one by one by the engine from the 'pelotes' count (never baked into art).",
   "props": {
@@ -3645,6 +4880,74 @@
           0.634
         ]
       ]
-    }
+    },
+    "luge7": [
+      470,
+      532,
+      66
+    ],
+    "manteau7": [
+      925,
+      512,
+      335
+    ],
+    "skis7": 268,
+    "toit7": {
+      "prints": [
+        [
+          219.0,
+          183.6,
+          43.6,
+          1.12
+        ],
+        [
+          224.4,
+          148.8,
+          33.6,
+          1.06
+        ],
+        [
+          253.9,
+          138.3,
+          43.6,
+          1.01
+        ],
+        [
+          257.4,
+          108.9,
+          33.6,
+          0.95
+        ],
+        [
+          284.1,
+          99.0,
+          43.6,
+          0.89
+        ],
+        [
+          288.0,
+          71.9,
+          33.6,
+          0.83
+        ],
+        [
+          312.6,
+          61.8,
+          43.6,
+          0.78
+        ],
+        [
+          317.5,
+          36.4,
+          33.6,
+          0.72
+        ]
+      ]
+    },
+    "luge7-foule": [
+      222,
+      549,
+      66
+    ]
   }
 }

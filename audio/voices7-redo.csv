@@ -1,0 +1,93 @@
+id,voice,style,text
+C7-S04-COL-02__a,Leda,shouting with joy at the end of a sled ride,Wouuuh ! Je suis descendue !
+C7-S04-COL-02__b,Leda,shouting with joy at the end of a sled ride,Wouuuh ! Je suis descendue !
+C7-S09-REY-02__a,Iapetus,"shouting into the dark, frightened",Fort ? Fort ! Répondez !
+C7-S09-REY-02__b,Iapetus,"shouting into the dark, frightened",Fort ? Fort ! Répondez !
+C7-S09-REY-02.slow__a,Iapetus,"shouting into the dark, frightened; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Fort ? Fort ! Répondez !
+C7-S09-REY-02.slow__b,Iapetus,"shouting into the dark, frightened; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Fort ? Fort ! Répondez !
+C7-S10-REY-01__a,Iapetus,stunned,Fort ! Fort n'est plus là !
+C7-S10-REY-01__b,Iapetus,stunned,Fort ! Fort n'est plus là !
+C7-S10-REY-01.slow__a,Iapetus,"stunned; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Fort ! Fort n'est plus là !
+C7-S10-REY-01.slow__b,Iapetus,"stunned; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Fort ! Fort n'est plus là !
+C7-S13-Q01-O2__a,Sadaltager,"a schoolteacher pronouncing the French word ""tousse"" as a spoken word (never a coughing sound), very clear diction, calm",tousse
+C7-S13-Q01-O2__b,Sadaltager,"a schoolteacher pronouncing the French word ""tousse"" as a spoken word (never a coughing sound), very clear diction, calm",tousse
+DED-K6b-O2__a,Sadaltager,"a schoolteacher pronouncing the French word ""tousse"" as a spoken word (never a coughing sound), very clear diction, calm",Tousse.
+DED-K6b-O2__b,Sadaltager,"a schoolteacher pronouncing the French word ""tousse"" as a spoken word (never a coughing sound), very clear diction, calm",Tousse.
+DED-K1b-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Banc.
+DED-K1b-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Banc.
+DED-K1b-O2__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Quai.
+DED-K1b-O2__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Quai.
+DED-K1c-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Bas.
+DED-K1c-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Bas.
+DED-K2c-O2__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Quai.
+DED-K2c-O2__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Quai.
+DED-K5b-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Quai.
+DED-K5b-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Quai.
+DED-K5d-O2__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Train.
+DED-K5d-O2__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Train.
+DED-K2d-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Marcel.
+DED-K2d-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Marcel.
+DED-K4e-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Monsieur Rey.
+DED-K4e-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Monsieur Rey.
+DED-K7d-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Monsieur Rey.
+DED-K7d-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Monsieur Rey.
+E-est-descendu__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Est descendu.
+E-est-descendu__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Est descendu.
+E-est-descendue.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Est descendue.
+E-est-descendue.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Est descendue.
+E-etes-monte__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Êtes monté.
+E-etes-monte__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Êtes monté.
+E-etes-monte.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Êtes monté.
+E-etes-monte.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Êtes monté.
+E-pas-un__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Pas un.
+E-pas-un__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Pas un.
+E-pas-un.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Pas un.
+E-pas-un.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Pas un.
+E-suis-descendue__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Suis descendue.
+E-suis-descendue__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Suis descendue.
+E-suis-descendue.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Suis descendue.
+E-suis-descendue.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Suis descendue.
+E-tabac-suisse__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Tabac suisse.
+E-tabac-suisse__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Tabac suisse.
+E-tabac-suisse.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Tabac suisse.
+E-tabac-suisse.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Tabac suisse.
+E-tableau-des-skis__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Tableau des skis.
+E-tableau-des-skis__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Tableau des skis.
+E-ai-monte.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Ai monté.
+E-ai-monte.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Ai monté.
+E-les-ai-montees__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Les ai montées.
+E-les-ai-montees__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Les ai montées.
+E-avaient-raison.slow__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Avaient raison.
+E-avaient-raison.slow__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm, slowly",Avaient raison.
+C7-S05-FEL-01__a,Kore,"a proud, energetic ten-year-old boy who lives on a mountain, clear and honest","Moi, je ne touche jamais !"
+C7-S05-FEL-01__b,Kore,"a proud, energetic ten-year-old boy who lives on a mountain, clear and honest","Moi, je ne touche jamais !"
+C7-S11-FEL-01__a,Kore,"a ten-year-old boy, worried, asking his father softly",Papa ?
+C7-S11-FEL-01__b,Kore,"a ten-year-old boy, worried, asking his father softly",Papa ?
+C7-S12-Q02-O1__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Oui.
+C7-S12-Q02-O1__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",Oui.
+C7-S15-Q02-O0__a,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",D'en haut.
+C7-S15-Q02-O0__b,Sadaltager,"a schoolteacher reading a word card aloud: exactly these words and nothing else, no word before or after, very clear diction, calm",D'en haut.
+C7-S01-FAU-09__a,Orus,"one word, cold and quietly threatening, the joviality gone",Pelletier.
+C7-S01-FAU-09__b,Orus,"one word, cold and quietly threatening, the joviality gone",Pelletier.
+C7-S06-REY-05__a,Iapetus,"indignant, voice rising",Un mystère ? Et mes skis ?
+C7-S06-REY-05__b,Iapetus,"indignant, voice rising",Un mystère ? Et mes skis ?
+C7-S06-REY-05.slow__a,Iapetus,"indignant, voice rising; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un mystère ? Et mes skis ?
+C7-S06-REY-05.slow__b,Iapetus,"indignant, voice rising; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Un mystère ? Et mes skis ?
+C7-S19-MAT-01.slow__a,Algenib,"an old mountain guide of seventy, gravelly, slow and sly; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",À l'inspecteur !
+C7-S19-MAT-01.slow__b,Algenib,"an old mountain guide of seventy, gravelly, slow and sly; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",À l'inspecteur !
+CLUE-LEVIER__a,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le levier de la salle des machines. Un parfum ?
+CLUE-LEVIER__b,Sadaltager,"reading a note from his notebook, clear and thoughtful",Le levier de la salle des machines. Un parfum ?
+C7-S01-ISI-07__a,Sadaltager,"a doubtful, thoughtful hum with a closed mouth, short",Hmm…
+C7-S01-ISI-07__b,Sadaltager,"a doubtful, thoughtful hum with a closed mouth, short",Hmm…
+C7-S05-MAT-01.slow__a,Algenib,"a hoarse, conspiratorial half-whisper, then hesitating; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mollard ! C'est moi. J'ai… euh… le paquet.
+C7-S05-MAT-01.slow__b,Algenib,"a hoarse, conspiratorial half-whisper, then hesitating; speaking slowly and very clearly, articulating every word for a beginner learner, natural pauses between phrases, same character and emotion",Mollard ! C'est moi. J'ai… euh… le paquet.
+C7-HUB-SHOW-MANTEAU-HEL__a,Vindemiatrix,"elegant, soft and gracious, perfectly controlled","Le manteau d'Edmond… Oh, Edmond !"
+C7-HUB-SHOW-MANTEAU-HEL__b,Vindemiatrix,"elegant, soft and gracious, perfectly controlled","Le manteau d'Edmond… Oh, Edmond !"
+C7-S11-HEL-01__a,Vindemiatrix,"a cry of despair, sobbing",Edmond ! … Edmond est tombé ! Oh non ! Edmond !
+C7-S11-HEL-01__b,Vindemiatrix,"a cry of despair, sobbing",Edmond ! … Edmond est tombé ! Oh non ! Edmond !
+C7-S17-GAI-02__a,Alnilam,"a loud, pompous gendarme, official and very sure of himself","Edmond Faure, je vous arrête. Et Madame Faure aussi."
+C7-S17-GAI-02__b,Alnilam,"a loud, pompous gendarme, official and very sure of himself","Edmond Faure, je vous arrête. Et Madame Faure aussi."
+C7-S07-ISI-W02__a,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Monsieur Rey dit : et vous avec !
+C7-S07-ISI-W02__b,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery",Non… Monsieur Rey dit : et vous avec !
+C7-S06-ISI-06__a,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Patience, monsieur Rey. Patience."
+C7-S06-ISI-06__b,Sadaltager,"warm, theatrical and gently amused, like a kind schoolteacher telling a mystery","Patience, monsieur Rey. Patience."

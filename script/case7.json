@@ -1,0 +1,5736 @@
+{
+ "meta": {
+  "series": "Les Enquêtes de l'inspecteur Ménard",
+  "case": 7,
+  "title": "Le Passager du brouillard",
+  "level": "A2",
+  "setting": "Chamonix, février 1935. Le téléphérique du Brévent. Au-dessus des nuages, le soleil. En dessous, le brouillard.",
+  "version": "0.2",
+  "saveKey": "passager-du-brouillard-save-v1",
+  "timeIdPrefix": "C7-",
+  "motto": "Est… ou a. Un petit mot. Une grande différence.",
+  "notes": "Source of truth for case 7 (edit this file directly; drafted once by tools/make_case7.py). Every explicit line ID starts with C7-. Deduction items are K1a…, so their engine IDs (DED-K1a) are unique. The evidence is the passé composé with être or avoir (il est monté / il a monté). Clue-critical drawing (the letter and its postmark, the register, the key and ski boards, the seating plan, the dark cabin, the roof prints, the lever) is in game/src/art7.js. Design notes with the solution: script/ideas/passager-du-brouillard.md.",
+  "veilItems": true,
+  "retiredAudio": [
+   "C7-S01-FAU-04",
+   "C7-S01-ISI-W01",
+   "C7-S01-Q01",
+   "C7-S03-ISI-02",
+   "C7-S03-ISI-03",
+   "C7-S03-ISI-W02",
+   "C7-S03-LOOK",
+   "C7-S03-MOL-04",
+   "C7-S03-Q02",
+   "C7-S04-COL-01",
+   "C7-S04-COL-02",
+   "C7-S04-COL-03",
+   "C7-S04-COL-04",
+   "C7-S04-FEL-04",
+   "C7-S04-FEL-05",
+   "C7-S04-FEL-06",
+   "C7-S04-FEL-07",
+   "C7-S04-ISI-04",
+   "C7-S04-ISI-W01",
+   "C7-S04-ISI-W02",
+   "C7-S04-Q01",
+   "C7-S04-Q02",
+   "C7-S06-ISI-03",
+   "C7-S06-ISI-06",
+   "C7-S06-REY-05",
+   "C7-S07-FAU-03",
+   "C7-S15-ISI-W03",
+   "DED-K3a"
+  ]
+ },
+ "characters": {
+  "ISI": {
+   "name": "Isidore Ménard",
+   "role": "l'inspecteur",
+   "tap": "Moi ? Je suis l'inspecteur Ménard !",
+   "tapEn": "Me? I'm Inspector Ménard!",
+   "emoji": "🎩",
+   "color": "#6f7a82",
+   "voice": {
+    "pitch": 0.85,
+    "rate": 0.82,
+    "gender": "m"
+   }
+  },
+  "COL": {
+   "name": "Colette",
+   "role": "la petite fille",
+   "tap": "C'est Colette. Elle a huit ans. Elle tousse.",
+   "tapEn": "That's Colette. She's eight. She has a cough.",
+   "emoji": "👧",
+   "color": "#c0587a",
+   "voice": {
+    "pitch": 1.8,
+    "rate": 1.05,
+    "gender": "f"
+   }
+  },
+  "FEL": {
+   "name": "Félix",
+   "role": "le fils du mécanicien",
+   "tap": "C'est Félix. Il a dix ans. Il habite au sommet du Brévent.",
+   "tapEn": "That's Félix. He's ten. He lives at the top of the Brévent.",
+   "emoji": "🔭",
+   "color": "#b8432a",
+   "voice": {
+    "pitch": 1.6,
+    "rate": 1.05,
+    "gender": "m"
+   }
+  },
+  "MOL": {
+   "name": "Monsieur Mollard",
+   "role": "le mécanicien",
+   "tap": "C'est Monsieur Mollard, le mécanicien de la station. C'est le papa de Félix.",
+   "tapEn": "That's Mr Mollard, the station mechanic. He's Félix's dad.",
+   "emoji": "🔧",
+   "color": "#2f5a8a",
+   "voice": {
+    "pitch": 0.85,
+    "rate": 0.95,
+    "gender": "m"
+   }
+  },
+  "JOL": {
+   "name": "Monsieur Joly",
+   "role": "le conducteur de la cabine",
+   "tap": "C'est Monsieur Joly. Il conduit la cabine.",
+   "tapEn": "That's Mr Joly. He runs the cabin.",
+   "emoji": "🚡",
+   "color": "#3a4a5a",
+   "voice": {
+    "pitch": 1.0,
+    "rate": 1.0,
+    "gender": "m"
+   }
+  },
+  "FAU": {
+   "name": "Monsieur Faure",
+   "role": "l'ingénieur",
+   "tap": "C'est Monsieur Faure. Il est ingénieur. Il fait des téléphériques.",
+   "tapEn": "That's Mr Faure. He's an engineer. He builds cable cars.",
+   "emoji": "🐺",
+   "color": "#6a6a6a",
+   "voice": {
+    "pitch": 0.75,
+    "rate": 0.95,
+    "gender": "m"
+   }
+  },
+  "HEL": {
+   "name": "Madame Faure",
+   "role": "la femme de Monsieur Faure",
+   "tap": "C'est Madame Faure. Elle aime la violette.",
+   "tapEn": "That's Madame Faure. She loves violets.",
+   "emoji": "💜",
+   "color": "#6a3a7a",
+   "voice": {
+    "pitch": 1.05,
+    "rate": 0.95,
+    "gender": "f"
+   }
+  },
+  "REY": {
+   "name": "Monsieur Rey",
+   "role": "l'autre ingénieur",
+   "tap": "C'est Monsieur Rey. Il est ingénieur, comme Monsieur Faure. Il est de Lyon.",
+   "tapEn": "That's Mr Rey. He's an engineer, like Mr Faure. He's from Lyon.",
+   "emoji": "📐",
+   "color": "#3a5a3a",
+   "voice": {
+    "pitch": 0.95,
+    "rate": 1.0,
+    "gender": "m"
+   }
+  },
+  "DEL": {
+   "name": "Delphine Arnaud",
+   "role": "la journaliste",
+   "tap": "C'est Delphine Arnaud. Elle pose beaucoup de questions.",
+   "tapEn": "That's Delphine Arnaud. She asks a lot of questions.",
+   "emoji": "📝",
+   "color": "#2a3a6a",
+   "voice": {
+    "pitch": 1.15,
+    "rate": 1.0,
+    "gender": "f"
+   }
+  },
+  "MAR": {
+   "name": "Marcel Pelletier",
+   "role": "le jeune marié",
+   "tap": "C'est Marcel. Il est en voyage de noces.",
+   "tapEn": "That's Marcel. He's on his honeymoon.",
+   "emoji": "💍",
+   "color": "#7a5a3a",
+   "voice": {
+    "pitch": 1.05,
+    "rate": 1.0,
+    "gender": "m"
+   }
+  },
+  "JOS": {
+   "name": "Josette Pelletier",
+   "role": "la jeune mariée",
+   "tap": "C'est Josette. Elle est en voyage de noces avec Marcel.",
+   "tapEn": "That's Josette. She's on her honeymoon with Marcel.",
+   "emoji": "💐",
+   "color": "#c88a3a",
+   "voice": {
+    "pitch": 1.3,
+    "rate": 1.05,
+    "gender": "f"
+   }
+  },
+  "MAT": {
+   "name": "Père Mathurin",
+   "role": "le vieux guide",
+   "tap": "C'est le père Mathurin. Il est guide. Il n'aime pas les téléphériques.",
+   "tapEn": "That's old Mathurin. He's a mountain guide. He doesn't like cable cars.",
+   "emoji": "🏔️",
+   "color": "#5a4a2a",
+   "voice": {
+    "pitch": 0.7,
+    "rate": 0.9,
+    "gender": "m"
+   }
+  },
+  "GAI": {
+   "name": "Brigadier Gaillard",
+   "role": "le gendarme",
+   "tap": "C'est le brigadier Gaillard. Il est gendarme à Chamonix.",
+   "tapEn": "That's Sergeant Gaillard. He's a gendarme in Chamonix.",
+   "emoji": "👮",
+   "color": "#1f2f4f",
+   "voice": {
+    "pitch": 0.9,
+    "rate": 1.0,
+    "gender": "m"
+   }
+  }
+ },
+ "words": {
+  "cable": {
+   "fr": "le câble",
+   "en": "the cable",
+   "emoji": "🪢"
+  },
+  "cabine": {
+   "fr": "la cabine",
+   "en": "the (cable car) cabin",
+   "emoji": "🚡"
+  },
+  "pylone": {
+   "fr": "le pylône",
+   "en": "the pylon",
+   "emoji": "🗼"
+  },
+  "vide": {
+   "fr": "le vide",
+   "en": "the void, the empty drop",
+   "emoji": "🕳️"
+  },
+  "trappe": {
+   "fr": "la trappe",
+   "en": "the hatch",
+   "emoji": "🔲"
+  },
+  "verrou": {
+   "fr": "le verrou",
+   "en": "the bolt",
+   "emoji": "🔒"
+  },
+  "toit": {
+   "fr": "le toit",
+   "en": "the roof",
+   "emoji": "🏠"
+  },
+  "levier": {
+   "fr": "le levier",
+   "en": "the lever",
+   "emoji": "🕹️"
+  },
+  "courant": {
+   "fr": "le courant",
+   "en": "the (electric) current",
+   "emoji": "⚡"
+  },
+  "grenier": {
+   "fr": "le grenier",
+   "en": "the attic",
+   "emoji": "🏚️"
+  },
+  "malle": {
+   "fr": "la malle",
+   "en": "the trunk (luggage)",
+   "emoji": "🧳"
+  },
+  "luge": {
+   "fr": "la luge",
+   "en": "the sled",
+   "emoji": "🛷"
+  },
+  "longue-vue": {
+   "fr": "la longue-vue",
+   "en": "the telescope",
+   "emoji": "🔭"
+  },
+  "brouillard": {
+   "fr": "le brouillard",
+   "en": "the fog",
+   "emoji": "🌫️"
+  },
+  "tempete": {
+   "fr": "la tempête",
+   "en": "the storm",
+   "emoji": "🌨️"
+  },
+  "ski": {
+   "fr": "le ski",
+   "en": "the ski",
+   "emoji": "🎿"
+  },
+  "fixation": {
+   "fr": "la fixation",
+   "en": "the (ski) binding",
+   "emoji": "🔩"
+  },
+  "jambon": {
+   "fr": "le jambon",
+   "en": "the ham",
+   "emoji": "🍖"
+  },
+  "tabac": {
+   "fr": "le tabac",
+   "en": "the tobacco",
+   "emoji": "🚬"
+  },
+  "papier": {
+   "fr": "le papier",
+   "en": "the paper",
+   "emoji": "📄"
+  },
+  "assurance": {
+   "fr": "l'assurance",
+   "en": "the insurance",
+   "emoji": "📑"
+  },
+  "lettre": {
+   "fr": "la lettre",
+   "en": "the letter",
+   "emoji": "✉️"
+  },
+  "enveloppe": {
+   "fr": "l'enveloppe",
+   "en": "the envelope",
+   "emoji": "📨"
+  },
+  "tampon": {
+   "fr": "le tampon",
+   "en": "the postmark",
+   "emoji": "📮"
+  },
+  "registre": {
+   "fr": "le registre",
+   "en": "the (hotel) register",
+   "emoji": "📖"
+  },
+  "manteau": {
+   "fr": "le manteau",
+   "en": "the coat",
+   "emoji": "🧥"
+  },
+  "chapeau": {
+   "fr": "le chapeau",
+   "en": "the hat",
+   "emoji": "🎩"
+  },
+  "parfum": {
+   "fr": "le parfum",
+   "en": "the perfume",
+   "emoji": "🌸"
+  },
+  "violette": {
+   "fr": "la violette",
+   "en": "the violet (flower)",
+   "emoji": "🪻"
+  },
+  "fenetre": {
+   "fr": "la fenêtre",
+   "en": "the window",
+   "emoji": "🪟"
+  },
+  "telephone": {
+   "fr": "le téléphone",
+   "en": "the telephone",
+   "emoji": "☎️"
+  },
+  "lampe": {
+   "fr": "la lampe",
+   "en": "the lamp",
+   "emoji": "💡"
+  },
+  "cle": {
+   "fr": "la clé",
+   "en": "the key",
+   "emoji": "🔑"
+  },
+  "tableau": {
+   "fr": "le tableau",
+   "en": "the board",
+   "emoji": "📋"
+  },
+  "plateau": {
+   "fr": "le plateau",
+   "en": "the tray",
+   "emoji": "🍽️"
+  },
+  "neige": {
+   "fr": "la neige",
+   "en": "the snow",
+   "emoji": "❄️"
+  },
+  "montagne": {
+   "fr": "la montagne",
+   "en": "the mountain",
+   "emoji": "⛰️"
+  },
+  "fondue": {
+   "fr": "la fondue",
+   "en": "the fondue (melted cheese)",
+   "emoji": "🫕"
+  },
+  "portefeuille": {
+   "fr": "le portefeuille",
+   "en": "the wallet",
+   "emoji": "👛"
+  },
+  "sac": {
+   "fr": "le sac",
+   "en": "the bag, the sack",
+   "emoji": "🎒"
+  },
+  "roue": {
+   "fr": "la roue",
+   "en": "the wheel",
+   "emoji": "⚙️"
+  },
+  "galerie": {
+   "fr": "la galerie",
+   "en": "the walkway",
+   "emoji": "🪜"
+  },
+  "givre": {
+   "fr": "le givre",
+   "en": "the frost",
+   "emoji": "🧊"
+  },
+  "valise": {
+   "fr": "la valise",
+   "en": "the suitcase",
+   "emoji": "💼"
+  },
+  "gants": {
+   "fr": "les gants",
+   "en": "the gloves",
+   "emoji": "🧤"
+  }
+ },
+ "placeCues": {
+  "gare7": {
+   "music": "chamonix7"
+  },
+  "cabine7": {
+   "music": "cable7"
+  },
+  "planpraz7": {
+   "music": "cable7"
+  },
+  "sommet7": {
+   "music": "sommet7"
+  },
+  "machines7": {
+   "music": "sommet7"
+  },
+  "skis7": {
+   "music": "sommet7"
+  },
+  "restaurant7": {
+   "music": "dejeuner7"
+  },
+  "salon7": {
+   "music": "tempete7",
+   "amb": "tempete7"
+  },
+  "grenier7": {
+   "music": "grenier7",
+   "amb": "tempete7"
+  },
+  "fin7": {
+   "music": "fin7"
+  },
+  "vue7": {
+   "music": "cable7"
+  },
+  "luge7": {
+   "music": "sommet7"
+  }
+ },
+ "music": {
+  "title": "titre7",
+  "hub": "enquete7",
+  "hubAmb": null,
+  "reunion": "reunion7",
+  "end": "fin7"
+ },
+ "scenes": [
+  {
+   "id": "C7-S01",
+   "title": "La lettre",
+   "day": "Vendredi",
+   "time": "16h30",
+   "timeSay": "Il est quatre heures et demie.",
+   "render": {
+    "place": "gare7",
+    "light": "jour",
+    "who": [
+     "ISI"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-01",
+     "who": "ISI",
+     "fr": "Chamonix ! La neige… et là-haut, le mont Blanc !",
+     "en": "Chamonix! The snow… and up there, Mont Blanc!",
+     "act": "Steps off the little electric train with his suitcase and umbrella, staring up at the white mountains."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-02",
+     "who": "ISI",
+     "fr": "Hier soir, j'ai pris le train de nuit à Paris. Ce matin, j'ai changé de train. Et me voilà !",
+     "en": "Last night I took the night train in Paris. This morning I changed trains. And here I am!",
+     "simple": "Hier soir : le train de nuit. Ce matin : un autre train. Et me voilà !"
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "FAU"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-01",
+     "who": "FAU",
+     "fr": "Inspecteur Ménard ? Edmond Faure. Merci ! Merci d'être venu !",
+     "en": "Inspector Ménard? Edmond Faure. Thank you! Thank you for coming!",
+     "act": "A big man in a huge shaggy grey wolf-fur coat grabs his hand and shakes it hard."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-02",
+     "who": "FAU",
+     "fr": "Jeudi, j'ai reçu une lettre. Une lettre terrible ! Lisez.",
+     "en": "On Thursday I got a letter. A terrible letter! Read it.",
+     "act": "Pulls a folded letter from his coat, glancing over his shoulder."
+    },
+    {
+     "t": "set",
+     "r": {
+      "letter": true
+     }
+    },
+    {
+     "t": "look",
+     "id": "C7-S01-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "The anonymous letter, engine-drawn: « Si vous montez samedi, vous ne descendrez pas. » No envelope."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-03",
+     "who": "ISI",
+     "fr": "« Si vous montez samedi, vous ne descendrez pas. »",
+     "en": "'If you go up on Saturday, you won't come down.'",
+     "act": "Reads it aloud, slowly."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-04",
+     "who": "ISI",
+     "fr": "Pas de nom. Pas de signature. Et l'enveloppe ?",
+     "en": "No name. No signature. And the envelope?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-03",
+     "who": "FAU",
+     "fr": "L'enveloppe ? Je… je l'ai jetée.",
+     "en": "The envelope? I… I threw it away.",
+     "act": "A little too fast."
+    },
+    {
+     "t": "set",
+     "r": {
+      "letter": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-10",
+     "who": "FAU",
+     "fr": "Ce soir, on dort à l'hôtel du Brévent, en haut du téléphérique.",
+     "en": "Tonight we sleep at the Brévent hotel, at the top of the cable car.",
+     "act": "Points up at the summit."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-12",
+     "who": "FAU",
+     "fr": "Demain, samedi, on descend pour le déjeuner du maire. Et le soir, on remonte… Samedi soir !",
+     "en": "Tomorrow, Saturday, we come down for the mayor's lunch. And in the evening we go up again… On Saturday evening!",
+     "act": "Counts on his fingers, then stops, frightened: Saturday, like in the letter.",
+     "simple": "Samedi, on descend. Et samedi soir, on remonte !"
+    },
+    {
+     "t": "q",
+     "id": "C7-S01-Q03",
+     "who": "ISI",
+     "fr": "Samedi, Monsieur Faure descend pour le déjeuner. Et le soir… ?",
+     "en": "On Saturday Mr Faure goes down for lunch. And in the evening…?",
+     "opts": [
+      {
+       "fr": "il remonte à l'hôtel",
+       "icon": "🚠"
+      },
+      {
+       "fr": "il va à Paris",
+       "icon": "🚂"
+      },
+      {
+       "fr": "il fait du ski",
+       "icon": "🎿"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S01-ISI-W03",
+      "fr": "Non… Il dort à l'hôtel, là-haut. Alors, samedi soir, il remonte.",
+      "en": "No… He's sleeping at the hotel, up there. So on Saturday evening he goes up again."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-11",
+     "who": "FAU",
+     "fr": "Dimanche matin, il y a le conseil de Chamonix, à l'hôtel.",
+     "en": "On Sunday morning there's the Chamonix council, at the hotel."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-05",
+     "who": "FAU",
+     "fr": "Le conseil choisit un ingénieur pour un nouveau téléphérique. Moi… ou Monsieur Rey, de Lyon. Mon ennemi !",
+     "en": "The council chooses an engineer for a new cable car. Me… or Mr Rey, from Lyon. My enemy!",
+     "simple": "Le conseil choisit : moi ou Monsieur Rey."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-05",
+     "who": "ISI",
+     "fr": "Et vous avez peur.",
+     "en": "And you're afraid."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-06",
+     "who": "FAU",
+     "fr": "Oui ! Alors, j'ai envoyé un télégramme au célèbre inspecteur Ménard. Protégez-moi, inspecteur !",
+     "en": "Yes! So I sent a telegram to the famous Inspector Ménard. Protect me, inspector!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-06",
+     "who": "ISI",
+     "fr": "Moi ? Garde du corps ? Je suis inspecteur, pas garde du corps…",
+     "en": "Me? A bodyguard? I'm an inspector, not a bodyguard…",
+     "act": "One eyebrow up."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-07",
+     "who": "FAU",
+     "fr": "Ma sacoche ! Mes plans sont dedans. Mon téléphérique !",
+     "en": "My satchel! My plans are in it. My cable car!",
+     "act": "Clutches a fat leather satchel under his arm."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-08",
+     "who": "FAU",
+     "fr": "Et regardez : pas de skis ! Je ne skie pas. Je suis ingénieur, pas sportif !",
+     "en": "And look: no skis! I don't ski. I'm an engineer, not a sportsman!",
+     "act": "Laughs loudly and slaps his round belly."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "FAU",
+       "DEL",
+       "COL"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-DEL-01",
+     "who": "DEL",
+     "fr": "Pardon ! Vous êtes l'inspecteur Ménard ? Le célèbre inspecteur !",
+     "en": "Excuse me! Are you Inspector Ménard? The famous inspector!",
+     "act": "A young woman in a cloche hat and a smart coat, a camera round her neck."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-DEL-02",
+     "who": "DEL",
+     "fr": "Delphine Arnaud. Je suis journaliste, à Paris.",
+     "en": "Delphine Arnaud. I'm a journalist, in Paris."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-COL-01",
+     "who": "COL",
+     "fr": "Et moi, c'est Colette ! J'ai huit ans. Je tousse ! Keuf, keuf !",
+     "en": "And I'm Colette! I'm eight. I've got a cough! Cough, cough!",
+     "act": "A little girl in a cream pompom hat and mustard mittens, very proud of her cough."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-DEL-03",
+     "who": "DEL",
+     "fr": "Le docteur a dit : pour la toux, la montagne.",
+     "en": "The doctor said: for a cough, the mountains."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-COL-02",
+     "who": "COL",
+     "fr": "Maman, tu es journaliste… maintenant ?",
+     "en": "Mummy, you're a journalist… now?",
+     "act": "Puzzled, looking up at her mother."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-DEL-04",
+     "who": "DEL",
+     "fr": "Chut, Colette !",
+     "en": "Shh, Colette!",
+     "act": "Smiles a little too brightly."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-07",
+     "who": "ISI",
+     "fr": "Hmm.",
+     "en": "Hmm.",
+     "act": "One eyebrow rises, all on its own."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "FAU",
+       "DEL",
+       "COL",
+       "MAR",
+       "JOS"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-JOS-01",
+     "who": "JOS",
+     "fr": "Bonjour ! Nous sommes en voyage de noces ! Marcel et Josette Pelletier, de Paris.",
+     "en": "Hello! We're on our honeymoon! Marcel and Josette Pelletier, from Paris.",
+     "act": "Young and pretty, ice skates over her shoulder, on her husband's arm."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-MAR-01",
+     "who": "MAR",
+     "fr": "Bonjour… Oh. Monsieur Faure.",
+     "en": "Hello… Oh. Mr Faure.",
+     "act": "Sees Faure and goes pale."
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-FAU-09",
+     "who": "FAU",
+     "fr": "Pelletier.",
+     "en": "Pelletier.",
+     "act": "Cold as ice."
+    },
+    {
+     "t": "q",
+     "id": "C7-S01-Q02",
+     "who": "ISI",
+     "fr": "Colette est à la montagne. Pourquoi ?",
+     "en": "Colette is in the mountains. Why?",
+     "opts": [
+      {
+       "fr": "pour sa toux",
+       "icon": "😷"
+      },
+      {
+       "fr": "pour le ski",
+       "icon": "🎿"
+      },
+      {
+       "fr": "pour l'école",
+       "icon": "🏫"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S01-ISI-W02",
+      "fr": "Non… Le docteur a dit : pour la toux, la montagne.",
+      "en": "No… The doctor said: for a cough, the mountains."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S01-ISI-08",
+     "who": "ISI",
+     "fr": "Bon. Au téléphérique !",
+     "en": "Right. To the cable car!"
+    }
+   ],
+   "music": "chamonix7"
+  },
+  {
+   "id": "C7-S02",
+   "title": "La cabine",
+   "day": "Vendredi",
+   "time": "17h00",
+   "timeSay": "Il est cinq heures.",
+   "render": {
+    "place": "cabine7",
+    "light": "soir",
+    "who": [
+     "ISI",
+     "JOL",
+     "FAU",
+     "DEL",
+     "COL",
+     "MAR",
+     "JOS"
+    ]
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "cable",
+     "vol": 0.4
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-01",
+     "who": "JOL",
+     "fr": "Bonsoir, mesdames et messieurs ! Je suis Joly, le conducteur de la cabine.",
+     "en": "Good evening, ladies and gentlemen! I'm Joly, the cabin conductor.",
+     "act": "A neat man in a navy uniform and cap, a ticket punch on a strap."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-02",
+     "who": "JOL",
+     "fr": "Je compte : un, deux, trois, quatre, cinq, six… et moi : sept. Sept personnes. Fermez la porte !",
+     "en": "I count: one, two, three, four, five, six… and me: seven. Seven people. Close the door!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-ISI-01",
+     "who": "ISI",
+     "fr": "À Planpraz, nous avons changé de cabine. Et maintenant… on monte encore ?",
+     "en": "At Planpraz we changed cabins. And now… we go up again?",
+     "act": "Grips his umbrella."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-03",
+     "who": "JOL",
+     "fr": "Oui, monsieur. De Planpraz au Brévent. Et ici, il n'y a pas de pylône. Pas un !",
+     "en": "Yes, sir. From Planpraz to the Brévent. And here there's no pylon. Not one!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-04",
+     "who": "JOL",
+     "fr": "Mille trois cent vingt mètres de vide !",
+     "en": "Thirteen hundred and twenty metres of empty air!",
+     "simple": "Pas de pylône. Mille trois cent vingt mètres de vide !",
+     "act": "Delighted with the effect."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-ISI-02",
+     "who": "ISI",
+     "fr": "Le vide… Ne regardez pas en bas, Ménard. Ne regardez pas en bas…",
+     "en": "Empty air… Don't look down, Ménard. Don't look down…",
+     "act": "Shuts his eyes and holds his umbrella in both hands like a lifebelt."
+    },
+    {
+     "t": "q",
+     "id": "C7-S02-Q01",
+     "who": "ISI",
+     "fr": "Entre Planpraz et le Brévent, il y a combien de pylônes ?",
+     "en": "Between Planpraz and the Brévent, how many pylons are there?",
+     "opts": [
+      {
+       "fr": "zéro : pas de pylône",
+       "icon": "🕳️"
+      },
+      {
+       "fr": "un pylône",
+       "icon": "🗼"
+      },
+      {
+       "fr": "trois pylônes",
+       "icon": "🗼"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S02-ISI-W01",
+      "fr": "Non… Monsieur Joly dit : pas de pylône. Pas un !",
+      "en": "No… Mr Joly says: no pylon. Not one!"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-COL-01",
+     "who": "COL",
+     "fr": "Monsieur ! Et là-haut, au plafond, c'est quoi ?",
+     "en": "Sir! And up there, on the ceiling, what's that?",
+     "act": "Points at a square hatch in the ceiling."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-05",
+     "who": "JOL",
+     "fr": "C'est la trappe. Pour monter sur le toit de la cabine. Pour réparer le câble.",
+     "en": "It's the hatch. For climbing onto the roof of the cabin. For repairing the cable."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-06",
+     "who": "JOL",
+     "fr": "Moi seul, je monte sur le toit. Et le verrou est toujours fermé. Toujours !",
+     "en": "Only I go up on the roof. And the bolt is always shut. Always!",
+     "act": "Taps the little bolt proudly."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-COL-02",
+     "who": "COL",
+     "fr": "Je peux monter sur le toit ?",
+     "en": "Can I climb onto the roof?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-07",
+     "who": "JOL",
+     "fr": "Non, mademoiselle !",
+     "en": "No, miss!",
+     "act": "Laughs."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-08",
+     "who": "JOL",
+     "fr": "Et voici le téléphone. Avec ce téléphone, on parle à la station, en haut. Il marche toujours, même sans courant.",
+     "en": "And here's the telephone. With this telephone you talk to the station, at the top. It always works, even without current."
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-JOL-09",
+     "who": "JOL",
+     "fr": "La lampe marche avec le courant du câble. Pas de courant… pas de lumière !",
+     "en": "The lamp runs on the cable's current. No current… no light!"
+    },
+    {
+     "t": "q",
+     "id": "C7-S02-Q02",
+     "who": "ISI",
+     "fr": "La trappe, c'est pour… ?",
+     "en": "The hatch is for… ?",
+     "opts": [
+      {
+       "fr": "monter sur le toit",
+       "icon": "⬆️"
+      },
+      {
+       "fr": "regarder le vide",
+       "icon": "🕳️"
+      },
+      {
+       "fr": "ouvrir la fenêtre",
+       "icon": "🪟"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S02-ISI-W02",
+      "fr": "Non… La trappe : pour monter sur le toit. Pour réparer le câble.",
+      "en": "No… The hatch: for climbing onto the roof. For repairing the cable."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "place": "vue7"
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-COL-03",
+     "who": "COL",
+     "fr": "Regardez ! Les nuages sont en dessous !",
+     "en": "Look! The clouds are underneath!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S02-ISI-03",
+     "who": "ISI",
+     "fr": "Je ne regarde pas, Colette. Je ne regarde pas…",
+     "en": "I'm not looking, Colette. I'm not looking…"
+    }
+   ],
+   "music": "cable7"
+  },
+  {
+   "id": "C7-S03",
+   "title": "Le sommet",
+   "day": "Vendredi",
+   "time": "17h30",
+   "timeSay": "Il est cinq heures et demie.",
+   "render": {
+    "place": "sommet7",
+    "light": "soir",
+    "who": [
+     "ISI",
+     "MOL",
+     "FEL",
+     "COL"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S03-MOL-01",
+     "who": "MOL",
+     "fr": "Bienvenue au Brévent ! Deux mille cinq cents mètres. Je suis Mollard, le mécanicien.",
+     "en": "Welcome to the Brévent! Two thousand five hundred metres. I'm Mollard, the mechanic.",
+     "act": "A sturdy man in blue work clothes and a cap, a little stiff."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-MOL-02",
+     "who": "MOL",
+     "fr": "Vos valises ? Je les ai montées. Elles sont dans vos chambres.",
+     "en": "Your suitcases? I've carried them up. They're in your rooms."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-ISI-01",
+     "who": "ISI",
+     "fr": "Merci, monsieur. Vous avez monté ma valise… Et moi, je suis monté dans la cabine. Mes jambes tremblent encore !",
+     "en": "Thank you, sir. You carried my suitcase up… And I came up in the cabin. My legs are still shaking!",
+     "simple": "Vous avez monté ma valise. Moi, je suis monté… en tremblant !"
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-MOL-03",
+     "who": "MOL",
+     "fr": "L'hôtel et la station, c'est la même maison. Ici, tout est sous le même toit.",
+     "en": "The hotel and the station are the same building. Here, everything is under one roof."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-FEL-01",
+     "who": "FEL",
+     "fr": "Et moi, c'est Félix ! J'ai dix ans. J'habite ici, au sommet, avec Papa et Maman !",
+     "en": "And I'm Félix! I'm ten. I live here, at the top, with Papa and Maman!",
+     "act": "A boy in a red knitted cap and knickerbockers."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-COL-02",
+     "who": "COL",
+     "fr": "Et ma valise ? Elle est montée toute seule ?",
+     "en": "And my suitcase? Did it come up all by itself?",
+     "act": "Eyes wide, half believing it."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-FEL-03",
+     "who": "FEL",
+     "fr": "Mais non ! Une valise ne monte pas toute seule ! Papa a monté ta valise.",
+     "en": "Of course not! A suitcase doesn't go up by itself! Papa carried your suitcase up.",
+     "act": "Laughing, proud of his father."
+    },
+    {
+     "t": "line",
+     "id": "C7-S04-ISI-03",
+     "who": "ISI",
+     "fr": "Est… ou a. Un petit mot. Une grande différence.",
+     "en": "Est… or a. A little word. A big difference.",
+     "act": "Delighted: the old schoolteacher wakes up."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-ISI-04",
+     "who": "ISI",
+     "fr": "Colette est montée. Qui monte ? Colette ! Monsieur Mollard a monté la valise. Qu'est-ce qui monte ? La valise !",
+     "en": "Colette went up. Who goes up? Colette! Mr Mollard carried the suitcase up. What goes up? The suitcase!",
+     "act": "The schoolteacher, one finger raised.",
+     "simple": "Colette est montée : elle monte. Monsieur Mollard a monté la valise : il porte la valise."
+    },
+    {
+     "t": "q",
+     "id": "C7-S04-Q03",
+     "who": "ISI",
+     "fr": "Monsieur Mollard a monté la valise. Qui porte la valise ?",
+     "en": "Mr Mollard carried the suitcase up. Who carries the suitcase?",
+     "opts": [
+      {
+       "fr": "Monsieur Mollard",
+       "icon": "🔧"
+      },
+      {
+       "fr": "la valise, toute seule",
+       "icon": "🧳"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S04-ISI-W03",
+      "fr": "Non… Monsieur Mollard a monté la valise : il porte la valise.",
+      "en": "No… Mr Mollard carried the suitcase up: he carries it."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-FEL-02",
+     "who": "FEL",
+     "fr": "Demain, je vous montre ma longue-vue. Avec ma longue-vue, je vois tout !",
+     "en": "Tomorrow I'll show you my telescope. With my telescope I see everything!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "MOL",
+       "FEL",
+       "HEL",
+       "FAU",
+       "DEL",
+       "COL"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-HEL-01",
+     "who": "HEL",
+     "fr": "Edmond ! Enfin ! … Et voici le célèbre inspecteur.",
+     "en": "Edmond! At last! … And here's the famous inspector.",
+     "act": "A tall, elegant woman in a fur-trimmed coat and a violet silk scarf."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-FAU-01",
+     "who": "FAU",
+     "fr": "Ma femme, Hélène. Nous sommes arrivés à midi, de Grenoble.",
+     "en": "My wife, Hélène. We arrived at noon, from Grenoble."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-FAU-02",
+     "who": "FAU",
+     "fr": "Ah, le Brévent ! Je connais bien. En 1930, j'ai travaillé ici.",
+     "en": "Ah, the Brévent! I know it well. In 1930 I worked here.",
+     "act": "Pats the station wall like an old horse."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-HEL-02",
+     "who": "HEL",
+     "fr": "Oh, la jolie petite fille !",
+     "en": "Oh, what a pretty little girl!",
+     "act": "Bends down and hugs Colette."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-COL-01",
+     "who": "COL",
+     "fr": "Ça sent la violette !",
+     "en": "That smells of violets!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-HEL-03",
+     "who": "HEL",
+     "fr": "C'est mon parfum. Toujours la violette.",
+     "en": "It's my perfume. Always violet."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-HEL-04",
+     "who": "HEL",
+     "fr": "Pardon. J'ai une migraine. Je vais dans ma chambre.",
+     "en": "Excuse me. I have a migraine. I'm going to my room."
+    },
+    {
+     "t": "q",
+     "id": "C7-S03-Q01",
+     "who": "ISI",
+     "fr": "Le parfum de Madame Faure, c'est… ?",
+     "en": "Madame Faure's perfume is… ?",
+     "opts": [
+      {
+       "fr": "la violette",
+       "icon": "🪻"
+      },
+      {
+       "fr": "la rose",
+       "icon": "🌹"
+      },
+      {
+       "fr": "le tabac",
+       "icon": "🚬"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S03-ISI-W01",
+      "fr": "Non… Colette dit : ça sent la violette !",
+      "en": "No… Colette says: it smells of violets!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "MOL",
+       "FEL",
+       "REY"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-REY-01",
+     "who": "REY",
+     "fr": "Faure est arrivé ? Bonsoir, monsieur. Armand Rey, ingénieur, de Lyon.",
+     "en": "Has Faure arrived? Good evening, sir. Armand Rey, engineer, from Lyon.",
+     "act": "A thin, precise man with a small moustache and a roll of drawings under his arm."
+    },
+    {
+     "t": "line",
+     "id": "C7-S03-REY-02",
+     "who": "REY",
+     "fr": "Vous êtes son garde du corps ? Bonne chance.",
+     "en": "You're his bodyguard? Good luck.",
+     "act": "Dry."
+    }
+   ],
+   "music": "sommet7"
+  },
+  {
+   "id": "C7-S04",
+   "title": "Au-dessus des nuages",
+   "day": "Samedi",
+   "time": "9h00",
+   "timeSay": "Il est neuf heures.",
+   "render": {
+    "place": "sommet7",
+    "light": "jour",
+    "who": [
+     "ISI",
+     "FEL"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S04-ISI-01",
+     "who": "ISI",
+     "fr": "Oh ! Une mer de nuages ! Et au-dessus… le soleil et le mont Blanc !",
+     "en": "Oh! A sea of clouds! And above it… the sun and Mont Blanc!",
+     "act": "Steps out on the terrace, dazzled."
+    },
+    {
+     "t": "line",
+     "id": "C7-S04-FEL-01",
+     "who": "FEL",
+     "fr": "Bonjour, inspecteur ! Venez ! Ma longue-vue !",
+     "en": "Good morning, inspector! Come! My telescope!",
+     "act": "At a brass telescope on a tripod."
+    },
+    {
+     "t": "line",
+     "id": "C7-S04-FEL-02",
+     "who": "FEL",
+     "fr": "Avec ma longue-vue, je vois tout : les skieurs, les chamois, les cabines…",
+     "en": "With my telescope I see everything: skiers, chamois, cabins…"
+    },
+    {
+     "t": "line",
+     "id": "C7-S04-FEL-03",
+     "who": "FEL",
+     "fr": "Et ce matin, à sept heures, j'ai vu Monsieur Faure. Il a monté un grand sac dans l'escalier. Un long sac, comme ça !",
+     "en": "And this morning, at seven, I saw Mr Faure. He carried a big bag up the stairs. A long bag, like this!",
+     "simple": "Sept heures : Monsieur Faure. Un grand sac. Dans l'escalier.",
+     "act": "Spreads his arms wide."
+    },
+    {
+     "t": "line",
+     "id": "C7-S04-ISI-02",
+     "who": "ISI",
+     "fr": "Un grand sac ? À sept heures du matin ? Hmm.",
+     "en": "A big bag? At seven in the morning? Hmm.",
+     "act": "Notes it, half amused."
+    }
+   ],
+   "music": "sommet7"
+  },
+  {
+   "id": "C7-S05",
+   "title": "La salle des machines",
+   "day": "Samedi",
+   "time": "9h30",
+   "timeSay": "Il est neuf heures et demie.",
+   "render": {
+    "place": "machines7",
+    "who": [
+     "ISI",
+     "MOL",
+     "FEL",
+     "COL"
+    ],
+    "lever": "haut"
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-01",
+     "who": "MOL",
+     "fr": "Voici la salle des machines. Le cœur du téléphérique !",
+     "en": "Here's the machine room. The heart of the cable car!",
+     "act": "Proud now, wiping his hands on a rag."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-02",
+     "who": "MOL",
+     "fr": "La grande roue tire le câble. Et le câble tire la cabine.",
+     "en": "The big wheel pulls the cable. And the cable pulls the cabin."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-03",
+     "who": "MOL",
+     "fr": "Et ce levier : en haut, tout marche. En bas, on arrête tout. La cabine s'arrête… et la lampe s'éteint.",
+     "en": "And this lever: up, everything runs. Down, we stop everything. The cabin stops… and the lamp goes out.",
+     "simple": "Le levier en haut : tout marche. En bas : tout s'arrête."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-04",
+     "who": "MOL",
+     "fr": "Ne touchez jamais le levier ! Jamais !",
+     "en": "Never touch the lever! Never!",
+     "act": "Very serious, to the children."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-FEL-01",
+     "who": "FEL",
+     "fr": "Moi, je ne touche jamais !",
+     "en": "Me, I never touch it!",
+     "act": "Hands behind his back."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-05",
+     "who": "MOL",
+     "fr": "Avec ce téléphone, je parle à Joly, dans la cabine.",
+     "en": "With this telephone I talk to Joly, in the cabin."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-06",
+     "who": "MOL",
+     "fr": "Et ce petit escalier monte à l'hôtel. Pour moi, c'est pratique !",
+     "en": "And this little staircase goes up to the hotel. Handy for me!",
+     "act": "Points at a narrow wooden staircase in the corner."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-07",
+     "who": "MOL",
+     "fr": "Là-haut, il y a une galerie, au-dessus de la cabine. Pour regarder le toit de la cabine.",
+     "en": "Up there is a walkway, above the cabin. For looking at the cabin's roof.",
+     "act": "Points up at a narrow iron walkway under the roof beams."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-08",
+     "who": "MOL",
+     "fr": "Et voici le tableau des clés : la cave, les skis, la porte… et le grenier.",
+     "en": "And here's the key board: the cellar, the skis, the door… and the attic."
+    },
+    {
+     "t": "set",
+     "r": {
+      "keysZoom": true
+     }
+    },
+    {
+     "t": "look",
+     "id": "C7-S05-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "The key board, engine-drawn: the GRENIER hook is already empty. Nobody remarks on it."
+    },
+    {
+     "t": "set",
+     "r": {
+      "keysZoom": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-COL-01",
+     "who": "COL",
+     "fr": "Un grenier ? Il y a un grenier ?",
+     "en": "An attic? There's an attic?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-09",
+     "who": "MOL",
+     "fr": "Oui, au-dessus de la galerie. Mais personne ne monte au grenier. Il fait moins vingt !",
+     "en": "Yes, above the walkway. But nobody goes up to the attic. It's minus twenty!"
+    },
+    {
+     "t": "q",
+     "id": "C7-S05-Q01",
+     "who": "ISI",
+     "fr": "Le levier en bas : qu'est-ce qui se passe ?",
+     "en": "The lever down: what happens?",
+     "opts": [
+      {
+       "fr": "La cabine s'arrête et la lampe s'éteint.",
+       "icon": "🔌"
+      },
+      {
+       "fr": "La cabine va plus vite.",
+       "icon": "💨"
+      },
+      {
+       "fr": "Rien.",
+       "icon": "🤷"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S05-ISI-W01",
+      "fr": "Non… Monsieur Mollard dit : en bas, on arrête tout. Et la lampe s'éteint.",
+      "en": "No… Mr Mollard says: down, we stop everything. And the lamp goes out."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "MOL",
+       "FEL",
+       "COL",
+       "MAT"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MAT-01",
+     "who": "MAT",
+     "fr": "Mollard ! C'est moi. J'ai… euh… le paquet.",
+     "en": "Mollard! It's me. I've got… er… the parcel.",
+     "act": "An old guide with a white moustache appears at the back door, a worn leather sack over his shoulder."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MOL-10",
+     "who": "MOL",
+     "fr": "Chut ! Pas maintenant, Mathurin ! Ce soir, à cinq heures et demie. À la porte de derrière.",
+     "en": "Shh! Not now, Mathurin! This evening, at half past five. At the back door.",
+     "act": "Glances at the inspector, whispering."
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-COL-02",
+     "who": "COL",
+     "fr": "Ça sent le tabac !",
+     "en": "That smells of tobacco!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-MAT-02",
+     "who": "MAT",
+     "fr": "Bonjour, monsieur. Mathurin, guide. Moi, les téléphériques… pfff ! La montagne, c'est à pied !",
+     "en": "Good morning, sir. Mathurin, guide. Me, cable cars… pfff! The mountain is for walking!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S05-ISI-01",
+     "who": "ISI",
+     "fr": "Hmm.",
+     "en": "Hmm.",
+     "act": "One eyebrow up."
+    },
+    {
+     "t": "q",
+     "id": "C7-S05-Q02",
+     "who": "ISI",
+     "fr": "Le sac de Mathurin sent… ?",
+     "en": "Mathurin's sack smells of… ?",
+     "opts": [
+      {
+       "fr": "le tabac",
+       "icon": "🚬"
+      },
+      {
+       "fr": "la violette",
+       "icon": "🪻"
+      },
+      {
+       "fr": "le fromage",
+       "icon": "🧀"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S05-ISI-W02",
+      "fr": "Non… Colette dit : ça sent le tabac !",
+      "en": "No… Colette says: it smells of tobacco!"
+     }
+    }
+   ],
+   "music": "sommet7"
+  },
+  {
+   "id": "C7-S06",
+   "title": "Les skis de monsieur Rey",
+   "day": "Samedi",
+   "time": "10h00",
+   "timeSay": "Il est dix heures.",
+   "render": {
+    "place": "skis7",
+    "who": [
+     "ISI",
+     "REY"
+    ],
+    "skiboard": true,
+    "pose": {
+     "REY": "colere"
+    }
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S06-REY-01",
+     "who": "REY",
+     "fr": "Mes skis ! On a volé mes skis !",
+     "en": "My skis! Someone has stolen my skis!",
+     "act": "Bursts out of the ski room, furious, waving his arms."
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-ISI-01",
+     "who": "ISI",
+     "fr": "Calmez-vous, monsieur Rey. Où étaient vos skis ?",
+     "en": "Calm down, Mr Rey. Where were your skis?"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {}
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-REY-02",
+     "who": "REY",
+     "fr": "Ici ! Hier soir, à dix heures, ils étaient là, au numéro quatre. Ce matin, à neuf heures et demie : rien !",
+     "en": "Here! Last night, at ten, they were there, at number four. This morning, at half past nine: nothing!",
+     "simple": "Hier soir : ici. Ce matin : rien !"
+    },
+    {
+     "t": "look",
+     "id": "C7-S06-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "The ski board, engine-drawn: slot 4 « M. Rey » is empty."
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-ISI-02",
+     "who": "ISI",
+     "fr": "Hmm… Sur le porte-skis, il y a des poils. Des poils gris.",
+     "en": "Hmm… On the ski rack there are hairs. Grey hairs.",
+     "act": "Picks a few grey hairs off the rack with two fingers and holds them up to the light."
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-REY-03",
+     "who": "REY",
+     "fr": "Et le plus drôle : la fixation gauche est cassée ! Qui vole des skis cassés ?",
+     "en": "And the funny part: the left binding is broken! Who steals broken skis?"
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "REY",
+       "FEL",
+       "COL",
+       "DEL",
+       "FAU"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-ISI-04",
+     "who": "ISI",
+     "fr": "Qui est venu ici, ce matin ?",
+     "en": "Who came here this morning?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-DEL-01",
+     "who": "DEL",
+     "fr": "Moi ? À sept heures et demie, je cherchais le petit déjeuner. C'est tout.",
+     "en": "Me? At half past seven I was looking for breakfast. That's all.",
+     "act": "Smooth."
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-COL-01",
+     "who": "COL",
+     "fr": "Maman, à sept heures et demie, tu étais dans le couloir. Devant la chambre de Monsieur Faure…",
+     "en": "Mummy, at half past seven you were in the corridor. In front of Mr Faure's room…"
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-DEL-02",
+     "who": "DEL",
+     "fr": "Chut, Colette !",
+     "en": "Shh, Colette!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-FEL-01",
+     "who": "FEL",
+     "fr": "Et à sept heures, Monsieur Faure a monté un grand sac. Je l'ai vu !",
+     "en": "And at seven, Mr Faure carried a big bag up. I saw him!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-FAU-01",
+     "who": "FAU",
+     "fr": "Mes instruments ! Je mesure le vent, sur le toit de la station. Je suis ingénieur !",
+     "en": "My instruments! I measure the wind, on the station roof. I'm an engineer!",
+     "act": "Laughs, a bit too loud."
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-FAU-02",
+     "who": "FAU",
+     "fr": "Et les skis ? Moi, je ne skie pas. Les skis, pour moi : non merci !",
+     "en": "And skis? Me, I don't ski. Skis, for me: no thank you!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-REY-04",
+     "who": "REY",
+     "fr": "Bien sûr. Faure ne skie pas. Faure ne fait rien. Faure parle !",
+     "en": "Of course. Faure doesn't ski. Faure doesn't do anything. Faure talks!",
+     "act": "Sour."
+    },
+    {
+     "t": "q",
+     "id": "C7-S06-Q01",
+     "who": "ISI",
+     "fr": "Les skis de Monsieur Rey : la fixation est… ?",
+     "en": "Mr Rey's skis: the binding is… ?",
+     "opts": [
+      {
+       "fr": "cassée",
+       "icon": "🔩"
+      },
+      {
+       "fr": "neuve",
+       "icon": "✨"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S06-ISI-W01",
+      "fr": "Non… Monsieur Rey dit : la fixation gauche est cassée.",
+      "en": "No… Mr Rey says: the left binding is broken."
+     }
+    },
+    {
+     "t": "q",
+     "id": "C7-S06-Q02",
+     "who": "ISI",
+     "fr": "Sur le porte-skis, l'inspecteur trouve… ?",
+     "en": "On the ski rack, the inspector finds… ?",
+     "opts": [
+      {
+       "fr": "des poils gris",
+       "icon": "🐺"
+      },
+      {
+       "fr": "du tabac",
+       "icon": "🚬"
+      },
+      {
+       "fr": "du parfum",
+       "icon": "🪻"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S06-ISI-W02",
+      "fr": "Non… Regardez : des poils gris.",
+      "en": "No… Look: grey hairs."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-ISI-05",
+     "who": "ISI",
+     "fr": "Des skis cassés… un grand sac… des poils gris. Pour le moment, c'est un mystère.",
+     "en": "Broken skis… a big bag… grey hairs. For now, it's a mystery."
+    },
+    {
+     "t": "line",
+     "id": "C7-S06-FAU-03",
+     "who": "FAU",
+     "fr": "Allez ! Tout le monde en bas ! Le déjeuner du maire, à midi et demi ! Hélène reste ici, avec sa migraine.",
+     "en": "Come on! Everybody down! The mayor's lunch, at half past twelve! Hélène is staying here, with her migraine."
+    }
+   ],
+   "music": "sommet7"
+  },
+  {
+   "id": "C7-S07",
+   "title": "Le déjeuner du maire",
+   "day": "Samedi",
+   "time": "12h30",
+   "timeSay": "Il est midi et demi.",
+   "render": {
+    "place": "restaurant7",
+    "who": [
+     "ISI",
+     "FAU",
+     "REY",
+     "DEL",
+     "COL"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S07-ISI-04",
+     "who": "ISI",
+     "fr": "Nous sommes descendus à Chamonix, pour le déjeuner du maire.",
+     "en": "We've come down to Chamonix, for the mayor's lunch."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-ISI-01",
+     "who": "ISI",
+     "fr": "Une truite aux amandes… Délicieux !",
+     "en": "Trout with almonds… Delicious!",
+     "act": "A warm Chamonix hotel dining room, Mont Blanc in the window; the mayor at the head of the table."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-01",
+     "who": "FAU",
+     "fr": "Monsieur le maire ! Mon téléphérique est le meilleur. Le plus moderne !",
+     "en": "Mr Mayor! My cable car is the best. The most modern!",
+     "act": "Stands, glass raised."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-REY-01",
+     "who": "REY",
+     "fr": "Le plus moderne ? Monsieur Faure, votre câble est trop fin. J'ai fait le calcul.",
+     "en": "The most modern? Mr Faure, your cable is too thin. I've done the calculation.",
+     "act": "Unrolls a page of figures on the tablecloth."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-02",
+     "who": "FAU",
+     "fr": "Mon câble est parfait !",
+     "en": "My cable is perfect!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "REY": "colere"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-REY-02",
+     "who": "REY",
+     "fr": "Votre téléphérique va tomber, Faure. Et vous avec !",
+     "en": "Your cable car is going to fall, Faure. And you with it!",
+     "act": "Very cold."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "FAU",
+       "REY",
+       "DEL",
+       "COL",
+       "MAR",
+       "JOS"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-JOS-01",
+     "who": "JOS",
+     "fr": "Oh ! Il a dit : « vous allez tomber » !",
+     "en": "Oh! He said: 'you're going to fall'!",
+     "act": "At the next table, hand over her mouth."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {}
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-04",
+     "who": "FAU",
+     "fr": "Dix mille francs, Pelletier. Lundi. Vous avez signé ce papier.",
+     "en": "Ten thousand francs, Pelletier. Monday. You signed this paper.",
+     "act": "Waves a small signed paper, then puts it back in the inside pocket of his wolf-fur coat."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-MAR-01",
+     "who": "MAR",
+     "fr": "Lundi… Oui, monsieur Faure.",
+     "en": "Monday… Yes, Mr Faure.",
+     "act": "Very pale."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-JOS-02",
+     "who": "JOS",
+     "fr": "Marcel ? Quel papier ?",
+     "en": "Marcel? What paper?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-MAR-02",
+     "who": "MAR",
+     "fr": "Rien, ma chérie. Rien.",
+     "en": "Nothing, darling. Nothing."
+    },
+    {
+     "t": "q",
+     "id": "C7-S07-Q01",
+     "who": "ISI",
+     "fr": "Le papier de Marcel est où ?",
+     "en": "Where is Marcel's paper?",
+     "opts": [
+      {
+       "fr": "dans le manteau de Monsieur Faure",
+       "icon": "🧥"
+      },
+      {
+       "fr": "dans la poche de Marcel",
+       "icon": "👖"
+      },
+      {
+       "fr": "sur la table",
+       "icon": "🍽️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S07-ISI-W01",
+      "fr": "Non… Monsieur Faure met le papier dans son manteau.",
+      "en": "No… Mr Faure puts the paper in his coat."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-DEL-01",
+     "who": "DEL",
+     "fr": "Monsieur Faure, vous avez peur ?",
+     "en": "Mr Faure, are you afraid?",
+     "act": "Notebook open."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-05",
+     "who": "FAU",
+     "fr": "Peur ? Avec l'inspecteur Ménard ? Non !",
+     "en": "Afraid? With Inspector Ménard here? No!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-DEL-02",
+     "who": "DEL",
+     "fr": "Et votre femme ? Elle a peur aussi ?",
+     "en": "And your wife? Is she afraid too?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-06",
+     "who": "FAU",
+     "fr": "Ma femme ? Elle a une migraine ! Vous posez beaucoup de questions, madame.",
+     "en": "My wife? She has a migraine! You ask a lot of questions, madame.",
+     "act": "Laughs, but his eyes don't."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-COL-01",
+     "who": "COL",
+     "fr": "Maman pose toujours des questions. C'est son travail. Elle écrit des rapports pour un monsieur, à Paris…",
+     "en": "Mummy always asks questions. It's her job. She writes reports for a man in Paris…"
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-DEL-03",
+     "who": "DEL",
+     "fr": "Chut, Colette ! Mange ta truite.",
+     "en": "Shh, Colette! Eat your trout."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-07",
+     "who": "FAU",
+     "fr": "Une cigarette, inspecteur ? Du tabac suisse ! Ici, tout le monde fume suisse. La frontière est à côté !",
+     "en": "A cigarette, inspector? Swiss tobacco! Here everyone smokes Swiss. The border is next door!",
+     "act": "Offers a silver cigarette case."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-ISI-02",
+     "who": "ISI",
+     "fr": "Non merci. Je ne fume pas.",
+     "en": "No thank you. I don't smoke."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-FAU-08",
+     "who": "FAU",
+     "fr": "Atchoum ! Pardon… La montagne, le froid…",
+     "en": "Atchoo! Sorry… The mountains, the cold…",
+     "act": "Sneezes into a huge handkerchief."
+    },
+    {
+     "t": "line",
+     "id": "C7-S07-ISI-03",
+     "who": "ISI",
+     "fr": "À vos souhaits, monsieur Faure.",
+     "en": "Bless you, Mr Faure."
+    },
+    {
+     "t": "q",
+     "id": "C7-S07-Q02",
+     "who": "ISI",
+     "fr": "Monsieur Rey dit : « Votre téléphérique va tomber, Faure. Et… »",
+     "en": "Mr Rey says: 'Your cable car is going to fall, Faure. And…'",
+     "opts": [
+      {
+       "fr": "vous avec !",
+       "icon": "🐺"
+      },
+      {
+       "fr": "moi avec !",
+       "icon": "📐"
+      },
+      {
+       "fr": "le maire avec !",
+       "icon": "🎖️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S07-ISI-W02",
+      "fr": "Non… Monsieur Rey dit : et vous avec !",
+      "en": "No… Mr Rey says: and you with it!"
+     }
+    }
+   ],
+   "music": "dejeuner7"
+  },
+  {
+   "id": "C7-S08",
+   "title": "On remonte",
+   "day": "Samedi",
+   "time": "17h00",
+   "timeSay": "Il est cinq heures.",
+   "render": {
+    "place": "planpraz7",
+    "light": "soir",
+    "fog": true,
+    "who": [
+     "ISI",
+     "JOL",
+     "FAU",
+     "REY",
+     "DEL",
+     "COL",
+     "MAR",
+     "JOS"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S08-ISI-02",
+     "who": "ISI",
+     "fr": "Ici, à Planpraz, on change de cabine. Et on remonte à l'hôtel, pour la nuit.",
+     "en": "Here, at Planpraz, we change cabins. And we go back up to the hotel for the night.",
+     "act": "Resigned, both hands on his umbrella."
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-JOS-01",
+     "who": "JOS",
+     "fr": "Quel brouillard ! Et il fait déjà nuit !",
+     "en": "What fog! And it's dark already!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-JOL-01",
+     "who": "JOL",
+     "fr": "La dernière cabine ! Montez, s'il vous plaît !",
+     "en": "The last cabin! All aboard, please!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "place": "cabine7",
+      "fog": true,
+      "who": [
+       "ISI",
+       "JOL",
+       "FAU",
+       "REY",
+       "DEL",
+       "COL",
+       "MAR",
+       "JOS"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-FAU-01",
+     "who": "FAU",
+     "fr": "Moi, je m'assois ici, au fond. J'ai froid.",
+     "en": "Me, I'll sit here, at the back. I'm cold.",
+     "act": "Sinks onto the bench, pulling his huge coat round him."
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-REY-01",
+     "who": "REY",
+     "fr": "Je m'assois à côté de Faure. Pour le surveiller.",
+     "en": "I'll sit next to Faure. To keep an eye on him.",
+     "act": "Dry."
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-MAR-01",
+     "who": "MAR",
+     "fr": "Josette et moi, de l'autre côté.",
+     "en": "Josette and I, on the other side.",
+     "act": "Sits down next to Faure, not looking at him."
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-JOL-02",
+     "who": "JOL",
+     "fr": "Je compte : un, deux, trois, quatre, cinq, six, sept… et moi : huit. Huit personnes. On part !",
+     "en": "I count: one, two, three, four, five, six, seven… and me: eight. Eight people. We're off!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "seats": true
+     }
+    },
+    {
+     "t": "look",
+     "id": "C7-S08-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "The seating plan, engine-drawn: one long bench. Delphine and Colette, then Rey, Faure (right under the hatch), Marcel and Josette. The inspector and Joly stand at the front."
+    },
+    {
+     "t": "set",
+     "r": {
+      "seats": null
+     }
+    },
+    {
+     "t": "q",
+     "id": "C7-S08-Q01",
+     "who": "ISI",
+     "fr": "Dans la cabine, il y a combien de personnes ?",
+     "en": "How many people are in the cabin?",
+     "opts": [
+      {
+       "fr": "sept",
+       "icon": "7️⃣"
+      },
+      {
+       "fr": "huit",
+       "icon": "8️⃣"
+      },
+      {
+       "fr": "neuf",
+       "icon": "9️⃣"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C7-S08-ISI-W01",
+      "fr": "Non… Monsieur Joly compte : huit. Avec lui.",
+      "en": "No… Mr Joly counts: eight. Including himself."
+     }
+    },
+    {
+     "t": "q",
+     "id": "C7-S08-Q02",
+     "who": "ISI",
+     "fr": "Monsieur Faure est assis à côté de qui ?",
+     "en": "Who is Mr Faure sitting next to?",
+     "opts": [
+      {
+       "fr": "Monsieur Rey",
+       "icon": "📐"
+      },
+      {
+       "fr": "Colette",
+       "icon": "👧"
+      },
+      {
+       "fr": "Monsieur Joly",
+       "icon": "🚡"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S08-ISI-W02",
+      "fr": "Non… Regardez le plan : Monsieur Rey est à côté de Monsieur Faure.",
+      "en": "No… Look at the plan: Mr Rey is next to Mr Faure."
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "cable",
+     "vol": 0.4
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-COL-01",
+     "who": "COL",
+     "fr": "Le brouillard ! On ne voit rien !",
+     "en": "The fog! You can't see anything!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S08-ISI-01",
+     "who": "ISI",
+     "fr": "Tant mieux. Je ne vois pas le vide.",
+     "en": "All the better. I can't see the drop.",
+     "act": "Eyes firmly shut."
+    }
+   ],
+   "music": "cable7"
+  },
+  {
+   "id": "C7-S09",
+   "title": "Le noir",
+   "day": "Samedi",
+   "time": "17h12",
+   "timeSay": "Il est cinq heures douze.",
+   "render": {
+    "place": "cabine7",
+    "fog": true,
+    "who": [
+     "ISI",
+     "JOL",
+     "FAU",
+     "REY",
+     "DEL",
+     "COL",
+     "MAR",
+     "JOS"
+    ]
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "arret",
+     "wait": true
+    },
+    {
+     "t": "set",
+     "r": {
+      "dark": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-JOS-01",
+     "who": "JOS",
+     "fr": "Oh ! Marcel ! Il fait noir !",
+     "en": "Oh! Marcel! It's dark!",
+     "act": "The cabin jolts to a stop, swinging. The lamp goes out."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-JOL-01",
+     "who": "JOL",
+     "fr": "Ne bougez pas ! Restez assis. C'est le courant.",
+     "en": "Don't move! Stay seated. It's the current."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-COL-01",
+     "who": "COL",
+     "fr": "Maman… j'ai peur.",
+     "en": "Mummy… I'm scared."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-DEL-01",
+     "who": "DEL",
+     "fr": "Je suis là, Colette. Je te tiens.",
+     "en": "I'm here, Colette. I've got you."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-ISI-01",
+     "who": "ISI",
+     "fr": "Un, deux, trois… Respirez, Ménard. Respirez.",
+     "en": "One, two, three… Breathe, Ménard. Breathe."
+    },
+    {
+     "t": "sfx",
+     "name": "fenetre",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-REY-01",
+     "who": "REY",
+     "fr": "Qui a ouvert la fenêtre ?!",
+     "en": "Who opened the window?!",
+     "act": "A window bangs open; an icy wind blows in."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-JOL-02",
+     "who": "JOL",
+     "fr": "Fermez ! Fermez la fenêtre !",
+     "en": "Shut it! Shut the window!"
+    },
+    {
+     "t": "sfx",
+     "name": "clic",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-COL-02",
+     "who": "COL",
+     "fr": "Quelqu'un marche sur le toit !",
+     "en": "Someone's walking on the roof!",
+     "act": "A small 'click' above, then something heavy on the roof."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-JOL-03",
+     "who": "JOL",
+     "fr": "Mais non, mademoiselle. C'est le vent.",
+     "en": "No, no, miss. It's the wind."
+    },
+    {
+     "t": "sfx",
+     "name": "pas-toit",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-FAU-01",
+     "who": "FAU",
+     "fr": "Aaaaah !",
+     "en": "Aaaaah!",
+     "act": "A cry, from above and outside, fading into the fog."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-JOS-02",
+     "who": "JOS",
+     "fr": "Il tombe ! Quelqu'un tombe !",
+     "en": "He's falling! Someone's falling!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-REY-02",
+     "who": "REY",
+     "fr": "Faure ? Faure ! Répondez !",
+     "en": "Faure? Faure! Answer!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-JOL-04",
+     "who": "JOL",
+     "fr": "Allô ! La station ? Ici Joly. Un passager est tombé !",
+     "en": "Hello! The station? Joly here. A passenger has fallen!",
+     "act": "On the telephone, in the dark."
+    },
+    {
+     "t": "line",
+     "id": "C7-S09-MOL-01",
+     "who": "MOL",
+     "fr": "Quoi ?! … Attendez. Je… je remets le courant.",
+     "en": "What?! … Wait. I… I'm putting the current back on.",
+     "act": "On the telephone, far away, out of breath."
+    },
+    {
+     "t": "q",
+     "id": "C7-S09-Q01",
+     "who": "ISI",
+     "fr": "Dans le noir, Colette a entendu… ?",
+     "en": "In the dark, Colette heard… ?",
+     "opts": [
+      {
+       "fr": "des pas sur le toit",
+       "icon": "👣"
+      },
+      {
+       "fr": "un train",
+       "icon": "🚂"
+      },
+      {
+       "fr": "une chanson",
+       "icon": "🎵"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S09-ISI-W01",
+      "fr": "Non… Colette dit : quelqu'un marche sur le toit !",
+      "en": "No… Colette says: someone's walking on the roof!"
+     }
+    }
+   ],
+   "music": "noir7"
+  },
+  {
+   "id": "C7-S10",
+   "title": "Sept",
+   "day": "Samedi",
+   "time": "17h17",
+   "timeSay": "Il est cinq heures dix-sept.",
+   "render": {
+    "place": "cabine7",
+    "fog": true,
+    "who": [
+     "ISI",
+     "JOL",
+     "REY",
+     "DEL",
+     "COL",
+     "MAR",
+     "JOS"
+    ],
+    "window": "open",
+    "seatEmpty": true,
+    "bolt": "open",
+    "pose": {
+     "JOL": "panique",
+     "JOS": "peur"
+    }
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "courant"
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-ISI-01",
+     "who": "ISI",
+     "fr": "La lumière !",
+     "en": "The light!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-REY-01",
+     "who": "REY",
+     "fr": "Faure ! Faure n'est plus là !",
+     "en": "Faure! Faure isn't here any more!",
+     "act": "Staring at the empty seat beside him."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-JOL-01",
+     "who": "JOL",
+     "fr": "La fenêtre est ouverte !",
+     "en": "The window is open!",
+     "act": "Slams it shut, white as a sheet."
+    },
+    {
+     "t": "set",
+     "r": {
+      "window": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-JOS-01",
+     "who": "JOS",
+     "fr": "Il est tombé ! Je l'ai vu ! J'ai vu Monsieur Faure tomber par la fenêtre !",
+     "en": "He fell! I saw it! I saw Mr Faure fall out of the window!",
+     "act": "Sobbing into Marcel's shoulder."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-ISI-02",
+     "who": "ISI",
+     "fr": "Vous l'avez vu, madame ? Dans le noir ?",
+     "en": "You saw it, madame? In the dark?",
+     "act": "Gently."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-JOS-02",
+     "who": "JOS",
+     "fr": "Oui ! Je l'ai vu ! J'en suis sûre !",
+     "en": "Yes! I saw it! I'm sure!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-DEL-01",
+     "who": "DEL",
+     "fr": "Le cri… il venait d'en haut. Pas de la fenêtre.",
+     "en": "The cry… it came from above. Not from the window.",
+     "act": "Quietly, frowning up at the ceiling."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-JOL-03",
+     "who": "JOL",
+     "fr": "D'en haut ? La trappe est fermée. Toujours !",
+     "en": "From above? The hatch is shut. Always!",
+     "act": "One quick glance at the ceiling. He doesn't look at the bolt."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-JOL-02",
+     "who": "JOL",
+     "fr": "Je compte… un, deux, trois, quatre, cinq, six… et moi : sept. Sept !",
+     "en": "I count… one, two, three, four, five, six… and me: seven. Seven!"
+    },
+    {
+     "t": "look",
+     "id": "C7-S10-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "The empty seat under the hatch; seven people."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-ISI-03",
+     "who": "ISI",
+     "fr": "Huit personnes… et maintenant, sept.",
+     "en": "Eight people… and now, seven."
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-ISI-04",
+     "who": "ISI",
+     "fr": "Monsieur Faure a peur. Il appelle l'inspecteur Ménard. Et l'inspecteur Ménard est là… à trois mètres.",
+     "en": "Mr Faure is afraid. He calls for Inspector Ménard. And Inspector Ménard is there… three metres away.",
+     "act": "Bitter, to himself."
+    },
+    {
+     "t": "q",
+     "id": "C7-S10-Q01",
+     "who": "ISI",
+     "fr": "Maintenant, dans la cabine, il y a combien de personnes ?",
+     "en": "Now how many people are in the cabin?",
+     "opts": [
+      {
+       "fr": "huit",
+       "icon": "8️⃣"
+      },
+      {
+       "fr": "sept",
+       "icon": "7️⃣"
+      },
+      {
+       "fr": "six",
+       "icon": "6️⃣"
+      }
+     ],
+     "ans": 1,
+     "wrong": {
+      "id": "C7-S10-ISI-W01",
+      "fr": "Non… Monsieur Joly compte : sept.",
+      "en": "No… Mr Joly counts: seven."
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S10-REY-02",
+     "who": "REY",
+     "fr": "Sous la cabine, il y a quatre cents mètres de vide…",
+     "en": "Under the cabin there are four hundred metres of empty air…",
+     "act": "Hoarse."
+    }
+   ],
+   "music": "noir7"
+  },
+  {
+   "id": "C7-S11",
+   "title": "La station",
+   "day": "Samedi",
+   "time": "17h30",
+   "timeSay": "Il est cinq heures et demie.",
+   "render": {
+    "place": "sommet7",
+    "light": "nuit",
+    "storm": true,
+    "who": [
+     "ISI",
+     "MOL",
+     "FEL",
+     "HEL"
+    ],
+    "pose": {
+     "MOL": "inquiet",
+     "HEL": "pleure",
+     "JOS": "choc"
+    }
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S11-MOL-01",
+     "who": "MOL",
+     "fr": "Un passager est tombé ! Un passager !",
+     "en": "A passenger has fallen! A passenger!",
+     "act": "Runs out of the machine room as the cabin slides into the station."
+    },
+    {
+     "t": "line",
+     "id": "C7-S11-HEL-01",
+     "who": "HEL",
+     "fr": "Edmond ! … Edmond est tombé ! Oh non ! Edmond !",
+     "en": "Edmond! … Edmond has fallen! Oh no! Edmond!",
+     "act": "Comes running onto the platform in her coat and violet scarf, before the cabin doors have even opened."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "MOL",
+       "FEL",
+       "HEL",
+       "REY",
+       "DEL",
+       "COL",
+       "MAR",
+       "JOS",
+       "JOL"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S11-REY-01",
+     "who": "REY",
+     "fr": "Madame… je suis désolé. Votre mari…",
+     "en": "Madame… I'm sorry. Your husband…"
+    },
+    {
+     "t": "line",
+     "id": "C7-S11-MOL-02",
+     "who": "MOL",
+     "fr": "Le courant s'est arrêté… Le levier est descendu. Tout seul ! Je ne comprends pas.",
+     "en": "The current stopped… The lever went down. All by itself! I don't understand.",
+     "act": "Doesn't look at his son."
+    },
+    {
+     "t": "line",
+     "id": "C7-S11-FEL-01",
+     "who": "FEL",
+     "fr": "Papa… ?",
+     "en": "Papa… ?",
+     "act": "Looks at his father strangely, then says nothing."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "pleure",
+       "JOS": "choc"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S11-MOL-03",
+     "who": "MOL",
+     "fr": "La tempête arrive. Ce soir, pas de cabine. Personne ne descend !",
+     "en": "The storm's coming. No more cabins tonight. Nobody goes down!"
+    },
+    {
+     "t": "q",
+     "id": "C7-S11-Q01",
+     "who": "ISI",
+     "fr": "Ce soir, on peut descendre à Chamonix ?",
+     "en": "Can we go down to Chamonix tonight?",
+     "opts": [
+      {
+       "fr": "Non : la tempête.",
+       "icon": "🌨️"
+      },
+      {
+       "fr": "Oui : la dernière cabine.",
+       "icon": "🚡"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S11-ISI-W01",
+      "fr": "Non… Monsieur Mollard dit : la tempête arrive. Personne ne descend !",
+      "en": "No… Mr Mollard says: the storm's coming. Nobody goes down!"
+     }
+    }
+   ],
+   "music": "tempete7"
+  },
+  {
+   "id": "C7-S12",
+   "title": "L'ombre sur le toit",
+   "day": "Samedi",
+   "time": "18h30",
+   "timeSay": "Il est six heures et demie.",
+   "render": {
+    "place": "salon7",
+    "light": "nuit",
+    "storm": true,
+    "who": [
+     "ISI",
+     "HEL",
+     "REY",
+     "DEL",
+     "COL",
+     "MAR",
+     "JOS",
+     "MOL",
+     "FEL"
+    ],
+    "pose": {
+     "HEL": "pleure",
+     "MAT": "manteau"
+    }
+   },
+   "steps": [
+    {
+     "t": "sfx",
+     "name": "tempete",
+     "vol": 0.4
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "HEL",
+       "REY",
+       "DEL",
+       "COL",
+       "MAR",
+       "JOS",
+       "MOL",
+       "FEL",
+       "MAT"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-MAT-01",
+     "who": "MAT",
+     "fr": "J'ai trouvé ça. Sous le câble, plus bas. Sur la neige.",
+     "en": "I found this. Under the cable, further down. On the snow.",
+     "act": "The old guide stumbles in out of the storm, snow on his shoulders, holding a huge wolf-fur coat and a fur hat."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-HEL-01",
+     "who": "HEL",
+     "fr": "Le manteau d'Edmond ! Son chapeau !",
+     "en": "Edmond's coat! His hat!",
+     "act": "Dabs her eyes with a violet handkerchief."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-MAT-06",
+     "who": "MAT",
+     "fr": "J'ai cherché l'homme. Partout ! Un manteau, un chapeau… mais pas d'homme.",
+     "en": "I looked for the man. Everywhere! A coat, a hat… but no man.",
+     "act": "Shakes his white head, out of breath."
+    },
+    {
+     "t": "set",
+     "r": {
+      "coat": true,
+      "pose": {
+       "HEL": "pleure"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-MAT-02",
+     "who": "MAT",
+     "fr": "Et à cinq heures et demie, derrière la station, j'ai vu la cabine arriver. Avec la lumière de la station…",
+     "en": "And at half past five, behind the station, I saw the cabin come in. With the station's light…"
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-MAT-03",
+     "who": "MAT",
+     "fr": "… sur le toit de la cabine, il y avait une ombre. Un homme !",
+     "en": "… on the roof of the cabin there was a shadow. A man!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-REY-01",
+     "who": "REY",
+     "fr": "Sur le toit ? Vous avez bu, Mathurin !",
+     "en": "On the roof? You've been drinking, Mathurin!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-MAT-04",
+     "who": "MAT",
+     "fr": "Un petit génépi. Pour le froid.",
+     "en": "A little génépi. For the cold.",
+     "act": "Pats the flask in his pocket."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-JOS-01",
+     "who": "JOS",
+     "fr": "Il a bu ! Une ombre sur le toit ! Ha !",
+     "en": "He's been drinking! A shadow on the roof! Ha!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-ISI-01",
+     "who": "ISI",
+     "fr": "Hmm.",
+     "en": "Hmm.",
+     "act": "He doesn't laugh."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-DEL-03",
+     "who": "DEL",
+     "fr": "Et son portefeuille ? Il n'est pas dans le manteau !",
+     "en": "And his wallet? It isn't in the coat!",
+     "act": "Searches the pockets with quick, practised fingers."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-ISI-02",
+     "who": "ISI",
+     "fr": "Les poches sont vides…",
+     "en": "The pockets are empty…"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "pleure",
+       "DEL": "telephone"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-DEL-01",
+     "who": "DEL",
+     "fr": "Allô, la poste ? Un télégramme pour Paris, s'il vous plaît : « Colis tombé. Je reste. »",
+     "en": "Hello, the post office? A telegram for Paris, please: 'Parcel fallen. Staying on.'",
+     "act": "At the wall telephone, low voice."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-COL-01",
+     "who": "COL",
+     "fr": "Maman, quel colis ?",
+     "en": "Mummy, what parcel?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-DEL-02",
+     "who": "DEL",
+     "fr": "Chut, Colette !",
+     "en": "Shh, Colette!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "pleure"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-ISI-03",
+     "who": "ISI",
+     "fr": "Une lettre… une cabine… et le vide.",
+     "en": "A letter… a cabin… and empty air.",
+     "act": "Stares into the fire."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-MAT-05",
+     "who": "MAT",
+     "fr": "Cette nuit, personne ne descend. Même à skis. Même moi !",
+     "en": "Tonight nobody goes down. Not even on skis. Not even me!",
+     "act": "Listens to the storm and shakes his head."
+    },
+    {
+     "t": "line",
+     "id": "C7-S12-ISI-04",
+     "who": "ISI",
+     "fr": "Demain, le brigadier. Ce soir… tout le monde au lit.",
+     "en": "Tomorrow, the police. Tonight… everybody to bed."
+    },
+    {
+     "t": "q",
+     "id": "C7-S12-Q01",
+     "who": "ISI",
+     "fr": "Mathurin a vu… ?",
+     "en": "Mathurin saw… ?",
+     "opts": [
+      {
+       "fr": "une ombre sur le toit de la cabine, à la station",
+       "icon": "👤"
+      },
+      {
+       "fr": "Monsieur Faure dans la neige",
+       "icon": "❄️"
+      },
+      {
+       "fr": "rien",
+       "icon": "🤷"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S12-ISI-W01",
+      "fr": "Non… Mathurin dit : à la station, sur le toit de la cabine, il y avait une ombre.",
+      "en": "No… Mathurin says: at the station, on the roof of the cabin, there was a shadow."
+     }
+    },
+    {
+     "t": "q",
+     "id": "C7-S12-Q02",
+     "who": "ISI",
+     "fr": "Dans le manteau, il y a le portefeuille ?",
+     "en": "Is the wallet in the coat?",
+     "opts": [
+      {
+       "fr": "Non : les poches sont vides.",
+       "icon": "🫙"
+      },
+      {
+       "fr": "Oui.",
+       "icon": "👛"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S12-ISI-W02",
+      "fr": "Non… Madame Arnaud cherche : pas de portefeuille.",
+      "en": "No… Mrs Arnaud looks: no wallet."
+     }
+    }
+   ],
+   "music": "tempete7"
+  },
+  {
+   "id": "C7-S13",
+   "title": "Le fantôme",
+   "day": "Dimanche",
+   "time": "2h00",
+   "timeSay": "Il est deux heures du matin.",
+   "render": {
+    "place": "salon7",
+    "light": "nuit",
+    "storm": true,
+    "who": [
+     "COL"
+    ],
+    "pose": {
+     "COL": "nuit"
+    }
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S13-COL-01",
+     "who": "COL",
+     "fr": "J'ai soif… Je descends à la cuisine.",
+     "en": "I'm thirsty… I'll go down to the kitchen.",
+     "act": "In her nightdress, tiptoeing down the dark stairs with a candle."
+    },
+    {
+     "t": "set",
+     "r": {
+      "ghost": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S13-COL-02",
+     "who": "COL",
+     "fr": "Oh ! Un fantôme ! Un fantôme gris… avec un jambon !",
+     "en": "Oh! A ghost! A grey ghost… with a ham!",
+     "act": "A grey shape slips across the corridor, a ham under its arm."
+    },
+    {
+     "t": "sfx",
+     "name": "atchoum",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C7-S13-COL-03",
+     "who": "COL",
+     "fr": "« Atchoum ! » Le fantôme a éternué !",
+     "en": "'Atchoo!' The ghost sneezed!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "ghost": false,
+      "who": [
+       "COL",
+       "DEL"
+      ],
+      "pose": {
+       "COL": "nuit",
+       "DEL": "lampe"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S13-COL-04",
+     "who": "COL",
+     "fr": "Et là… Maman ? Maman sort de la chambre de Monsieur Faure. Avec une lampe !",
+     "en": "And there… Mummy? Mummy's coming out of Mr Faure's room. With a torch!",
+     "act": "Her mother, in a dressing gown, a torch in her hand, slips out of a door down the corridor."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "COL",
+       "ISI"
+      ],
+      "pose": {
+       "COL": "nuit"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S13-ISI-01",
+     "who": "ISI",
+     "fr": "Colette ? Qu'est-ce que tu fais ? Au lit !",
+     "en": "Colette? What are you doing? Back to bed!",
+     "act": "In the doorway, sleepy, his coat over his pyjamas, bowler hat on."
+    },
+    {
+     "t": "line",
+     "id": "C7-S13-COL-05",
+     "who": "COL",
+     "fr": "Inspecteur ! Un fantôme ! Avec un jambon ! Et il éternue !",
+     "en": "Inspector! A ghost! With a ham! And it sneezes!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S13-ISI-02",
+     "who": "ISI",
+     "fr": "Tu rêves, Colette. Les fantômes ne mangent pas de jambon. Au lit !",
+     "en": "You're dreaming, Colette. Ghosts don't eat ham. Bed!",
+     "act": "Yawns enormously."
+    },
+    {
+     "t": "q",
+     "id": "C7-S13-Q01",
+     "who": "ISI",
+     "fr": "Le fantôme… ?",
+     "en": "The ghost… ?",
+     "opts": [
+      {
+       "fr": "éternue",
+       "icon": "🤧"
+      },
+      {
+       "fr": "chante",
+       "icon": "🎵"
+      },
+      {
+       "fr": "tousse",
+       "icon": "😷"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S13-ISI-W01",
+      "fr": "Non… Colette dit : le fantôme a éternué. Atchoum !",
+      "en": "No… Colette says: the ghost sneezed. Atchoo!"
+     }
+    }
+   ],
+   "music": "nuit7"
+  },
+  {
+   "id": "C7-S14",
+   "title": "Le jambon",
+   "day": "Dimanche",
+   "time": "8h00",
+   "timeSay": "Il est huit heures.",
+   "render": {
+    "place": "salon7",
+    "light": "jour",
+    "storm": true,
+    "who": [
+     "ISI",
+     "COL",
+     "FEL",
+     "MOL",
+     "HEL",
+     "DEL"
+    ],
+    "coat": true
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S14-MOL-01",
+     "who": "MOL",
+     "fr": "Ma femme est furieuse : « Qui a mangé le jambon ? » La moitié du jambon a disparu !",
+     "en": "My wife is furious: 'Who ate the ham?' Half the ham has disappeared!",
+     "act": "Comes in from the kitchen."
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-COL-01",
+     "who": "COL",
+     "fr": "C'est le fantôme !",
+     "en": "It's the ghost!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-DEL-01",
+     "who": "DEL",
+     "fr": "Colette, tu as rêvé.",
+     "en": "Colette, you dreamed it.",
+     "act": "Everyone smiles."
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-COL-02",
+     "who": "COL",
+     "fr": "Keuf, keuf !",
+     "en": "Cough, cough!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-ISI-01",
+     "who": "ISI",
+     "fr": "Tu tousses, Colette.",
+     "en": "You're coughing, Colette."
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-COL-03",
+     "who": "COL",
+     "fr": "Moi, je tousse. Je n'éternue pas ! Le fantôme, lui, il éternue !",
+     "en": "Me, I cough. I don't sneeze! The ghost, he sneezes!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-FEL-01",
+     "who": "FEL",
+     "fr": "Et le plateau de Madame Faure ? Hier soir, Maman a monté un plateau : une soupe, du pain.",
+     "en": "And Madame Faure's tray? Last night Maman carried a tray up: soup, bread."
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-FEL-02",
+     "who": "FEL",
+     "fr": "Madame Faure a dit : je ne mange pas. Ce matin… le plateau est vide !",
+     "en": "Madame Faure said: I'm not eating. This morning… the tray is empty!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "froide"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S14-HEL-01",
+     "who": "HEL",
+     "fr": "J'ai… j'ai eu faim. La nuit. C'est normal.",
+     "en": "I… I got hungry. In the night. It's normal.",
+     "act": "Too quickly."
+    },
+    {
+     "t": "q",
+     "id": "C7-S14-Q01",
+     "who": "ISI",
+     "fr": "Qui tousse ?",
+     "en": "Who coughs?",
+     "opts": [
+      {
+       "fr": "Colette",
+       "icon": "👧"
+      },
+      {
+       "fr": "le fantôme",
+       "icon": "👻"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S14-ISI-W01",
+      "fr": "Non… Colette dit : moi, je tousse. Le fantôme, lui, il éternue.",
+      "en": "No… Colette says: me, I cough. The ghost, he sneezes."
+     }
+    },
+    {
+     "t": "q",
+     "id": "C7-S14-Q02",
+     "who": "ISI",
+     "fr": "Le plateau de Madame Faure, ce matin, est… ?",
+     "en": "Madame Faure's tray, this morning, is… ?",
+     "opts": [
+      {
+       "fr": "vide",
+       "icon": "🫙"
+      },
+      {
+       "fr": "plein",
+       "icon": "🍲"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S14-ISI-W02",
+      "fr": "Non… Félix dit : le plateau est vide.",
+      "en": "No… Félix says: the tray is empty."
+     }
+    }
+   ],
+   "music": "tempete7"
+  },
+  {
+   "id": "C7-S15",
+   "title": "Le brigadier",
+   "day": "Dimanche",
+   "time": "10h00",
+   "timeSay": "Il est dix heures.",
+   "render": {
+    "place": "sommet7",
+    "light": "jour",
+    "who": [
+     "ISI",
+     "FEL",
+     "COL"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S15-FEL-01",
+     "who": "FEL",
+     "fr": "Inspecteur ! Il n'y a plus de vent ! Vite, ma longue-vue !",
+     "en": "Inspector! The wind has stopped! Quick, my telescope!",
+     "act": "On the snowed-in terrace, scarf over his nose, pointing at the brass telescope."
+    },
+    {
+     "t": "set",
+     "r": {
+      "scope": true
+     }
+    },
+    {
+     "t": "look",
+     "id": "C7-S15-LOOK",
+     "fr": "Regardez bien !",
+     "en": "Look carefully!",
+     "plant": "Through the telescope, engine-drawn: the whole slope is white and smooth. No ski tracks, no footprints."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-ISI-04",
+     "who": "ISI",
+     "fr": "La neige est toute blanche.",
+     "en": "The snow is all white.",
+     "act": "One eye to the telescope, sweeping slowly from left to right."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-FEL-02",
+     "who": "FEL",
+     "fr": "Pas de traces de skis. Pas de traces de pas. Rien !",
+     "en": "No ski tracks. No footprints. Nothing!"
+    },
+    {
+     "t": "q",
+     "id": "C7-S15-Q05",
+     "who": "ISI",
+     "fr": "Dehors, dans la neige, il y a des traces ?",
+     "en": "Outside, in the snow, are there any tracks?",
+     "opts": [
+      {
+       "fr": "Oui, des traces de skis.",
+       "icon": "🎿"
+      },
+      {
+       "fr": "Oui, des traces de pas.",
+       "icon": "👣"
+      },
+      {
+       "fr": "Non. La neige est toute blanche.",
+       "icon": "❄️"
+      }
+     ],
+     "ans": 2,
+     "wrong": {
+      "id": "C7-S15-ISI-W05",
+      "fr": "Non… Regardez bien. La neige est toute blanche.",
+      "en": "No… Look carefully. The snow is all white."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "scope": null,
+      "place": "salon7",
+      "light": "jour",
+      "storm": true,
+      "coat": true,
+      "who": [
+       "ISI",
+       "GAI",
+       "JOL",
+       "REY",
+       "MAR",
+       "JOS",
+       "COL",
+       "DEL"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-01",
+     "who": "GAI",
+     "fr": "Brigadier Gaillard, gendarmerie de Chamonix ! Le vent s'est arrêté une heure. Je suis monté avec la cabine.",
+     "en": "Sergeant Gaillard, Chamonix gendarmerie! The wind dropped for an hour. I came up with the cabin.",
+     "act": "A broad gendarme in a dark cape and kepi, snow on his moustache."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-JOL-01",
+     "who": "JOL",
+     "fr": "Un seul voyage ! Personne n'est descendu. Et le vent revient !",
+     "en": "Just one trip! Nobody went down. And the wind's coming back!",
+     "act": "Behind him, snow on his navy cap, closing the door with his shoulder."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-02",
+     "who": "GAI",
+     "fr": "Un homme est tombé, hein ? Et où est-il ? Sous la neige ! Avec cette tempête, on ne trouve rien. On cherche au printemps.",
+     "en": "A man fell, eh? And where is he? Under the snow! In this storm we won't find anything. We'll look in the spring.",
+     "act": "Stamps the snow off his boots.",
+     "simple": "L'homme ? Sous la neige ! On cherche au printemps."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-16",
+     "who": "GAI",
+     "fr": "Bon. Qui était à côté de la fenêtre ?",
+     "en": "Right. Who was next to the window?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-REY-01",
+     "who": "REY",
+     "fr": "Moi, à côté de Faure. Et de l'autre côté : Monsieur et Madame Pelletier.",
+     "en": "Me, next to Faure. And on the other side: Mr and Mrs Pelletier."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-03",
+     "who": "GAI",
+     "fr": "Pelletier ! Vos gants !",
+     "en": "Pelletier! Your gloves!",
+     "act": "Snatches Marcel's gloves and peers at them."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "GAI": "accuse",
+       "JOS": "choc"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-04",
+     "who": "GAI",
+     "fr": "Des poils gris ! Des poils de loup ! Comme le manteau de Monsieur Faure !",
+     "en": "Grey hairs! Wolf hairs! Like Mr Faure's coat!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-05",
+     "who": "GAI",
+     "fr": "Et dans votre poche… ce papier : « Je dois dix mille francs à Monsieur Faure. Marcel Pelletier. » Voilà le motif !",
+     "en": "And in your pocket… this paper: 'I owe Mr Faure ten thousand francs. Marcel Pelletier.' There's the motive!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-JOS-01",
+     "who": "JOS",
+     "fr": "Marcel… Dans le noir, tu as lâché ma main. Pendant une minute !",
+     "en": "Marcel… In the dark, you let go of my hand. For a minute!",
+     "act": "Horrified."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-06",
+     "who": "GAI",
+     "fr": "Monsieur Pelletier, je vous arrête !",
+     "en": "Mr Pelletier, I'm arresting you!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-ISI-01",
+     "who": "ISI",
+     "fr": "Un moment, brigadier.",
+     "en": "One moment, sergeant.",
+     "act": "Raises his umbrella like a schoolmaster's pointer."
+    },
+    {
+     "t": "q",
+     "id": "C7-S15-Q01",
+     "who": "ISI",
+     "fr": "Monsieur Faure est tombé par la fenêtre ? Dans le noir, Colette a entendu… ?",
+     "en": "Did Mr Faure fall out of the window? In the dark, Colette heard… ?",
+     "opts": [
+      {
+       "fr": "des pas sur le toit",
+       "icon": "👣"
+      },
+      {
+       "fr": "un train",
+       "icon": "🚂"
+      },
+      {
+       "fr": "rien",
+       "icon": "🤷"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S15-ISI-W01",
+      "fr": "Non… Souvenez-vous : dans le noir, Colette a dit : quelqu'un marche sur le toit !",
+      "en": "No… Remember: in the dark, Colette said: someone's walking on the roof!"
+     }
+    },
+    {
+     "t": "q",
+     "id": "C7-S15-Q02",
+     "who": "ISI",
+     "fr": "Et le cri, il venait d'où ?",
+     "en": "And the cry, where did it come from?",
+     "opts": [
+      {
+       "fr": "d'en haut",
+       "icon": "⬆️"
+      },
+      {
+       "fr": "de la fenêtre",
+       "icon": "🪟"
+      },
+      {
+       "fr": "de la porte",
+       "icon": "🚪"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S15-ISI-W02",
+      "fr": "Non… Madame Arnaud a dit : le cri venait d'en haut.",
+      "en": "No… Mrs Arnaud said: the cry came from above."
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "JOS": "choc"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-07",
+     "who": "GAI",
+     "fr": "Des pas sur le toit ? Un cri en haut ? Bah !",
+     "en": "Steps on the roof? A cry from above? Bah!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "MAR": "aveu",
+       "JOS": "choc"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAR-01",
+     "who": "MAR",
+     "fr": "D'accord ! D'accord ! J'ai pris mon papier. C'est tout !",
+     "en": "All right! All right! I took my paper. That's all!",
+     "act": "Bursts out."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAR-02",
+     "who": "MAR",
+     "fr": "Dans le noir, j'ai touché le manteau. Il était sur le banc. Vide ! Personne dedans !",
+     "en": "In the dark, I touched the coat. It was on the bench. Empty! Nobody inside it!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAR-03",
+     "who": "MAR",
+     "fr": "J'ai pris mon papier dans la poche. Et puis… le manteau est monté. Tout seul ! Vers le plafond !",
+     "en": "I took my paper from the pocket. And then… the coat went up. All by itself! Towards the ceiling!",
+     "act": "Still frightened by the memory."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-08",
+     "who": "GAI",
+     "fr": "Le manteau est monté tout seul ? Ha ! Et moi, je suis le président de la République !",
+     "en": "The coat went up all by itself? Ha! And I'm the President of the Republic!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-ISI-02",
+     "who": "ISI",
+     "fr": "Un manteau ne monte pas tout seul, brigadier. Est monté… ou… quelqu'un a monté le manteau.",
+     "en": "A coat doesn't go up by itself, sergeant. Went up… or… someone carried the coat up.",
+     "act": "Eyebrow."
+    },
+    {
+     "t": "q",
+     "id": "C7-S15-Q03",
+     "who": "ISI",
+     "fr": "Le manteau est monté. Pourquoi ?",
+     "en": "The coat went up. Why?",
+     "opts": [
+      {
+       "fr": "Quelqu'un a monté le manteau.",
+       "icon": "🙋"
+      },
+      {
+       "fr": "Le manteau est monté tout seul.",
+       "icon": "🧥"
+      },
+      {
+       "fr": "C'est le vent.",
+       "icon": "🌬️"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S15-ISI-W06",
+      "fr": "Non… Une valise ne monte pas toute seule. Un manteau non plus !",
+      "en": "No… A suitcase doesn't go up by itself. Nor does a coat!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {}
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-09",
+     "who": "GAI",
+     "fr": "Bon. Je ne vous arrête pas, Pelletier… pour le moment. Ne quittez pas l'hôtel. Et ce papier, je le garde.",
+     "en": "All right. I'm not arresting you, Pelletier… for now. Don't leave the hotel. And this paper, I'm keeping it."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-JOS-02",
+     "who": "JOS",
+     "fr": "Marcel… dix mille francs ? Le casino ?",
+     "en": "Marcel… ten thousand francs? The casino?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAR-04",
+     "who": "MAR",
+     "fr": "Pardon, Josette.",
+     "en": "I'm sorry, Josette.",
+     "act": "Head down."
+    },
+    {
+     "t": "set",
+     "r": {
+      "who": [
+       "ISI",
+       "GAI",
+       "MAT",
+       "COL",
+       "DEL",
+       "REY"
+      ]
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-10",
+     "who": "GAI",
+     "fr": "Alors, qui ? Le portefeuille de Monsieur Faure a disparu ! Qui a trouvé le manteau ? Vous, Mathurin !",
+     "en": "So who? Mr Faure's wallet has disappeared! Who found the coat? You, Mathurin!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-11",
+     "who": "GAI",
+     "fr": "Un vieux guide. Pas d'argent. Il déteste les téléphériques. Mathurin, votre sac !",
+     "en": "An old guide. No money. He hates cable cars. Mathurin, your sack!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAT-01",
+     "who": "MAT",
+     "fr": "Mon sac ? Non !",
+     "en": "My sack? No!",
+     "act": "Clutches his old leather sack."
+    },
+    {
+     "t": "set",
+     "r": {
+      "sac": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-12",
+     "who": "GAI",
+     "fr": "Ah ah ! … Du tabac ? Du tabac suisse ?",
+     "en": "Aha! … Tobacco? Swiss tobacco?",
+     "act": "Pulls out packets of cigarettes with foreign labels."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-COL-01",
+     "who": "COL",
+     "fr": "Ça sent le tabac !",
+     "en": "That smells of tobacco!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAT-02",
+     "who": "MAT",
+     "fr": "Bon… oui. Je suis contrebandier. Pas voleur ! Le portefeuille, je ne l'ai jamais vu.",
+     "en": "All right… yes. I'm a smuggler. Not a thief! The wallet, I've never seen it."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-MAT-03",
+     "who": "MAT",
+     "fr": "Et l'ombre sur le toit… je n'ai pas rêvé ! Quand la cabine est arrivée, il y avait un homme sur le toit !",
+     "en": "And the shadow on the roof… I didn't dream it! When the cabin came in, there was a man on the roof!"
+    },
+    {
+     "t": "q",
+     "id": "C7-S15-Q04",
+     "who": "ISI",
+     "fr": "Mathurin est… ?",
+     "en": "Mathurin is… ?",
+     "opts": [
+      {
+       "fr": "contrebandier, pas voleur",
+       "icon": "🚬"
+      },
+      {
+       "fr": "voleur",
+       "icon": "👛"
+      },
+      {
+       "fr": "ingénieur",
+       "icon": "📐"
+      }
+     ],
+     "ans": 0,
+     "wrong": {
+      "id": "C7-S15-ISI-W04",
+      "fr": "Non… Mathurin dit : je suis contrebandier. Pas voleur !",
+      "en": "No… Mathurin says: I'm a smuggler. Not a thief!"
+     }
+    },
+    {
+     "t": "set",
+     "r": {
+      "sac": null
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-13",
+     "who": "GAI",
+     "fr": "Du tabac ? … Quel tabac ? Je ne vois rien. Aujourd'hui, je cherche un homme. Pas du tabac.",
+     "en": "Tobacco? … What tobacco? I don't see anything. Today I'm looking for a man. Not tobacco.",
+     "act": "Pushes the packets back into the sack, looking at the ceiling."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-14",
+     "who": "GAI",
+     "fr": "Alors, inspecteur ? Qu'est-ce qui s'est passé ?",
+     "en": "So, inspector? What happened?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-ISI-03",
+     "who": "ISI",
+     "fr": "Je ne sais pas encore, brigadier. Mais je vais trouver.",
+     "en": "I don't know yet, sergeant. But I'm going to find out.",
+     "act": "Takes out his notebook."
+    },
+    {
+     "t": "line",
+     "id": "C7-S15-GAI-15",
+     "who": "GAI",
+     "fr": "Voici les affaires de Monsieur Faure. Sa sacoche, ses papiers. Cherchez, inspecteur !",
+     "en": "Here are Mr Faure's things. His satchel, his papers. Search, inspector!",
+     "act": "Drops the fat leather satchel on the table."
+    }
+   ],
+   "music": "enquete7"
+  }
+ ],
+ "investigation": {
+  "render": {
+   "place": "salon7",
+   "light": "jour",
+   "storm": true,
+   "time": "11h00",
+   "who": [
+    "ISI",
+    "HEL",
+    "REY",
+    "DEL",
+    "MOL",
+    "FEL",
+    "COL",
+    "JOL"
+   ],
+   "coat": true
+  },
+  "intro": {
+   "id": "C7-HUB-ISI-01",
+   "who": "ISI",
+   "fr": "Dimanche, onze heures. Dehors, la tempête. Ici, tout le monde. Posez des questions. Regardez. Et avec le carnet : réfléchissez !",
+   "en": "Sunday, eleven o'clock. Outside, the storm. In here, everyone. Ask questions. Look. And with the notebook: think!"
+  },
+  "asks": {
+   "ou": {
+    "id": "C7-HUB-ISI-OU",
+    "fr": "Hier, à cinq heures, vous étiez où ?",
+    "en": "Yesterday at five, where were you?",
+    "icon": "📍",
+    "label": "Où ?"
+   },
+   "quoi": {
+    "id": "C7-HUB-ISI-QUOI",
+    "fr": "Qu'est-ce que vous avez fait ?",
+    "en": "What did you do?",
+    "icon": "✋",
+    "label": "Quoi ?"
+   },
+   "qui": {
+    "id": "C7-HUB-ISI-QUI",
+    "fr": "Vous avez vu quoi ? Vous avez entendu quoi ?",
+    "en": "What did you see? What did you hear?",
+    "icon": "👀",
+    "label": "Qui ?"
+   }
+  },
+  "people": {
+   "HEL": {
+    "ou": {
+     "id": "C7-HUB-HEL-OU",
+     "fr": "À cinq heures ? Dans ma chambre. Avec ma migraine. Toute la soirée.",
+     "en": "At five? In my room. With my migraine. All evening.",
+     "clue": "HEL_CHAMBRE"
+    },
+    "quoi": {
+     "id": "C7-HUB-HEL-QUOI",
+     "fr": "J'ai dormi un peu. Puis j'ai entendu : « Un passager est tombé ! » Et j'ai couru.",
+     "en": "I slept a little. Then I heard: 'A passenger has fallen!' And I ran."
+    },
+    "qui": {
+     "id": "C7-HUB-HEL-QUI",
+     "fr": "Personne. J'étais seule.",
+     "en": "Nobody. I was alone."
+    }
+   },
+   "REY": {
+    "ou": {
+     "id": "C7-HUB-REY-OU",
+     "fr": "Dans la cabine. À côté de Faure.",
+     "en": "In the cabin. Next to Faure."
+    },
+    "quoi": {
+     "id": "C7-HUB-REY-QUOI",
+     "fr": "Dans le noir, j'ai entendu la fenêtre. Puis le cri. J'ai appelé Faure. Pas de réponse.",
+     "en": "In the dark I heard the window. Then the cry. I called Faure. No answer."
+    },
+    "qui": {
+     "id": "C7-HUB-REY-QUI",
+     "fr": "Avant le noir, Faure était nerveux. Il regardait sa montre. Toujours sa montre !",
+     "en": "Before the dark, Faure was nervous. He kept looking at his watch. Always his watch!"
+    }
+   },
+   "DEL": {
+    "ou": {
+     "id": "C7-HUB-DEL-OU",
+     "fr": "Dans la cabine, avec Colette. Devant.",
+     "en": "In the cabin, with Colette. At the front."
+    },
+    "quoi": {
+     "id": "C7-HUB-DEL-QUOI",
+     "fr": "Dans le noir, j'ai tenu Colette. Et le cri… il venait d'en haut. Pas de la fenêtre. J'en suis sûre.",
+     "en": "In the dark I held Colette. And the cry… it came from above. Not from the window. I'm sure of it.",
+     "clue": "CRI_HAUT"
+    },
+    "qui": {
+     "id": "C7-HUB-DEL-QUI",
+     "fr": "Je n'ai rien vu. Il faisait noir. Mais Colette a dit : « Quelqu'un marche sur le toit ! »",
+     "en": "I didn't see anything. It was dark. But Colette said: 'Someone's walking on the roof!'"
+    }
+   },
+   "MOL": {
+    "ou": {
+     "id": "C7-HUB-MOL-OU",
+     "fr": "Dans la salle des machines. Toute la soirée. Je n'ai pas quitté la salle.",
+     "en": "In the machine room. All evening. I didn't leave the room.",
+     "clue": "MOL_SALLE"
+    },
+    "quoi": {
+     "id": "C7-HUB-MOL-QUOI",
+     "fr": "À cinq heures douze, le levier est descendu. Tout seul ! Joly a téléphoné. Puis j'ai remis le courant.",
+     "en": "At twelve minutes past five, the lever went down. All by itself! Joly telephoned. Then I put the current back on."
+    },
+    "qui": {
+     "id": "C7-HUB-MOL-QUI",
+     "fr": "Personne. Félix était à la longue-vue.",
+     "en": "Nobody. Félix was at the telescope."
+    }
+   },
+   "FEL": {
+    "ou": {
+     "id": "C7-HUB-FEL-OU",
+     "fr": "Dans l'entrée. Puis sur la terrasse, à la longue-vue. Mais avec le brouillard, je n'ai rien vu.",
+     "en": "In the hall. Then on the terrace, at the telescope. But with the fog, I didn't see anything."
+    },
+    "quoi": {
+     "id": "C7-HUB-FEL-QUOI",
+     "fr": "À cinq heures dix, dans l'entrée, Papa a monté la malle de Madame Faure. Elle était lourde !",
+     "en": "At ten past five, in the hall, Papa carried Madame Faure's trunk up. It was heavy!",
+     "clue": "FEL_MALLE"
+    },
+    "qui": {
+     "id": "C7-HUB-FEL-QUI",
+     "fr": "Samedi matin, à sept heures, Monsieur Faure a monté un grand sac. Vers le grenier !",
+     "en": "On Saturday morning, at seven, Mr Faure carried a big bag up. Towards the attic!",
+     "clue": "FEL_SAC"
+    }
+   },
+   "COL": {
+    "ou": {
+     "id": "C7-HUB-COL-OU",
+     "fr": "Dans la cabine, avec Maman.",
+     "en": "In the cabin, with Mummy."
+    },
+    "quoi": {
+     "id": "C7-HUB-COL-QUOI",
+     "fr": "Dans le noir, j'ai entendu des pas. Sur le toit ! Toc, toc, toc. Personne ne me croit !",
+     "en": "In the dark I heard footsteps. On the roof! Thump, thump, thump. Nobody believes me!",
+     "clue": "PAS_TOIT"
+    },
+    "qui": {
+     "id": "C7-HUB-COL-QUI",
+     "fr": "Cette nuit, j'ai vu le fantôme. Il avait un jambon. Il a éternué ! Et après, Maman est sortie de la chambre de Monsieur Faure. Avec une lampe.",
+     "en": "Last night I saw the ghost. It had a ham. It sneezed! And afterwards Mummy came out of Mr Faure's room. With a torch.",
+     "clue": "COL_NUIT"
+    }
+   },
+   "JOL": {
+    "ou": {
+     "id": "C7-HUB-JOL-OU",
+     "fr": "Dans la cabine, devant, au téléphone.",
+     "en": "In the cabin, at the front, by the telephone."
+    },
+    "quoi": {
+     "id": "C7-HUB-JOL-QUOI",
+     "fr": "Dans le noir, j'ai dit : restez assis ! Puis le cri. Alors, j'ai téléphoné à la station.",
+     "en": "In the dark I said: stay seated! Then the cry. So I telephoned the station."
+    },
+    "qui": {
+     "id": "C7-HUB-JOL-QUI",
+     "fr": "Personne n'est sorti par la porte. Et la trappe… le verrou est toujours fermé. Toujours !",
+     "en": "Nobody went out by the door. And the hatch… the bolt is always shut. Always!",
+     "clue": "JOL_VERROU"
+    }
+   }
+  },
+  "objects": [
+   {
+    "id": "manteau",
+    "word": "manteau",
+    "label": "le manteau",
+    "say": {
+     "id": "C7-HUB-OBJ-MANTEAU",
+     "fr": "Le manteau de Monsieur Faure. Un grand manteau de loup. Les poches sont vides : pas de portefeuille. Pas de papier.",
+     "en": "Mr Faure's coat. A big wolf-fur coat. The pockets are empty: no wallet. No paper."
+    },
+    "clue": "MANTEAU"
+   },
+   {
+    "id": "cabine",
+    "word": "cabine",
+    "label": "la cabine",
+    "say": {
+     "id": "C7-HUB-OBJ-CABINE",
+     "fr": "La cabine, à la station. La fenêtre s'ouvre de l'intérieur. Une fenêtre ne s'ouvre pas toute seule.",
+     "en": "The cabin, in the station. The window opens from the inside. A window doesn't open by itself."
+    },
+    "clue": "FENETRE_INT"
+   },
+   {
+    "id": "toit",
+    "word": "toit",
+    "label": "le toit de la cabine",
+    "say": {
+     "id": "C7-HUB-OBJ-TOIT",
+     "fr": "De la galerie, je regarde le toit de la cabine. Il y a du givre. Et dans le givre… des pas ! Des pas d'homme !",
+     "en": "From the walkway I look at the roof of the cabin. There's frost. And in the frost… footprints! A man's footprints!"
+    },
+    "clue": "TOIT_PAS"
+   },
+   {
+    "id": "levier",
+    "word": "levier",
+    "label": "le levier",
+    "say": {
+     "id": "C7-HUB-OBJ-LEVIER",
+     "fr": "Le levier de la salle des machines. En haut, tout marche. En bas, tout s'arrête. Hmm… un parfum ?",
+     "en": "The machine-room lever. Up, everything runs. Down, everything stops. Hmm… a perfume?"
+    },
+    "clue": "LEVIER"
+   },
+   {
+    "id": "cles",
+    "word": "cle",
+    "label": "le tableau des clés",
+    "say": {
+     "id": "C7-HUB-OBJ-CLES",
+     "fr": "Le tableau des clés. La cave, les skis, la porte… Et le grenier ? La clé du grenier n'est pas là !",
+     "en": "The key board. The cellar, the skis, the door… And the attic? The attic key isn't there!"
+    },
+    "clue": "CLE_GRENIER"
+   },
+   {
+    "id": "lettre",
+    "word": "lettre",
+    "label": "la lettre et l'enveloppe",
+    "say": {
+     "id": "C7-HUB-OBJ-LETTRE",
+     "fr": "La lettre : « Si vous montez samedi, vous ne descendrez pas. » Pas de nom. Et l'enveloppe ?",
+     "en": "The letter: 'If you go up on Saturday, you won't come down.' No name. And the envelope?"
+    },
+    "clue": "LETTRE",
+    "back": {
+     "id": "C7-HUB-OBJ-LETTRE-B",
+     "fr": "L'enveloppe ! Dans la sacoche de Monsieur Faure. Il a dit : « Je l'ai jetée. » Non ! Le tampon de la poste : Grenoble, jeudi, huit heures.",
+     "en": "The envelope! In Mr Faure's satchel. He said: 'I threw it away.' No! The postmark: Grenoble, Thursday, eight o'clock."
+    },
+    "clueBack": "TAMPON"
+   },
+   {
+    "id": "registre",
+    "word": "registre",
+    "label": "le registre",
+    "say": {
+     "id": "C7-HUB-OBJ-REGISTRE",
+     "fr": "Le registre de l'hôtel. Monsieur et Madame Faure habitent à Grenoble. Monsieur Rey, à Lyon. Madame Arnaud, à Paris. Les Pelletier, à Paris : à Chamonix depuis lundi.",
+     "en": "The hotel register. Mr and Mrs Faure live in Grenoble. Mr Rey, in Lyon. Mrs Arnaud, in Paris. The Pelletiers, in Paris: in Chamonix since Monday."
+    },
+    "clue": "REGISTRE"
+   },
+   {
+    "id": "skis",
+    "word": "ski",
+    "label": "le tableau des skis",
+    "say": {
+     "id": "C7-HUB-OBJ-SKIS",
+     "fr": "Le tableau des skis. Numéro quatre : « M. Rey ». Toujours vide. Les skis de Monsieur Rey… toujours pas là.",
+     "en": "The ski board. Number four: 'M. Rey'. Still empty. Mr Rey's skis… still not there."
+    },
+    "clue": "SKIS_REY"
+   }
+  ],
+  "show": {
+   "FEL_MALLE:MOL": {
+    "id": "C7-HUB-SHOW-MALLE-MOL",
+    "fr": "Félix… Bon. C'est vrai. Madame Faure m'a demandé : « Montez ma malle, s'il vous plaît. » J'ai monté la malle. Cinq minutes ! C'est interdit, je sais. La salle des machines était vide. Quand je suis revenu, le levier était en bas. J'ai pensé : c'est Félix. Alors, je n'ai rien dit.",
+    "en": "Félix… All right. It's true. Madame Faure asked me: 'Carry my trunk up, please.' I carried the trunk up. Five minutes! It's forbidden, I know. The machine room was empty. When I came back, the lever was down. I thought: it's Félix. So I said nothing.",
+    "clue": "MOL_AVOUE"
+   },
+   "HEL_CHAMBRE:MOL": {
+    "id": "C7-HUB-SHOW-CHAMBRE-MOL",
+    "fr": "Dans sa chambre ? Non. J'ai monté la malle dans sa chambre, à cinq heures dix. Il n'y avait personne.",
+    "en": "In her room? No. I carried the trunk up to her room at ten past five. There was nobody there.",
+    "clue": "CHAMBRE_VIDE"
+   },
+   "CHAMBRE_VIDE:FEL": {
+    "id": "C7-HUB-SHOW-VIDE-FEL",
+    "fr": "Madame Faure ? Mais elle est descendue ! Par le petit escalier. Je l'ai vue !",
+    "en": "Madame Faure? But she went down! By the little staircase. I saw her!",
+    "clue": "HEL_DESCEND"
+   },
+   "LEVIER:COL": {
+    "id": "C7-HUB-SHOW-LEVIER-COL",
+    "fr": "Ça sent la violette ! Comme Madame Faure !",
+    "en": "That smells of violets! Like Madame Faure!",
+    "clue": "LEVIER_VIOLETTE"
+   },
+   "TOIT_PAS:JOL": {
+    "id": "C7-HUB-SHOW-TOIT-JOL",
+    "fr": "Des pas sur le toit ? … Le verrou ! Je n'ai pas regardé ! … Oh non. Le verrou de la trappe est ouvert.",
+    "en": "Footprints on the roof? … The bolt! I didn't look! … Oh no. The hatch bolt is open.",
+    "clue": "VERROU_OUVERT"
+   },
+   "COL_NUIT:DEL": {
+    "id": "C7-HUB-SHOW-NUIT-DEL",
+    "fr": "Colette… Bon. Inspecteur, je ne suis pas journaliste. Je suis inspectrice. À La Prévoyante, une compagnie d'assurance. Voici ma carte.",
+    "en": "Colette… All right. Inspector, I'm not a journalist. I'm an inspector. At La Prévoyante, an insurance company. Here's my card.",
+    "clue": "DEL_PREVOYANTE"
+   },
+   "DEL_PREVOYANTE:DEL": {
+    "id": "C7-HUB-SHOW-PREV-DEL",
+    "fr": "Monsieur Faure a pris une assurance chez nous, en janvier. Cinq cent mille francs ! Pour un accident : le double. Pour un suicide : rien. Et l'argent va à Madame Faure. Alors, je suis venue.",
+    "en": "Mr Faure took out insurance with us, in January. Five hundred thousand francs! For an accident: double. For a suicide: nothing. And the money goes to Madame Faure. So I came.",
+    "clue": "ASSURANCE"
+   },
+   "ASSURANCE:REY": {
+    "id": "C7-HUB-SHOW-ASSUR-REY",
+    "fr": "Faure a besoin d'argent ? Bien sûr ! Son câble est trop fin. Trois villes ont payé, et Faure n'a rien construit. Au conseil, avec mon calcul, Faure est fini.",
+    "en": "Faure needs money? Of course! His cable is too thin. Three towns have paid, and Faure has built nothing. At the council, with my calculation, Faure is finished.",
+    "clue": "REY_CALCUL"
+   },
+   "MOL_AVOUE:FEL": {
+    "id": "C7-HUB-SHOW-AVOUE-FEL",
+    "fr": "Papa ! Je n'ai pas touché le levier ! Jamais !",
+    "en": "Papa! I didn't touch the lever! Never!"
+   },
+   "CLE_GRENIER:MOL": {
+    "id": "C7-HUB-SHOW-CLE-MOL",
+    "fr": "La clé du grenier ? … Elle n'est pas au tableau ? Mais personne ne monte au grenier !",
+    "en": "The attic key? … It isn't on the board? But nobody goes up to the attic!"
+   },
+   "FEL_SAC:HEL": {
+    "id": "C7-HUB-SHOW-SAC-HEL",
+    "fr": "Un grand sac ? Les instruments d'Edmond. Il mesure le vent.",
+    "en": "A big bag? Edmond's instruments. He measures the wind."
+   },
+   "SKIS_REY:REY": {
+    "id": "C7-HUB-SHOW-SKIS-REY",
+    "fr": "Mes skis… Et avec la fixation cassée ! C'est ridicule !",
+    "en": "My skis… And with the broken binding! It's ridiculous!"
+   },
+   "TAMPON:HEL": {
+    "id": "C7-HUB-SHOW-TAMPON-HEL",
+    "fr": "Grenoble ? Nous habitons à Grenoble. Et alors ? Tout le monde peut poster une lettre à Grenoble !",
+    "en": "Grenoble? We live in Grenoble. So what? Anyone can post a letter in Grenoble!"
+   },
+   "TAMPON:REY": {
+    "id": "C7-HUB-SHOW-TAMPON-REY",
+    "fr": "Jeudi matin ? J'étais à Lyon. Au bureau, avec dix ingénieurs.",
+    "en": "Thursday morning? I was in Lyon. At the office, with ten engineers."
+   },
+   "LEVIER_VIOLETTE:HEL": {
+    "id": "C7-HUB-SHOW-VIOL-HEL",
+    "fr": "La violette ? Beaucoup de dames aiment la violette !",
+    "en": "Violets? Lots of ladies like violets!"
+   },
+   "CHAMBRE_VIDE:HEL": {
+    "id": "C7-HUB-SHOW-VIDE-HEL",
+    "fr": "Vide ? J'étais… aux toilettes. Oui. Aux toilettes.",
+    "en": "Empty? I was… in the bathroom. Yes. In the bathroom."
+   },
+   "CRI_HAUT:REY": {
+    "id": "C7-HUB-SHOW-CRI-REY",
+    "fr": "D'en haut ? … Oui. C'est vrai. Le cri venait d'en haut.",
+    "en": "From above? … Yes. It's true. The cry came from above."
+   },
+   "JOL_VERROU:COL": {
+    "id": "C7-HUB-SHOW-VERROU-COL",
+    "fr": "Le verrou ? Moi, j'ai entendu « clic ». En haut !",
+    "en": "The bolt? Me, I heard 'click'. Up above!"
+   },
+   "PAS_TOIT:JOL": {
+    "id": "C7-HUB-SHOW-PAS-JOL",
+    "fr": "Des pas ? C'était le vent, mademoiselle.",
+    "en": "Footsteps? It was the wind, miss."
+   },
+   "MANTEAU:HEL": {
+    "id": "C7-HUB-SHOW-MANTEAU-HEL",
+    "fr": "Le manteau d'Edmond… Oh, Edmond !",
+    "en": "Edmond's coat… Oh, Edmond!"
+   },
+   "HEL_DESCEND:HEL": {
+    "id": "C7-HUB-SHOW-DESC-HEL",
+    "fr": "Descendue ? Moi ? … Pour chercher de l'aspirine. Pour ma migraine !",
+    "en": "Went down? Me? … To look for aspirin. For my migraine!"
+   },
+   "default": {
+    "id": "C7-HUB-SHOW-DEF",
+    "fr": "Hmm ? Je ne sais pas.",
+    "en": "Hmm? I don't know."
+   }
+  }
+ },
+ "clues": {
+  "HEL_CHAMBRE": {
+   "icon": "🛏️",
+   "fr": "Madame Faure : « À cinq heures, j'étais dans ma chambre. Toute la soirée. »",
+   "en": "Madame Faure: 'At five I was in my room. All evening.'",
+   "showable": true,
+   "label": "la chambre"
+  },
+  "MOL_SALLE": {
+   "icon": "⚙️",
+   "fr": "Monsieur Mollard : « Je n'ai pas quitté la salle des machines. »",
+   "en": "Mr Mollard: 'I didn't leave the machine room.'",
+   "showable": true,
+   "label": "la salle des machines"
+  },
+  "FEL_MALLE": {
+   "icon": "🧳",
+   "fr": "Félix : « À cinq heures dix, Papa a monté la malle de Madame Faure. »",
+   "en": "Félix: 'At ten past five, Papa carried Madame Faure's trunk up.'",
+   "showable": true,
+   "label": "la malle"
+  },
+  "FEL_SAC": {
+   "icon": "🎒",
+   "fr": "Félix : samedi, à sept heures, Monsieur Faure a monté un grand sac vers le grenier.",
+   "en": "Félix: on Saturday at seven, Mr Faure carried a big bag up towards the attic.",
+   "showable": true,
+   "label": "le grand sac"
+  },
+  "PAS_TOIT": {
+   "icon": "👣",
+   "fr": "Colette : dans le noir, des pas sur le toit de la cabine.",
+   "en": "Colette: in the dark, footsteps on the roof of the cabin.",
+   "showable": true,
+   "label": "des pas"
+  },
+  "COL_NUIT": {
+   "icon": "👻",
+   "fr": "Colette : la nuit, un fantôme avec un jambon. Il éternue. Et Maman sort de la chambre de Monsieur Faure.",
+   "en": "Colette: in the night, a ghost with a ham. It sneezes. And Mummy comes out of Mr Faure's room.",
+   "showable": true,
+   "label": "le fantôme"
+  },
+  "CRI_HAUT": {
+   "icon": "⬆️",
+   "fr": "Madame Arnaud : le cri venait d'en haut. Pas de la fenêtre.",
+   "en": "Mrs Arnaud: the cry came from above. Not from the window.",
+   "showable": true,
+   "label": "le cri"
+  },
+  "JOL_VERROU": {
+   "icon": "🔒",
+   "fr": "Monsieur Joly : « Le verrou de la trappe est toujours fermé. »",
+   "en": "Mr Joly: 'The hatch bolt is always shut.'",
+   "showable": true,
+   "label": "le verrou"
+  },
+  "MANTEAU": {
+   "icon": "🧥",
+   "fr": "Le manteau de Monsieur Faure : les poches sont vides. Pas de portefeuille, pas de papier.",
+   "en": "Mr Faure's coat: the pockets are empty. No wallet, no paper.",
+   "showable": true,
+   "label": "le manteau"
+  },
+  "FENETRE_INT": {
+   "icon": "🪟",
+   "fr": "La fenêtre de la cabine s'ouvre de l'intérieur.",
+   "en": "The cabin window opens from the inside.",
+   "showable": false,
+   "label": "la fenêtre"
+  },
+  "TOIT_PAS": {
+   "icon": "🧊",
+   "fr": "Sur le toit de la cabine, dans le givre : des pas d'homme.",
+   "en": "On the roof of the cabin, in the frost: a man's footprints.",
+   "showable": true,
+   "label": "le toit"
+  },
+  "LEVIER": {
+   "icon": "🕹️",
+   "fr": "Le levier de la salle des machines. Un parfum ?",
+   "en": "The machine-room lever. A perfume?",
+   "showable": true,
+   "label": "le levier"
+  },
+  "CLE_GRENIER": {
+   "icon": "🔑",
+   "fr": "La clé du grenier n'est pas au tableau.",
+   "en": "The attic key isn't on the board.",
+   "showable": true,
+   "label": "la clé du grenier"
+  },
+  "LETTRE": {
+   "icon": "✉️",
+   "fr": "La lettre : « Si vous montez samedi, vous ne descendrez pas. »",
+   "en": "The letter: 'If you go up on Saturday, you won't come down.'",
+   "showable": false,
+   "label": "la lettre"
+  },
+  "TAMPON": {
+   "icon": "📮",
+   "fr": "L'enveloppe est dans la sacoche de Monsieur Faure. Le tampon : Grenoble, jeudi, huit heures.",
+   "en": "The envelope is in Mr Faure's satchel. The postmark: Grenoble, Thursday, eight o'clock.",
+   "showable": true,
+   "label": "le tampon"
+  },
+  "REGISTRE": {
+   "icon": "📖",
+   "fr": "Le registre : Monsieur et Madame Faure habitent à Grenoble.",
+   "en": "The register: Mr and Mrs Faure live in Grenoble.",
+   "showable": false,
+   "label": "le registre"
+  },
+  "SKIS_REY": {
+   "icon": "🎿",
+   "fr": "Les skis de Monsieur Rey : toujours pas là.",
+   "en": "Mr Rey's skis: still not there.",
+   "showable": true,
+   "label": "les skis"
+  },
+  "MOL_AVOUE": {
+   "icon": "🔧",
+   "fr": "Monsieur Mollard a monté la malle de Madame Faure. Cinq minutes, la salle des machines était vide. Après, le levier était en bas.",
+   "en": "Mr Mollard carried Madame Faure's trunk up. For five minutes the machine room was empty. Afterwards, the lever was down.",
+   "showable": true,
+   "label": "Mollard avoue"
+  },
+  "CHAMBRE_VIDE": {
+   "icon": "🚪",
+   "fr": "À cinq heures dix, dans la chambre de Madame Faure, il n'y avait personne.",
+   "en": "At ten past five there was nobody in Madame Faure's room.",
+   "showable": true,
+   "label": "la chambre vide"
+  },
+  "HEL_DESCEND": {
+   "icon": "🪜",
+   "fr": "Félix : à cinq heures dix, Madame Faure est descendue par le petit escalier.",
+   "en": "Félix: at ten past five, Madame Faure went down by the little staircase.",
+   "showable": true,
+   "label": "le petit escalier"
+  },
+  "LEVIER_VIOLETTE": {
+   "icon": "🪻",
+   "fr": "Colette : le levier sent la violette.",
+   "en": "Colette: the lever smells of violets.",
+   "showable": true,
+   "label": "la violette"
+  },
+  "VERROU_OUVERT": {
+   "icon": "🔓",
+   "fr": "Le verrou de la trappe est ouvert.",
+   "en": "The hatch bolt is open.",
+   "showable": false,
+   "label": "le verrou ouvert"
+  },
+  "DEL_PREVOYANTE": {
+   "icon": "🪪",
+   "fr": "Madame Arnaud n'est pas journaliste : elle est inspectrice à La Prévoyante, une compagnie d'assurance.",
+   "en": "Mrs Arnaud isn't a journalist: she's an inspector at La Prévoyante, an insurance company.",
+   "showable": true,
+   "label": "La Prévoyante"
+  },
+  "ASSURANCE": {
+   "icon": "📑",
+   "fr": "En janvier, Monsieur Faure a pris une assurance : cinq cent mille francs, le double pour un accident, rien pour un suicide. L'argent va à Madame Faure.",
+   "en": "In January Mr Faure took out insurance: five hundred thousand francs, double for an accident, nothing for a suicide. The money goes to Madame Faure.",
+   "showable": true,
+   "label": "l'assurance"
+  },
+  "REY_CALCUL": {
+   "icon": "📐",
+   "fr": "Monsieur Rey : le câble de Monsieur Faure est trop fin. Trois villes ont payé, et Faure n'a rien construit.",
+   "en": "Mr Rey: Mr Faure's cable is too thin. Three towns have paid, and Faure has built nothing.",
+   "showable": false,
+   "label": "le calcul"
+  }
+ },
+ "deductions": [
+  {
+   "id": "K1",
+   "title": "Le cri",
+   "requires": [
+    "PAS_TOIT",
+    "CRI_HAUT",
+    "VERROU_OUVERT",
+    "TOIT_PAS",
+    "FENETRE_INT"
+   ],
+   "items": [
+    {
+     "id": "K1a",
+     "text": "Entre Planpraz et le Brévent, sous la cabine, il y a ___.",
+     "opts": [
+      "le vide",
+      "un pylône",
+      "une gare"
+     ],
+     "ans": "le vide",
+     "hint": "SOUVENIR:C7-S02"
+    },
+    {
+     "id": "K1b",
+     "text": "Dans le noir, Colette a entendu des pas sur le ___.",
+     "opts": [
+      "toit",
+      "banc",
+      "quai"
+     ],
+     "ans": "toit",
+     "hint": "PAS_TOIT"
+    },
+    {
+     "id": "K1c",
+     "text": "Le cri venait d'en ___.",
+     "opts": [
+      "haut",
+      "bas"
+     ],
+     "ans": "haut",
+     "hint": "CRI_HAUT"
+    },
+    {
+     "id": "K1d",
+     "text": "Monsieur Joly dit : le verrou est toujours fermé. Mais ce matin, le verrou est ___.",
+     "opts": [
+      "ouvert",
+      "fermé"
+     ],
+     "ans": "ouvert",
+     "hint": "VERROU_OUVERT"
+    },
+    {
+     "id": "K1e",
+     "text": "Sur le toit de la cabine, dans le givre, il y a des ___.",
+     "opts": [
+      "pas d'homme",
+      "skis",
+      "poils gris"
+     ],
+     "ans": "pas d'homme",
+     "hint": "TOIT_PAS"
+    },
+    {
+     "id": "K1f",
+     "text": "Dans le noir, Monsieur Faure ___.",
+     "opts": [
+      "est monté sur le toit",
+      "est tombé par la fenêtre",
+      "est sorti par la porte"
+     ],
+     "ans": "est monté sur le toit",
+     "hint": "TOIT_PAS"
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "title": "Le manteau",
+   "requires": [
+    "MANTEAU"
+   ],
+   "items": [
+    {
+     "id": "K2a",
+     "text": "Dans le noir, Marcel a pris ___ dans le manteau.",
+     "opts": [
+      "son papier",
+      "le portefeuille",
+      "la lettre"
+     ],
+     "ans": "son papier",
+     "hint": "SOUVENIR:C7-S15"
+    },
+    {
+     "id": "K2b",
+     "text": "Le manteau était sur le banc. Il était ___.",
+     "opts": [
+      "vide",
+      "lourd",
+      "mouillé"
+     ],
+     "ans": "vide",
+     "hint": "SOUVENIR:C7-S15"
+    },
+    {
+     "id": "K2c",
+     "text": "Puis le manteau est parti vers le ___.",
+     "opts": [
+      "plafond",
+      "sol",
+      "quai"
+     ],
+     "ans": "plafond",
+     "hint": "SOUVENIR:C7-S15"
+    },
+    {
+     "id": "K2d",
+     "text": "Un manteau ne monte pas tout seul. ___ a monté le manteau.",
+     "opts": [
+      "Monsieur Faure",
+      "Marcel",
+      "Le vent"
+     ],
+     "ans": "Monsieur Faure",
+     "hint": "MANTEAU"
+    },
+    {
+     "id": "K2e",
+     "text": "Le portefeuille n'est pas dans le manteau. Il est ___.",
+     "opts": [
+      "avec Monsieur Faure",
+      "dans le sac de Mathurin",
+      "dans la neige"
+     ],
+     "ans": "avec Monsieur Faure",
+     "hint": "MANTEAU"
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "title": "Le levier",
+   "requires": [
+    "FEL_MALLE",
+    "MOL_AVOUE",
+    "HEL_CHAMBRE",
+    "CHAMBRE_VIDE",
+    "HEL_DESCEND",
+    "LEVIER_VIOLETTE"
+   ],
+   "items": [
+    {
+     "id": "K3h",
+     "text": "À cinq heures dix, Monsieur Mollard a monté ___.",
+     "opts": [
+      "la malle de Madame Faure",
+      "les skis",
+      "un plateau"
+     ],
+     "ans": "la malle de Madame Faure",
+     "hint": "FEL_MALLE"
+    },
+    {
+     "id": "K3b",
+     "text": "Pendant cinq minutes, la salle des machines était ___.",
+     "opts": [
+      "vide",
+      "pleine"
+     ],
+     "ans": "vide",
+     "hint": "MOL_AVOUE"
+    },
+    {
+     "id": "K3c",
+     "text": "Un levier ne descend pas tout seul. ___ a descendu le levier.",
+     "opts": [
+      "Quelqu'un",
+      "Le vent",
+      "Le froid"
+     ],
+     "ans": "Quelqu'un",
+     "hint": "MOL_AVOUE"
+    },
+    {
+     "id": "K3d",
+     "text": "Monsieur Mollard est entré dans la chambre avec la malle. La chambre était ___.",
+     "opts": [
+      "vide",
+      "fermée",
+      "chaude"
+     ],
+     "ans": "vide",
+     "hint": "CHAMBRE_VIDE"
+    },
+    {
+     "id": "K3e",
+     "text": "À cinq heures dix, ___ est descendue par le petit escalier.",
+     "opts": [
+      "Madame Faure",
+      "Madame Arnaud",
+      "Josette"
+     ],
+     "ans": "Madame Faure",
+     "hint": "HEL_DESCEND"
+    },
+    {
+     "id": "K3f",
+     "text": "Le petit escalier va de l'hôtel à ___.",
+     "opts": [
+      "la salle des machines",
+      "la terrasse",
+      "la cuisine"
+     ],
+     "ans": "la salle des machines",
+     "hint": "SOUVENIR:C7-S05"
+    },
+    {
+     "id": "K3g",
+     "text": "Le levier sent ___.",
+     "opts": [
+      "la violette",
+      "le tabac",
+      "le fromage"
+     ],
+     "ans": "la violette",
+     "hint": "LEVIER_VIOLETTE"
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "title": "La lettre",
+   "requires": [
+    "LETTRE",
+    "TAMPON",
+    "REGISTRE"
+   ],
+   "items": [
+    {
+     "id": "K4a",
+     "text": "Monsieur Faure dit : « L'enveloppe ? Je l'ai ___. »",
+     "opts": [
+      "jetée",
+      "gardée",
+      "mangée"
+     ],
+     "ans": "jetée",
+     "hint": "SOUVENIR:C7-S01"
+    },
+    {
+     "id": "K4b",
+     "text": "Mais l'enveloppe est dans sa ___.",
+     "opts": [
+      "sacoche",
+      "poche",
+      "malle"
+     ],
+     "ans": "sacoche",
+     "hint": "TAMPON"
+    },
+    {
+     "id": "K4c",
+     "text": "Le tampon de la poste : ___, jeudi, huit heures.",
+     "opts": [
+      "Grenoble",
+      "Lyon",
+      "Paris"
+     ],
+     "ans": "Grenoble",
+     "hint": "TAMPON"
+    },
+    {
+     "id": "K4d",
+     "text": "Monsieur et Madame Faure habitent à ___.",
+     "opts": [
+      "Grenoble",
+      "Lyon",
+      "Paris"
+     ],
+     "ans": "Grenoble",
+     "hint": "REGISTRE"
+    },
+    {
+     "id": "K4e",
+     "text": "Alors, qui a écrit la lettre ? ___.",
+     "opts": [
+      "Monsieur Faure",
+      "Monsieur Rey",
+      "Marcel"
+     ],
+     "ans": "Monsieur Faure",
+     "hint": "TAMPON"
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "title": "Les skis volés",
+   "requires": [
+    "SKIS_REY",
+    "FEL_SAC",
+    "CLE_GRENIER"
+   ],
+   "items": [
+    {
+     "id": "K5a",
+     "text": "Les skis de Monsieur Rey ont une fixation ___.",
+     "opts": [
+      "cassée",
+      "neuve"
+     ],
+     "ans": "cassée",
+     "hint": "SOUVENIR:C7-S06"
+    },
+    {
+     "id": "K5b",
+     "text": "Samedi, à sept heures, Monsieur Faure a monté un grand sac vers le ___.",
+     "opts": [
+      "grenier",
+      "quai",
+      "restaurant"
+     ],
+     "ans": "grenier",
+     "hint": "FEL_SAC"
+    },
+    {
+     "id": "K5c",
+     "text": "Un grand sac, long comme ça… Dans le sac, il y a ___.",
+     "opts": [
+      "des skis",
+      "des instruments",
+      "un jambon"
+     ],
+     "ans": "des skis",
+     "hint": "FEL_SAC"
+    },
+    {
+     "id": "K5d",
+     "text": "La clé du grenier n'est pas au ___.",
+     "opts": [
+      "tableau",
+      "restaurant",
+      "train"
+     ],
+     "ans": "tableau",
+     "hint": "CLE_GRENIER"
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "title": "La nuit",
+   "requires": [
+    "COL_NUIT"
+   ],
+   "items": [
+    {
+     "id": "K6a",
+     "text": "La nuit, le fantôme a mangé du ___.",
+     "opts": [
+      "jambon",
+      "fromage",
+      "chocolat"
+     ],
+     "ans": "jambon",
+     "hint": "COL_NUIT"
+    },
+    {
+     "id": "K6b",
+     "text": "Colette tousse. Le fantôme, lui, ___.",
+     "opts": [
+      "éternue",
+      "chante",
+      "tousse"
+     ],
+     "ans": "éternue",
+     "hint": "COL_NUIT"
+    },
+    {
+     "id": "K6c",
+     "text": "Le plateau de Madame Faure, ce matin, est ___.",
+     "opts": [
+      "vide",
+      "plein"
+     ],
+     "ans": "vide",
+     "hint": "SOUVENIR:C7-S14"
+    },
+    {
+     "id": "K6d",
+     "text": "Un fantôme ne mange pas de jambon. Le fantôme, c'est ___.",
+     "opts": [
+      "un homme",
+      "un rêve",
+      "un chat"
+     ],
+     "ans": "un homme",
+     "hint": "COL_NUIT"
+    },
+    {
+     "id": "K6e",
+     "text": "Dimanche matin, la neige est ___.",
+     "opts": [
+      "toute blanche",
+      "pleine de traces",
+      "toute grise"
+     ],
+     "ans": "toute blanche",
+     "hint": "SOUVENIR:C7-S15"
+    }
+   ]
+  },
+  {
+   "id": "K7",
+   "title": "Pourquoi ?",
+   "requires": [
+    "DEL_PREVOYANTE",
+    "ASSURANCE",
+    "REY_CALCUL"
+   ],
+   "items": [
+    {
+     "id": "K7a",
+     "text": "Madame Arnaud travaille pour ___.",
+     "opts": [
+      "une compagnie d'assurance",
+      "un journal",
+      "la gendarmerie"
+     ],
+     "ans": "une compagnie d'assurance",
+     "hint": "DEL_PREVOYANTE"
+    },
+    {
+     "id": "K7b",
+     "text": "En janvier, Monsieur Faure a pris une assurance : ___ francs.",
+     "opts": [
+      "cinq cent mille",
+      "dix mille",
+      "cent"
+     ],
+     "ans": "cinq cent mille",
+     "hint": "ASSURANCE"
+    },
+    {
+     "id": "K7c",
+     "text": "Pour un accident, l'assurance paie le ___. Pour un suicide : rien.",
+     "opts": [
+      "double",
+      "quart"
+     ],
+     "ans": "double",
+     "hint": "ASSURANCE"
+    },
+    {
+     "id": "K7d",
+     "text": "L'argent de l'assurance va à ___.",
+     "opts": [
+      "Madame Faure",
+      "Monsieur Rey",
+      "Madame Arnaud"
+     ],
+     "ans": "Madame Faure",
+     "hint": "ASSURANCE"
+    },
+    {
+     "id": "K7e",
+     "text": "Monsieur Rey dit : le câble de Monsieur Faure est trop ___.",
+     "opts": [
+      "fin",
+      "long",
+      "lourd"
+     ],
+     "ans": "fin",
+     "hint": "REY_CALCUL"
+    }
+   ]
+  },
+  {
+   "id": "K8",
+   "title": "Les petits mensonges",
+   "requires": [
+    "MOL_AVOUE",
+    "DEL_PREVOYANTE"
+   ],
+   "items": [
+    {
+     "id": "K8a",
+     "text": "Marcel a menti : dans le noir, il a pris ___.",
+     "opts": [
+      "son papier",
+      "le portefeuille"
+     ],
+     "ans": "son papier",
+     "hint": "SOUVENIR:C7-S15"
+    },
+    {
+     "id": "K8b",
+     "text": "Mathurin a menti : dans son sac, il y a du ___.",
+     "opts": [
+      "tabac",
+      "jambon"
+     ],
+     "ans": "tabac",
+     "hint": "SOUVENIR:C7-S15"
+    },
+    {
+     "id": "K8c",
+     "text": "Monsieur Mollard a menti : il a quitté ___.",
+     "opts": [
+      "la salle des machines",
+      "la cabine"
+     ],
+     "ans": "la salle des machines",
+     "hint": "MOL_AVOUE"
+    },
+    {
+     "id": "K8d",
+     "text": "Madame Arnaud a menti : elle n'est pas ___.",
+     "opts": [
+      "journaliste",
+      "inspectrice"
+     ],
+     "ans": "journaliste",
+     "hint": "DEL_PREVOYANTE"
+    },
+    {
+     "id": "K8e",
+     "text": "Ils ont menti… pour un petit ___. Pas pour un crime.",
+     "opts": [
+      "secret",
+      "voyage"
+     ],
+     "ans": "secret",
+     "hint": "SOUVENIR:C7-S15"
+    }
+   ],
+   "bonus": true,
+   "hideUntilReady": true
+  }
+ ],
+ "reunion": {
+  "requires": [
+   "K1",
+   "K2",
+   "K3",
+   "K4",
+   "K5",
+   "K6",
+   "K7"
+  ],
+  "intro": {
+   "id": "C7-REU-ISI-01",
+   "who": "ISI",
+   "fr": "Mesdames, messieurs… Il est six heures. Dehors, la tempête. Ici… la vérité.",
+   "en": "Ladies and gentlemen… It's six o'clock. Outside, the storm. In here… the truth."
+  },
+  "qWho": {
+   "id": "C7-REU-Q01",
+   "who": "ISI",
+   "fr": "Samedi, à cinq heures douze, qui a mis le levier en bas ?",
+   "en": "On Saturday at twelve minutes past five, who put the lever down?",
+   "opts": [
+    "MOL",
+    "FEL",
+    "HEL",
+    "DEL",
+    "REY",
+    "MAT"
+   ],
+   "ans": "HEL"
+  },
+  "qWhere": {
+   "id": "C7-REU-Q02",
+   "who": "ISI",
+   "fr": "Et Monsieur Faure… il est où, maintenant ?",
+   "en": "And Mr Faure… where is he now?",
+   "opts": [
+    {
+     "fr": "sous la neige, au fond du vide",
+     "icon": "❄️"
+    },
+    {
+     "fr": "en Suisse, avec les contrebandiers",
+     "icon": "⛰️"
+    },
+    {
+     "fr": "ici, au grenier, au-dessus de nous",
+     "icon": "🏚️"
+    }
+   ],
+   "ans": 2
+  },
+  "qMore": [
+   {
+    "id": "C7-REU-Q03",
+    "who": "ISI",
+    "fr": "Dans le noir, Monsieur Faure… ?",
+    "en": "In the dark, Mr Faure… ?",
+    "opts": [
+     {
+      "fr": "est tombé par la fenêtre",
+      "icon": "🪟"
+     },
+     {
+      "fr": "est monté sur le toit de la cabine",
+      "icon": "⬆️"
+     },
+     {
+      "fr": "est descendu par la porte",
+      "icon": "🚪"
+     }
+    ],
+    "ans": 1
+   },
+   {
+    "id": "C7-REU-Q04",
+    "who": "ISI",
+    "fr": "Et la lettre de menace ? Qui a écrit la lettre ?",
+    "en": "And the threatening letter? Who wrote the letter?",
+    "opts": [
+     "REY",
+     "MAR",
+     "FAU",
+     "DEL"
+    ],
+    "ans": "FAU"
+   },
+   {
+    "id": "C7-REU-Q05",
+    "who": "ISI",
+    "fr": "Pourquoi ?",
+    "en": "Why?",
+    "opts": [
+     {
+      "fr": "pour l'argent de l'assurance",
+      "icon": "💰"
+     },
+     {
+      "fr": "pour accuser Monsieur Rey",
+      "icon": "📐"
+     },
+     {
+      "fr": "pour le jambon",
+      "icon": "🍖"
+     }
+    ],
+    "ans": 0
+   }
+  ],
+  "wrong": {
+   "id": "C7-REU-ISI-W",
+   "who": "ISI",
+   "fr": "Hmm… non. Regardez le carnet.",
+   "en": "Hmm… no. Look at the notebook."
+  }
+ },
+ "finale": [
+  {
+   "id": "C7-S16",
+   "title": "La vérité",
+   "day": "Dimanche",
+   "time": "18h00",
+   "timeSay": "Il est six heures.",
+   "render": {
+    "place": "salon7",
+    "light": "nuit",
+    "storm": true,
+    "who": [
+     "ISI",
+     "GAI",
+     "HEL",
+     "REY",
+     "DEL",
+     "COL",
+     "MAR",
+     "JOS",
+     "MAT",
+     "MOL",
+     "FEL",
+     "JOL"
+    ],
+    "coat": true,
+    "pose": {
+     "MOL": "inquiet"
+    }
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-01",
+     "who": "ISI",
+     "fr": "Samedi, à cinq heures, huit personnes montent dans la cabine. Et Monsieur Faure s'assoit… sous la trappe.",
+     "en": "On Saturday at five, eight people get into the cabin. And Mr Faure sits down… under the hatch."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-02",
+     "who": "ISI",
+     "fr": "À cinq heures douze, la cabine s'arrête. Le levier est en bas. Qui a mis le levier en bas ?",
+     "en": "At twelve minutes past five, the cabin stops. The lever is down. Who put the lever down?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-03",
+     "who": "ISI",
+     "fr": "Monsieur Mollard ? Non. Il a monté une malle. La malle de Madame Faure.",
+     "en": "Mr Mollard? No. He carried a trunk up. Madame Faure's trunk."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-04",
+     "who": "ISI",
+     "fr": "Et pendant ce temps, Madame Faure est descendue. Par le petit escalier. À la salle des machines.",
+     "en": "And meanwhile, Madame Faure went down. By the little staircase. To the machine room."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-MOL-01",
+     "who": "MOL",
+     "fr": "C'est vrai. Et pardon, Félix. J'ai pensé : c'est toi.",
+     "en": "It's true. And I'm sorry, Félix. I thought: it's you.",
+     "act": "Puts a big hand on his son's head."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-FEL-01",
+     "who": "FEL",
+     "fr": "Moi, je ne touche jamais le levier !",
+     "en": "Me, I never touch the lever!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {}
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-05",
+     "who": "ISI",
+     "fr": "Le levier n'est pas descendu tout seul. Madame Faure a descendu le levier. Il sent la violette.",
+     "en": "The lever didn't go down by itself. Madame Faure pulled the lever down. It smells of violets."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-22",
+     "who": "ISI",
+     "fr": "Et à la station, Monsieur Mollard a crié : « Un passager est tombé ! » Un passager. Pas de nom.",
+     "en": "And at the station, Mr Mollard shouted: 'A passenger has fallen!' A passenger. No name."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-23",
+     "who": "ISI",
+     "fr": "Mais vous, madame, vous avez crié : « Edmond est tombé ! » Avant tout le monde.",
+     "en": "But you, madame, you cried: 'Edmond has fallen!' Before everyone else.",
+     "act": "Turns to her, both eyebrows up."
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "froide"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-HEL-01",
+     "who": "HEL",
+     "fr": "C'est ridicule !",
+     "en": "This is ridiculous!",
+     "act": "Violet handkerchief in hand, but her voice is hard now."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-06",
+     "who": "ISI",
+     "fr": "Dans le noir, Monsieur Faure ouvre la fenêtre. Bang ! Tout le monde regarde la fenêtre.",
+     "en": "In the dark, Mr Faure opens the window. Bang! Everyone looks at the window."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-07",
+     "who": "ISI",
+     "fr": "Il pose son manteau sur le banc. Il ouvre le verrou. Clic ! Et il monte sur le toit. Avec son manteau.",
+     "en": "He puts his coat down on the bench. He opens the bolt. Click! And he climbs onto the roof. With his coat."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-MAR-01",
+     "who": "MAR",
+     "fr": "Le manteau est monté… avec lui !",
+     "en": "The coat went up… with him!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-08",
+     "who": "ISI",
+     "fr": "Colette entend des pas sur le toit. Et à la station, Mathurin voit une ombre sur la cabine. Personne ne les croit.",
+     "en": "Colette hears footsteps on the roof. And at the station, Mathurin sees a shadow on the cabin. Nobody believes them."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-MAT-01",
+     "who": "MAT",
+     "fr": "Je n'avais pas bu ! Enfin… pas beaucoup.",
+     "en": "I hadn't been drinking! Well… not much."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-09",
+     "who": "ISI",
+     "fr": "Sur le toit, Monsieur Faure jette son manteau et son chapeau dans le vide. Et il crie : « Aaaah ! »",
+     "en": "On the roof, Mr Faure throws his coat and his hat into the void. And he cries out: 'Aaaah!'"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-10",
+     "who": "ISI",
+     "fr": "Tout le monde pense : il est tombé. Mais Monsieur Faure n'est pas tombé. Il est monté.",
+     "en": "Everyone thinks: he fell. But Mr Faure didn't fall. He went up."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-JOS-01",
+     "who": "JOS",
+     "fr": "Mais… je l'ai vu tomber ! … Non. J'ai entendu le cri. Et j'ai imaginé.",
+     "en": "But… I saw him fall! … No. I heard the cry. And I imagined it.",
+     "act": "Her hand slowly leaves her mouth."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-REY-01",
+     "who": "REY",
+     "fr": "Mais… et après ? Il est où ?",
+     "en": "But… and then? Where is he?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-11",
+     "who": "ISI",
+     "fr": "Il est resté sur le toit, dans le brouillard, jusqu'à la station. Le passager du brouillard !",
+     "en": "He stayed on the roof, in the fog, all the way to the station. The passenger in the fog!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-12",
+     "who": "ISI",
+     "fr": "Ici, il est passé dans la galerie. Et il est monté au grenier. Avec la clé du tableau.",
+     "en": "Here, he crossed onto the walkway. And he went up to the attic. With the key from the board."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-13",
+     "who": "ISI",
+     "fr": "Au grenier, il a caché un grand sac. Samedi matin. Et dans le sac… les skis de Monsieur Rey !",
+     "en": "In the attic he had hidden a big bag. On Saturday morning. And in the bag… Mr Rey's skis!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "froide",
+       "REY": "colere"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-REY-02",
+     "who": "REY",
+     "fr": "Mes skis !",
+     "en": "My skis!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "HEL": "froide"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-14",
+     "who": "ISI",
+     "fr": "Pour partir samedi, dans la nuit, vers la Suisse. Mais la tempête est arrivée !",
+     "en": "To leave on Saturday, in the night, for Switzerland. But the storm came!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-20",
+     "who": "ISI",
+     "fr": "« Je ne skie pas », dit Monsieur Faure… Il skie. Un peu.",
+     "en": "'I don't ski,' says Mr Faure… He skis. A little."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-21",
+     "who": "ISI",
+     "fr": "Alors, il attend. La nuit, il mange la soupe de Madame Faure… et le jambon !",
+     "en": "So he waits. At night he eats Madame Faure's soup… and the ham!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-15",
+     "who": "ISI",
+     "fr": "La lettre ? C'est Monsieur Faure. L'enveloppe vient de Grenoble, jeudi. Et il ne l'a pas jetée.",
+     "en": "The letter? It's Mr Faure. The envelope comes from Grenoble, Thursday. And he didn't throw it away."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-16",
+     "who": "ISI",
+     "fr": "Une lettre de menace, et puis un homme tombe : ce n'est pas un suicide. C'est un crime, ou un accident. Et l'assurance paie !",
+     "en": "A threatening letter, and then a man falls: it isn't suicide. It's a crime, or an accident. And the insurance pays!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-17",
+     "who": "ISI",
+     "fr": "Pourquoi ? Son câble est trop fin. Il n'a plus d'argent. Et il a une assurance : cinq cent mille francs. Le double pour un accident !",
+     "en": "Why? His cable is too thin. He has no money left. And he has insurance: five hundred thousand francs. Double for an accident!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-DEL-01",
+     "who": "DEL",
+     "fr": "Et La Prévoyante ne paie pas.",
+     "en": "And La Prévoyante isn't paying.",
+     "act": "Snaps her notebook shut."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-18",
+     "who": "ISI",
+     "fr": "Un homme tombe dans le vide. Six témoins. Et un célèbre inspecteur ! Monsieur Faure n'a pas besoin d'un garde du corps. Il a besoin d'un témoin.",
+     "en": "A man falls into the void. Six witnesses. And a famous inspector! Mr Faure doesn't need a bodyguard. He needs a witness."
+    },
+    {
+     "t": "sfx",
+     "name": "atchoum",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-COL-01",
+     "who": "COL",
+     "fr": "« Atchoum ! » Le fantôme !",
+     "en": "'Atchoo!' The ghost!",
+     "act": "Points at the ceiling: a sneeze came from the trapdoor above."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-ISI-19",
+     "who": "ISI",
+     "fr": "À vos souhaits, monsieur Faure.",
+     "en": "Bless you, Mr Faure.",
+     "act": "Looking up at the ceiling, very politely."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-HEL-02",
+     "who": "HEL",
+     "fr": "… Bravo, inspecteur. Bravo.",
+     "en": "… Well done, inspector. Well done.",
+     "act": "Folds her violet handkerchief. Very cold now."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-HEL-03",
+     "who": "HEL",
+     "fr": "Nous avons des dettes partout. Avec cet argent… une nouvelle vie, en Suisse !",
+     "en": "We have debts everywhere. With that money… a new life, in Switzerland!",
+     "act": "For the first time she sounds tired, and true."
+    },
+    {
+     "t": "line",
+     "id": "C7-S16-GAI-01",
+     "who": "GAI",
+     "fr": "Au grenier ! Vite !",
+     "en": "To the attic! Quick!"
+    }
+   ],
+   "music": "reunion7"
+  },
+  {
+   "id": "C7-S17",
+   "title": "Le grenier",
+   "day": "Dimanche",
+   "time": "18h15",
+   "timeSay": "Il est six heures et quart.",
+   "render": {
+    "place": "grenier7",
+    "who": [
+     "ISI",
+     "GAI",
+     "MOL",
+     "FAU",
+     "MAT"
+    ],
+    "pose": {
+     "FAU": "skis"
+    }
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S17-GAI-01",
+     "who": "GAI",
+     "fr": "Gendarmerie ! Ne bougez pas !",
+     "en": "Gendarmerie! Don't move!",
+     "act": "Climbs up the ladder, kepi first."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-GAI-03",
+     "who": "GAI",
+     "fr": "Une couverture grise, un jambon, un portefeuille… Voilà le fantôme !",
+     "en": "A grey blanket, a ham, a wallet… There's our ghost!",
+     "act": "Looks round the attic, hands on hips."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-FAU-01",
+     "who": "FAU",
+     "fr": "Restez là ! Je pars !",
+     "en": "Stay back! I'm leaving!",
+     "act": "In shirtsleeves and Rey's ski cap, half a ham on a crate behind him, he snaps on Rey's skis by the open snow door."
+    },
+    {
+     "t": "sfx",
+     "name": "tempete",
+     "vol": 0.5
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-ISI-01",
+     "who": "ISI",
+     "fr": "Monsieur Faure ! Les skis de Monsieur Rey… la fixation est cassée !",
+     "en": "Mr Faure! Mr Rey's skis… the binding is broken!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-FAU-02",
+     "who": "FAU",
+     "fr": "Quoi ?",
+     "en": "What?",
+     "act": "Pushes off into the storm through the snow door."
+    },
+    {
+     "t": "sfx",
+     "name": "craque",
+     "wait": true
+    },
+    {
+     "t": "set",
+     "r": {
+      "pose": {
+       "FAU": "neige"
+      }
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-FAU-03",
+     "who": "FAU",
+     "fr": "Aaaah !",
+     "en": "Aaaah!",
+     "act": "The binding snaps. He goes head first into a huge snowdrift. Only his legs stick out."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-MAT-01",
+     "who": "MAT",
+     "fr": "Je vous aide, monsieur. La montagne, c'est à pied !",
+     "en": "Let me help you, sir. The mountain is for walking!",
+     "act": "Pulls him out by the boots."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-FAU-04",
+     "who": "FAU",
+     "fr": "Atchoum !",
+     "en": "Atchoo!",
+     "act": "Covered in snow, sneezing."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-ISI-02",
+     "who": "ISI",
+     "fr": "Monsieur Faure, vous n'êtes pas tombé. Vous êtes monté. Et maintenant… vous descendez. Avec le brigadier.",
+     "en": "Mr Faure, you didn't fall. You went up. And now… you're going down. With the sergeant."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-GAI-02",
+     "who": "GAI",
+     "fr": "Edmond Faure, je vous arrête. Et Madame Faure aussi.",
+     "en": "Edmond Faure, I'm arresting you. And Madame Faure too."
+    },
+    {
+     "t": "line",
+     "id": "C7-S17-FAU-05",
+     "who": "FAU",
+     "fr": "Hélène… pardon.",
+     "en": "Hélène… I'm sorry.",
+     "act": "Hangs his head."
+    }
+   ],
+   "music": "grenier7"
+  },
+  {
+   "id": "C7-S18",
+   "title": "Lundi",
+   "time": "10h00",
+   "timeSay": "Il est dix heures.",
+   "render": {
+    "place": "sommet7",
+    "light": "jour",
+    "who": [
+     "ISI",
+     "REY",
+     "DEL",
+     "COL",
+     "FEL",
+     "MAR",
+     "JOS",
+     "MAT",
+     "GAI"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S18-REY-01",
+     "who": "REY",
+     "fr": "Le conseil a choisi : mon téléphérique ! Avec un câble… très épais.",
+     "en": "The council has chosen: my cable car! With a very… thick cable.",
+     "act": "Beaming, his skis mended under his arm."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-MAR-01",
+     "who": "MAR",
+     "fr": "Inspecteur… Je vais payer ma dette. Petit à petit. Avec mon travail.",
+     "en": "Inspector… I'm going to pay my debt. Little by little. With my work."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-JOS-01",
+     "who": "JOS",
+     "fr": "Et le casino ? Plus jamais !",
+     "en": "And the casino? Never again!",
+     "act": "Her arm firmly through his."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-ISI-01",
+     "who": "ISI",
+     "fr": "Bravo, Marcel. Dire la vérité, c'est le plus difficile.",
+     "en": "Well done, Marcel. Telling the truth is the hardest thing."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-GAI-01",
+     "who": "GAI",
+     "fr": "Le tabac de Mathurin ? Quel tabac ? Je ne vois rien.",
+     "en": "Mathurin's tobacco? What tobacco? I don't see anything.",
+     "act": "Winks."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-MAT-01",
+     "who": "MAT",
+     "fr": "Merci, brigadier.",
+     "en": "Thank you, sergeant."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-DEL-01",
+     "who": "DEL",
+     "fr": "Inspecteur, à La Prévoyante, nous cherchons des inspecteurs. Vous voulez travailler avec moi ?",
+     "en": "Inspector, at La Prévoyante we're looking for inspectors. Would you like to work with me?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-ISI-02",
+     "who": "ISI",
+     "fr": "Non merci, madame. Je suis professeur.",
+     "en": "No thank you, madame. I'm a teacher."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-DEL-02",
+     "who": "DEL",
+     "fr": "Dommage. Alors… à la prochaine fois, inspecteur.",
+     "en": "Pity. Well then… until next time, inspector.",
+     "act": "A smile: a rival, and maybe a friend."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-COL-01",
+     "who": "COL",
+     "fr": "Inspecteur ! La luge ! Venez !",
+     "en": "Inspector! The sled! Come on!"
+    },
+    {
+     "t": "set",
+     "r": {
+      "place": "luge7"
+     }
+    },
+    {
+     "t": "sfx",
+     "name": "luge",
+     "wait": true
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-FEL-01",
+     "who": "FEL",
+     "fr": "L'inspecteur est descendu en luge !",
+     "en": "The inspector went down on the sled!",
+     "act": "Isidore shoots down the little slope, bowler hat on, umbrella up, yelling."
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-COL-02",
+     "who": "COL",
+     "fr": "Et qui a monté la luge ?",
+     "en": "And who carried the sled up?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-ISI-03",
+     "who": "ISI",
+     "fr": "L'inspecteur… a monté la luge. Ouf !",
+     "en": "The inspector… carried the sled up. Phew!",
+     "act": "Drags the sled back up, puffing, very happy."
+    },
+    {
+     "t": "set",
+     "r": {
+      "place": "sommet7",
+      "light": "jour",
+      "luge": true
+     }
+    },
+    {
+     "t": "line",
+     "id": "C7-S18-ISI-04",
+     "who": "ISI",
+     "fr": "Une petite fille, un vieux guide, un petit garçon… Ils avaient raison. Il faut écouter tout le monde.",
+     "en": "A little girl, an old guide, a little boy… They were right. You have to listen to everyone."
+    }
+   ],
+   "music": "sommet7"
+  },
+  {
+   "id": "C7-S19",
+   "title": "La fondue",
+   "day": "Lundi",
+   "time": "19h00",
+   "timeSay": "Il est sept heures.",
+   "render": {
+    "place": "fin7",
+    "who": [
+     "ISI",
+     "COL",
+     "FEL",
+     "MOL",
+     "MAT",
+     "DEL"
+    ]
+   },
+   "steps": [
+    {
+     "t": "line",
+     "id": "C7-S19-MOL-01",
+     "who": "MOL",
+     "fr": "Ce soir, une fondue ! Le fromage de la montagne !",
+     "en": "Tonight, a fondue! Mountain cheese!",
+     "act": "The Mollards' kitchen table, a big pot of melted cheese in the middle."
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-ISI-01",
+     "who": "ISI",
+     "fr": "Une fondue… Comment ça marche ?",
+     "en": "A fondue… How does it work?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-FEL-01",
+     "who": "FEL",
+     "fr": "Un morceau de pain, sur la fourchette. Dans le fromage. Et on tourne !",
+     "en": "A piece of bread, on the fork. Into the cheese. And you stir!"
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-ISI-02",
+     "who": "ISI",
+     "fr": "Je tourne… je tourne… Oh ! Le fromage monte… et descend… et monte !",
+     "en": "I stir… I stir… Oh! The cheese goes up… and down… and up!",
+     "act": "A string of cheese a metre long."
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-COL-01",
+     "who": "COL",
+     "fr": "Le fromage est monté tout seul ?",
+     "en": "Did the cheese go up all by itself?"
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-ISI-03",
+     "who": "ISI",
+     "fr": "Non, Colette. J'ai monté le fromage. Avec ma fourchette !",
+     "en": "No, Colette. I lifted the cheese up. With my fork!",
+     "act": "Triumphant, cheese everywhere."
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-MAT-01",
+     "who": "MAT",
+     "fr": "À l'inspecteur !",
+     "en": "To the inspector!",
+     "act": "Raises a little glass."
+    },
+    {
+     "t": "line",
+     "id": "C7-S19-ISI-04",
+     "who": "ISI",
+     "fr": "Délicieux. La montagne, c'est à pied… mais la fondue, c'est assis !",
+     "en": "Delicious. The mountain is for walking… but fondue is for sitting!"
+    }
+   ],
+   "music": "fin7"
+  }
+ ],
+ "ui": {
+  "bravo": [
+   {
+    "id": "UI-BRAVO-1",
+    "fr": "Bravo !",
+    "en": "Well done!"
+   },
+   {
+    "id": "UI-BRAVO-2",
+    "fr": "Très bien !",
+    "en": "Very good!"
+   },
+   {
+    "id": "UI-BRAVO-3",
+    "fr": "Exact !",
+    "en": "Exactly!"
+   }
+  ],
+  "look": {
+   "id": "UI-LOOK",
+   "fr": "Regardez bien !",
+   "en": "Look carefully!"
+  },
+  "newClue": {
+   "id": "UI-CLUE",
+   "fr": "Un indice !",
+   "en": "A clue!"
+  },
+  "correct": {
+   "id": "UI-CORRECT",
+   "fr": "Correct ! Très bien !",
+   "en": "Correct! Very good!"
+  },
+  "errors1": {
+   "id": "UI-ERR-1",
+   "fr": "Une erreur.",
+   "en": "One mistake."
+  },
+  "errors2": {
+   "id": "UI-ERR-2",
+   "fr": "Deux erreurs.",
+   "en": "Two mistakes."
+  },
+  "errors3": {
+   "id": "UI-ERR-3",
+   "fr": "Trois erreurs.",
+   "en": "Three mistakes."
+  },
+  "hint": {
+   "id": "UI-HINT",
+   "fr": "Regardez bien :",
+   "en": "Look carefully:"
+  },
+  "hintSouvenir": {
+   "id": "UI-HINT-SOUV",
+   "fr": "Regardez les souvenirs.",
+   "en": "Look at the memories."
+  },
+  "reunionReady": {
+   "id": "UI-REU-READY",
+   "fr": "Bravo ! La réunion… c'est maintenant !",
+   "en": "Well done! The gathering… it's now!"
+  },
+  "fin": {
+   "id": "UI-FIN",
+   "fr": "Affaire résolue !",
+   "en": "Case solved!"
+  },
+  "hubAgain": {
+   "id": "UI-HUB",
+   "fr": "Qui ? Où ? Quoi ?",
+   "en": "Who? Where? What?"
+  },
+  "lookObjects": {
+   "id": "UI-LOOK-OBJ",
+   "fr": "Regardez les objets !",
+   "en": "Look at the objects first!"
+  },
+  "searchMore": {
+   "id": "UI-SEARCH",
+   "fr": "Cherchez encore !",
+   "en": "Keep looking!"
+  }
+ },
+ "bonus": {
+  "id": "K8",
+  "done": "★ Bonus : Les petits mensonges ✔",
+  "todo": "★ Bonus : Les petits mensonges ? (Carnet → Déductions)"
+ },
+ "times": {
+  "16h30": "Il est quatre heures et demie.",
+  "17h00": "Il est cinq heures.",
+  "17h30": "Il est cinq heures et demie.",
+  "9h00": "Il est neuf heures.",
+  "9h30": "Il est neuf heures et demie.",
+  "10h00": "Il est dix heures.",
+  "12h30": "Il est midi et demi.",
+  "17h12": "Il est cinq heures douze.",
+  "17h17": "Il est cinq heures dix-sept.",
+  "18h30": "Il est six heures et demie.",
+  "2h00": "Il est deux heures du matin.",
+  "8h00": "Il est huit heures.",
+  "11h00": "Il est onze heures.",
+  "18h00": "Il est six heures.",
+  "18h15": "Il est six heures et quart.",
+  "19h00": "Il est sept heures."
+ }
+}

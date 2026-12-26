@@ -140,7 +140,12 @@ def main():
             if key == "default": continue
             item, who = key.split(":")
             if item not in G()["clues"]: continue
-            pg.click(f'.person[data-p="{who}"]'); pg.click('.act[data-a="show"]'); pg.click(f'#modalBody [data-c="{item}"]')
+            pg.click(f'.person[data-p="{who}"]'); pg.click('.act[data-a="show"]')
+            # "Montrer" lists only the clues this person reacts to (never one answered by "Je ne sais pas")
+            listed = {b.get_attribute("data-c") for b in pg.query_selector_all("#modalBody [data-c]")}
+            real = {c for c in G()["clues"] if CASE["clues"][c].get("showable") and f"{c}:{who}" in CASE["investigation"]["show"]}
+            assert listed == real, f"Montrer to {who}: listed {listed}, reactions {real}"
+            pg.click(f'#modalBody [data-c="{item}"]')
         missing = [c for c in CASE["clues"] if c not in G()["clues"]]
         assert not missing, f"clues not found: {missing}"
 
@@ -148,6 +153,10 @@ def main():
         pg.click("#carnetBtn")
         pg.click('.tab[data-t="ded"]')
         fit("carnet"); pg.screenshot(path=str(SHOTS / "carnet-empty.png"))
+        # a hint must be readable in front of the open notebook (taps go through a toast, so it is made solid while we look)
+        pg.click("#modalBody .hint >> nth=0"); pg.wait_for_timeout(450)
+        assert pg.evaluate("(() => { const t = document.querySelector('#toast'); if (t.hidden) return false; t.style.pointerEvents = 'auto'; const r = t.getBoundingClientRect(), e = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); t.style.pointerEvents = ''; return !!e && !!e.closest('#toast'); })()"), "the 💡 hint is hidden behind the notebook"
+        pg.evaluate("document.querySelector('#toast').hidden = true")
         for d in CASE["deductions"]:
             # first: deliberately check with nothing filled -> must not solve
             pg.click(f'.check[data-d="{d["id"]}"]')

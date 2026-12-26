@@ -128,6 +128,12 @@
   function paintedBoard(r, time) {  // the lifeguard's white wooden board, dark-blue painted letters
     const [x, y, w, h] = r;
     let s = `<g class="hot" data-w="tableau"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="transparent"/>`;
+    const Q = ((LAY.backgrounds || {}).plage || {}).boardQuad, blue = '#1d3d6b', bold = 'font-weight="bold"';
+    if (Q && has('BG-plage')) {  // the tower turns its board slightly away from us: every line follows the board's edges
+      const L4 = time && typeof time === 'object' ? [['MARÉE HAUTE', 0.24, 0.13, 0.7, ''], [time.haute, 0.46, 0.16, 0.86, bold], ['MARÉE BASSE', 0.68, 0.13, 0.7, ''], [time.basse, 0.9, 0.16, 0.86, bold]]
+        : time ? [['MARÉE HAUTE', 0.4, 0.22, 0.84, bold], [time, 0.84, Math.min(0.34, w * 0.86 / (time.length * 0.56) / h), 0, bold]] : [];
+      return s + L4.map(([t, v, size, share, extra]) => window.ART_LIB.quadText(Q, v, t, { size, share, fill: blue, extra })).join('') + '</g>';
+    }
     if (time && typeof time === 'object') return s + fourLines(x, y, w, h, time, '#1d3d6b', '') + '</g>';
     if (time) {
       s += txt(x + w / 2, y + h * 0.4, 'MARÉE HAUTE', Math.round(h * 0.22), '#1d3d6b', `font-weight="bold" textLength="${(w * 0.84).toFixed(0)}" lengthAdjust="spacingAndGlyphs"`);

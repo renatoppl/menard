@@ -271,7 +271,12 @@
   }
 
   function toast(html, ms = 1800) {
-    const t = $('#toast'); t.innerHTML = html; t.hidden = false; t.classList.remove('pop'); void t.offsetWidth; t.classList.add('pop');
+    const t = $('#toast'); t.innerHTML = html; t.hidden = false;
+    // a message about the notebook (💡, errors) must be in front of it, not behind it on the picture
+    const over = !$('#modal').hidden, home = over ? document.body : $('#stage');
+    if (t.parentElement !== home) home.appendChild(t);
+    t.classList.toggle('over', over);
+    t.classList.remove('pop'); void t.offsetWidth; t.classList.add('pop');
     clearTimeout(toast._t); toast._t = setTimeout(() => (t.hidden = true), ms);
   }
   function floatLabel(evt, html) {
@@ -291,6 +296,30 @@
     G.clues.push(id); save(); bumpBadge();
     toast(`📌 ${C.ui.newClue.fr} <span class="tiny">${C.clues[id].icon}</span>`);
     checkUnlocks();
+    if (G.phase === 'hub') showHub();  // someone may now have something to react to
+  }
+  // Where a missing clue is waiting: the object to look at (↻ = turn it over) or the witness to talk to (💬) / show
+  // something to (🔍). It names a place to look, never the clue. A clue that needs another one first leads to that one.
+  function whereIs(id, seen = []) {
+    const I = C.investigation;
+    if (G.clues.includes(id) || seen.includes(id)) return null;
+    const o = I.objects.find(x => x.clue === id || x.clueBack === id);
+    if (o) {
+      if (o.needs && !G.clues.includes(o.needs)) return whereIs(o.needs, seen.concat(id));
+      return `${C.words[o.word].emoji} <b>${o.label}</b>${o.clueBack === id ? ' ↻' : ''}`;
+    }
+    const w = Object.keys(I.people).find(p => Object.values(I.people[p]).some(a => a.clue === id));
+    if (w) return `💬 <b>${C.characters[w].name}</b>`;
+    for (const k of Object.keys(I.show).filter(k => I.show[k].clue === id)) {
+      const [c, p] = k.split(':');
+      const at = G.clues.includes(c) ? `🔍 <b>${C.characters[p].name}</b>` : whereIs(c, seen.concat(id));
+      if (at) return at;
+    }
+    return null;
+  }
+  function searchHint(id) {
+    const at = whereIs(id);
+    play(C.ui.searchMore, 'ISI'); toast(`💡 ${C.ui.searchMore.fr} ${at || '🔎'}`, 3600);
   }
   function bumpBadge() { const b = $('#carnetBtn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
   function checkUnlocks() {
@@ -307,7 +336,7 @@
     G.R = Object.assign(clone(sc.render), { time: sc.time });
     renderScene(); hideHub();
     Music.scene(cuesFor(sc, G.R));
-    titleCard(sc.title, sc.time, () => runStep());
+    titleCard(sc.title, (sc.day ? sc.day + ' · ' : '') + sc.time, () => runStep());
     save();
   }
   function titleCard(title, time, then) {
@@ -393,6 +422,8 @@
   }
   function resume() {
     if (G.phase === 'hub') return enterHub(true);
+    // (a game saved in the gathering before the case asked for all its notebook sets goes back to the investigation)
+    if (G.phase === 'reunion' && !C.reunion.requires.every(x => G.solved.includes(x))) { G.phase = 'hub'; return enterHub(true); }
     if (G.phase === 'reunion') return startReunion(true);
     if (G.phase === 'story' || G.phase === 'finale') { hideHub(); return runStep(); }
   }
@@ -406,7 +437,7 @@
     G.R = Object.assign(clone(sc.render), { time: sc.time });
     renderScene(); hideHub();
     Music.scene(cuesFor(sc, G.R));
-    titleCard('Souvenir · ' + sc.title, sc.time, () => runStep());
+    titleCard('Souvenir · ' + sc.title, (sc.day ? sc.day + ' · ' : '') + sc.time, () => runStep());
   }
 
   function flash(kind) { const s = $('#stage'); s.classList.remove('ok', 'no'); void s.offsetWidth; s.classList.add(kind); }
@@ -424,14 +455,18 @@
     save();
   }
   function hideHub() { $('#hub').hidden = true; }
+  // "Montrer": only the clues this witness really reacts to (a written show["CLUE:WHO"]), never an "I don't know";
+  // G.shown remembers the pairs already played, so the hub can say who still has something to react to
+  const showItems = p => G.clues.filter(c => C.clues[c].showable && C.investigation.show[`${c}:${p}`]);
+  const showNew = p => showItems(p).filter(c => !(G.shown || {})[`${c}:${p}`]);
   function showHub() {
     const H = $('#hub'); H.hidden = false;
     const people = Object.keys(C.investigation.people);
     const ready = C.reunion.requires.every(d => G.solved.includes(d));
     const asked = G.asked || (G.asked = {});
     H.innerHTML = `
-      <div class="hub-row"><div class="hub-label">👥</div>${people.map(p => { const n = ASKS.filter(k => asked[p + ':' + k]).length, all = n === ASKS.length; return `<button class="chip person ${sel === p ? 'sel' : ''}" data-p="${p}" title="${C.characters[p].name}">${ART.portrait(p)}${n ? `<span class="asked ${all ? 'all' : ''}">${all ? '✓' : n}</span>` : ''}</button>`; }).join('')}</div>
-      <div class="hub-row acts" ${sel ? '' : 'hidden'}>${ASKS.map(k => `<button class="act ${sel && asked[sel + ':' + k] ? 'done' : ''}" data-a="${k}">${C.investigation.asks[k].icon} ${C.investigation.asks[k].label}</button>`).join('')}<button class="act" data-a="show">🔍 Montrer</button></div>
+      <div class="hub-row"><div class="hub-label">👥</div>${people.map(p => { const n = ASKS.filter(k => asked[p + ':' + k]).length, all = n === ASKS.length, more = all && showNew(p).length; return `<button class="chip person ${sel === p ? 'sel' : ''}" data-p="${p}" title="${C.characters[p].name}">${ART.portrait(p)}${n ? `<span class="asked ${more ? 'more' : all ? 'all' : ''}">${more ? '🔍' : all ? '✓' : n}</span>` : ''}</button>`; }).join('')}</div>
+      <div class="hub-row acts" ${sel ? '' : 'hidden'}>${ASKS.map(k => `<button class="act ${sel && asked[sel + ':' + k] ? 'done' : ''}" data-a="${k}">${C.investigation.asks[k].icon} ${C.investigation.asks[k].label}</button>`).join('')}${(() => { const it = sel ? showItems(sel) : [], nw = sel ? showNew(sel).length : 0; return `<button class="act ${it.length && !nw ? 'done' : ''}" data-a="show" ${it.length ? '' : 'disabled'}>🔍 Montrer${nw ? ` <span class="count">${nw}</span>` : ''}</button>`; })()}</div>
       <div class="hub-row"><div class="hub-label">🔎</div>${C.investigation.objects.map(o => `<button class="chip obj" data-o="${o.id}">${C.words[o.word].emoji}<span>${o.label}</span></button>`).join('')}</div>
       <div class="hub-row end"><button id="reuBtn" class="big ${ready ? 'ready' : ''}" ${ready ? '' : 'disabled'}>${ready ? '⚖️ La réunion !' : '🔒 La réunion'}</button></div>`;
     $$('.person', H).forEach(b => b.onclick = () => { sel = b.dataset.p; const ch = C.characters[sel]; showLine({ id: 'TAP-' + sel, fr: ch.tap, en: ch.tapEn }, 'ISI'); showHub(); });
@@ -459,16 +494,16 @@
     play(q, 'ISI', {}, () => setTimeout(answer, 250));
   }
   function openShow(p) {
-    const items = G.clues.filter(c => C.clues[c].showable);
+    const items = showItems(p), seen = G.shown || (G.shown = {});
     if (!items.length) { showLine(C.ui.lookObjects, 'ISI'); return; }
-    modal(`<h3>🔍 Montrer à ${C.characters[p].name}</h3><div class="show-grid">${items.map(c => `<button class="chip" data-c="${c}">${C.clues[c].icon}<span>${C.clues[c].label}</span></button>`).join('')}</div>`);
+    modal(`<h3>🔍 Montrer à ${C.characters[p].name}</h3><div class="show-grid">${items.map(c => `<button class="chip ${seen[`${c}:${p}`] ? 'shown' : ''}" data-c="${c}">${C.clues[c].icon}<span>${C.clues[c].label}</span></button>`).join('')}</div>`);
     $$('#modalBody [data-c]').forEach(b => b.onclick = () => {
       closeModal();
-      // no reaction written for this pair: the shared "I don't know", in this witness's own voice when it is recorded (<id>-<who>)
-      const def = C.investigation.show.default, own = { ...def, id: `${def.id}-${p}` };
-      const r = C.investigation.show[`${b.dataset.c}:${p}`] || (AUD.voice[own.id] ? own : def);
+      const key = `${b.dataset.c}:${p}`, r = C.investigation.show[key];
+      seen[key] = 1; save();
       showLine(r, p);
       if (r.clue) addClue(r.clue);
+      showHub();
     });
   }
   function openCloseup(id) {
@@ -517,7 +552,7 @@
   }
   function dedHTML() {
     // Every deduction is open from the start, so the player knows what to look for. An item whose clue is still
-    // missing shows a small 🔎 (its 💡 hint then says "keep looking"); memories (SOUVENIR:) count as found.
+    // missing shows a small 🔎: tap it, or 💡, and it says where to look (searchHint); memories (SOUVENIR:) count as found.
     return C.deductions.filter(dedShown).map(d => {
       const solved = G.solved.includes(d.id);
       const st = G.ded[d.id] || {};
@@ -526,7 +561,10 @@
           const parts = it.text.split('___');
           const v = solved ? it.ans : (st[it.id] || '');
           const missing = !solved && it.hint && !it.hint.startsWith('SOUVENIR:') && !G.clues.includes(it.hint);
-          return `<div class="ded-item${missing ? ' todo' : ''}"><button class="say" data-say="${d.id}|${it.id}">🔊</button> ${parts[0]}<button class="blank ${v ? 'filled' : ''}" data-d="${d.id}" data-i="${it.id}" ${solved ? 'disabled' : ''}>${v || '_____'}</button>${parts[1] || ''}${missing ? ' <span class="ded-todo" title="🔎">🔎</span>' : ''}</div>`;
+          // "veilItems" (case 7 on): a sentence stays hidden until its clue is found, so the notebook never announces evidence
+          // (tap its 🔎: the notebook says where to look)
+          if (missing && C.meta.veilItems) return `<div class="ded-item todo veiled"><button class="seek" data-c="${it.hint}">🔎 …</button></div>`;
+          return `<div class="ded-item${missing ? ' todo' : ''}"><button class="say" data-say="${d.id}|${it.id}">🔊</button> ${parts[0]}<button class="blank ${v ? 'filled' : ''}" data-d="${d.id}" data-i="${it.id}" ${solved ? 'disabled' : ''}>${v || '_____'}</button>${parts[1] || ''}${missing ? ` <button class="seek ded-todo" data-c="${it.hint}">🔎</button>` : ''}</div>`;
         }).join('')}
         ${solved ? '' : `<div class="ded-acts"><button class="act check" data-d="${d.id}">✔ Vérifier</button><button class="act hint" data-d="${d.id}">💡 Indice</button></div>`}</div>`;
     }).join('');
@@ -570,12 +608,13 @@
         play(m, 'ISI'); toast('✖ ' + m.fr);
       }
     });
+    $$('#modalBody .seek').forEach(b => b.onclick = () => searchHint(b.dataset.c));
     $$('#modalBody .hint').forEach(b => b.onclick = () => {
       const d = C.deductions.find(x => x.id === b.dataset.d); const st = G.ded[d.id] || {};
       const bad = d.items.find(it => st[it.id] !== it.ans) || d.items[0];
       if (bad.hint.startsWith('SOUVENIR:')) { const sid = bad.hint.split(':')[1]; const sc = C.scenes.find(s => s.id === sid); play(C.ui.hintSouvenir, 'ISI'); toast(`💡 ${C.ui.hintSouvenir.fr} 🎞 <b>${sc.title}</b>`, 3200); return; }
       const c = C.clues[bad.hint];
-      if (!G.clues.includes(bad.hint)) { play(C.ui.searchMore, 'ISI'); toast(`💡 ${C.ui.searchMore.fr} 🔎`, 2400); return; }
+      if (!G.clues.includes(bad.hint)) { searchHint(bad.hint); return; }
       play(C.ui.hint, 'ISI', {}, () => speak('CLUE-' + bad.hint, c.fr, 'ISI')); toast(`💡 ${C.ui.hint.fr} ${c.icon} ${c.fr}`, 4200);
     });
   }
@@ -637,7 +676,10 @@
 
   // ---------------- modal ----------------
   function modal(html, cls = '') { const m = $('#modal'); m.className = 'modal ' + cls; $('#modalBody').innerHTML = html; m.hidden = false; }
-  function closeModal() { $('#modal').hidden = true; stopListen(); }
+  function closeModal() {
+    $('#modal').hidden = true; stopListen();
+    const t = $('#toast'); if (t.classList.contains('over')) { t.classList.remove('over'); $('#stage').appendChild(t); }  // back on the picture
+  }
 
   // ---------------- scene taps ----------------
   function onSceneClick(e) {

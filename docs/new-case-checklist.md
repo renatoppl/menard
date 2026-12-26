@@ -29,6 +29,11 @@ Claude: read this together with `CLAUDE.md` before starting a new case. Tick the
   - The player recognizes, chooses and connects, and never types unseen French.
 - [ ] **Clue-critical facts are drawn by the engine, never baked into art.** This covers counts (cases, balls of wool), text (telegrams, tickets, labels, station names), accents and clock times.
 - [ ] **Gendered lines** use `{prêt}` / `{anglais}`, and their audio has `.m` / `.f` variants.
+- [ ] **The player always knows where, when and why.** (Owner note on case 7, 2026-12-25.)
+  - When the characters go somewhere, or go back to a place they have already seen, one line says so and says why, before they leave and again on arrival.
+  - A case that lasts several days has a `day` on every scene: the title card shows « Samedi · 12h30 ».
+  - Test it: give only the text of the opening to a reader who knows nothing, and ask where everyone is and why.
+- [ ] **A brisk opening.** Every scene before the crime must carry the story. A grammar lesson never gets a scene of its own: it rides on something the story needs. Cut a line that repeats a fact the player will read again in the investigation.
 - [ ] **The last scene: Ménard eats.** Every case ends with the inspector eating or drinking the local speciality (frites, a crêpe, the great wine, the thirteen desserts, accras), in a last painted picture.
 - [ ] **Edit JSON as text.** `script/case1.json` has a hand-made compact layout. Re-dumping it with `json.dumps` rewrites thousands of lines. Insert lines as text and parse the result to check it.
 
@@ -92,7 +97,7 @@ Then open `tools/shots/states/SHEET.jpg`. It has one tile for every distinct sta
 - [ ] **Containers.** Contents sit *inside*: the basket's front rim is drawn over the balls of wool. Counts must still be easy to read.
 - [ ] **Held objects.** Each one is in the character's hands (see §3). If it isn't, fix the art, not the coordinates.
 - [ ] **Signs behind window bars.** The bar hides part of the name (`backgrounds.<place>.occlude`), and the name stays readable.
-- [ ] **Text on a board follows the board's perspective.** Every engine-drawn text laid on a painted surface (chalkboards, signs, labels) must sit inside that surface and lean, tilt and shrink with it. Measure the surface's four corners in scene units and map the text onto them: an affine fit for a nearly flat sign (case 4 `signQuad`), one affine matrix per line for a board seen at an angle (case 5 `boardQuad`, `boardQuadSVG` in game/src/art5.js). Check it zoomed in, in every scene where the surface appears.
+- [ ] **Text on a board follows the board's perspective.** Every engine-drawn text laid on a painted surface (chalkboards, signs, labels) must sit inside that surface and lean, tilt and shrink with it. Measure the surface's four corners in scene units and map the text onto them: an affine fit for a nearly flat sign (case 4 `signQuad`), one affine matrix per line for a board seen at an angle (case 5 `boardQuad`, `boardQuadSVG` in game/src/art5.js). The shared helper is `ART_LIB.quadText` (cases 2 and 7): use it even when the tilt looks small, the owner sees it. Check it zoomed in, in every scene where the surface appears.
 - [ ] **Tap targets on real art.** Use invisible hot rectangles, never a drawn square over the art (this was the doctor's newspaper). Every tappable word still works.
 - [ ] **Clue variants.** Check every curtain, station, asleep and open-case variant in its exact form.
 - [ ] **Scale.** People in the same place keep consistent relative heights (`docs/characters.md` line-up), and props are sized to the people.
@@ -121,6 +126,8 @@ Tuning: try several numbers side by side, then copy the winner into `art/layers.
 
 - [ ] `python3 tools/build.py`: no gloss or vocabulary warnings.
 - [ ] `.venv/bin/python tools/playtest.py` prints `PLAYTEST OK` with no JS errors.
+- [ ] `tests/test_cases.py` passes: every clue can be found, every reaction can be shown, and no set hidden from the notebook is needed at the gathering.
+- [ ] **The notebook alone leads to the end.** Following only its 🔎 buttons finds every clue. A clue that comes from showing one object to one person must never be a guess.
 - [ ] `.venv/bin/python -m pytest -q tests` passes.
 - [ ] Placement pass (§4) done on the final art.
 - [ ] Update `CLAUDE.md` (status, new keys or tools) and the README. Then tell the owner what changed, **without spoilers**.
