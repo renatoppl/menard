@@ -35,8 +35,7 @@ CASES = {
     6: {"json": "script/case6.json", "html": "game/dist/case6.html", "md": "script/disque-de-shanghai.md", "csv": "script/lines6.csv",
         "vocab": "script/vocab6.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json", "script/gloss6.json"],
         "art": ["game/src/art.js", "game/src/art6.js"]},
-    7: {"hidden": True,  # the owner is still reviewing it: remove this to file it in the drawer
-        "json": "script/case7.json", "html": "game/dist/case7.html", "md": "script/passager-du-brouillard.md", "csv": "script/lines7.csv",
+    7: {"json": "script/case7.json", "html": "game/dist/case7.html", "md": "script/passager-du-brouillard.md", "csv": "script/lines7.csv",
         "vocab": "script/vocab7.md", "gloss": ["script/gloss.json", "script/gloss2.json", "script/gloss4.json", "script/gloss6.json", "script/gloss7.json"],
         "art": ["game/src/art.js", "game/src/art7.js"]},
 }
