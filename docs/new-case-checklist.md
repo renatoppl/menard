@@ -15,7 +15,7 @@ Claude: read this together with `CLAUDE.md` before starting a new case. Tick the
   - Keep batches small (default `--limit 5`; usually 2 variants per job).
   - Stay inside the budget the owner gave and ask before going over.
 - [ ] **Secrets.** Never read `.env`, and never print or log an API key. The tools read the key themselves.
-- [ ] Commit only when the owner asks. Leave out files from other sessions or threads that you didn't make.
+- [ ] Commit only when the owner asks, and push only when the owner writes the word PUSH: a commit stays local, a push publishes the site. Leave out files from other sessions or threads that you didn't make.
 
 ## 1 · Script (`script/caseN.json`)
 
